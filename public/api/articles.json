@@ -1,5 +1,14 @@
 [
   {
+    "title": "xAI Unveils Grok-3: Scaling Frontier Reasoning on the Colossus Supercluster",
+    "category": "FRONTIER LLMS",
+    "date": "November 29, 2026",
+    "url": "/articles/xai-grok-3-colossus-cluster-compute-scaling-milestone.html",
+    "excerpt": "xAI launches Grok-3, leveraging the 100k Colossus cluster to redefine test-time compute. See how it shatters current MATH and SWE-bench performance records.",
+    "image": "https://files.catbox.moe/3dnmdq.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 & SMR Nuclear Grids Power 1GW AI Superclusters",
     "category": "SILICON & GPUS",
     "date": "November 29, 2026",

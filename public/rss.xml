@@ -8,6 +8,18 @@
     <lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0530</lastBuildDate>
     <atom:link href="https://ainews.krishnavibez.in/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>xAI Unveils Grok-3: Scaling Frontier Reasoning on the Colossus Supercluster</title>
+      <link>https://ainews.krishnavibez.in/articles/xai-grok-3-colossus-cluster-compute-scaling-milestone</link>
+      <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/xai-grok-3-colossus-cluster-compute-scaling-milestone</guid>
+      <pubDate>Sun, 29 Nov 2026 04:00:49 +0530</pubDate>
+      <dc:creator>Paresh Padsala (AINews)</dc:creator>
+      <category>FRONTIER LLMS</category>
+      <description><![CDATA[xAI launches Grok-3, leveraging the 100k Colossus cluster to redefine test-time compute. See how it shatters current MATH and SWE-bench performance records.]]></description>
+      <enclosure url="https://files.catbox.moe/3dnmdq.jpg" type="image/jpeg" length="153600" />
+      <media:content url="https://files.catbox.moe/3dnmdq.jpg" medium="image" width="1200" height="675" />
+    </item>
+
+    <item>
       <title>Cerebras CS-3 &amp; SMR Nuclear Grids Power 1GW AI Superclusters</title>
       <link>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power</link>
       <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power</guid>

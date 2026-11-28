@@ -370,5 +370,11 @@
     "title": "Cerebras CS-3 & SMR Nuclear Grids Power 1GW AI Superclusters",
     "category": "SILICON & GPUS",
     "created_at": "2026-11-29T03:01:05.308254+05:30"
+  },
+  {
+    "slug": "xai-grok-3-colossus-cluster-compute-scaling-milestone",
+    "title": "xAI Unveils Grok-3: Scaling Frontier Reasoning on the Colossus Supercluster",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-11-29T04:00:50.999803+05:30"
   }
 ]

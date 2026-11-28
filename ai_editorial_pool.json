@@ -12052,11 +12052,14 @@
     "image_number": 1,
     "prompt": "Cinematic editorial photograph of Is UBI the solution to mass unemployment in an AI economy?, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography",
     "status": "active",
-    "last_used_date": "2026-11-28T16:48:30.591107+00:00",
+    "last_used_date": "2026-11-28T22:30:38.565206",
     "flow_job_id": "job_1795884510_world_ai_news_3_img1",
     "generated_at": "2026-11-28T16:48:30.591113+00:00",
     "cdn_uploaded": true,
-    "uploaded_at": "2026-11-28T16:48:30.591118+00:00"
+    "uploaded_at": "2026-11-28T16:48:30.591118+00:00",
+    "used_in_articles": [
+      "xai-grok-3-colossus-cluster-compute-scaling-milestone"
+    ]
   },
   {
     "id": "world_ai_news_3_img2",
