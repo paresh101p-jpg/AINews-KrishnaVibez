@@ -11968,11 +11968,14 @@
     "image_number": 1,
     "prompt": "Cinematic editorial photograph of AI will create more jobs, people just need to re-skill: Diego Castresana, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography",
     "status": "active",
-    "last_used_date": "2026-11-28T16:48:30.590954+00:00",
+    "last_used_date": "2026-11-28T23:30:39.271197",
     "flow_job_id": "job_1795884510_world_ai_news_1_img1",
     "generated_at": "2026-11-28T16:48:30.590987+00:00",
     "cdn_uploaded": true,
-    "uploaded_at": "2026-11-28T16:48:30.590994+00:00"
+    "uploaded_at": "2026-11-28T16:48:30.590994+00:00",
+    "used_in_articles": [
+      "the-silicon-valley-talent-reset-enterprise-hiring-shifts-to-ai-architects"
+    ]
   },
   {
     "id": "world_ai_news_1_img2",
