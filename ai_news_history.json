@@ -364,5 +364,11 @@
     "title": "Factory Floor Takeover: Humanoid Robots Hit Full-Scale Industrial Production",
     "category": "ROBOTICS",
     "created_at": "2026-11-29T02:00:58.264255+05:30"
+  },
+  {
+    "slug": "cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power",
+    "title": "Cerebras CS-3 & SMR Nuclear Grids Power 1GW AI Superclusters",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-11-29T03:01:05.308254+05:30"
   }
 ]

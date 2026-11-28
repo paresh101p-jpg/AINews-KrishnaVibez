@@ -8,6 +8,18 @@
     <lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0530</lastBuildDate>
     <atom:link href="https://ainews.krishnavibez.in/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Cerebras CS-3 &amp; SMR Nuclear Grids Power 1GW AI Superclusters</title>
+      <link>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power</link>
+      <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power</guid>
+      <pubDate>Sun, 29 Nov 2026 03:01:04 +0530</pubDate>
+      <dc:creator>Paresh Padsala (AINews)</dc:creator>
+      <category>SILICON &amp; GPUS</category>
+      <description><![CDATA[Discover how Cerebras CS-3 wafer-scale silicon and nuclear SMR energy grids solve the 1-Gigawatt datacenter power crisis for extreme training.]]></description>
+      <enclosure url="https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg" type="image/jpeg" length="153600" />
+      <media:content url="https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg" medium="image" width="1200" height="675" />
+    </item>
+
+    <item>
       <title>Factory Floor Takeover: Humanoid Robots Hit Full-Scale Industrial Production</title>
       <link>https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoid-robotics-mass-production-milestone-2026</link>
       <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoid-robotics-mass-production-milestone-2026</guid>

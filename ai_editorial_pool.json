@@ -12266,11 +12266,14 @@
     "image_number": 1,
     "prompt": "Cinematic editorial photograph of Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography",
     "status": "active",
-    "last_used_date": "2026-11-28T16:48:30.591347+00:00",
+    "last_used_date": "2026-11-28T21:30:49.523584",
     "flow_job_id": "job_1795884510_world_ai_news_8_img1",
     "generated_at": "2026-11-28T16:48:30.591352+00:00",
     "cdn_uploaded": true,
-    "uploaded_at": "2026-11-28T16:48:30.591356+00:00"
+    "uploaded_at": "2026-11-28T16:48:30.591356+00:00",
+    "used_in_articles": [
+      "cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power"
+    ]
   },
   {
     "id": "world_ai_news_8_img2",
