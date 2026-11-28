@@ -1096,4 +1096,22 @@
       <image:title>OpenAI Unveils o3: A New Frontier in Test-Time Compute and Reasoning Agency</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-great-enterprise-hiring-paradox-c-suite-slashes-junior-roles-for-ai-ops</loc>
+    <lastmod>2026-11-28T22:00:57+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T22:00:57+05:30</news:publication_date>
+      <news:title>The Hiring Paradox: Corporations Slash Junior Roles for $500K AI Specialists</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>The Hiring Paradox: Corporations Slash Junior Roles for $500K AI Specialists</image:title>
+    </image:image>
+  </url>
 </urlset>

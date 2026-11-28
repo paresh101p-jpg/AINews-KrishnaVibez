@@ -8,6 +8,18 @@
     <lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0530</lastBuildDate>
     <atom:link href="https://ainews.krishnavibez.in/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Hiring Paradox: Corporations Slash Junior Roles for $500K AI Specialists</title>
+      <link>https://ainews.krishnavibez.in/articles/the-great-enterprise-hiring-paradox-c-suite-slashes-junior-roles-for-ai-ops</link>
+      <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/the-great-enterprise-hiring-paradox-c-suite-slashes-junior-roles-for-ai-ops</guid>
+      <pubDate>Sat, 28 Nov 2026 22:00:57 +0530</pubDate>
+      <dc:creator>Paresh Padsala (AINews)</dc:creator>
+      <category>JOBS &amp; CAREERS</category>
+      <description><![CDATA[Tech giants are thinning junior ranks to fund massive AI-specialist hiring. Discover the shift in enterprise workforce strategy and the new $500k gold standard.]]></description>
+      <enclosure url="https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg" type="image/jpeg" length="153600" />
+      <media:content url="https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg" medium="image" width="1200" height="675" />
+    </item>
+
+    <item>
       <title>OpenAI Unveils o3: A New Frontier in Test-Time Compute and Reasoning Agency</title>
       <link>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-debut-sets-new-standard-for-autonomous-agents</link>
       <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-debut-sets-new-standard-for-autonomous-agents</guid>
