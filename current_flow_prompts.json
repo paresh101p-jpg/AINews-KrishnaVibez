@@ -1,7 +1,7 @@
 {
   "count": 50,
   "total_images": 100,
-  "generated_at": "2026-11-28T15:51:11.129983+00:00",
+  "generated_at": "2026-11-28T16:48:30.569642+00:00",
   "prompts": [
     {
       "news_index": 1,
@@ -61,17 +61,17 @@
     },
     {
       "news_index": 5,
-      "title": "Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28",
+      "title": "AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms",
       "category": "BUSINESS & FINANCE",
       "image_num": 1,
-      "prompt": "Cinematic editorial photograph of Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography"
+      "prompt": "Cinematic editorial photograph of AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography"
     },
     {
       "news_index": 5,
-      "title": "Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28",
+      "title": "AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms",
       "category": "BUSINESS & FINANCE",
       "image_num": 2,
-      "prompt": "Futuristic documentary wide shot showing Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28 deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark"
+      "prompt": "Futuristic documentary wide shot showing AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark"
     },
     {
       "news_index": 6,
@@ -103,31 +103,31 @@
     },
     {
       "news_index": 8,
-      "title": "Ignore Friday's Short Session. Monday Is When the Year Gets Priced.",
-      "category": "WEARABLES & BCI",
-      "image_num": 1,
-      "prompt": "Cinematic editorial photograph of Ignore Friday's Short Session. Monday Is When the Year Gets Priced., hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography"
-    },
-    {
-      "news_index": 8,
-      "title": "Ignore Friday's Short Session. Monday Is When the Year Gets Priced.",
-      "category": "WEARABLES & BCI",
-      "image_num": 2,
-      "prompt": "Futuristic documentary wide shot showing Ignore Friday's Short Session. Monday Is When the Year Gets Priced. deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark"
-    },
-    {
-      "news_index": 9,
       "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories",
       "category": "SILICON & GPUS",
       "image_num": 1,
       "prompt": "Cinematic editorial photograph of Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography"
     },
     {
-      "news_index": 9,
+      "news_index": 8,
       "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories",
       "category": "SILICON & GPUS",
       "image_num": 2,
       "prompt": "Futuristic documentary wide shot showing Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark"
+    },
+    {
+      "news_index": 9,
+      "title": "Ignore Friday's Short Session. Monday Is When the Year Gets Priced.",
+      "category": "WEARABLES & BCI",
+      "image_num": 1,
+      "prompt": "Cinematic editorial photograph of Ignore Friday's Short Session. Monday Is When the Year Gets Priced., hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography"
+    },
+    {
+      "news_index": 9,
+      "title": "Ignore Friday's Short Session. Monday Is When the Year Gets Priced.",
+      "category": "WEARABLES & BCI",
+      "image_num": 2,
+      "prompt": "Futuristic documentary wide shot showing Ignore Friday's Short Session. Monday Is When the Year Gets Priced. deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark"
     },
     {
       "news_index": 10,

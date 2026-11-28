@@ -1,6 +1,6 @@
 # Google Flow Image Generation Prompts - AINews World AI
 
-**Generated:** 2026-11-28 15:51:11 UTC
+**Generated:** 2026-11-28 16:48:30 UTC
 **Total Prompts:** 100
 **Unique Categories:** 50
 **Aspect Ratio:** 16:9 (set in Google Flow)
@@ -115,22 +115,22 @@ Futuristic documentary wide shot showing Malaysia considers AI wealth fund to sh
 
 ---
 **News #5.1**
-**Title:** Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28
+**Title:** AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms
 **Category:** BUSINESS & FINANCE
 
 **Prompt:**
 ```
-Cinematic editorial photograph of Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography
+Cinematic editorial photograph of AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography
 ```
 
 ---
 **News #5.2**
-**Title:** Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28
+**Title:** AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms
 **Category:** BUSINESS & FINANCE
 
 **Prompt:**
 ```
-Futuristic documentary wide shot showing Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28 deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark
+Futuristic documentary wide shot showing AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark
 ```
 
 ### AI DATACENTERS (2 images)
@@ -177,32 +177,10 @@ Cinematic editorial photograph of Financial Digitalization And The Threat Of Str
 Futuristic documentary wide shot showing Financial Digitalization And The Threat Of Structural Economic Risks – Analysis deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark
 ```
 
-### WEARABLES & BCI (2 images)
-
----
-**News #8.1**
-**Title:** Ignore Friday's Short Session. Monday Is When the Year Gets Priced.
-**Category:** WEARABLES & BCI
-
-**Prompt:**
-```
-Cinematic editorial photograph of Ignore Friday's Short Session. Monday Is When the Year Gets Priced., hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography
-```
-
----
-**News #8.2**
-**Title:** Ignore Friday's Short Session. Monday Is When the Year Gets Priced.
-**Category:** WEARABLES & BCI
-
-**Prompt:**
-```
-Futuristic documentary wide shot showing Ignore Friday's Short Session. Monday Is When the Year Gets Priced. deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark
-```
-
 ### SILICON & GPUS (2 images)
 
 ---
-**News #9.1**
+**News #8.1**
 **Title:** Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories
 **Category:** SILICON & GPUS
 
@@ -212,13 +190,35 @@ Cinematic editorial photograph of Trump heads to Arizona next week for a high-st
 ```
 
 ---
-**News #9.2**
+**News #8.2**
 **Title:** Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories
 **Category:** SILICON & GPUS
 
 **Prompt:**
 ```
 Futuristic documentary wide shot showing Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark
+```
+
+### WEARABLES & BCI (2 images)
+
+---
+**News #9.1**
+**Title:** Ignore Friday's Short Session. Monday Is When the Year Gets Priced.
+**Category:** WEARABLES & BCI
+
+**Prompt:**
+```
+Cinematic editorial photograph of Ignore Friday's Short Session. Monday Is When the Year Gets Priced., hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography
+```
+
+---
+**News #9.2**
+**Title:** Ignore Friday's Short Session. Monday Is When the Year Gets Priced.
+**Category:** WEARABLES & BCI
+
+**Prompt:**
+```
+Futuristic documentary wide shot showing Ignore Friday's Short Session. Monday Is When the Year Gets Priced. deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark
 ```
 
 ### FINTECH & TRADING AI (2 images)
