@@ -1,12 +1,10 @@
 {
-  "last_run_timestamp": 1795871915.6836433,
-  "last_run_date": "2026-11-28T18:48:35.683650",
+  "last_run_timestamp": 1795881071.134657,
+  "last_run_date": "2026-11-28T15:51:11.134662+00:00",
   "total_news": 50,
   "total_images_to_generate": 100,
   "unique_categories": 50,
-  "status": "synced_22_of_100",
+  "status": "ready_for_flow",
   "images_generated": 100,
-  "timestamp": "2026-11-28T18:19:09.987054",
-  "images_uploaded": 22,
-  "images_generated_local": 22
+  "timestamp": "2026-11-28T21:21:11.134700"
 }
