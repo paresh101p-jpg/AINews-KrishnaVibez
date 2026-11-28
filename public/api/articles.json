@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Unveils o3: A New Frontier in Test-Time Compute and Reasoning Agency",
+    "category": "FRONTIER LLMS",
+    "date": "November 28, 2026",
+    "url": "/articles/openai-o3-reasoning-model-debut-sets-new-standard-for-autonomous-agents.html",
+    "excerpt": "OpenAI launches o3, a breakthrough reasoning model leveraging advanced test-time compute to shatter benchmarks in complex multi-step agentic workflows.",
+    "image": "https://files.catbox.moe/ei1408.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Nvidia\u2019s GB200 NVL72 Superclusters Demand Massive Nuclear Energy Overhaul",
     "category": "SILICON & GPUS",
     "date": "November 28, 2026",

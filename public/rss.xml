@@ -8,6 +8,18 @@
     <lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0530</lastBuildDate>
     <atom:link href="https://ainews.krishnavibez.in/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>OpenAI Unveils o3: A New Frontier in Test-Time Compute and Reasoning Agency</title>
+      <link>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-debut-sets-new-standard-for-autonomous-agents</link>
+      <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-debut-sets-new-standard-for-autonomous-agents</guid>
+      <pubDate>Sat, 28 Nov 2026 21:00:55 +0530</pubDate>
+      <dc:creator>Paresh Padsala (AINews)</dc:creator>
+      <category>FRONTIER LLMS</category>
+      <description><![CDATA[OpenAI launches o3, a breakthrough reasoning model leveraging advanced test-time compute to shatter benchmarks in complex multi-step agentic workflows.]]></description>
+      <enclosure url="https://files.catbox.moe/ei1408.jpg" type="image/jpeg" length="153600" />
+      <media:content url="https://files.catbox.moe/ei1408.jpg" medium="image" width="1200" height="675" />
+    </item>
+
+    <item>
       <title>Nvidia’s GB200 NVL72 Superclusters Demand Massive Nuclear Energy Overhaul</title>
       <link>https://ainews.krishnavibez.in/articles/blackwell-nvl72-power-grid-scaling-nuclear-integration</link>
       <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/blackwell-nvl72-power-grid-scaling-nuclear-integration</guid>
