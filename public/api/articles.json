@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay",
+    "category": "JOBS & CAREERS",
+    "date": "November 29, 2026",
+    "url": "/articles/the-500k-context-engineer-boom-how-enterprises-are-restructuring-workforces",
+    "excerpt": "Discover how enterprise restructuring is fueling a surge in $500k context engineer and AI safety roles while junior tech positions face rapid decline.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning",
     "category": "FRONTIER LLMS",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/robotic-workforce-evolution-beyond-the-factory-floor",
     "excerpt": "Discover how next-gen humanoid fleets and autonomous navigation systems are scaling to replace manual labor in global logistics and manufacturing sectors.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Synthetic Siege: Inside the War Between AI Deepfake Scams and Cyber Defense",

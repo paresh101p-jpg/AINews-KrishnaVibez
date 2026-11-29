@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T18:01:21.497252+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-29T19:01:39.697805+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-500k-context-engineer-boom-how-enterprises-are-restructuring-workforces</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T19:01:39+05:30</news:publication_date>
+      <news:title>The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>New AI-Driven Protein Discovery Eradicates Drug-Resistant Superbugs Worldwide</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/global-chip-wars-sovereign-ai-infrastructure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T19:00:55+05:30</news:publication_date>
-      <news:title>Global AI Race 2026: Chip Wars and Sovereign Infrastructure Overhaul</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/al8okt.jpg</image:loc>
-      <image:title>Global AI Race 2026: Chip Wars and Sovereign Infrastructure Overhaul</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/xai-series-d-valuation-surge-compute-infrastructure-capex</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T18:20:54+05:30</news:publication_date>
-      <news:title>xAI Nears $60B Valuation as Musk Pushes for Massive Compute Infrastructure Capex</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://files.catbox.moe/s5iv6u.jpg</image:loc>
-      <image:title>xAI Nears $60B Valuation as Musk Pushes for Massive Compute Infrastructure Capex</image:title>
     </image:image>
   </url>
 </urlset>

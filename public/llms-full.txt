@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay
+URL: https://ainews.krishnavibez.in/articles/the-500k-context-engineer-boom-how-enterprises-are-restructuring-workforces
+Published: 2026-11-29T19:01:39.680415+05:30
+Category: JOBS & CAREERS
+
+Discover how enterprise restructuring is fueling a surge in $500k context engineer and AI safety roles while junior tech positions face rapid decline.
+
 ## Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning
 URL: https://ainews.krishnavibez.in/articles/google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy
 Published: 2026-11-29T18:01:21.477631+05:30
