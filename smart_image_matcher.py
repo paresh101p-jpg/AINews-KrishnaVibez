@@ -23,6 +23,8 @@ POOL_FILE = os.path.join(BASE_DIR, "ai_editorial_pool.json")
 PUBLIC_DIR = os.path.join(BASE_DIR, "public")
 FONT_BOLD = r"C:\Windows\Fonts\arialbd.ttf"
 FONT_SEMI = r"C:\Windows\Fonts\segoeuib.ttf"
+LOCAL_FALLBACK_IMAGE = "/images/frontier_ai_reasoning_architecture.jpg"
+GENERATED_IMAGE_DIR = os.path.join(PUBLIC_DIR, "images", "generated")
 
 def load_editorial_pool():
     if not os.path.exists(POOL_FILE):
@@ -126,79 +128,81 @@ def derive_hooks_from_title(title: str, category: str):
     badge_info = badge_map.get(category.upper(), ("BREAKING REPORT", (239, 68, 68)))
     return badge_info[0], badge_info[1], hook1, hook2
 
-def create_headline_hook_banner(base_visual: str, title: str, category: str) -> str:
+def create_headline_hook_banner(base_visual: str, title: str, category: str, slug: str = "") -> str:
     """
-    Downloads or opens base visual, draws dynamic headline & badge, uploads to Catbox CDN.
-    Supports both remote URLs and local /images/... file paths.
+    Opens a local or remote base visual, renders the dynamic headline hook and
+    saves the result under public/images/generated/. Articles never depend on
+    an external image host, so a dead CDN cannot break social/SEO previews.
     """
     try:
+        fallback_path = os.path.join(PUBLIC_DIR, LOCAL_FALLBACK_IMAGE.lstrip("/"))
+        img = None
+
         if base_visual.startswith("/images/"):
             local_p = os.path.join(PUBLIC_DIR, base_visual.lstrip("/"))
             if os.path.exists(local_p):
                 img = Image.open(local_p).convert("RGB")
-            else:
-                return base_visual
         elif base_visual.startswith("http"):
-            req = urllib.request.Request(base_visual, headers={"User-Agent": "Mozilla/5.0"})
-            raw_data = urllib.request.urlopen(req, timeout=25).read()
-            img = Image.open(io.BytesIO(raw_data)).convert("RGB")
-        else:
-            return base_visual
+            try:
+                req = urllib.request.Request(base_visual, headers={"User-Agent": "Mozilla/5.0"})
+                raw_data = urllib.request.urlopen(req, timeout=15).read()
+                img = Image.open(io.BytesIO(raw_data)).convert("RGB")
+            except Exception as download_err:
+                print(f"   [Dynamic Hook Notice] Remote base unavailable: {download_err}. Using local fallback.")
 
-        target_w, target_h = 1200, 675
+        if img is None and os.path.exists(fallback_path):
+            img = Image.open(fallback_path).convert("RGB")
+        if img is None:
+            return LOCAL_FALLBACK_IMAGE
+
+        target_w, target_h = 1376, 768
         img = img.resize((target_w, target_h), Image.Resampling.LANCZOS)
-        
+
         overlay = Image.new("RGBA", (target_w, target_h), (0, 0, 0, 0))
         draw = ImageDraw.Draw(overlay)
-        
+
         # Subtle dark gradient at bottom for text contrast
-        for y in range(target_h - 175, target_h):
-            alpha = int(225 * ((y - (target_h - 175)) / 175.0)**1.25)
+        for y in range(target_h - 200, target_h):
+            alpha = int(225 * ((y - (target_h - 200)) / 200.0)**1.25)
             draw.line([(0, y), (target_w, y)], fill=(8, 12, 22, alpha))
-            
-        font_badge = ImageFont.truetype(FONT_BOLD, 18)
-        font_hook = ImageFont.truetype(FONT_BOLD, 36)
-        font_sub = ImageFont.truetype(FONT_SEMI, 20)
-        
+
+        font_badge = ImageFont.truetype(FONT_BOLD, 20)
+        font_hook = ImageFont.truetype(FONT_BOLD, 42)
+        font_sub = ImageFont.truetype(FONT_SEMI, 22)
+
         badge_text, badge_color, hook1, hook2 = derive_hooks_from_title(title, category)
-        
+
         # Pill badge
         badge_pad_x, badge_pad_y = 16, 7
         bbox = draw.textbbox((0, 0), badge_text, font=font_badge)
         bw = bbox[2] - bbox[0] + badge_pad_x * 2 + 18
         bh = bbox[3] - bbox[1] + badge_pad_y * 2
-        bx, by = 40, 36
-        
+        bx, by = 44, 38
+
         draw.rounded_rectangle([bx, by, bx + bw, by + bh], radius=bh//2, fill=(15, 23, 42, 235), outline=badge_color, width=2)
         draw.ellipse([bx + 14, by + bh//2 - 5, bx + 24, by + bh//2 + 5], fill=badge_color)
         draw.text((bx + 30, by + badge_pad_y - 2), badge_text, fill=(255, 255, 255, 255), font=font_badge)
-        
+
         # Bottom headline hook
-        draw.text((42, target_h - 110), hook1, fill=(0, 0, 0, 240), font=font_hook)
-        draw.text((40, target_h - 112), hook1, fill=(255, 255, 255, 255), font=font_hook)
-        
-        draw.text((42, target_h - 60), hook2, fill=(0, 0, 0, 220), font=font_sub)
-        draw.text((40, target_h - 62), hook2, fill=(56, 189, 248, 255), font=font_sub)
-        
+        draw.text((46, target_h - 128), hook1, fill=(0, 0, 0, 240), font=font_hook)
+        draw.text((44, target_h - 130), hook1, fill=(255, 255, 255, 255), font=font_hook)
+
+        draw.text((46, target_h - 68), hook2, fill=(0, 0, 0, 220), font=font_sub)
+        draw.text((44, target_h - 70), hook2, fill=(56, 189, 248, 255), font=font_sub)
+
         final_img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
-        buf = io.BytesIO()
-        final_img.save(buf, format="JPEG", quality=92, optimize=True)
-        buf.seek(0)
-        
-        resp = requests.post(
-            "https://catbox.moe/user/api.php",
-            data={"reqtype": "fileupload"},
-            files={"fileToUpload": ("news_hook_banner.jpg", buf, "image/jpeg")},
-            timeout=30
-        )
-        if resp.status_code == 200 and resp.text.startswith("http"):
-            cat_url = resp.text.strip()
-            print(f"   [Dynamic Hook Banner] Generated & Uploaded: {cat_url}")
-            return cat_url
+        os.makedirs(GENERATED_IMAGE_DIR, exist_ok=True)
+        safe_slug = re.sub(r"[^a-z0-9_-]+", "-", (slug or "hook-banner").lower()).strip("-") or "hook-banner"
+        output_name = f"{safe_slug}.jpg"
+        output_path = os.path.join(GENERATED_IMAGE_DIR, output_name)
+        final_img.save(output_path, format="JPEG", quality=92, optimize=True)
+        local_url = f"/images/generated/{output_name}"
+        print(f"   [Dynamic Hook Banner] Saved locally: {local_url}")
+        return local_url
     except Exception as e:
-        print(f"   [Dynamic Hook Notice] Error generating custom banner: {e}")
-        
-    return base_visual
+        print(f"   [Dynamic Hook Notice] Error generating local banner: {e}")
+
+    return LOCAL_FALLBACK_IMAGE
 
 def select_best_image_for_article(title: str, category: str, content: str = "", slug: str = "", render_headline: bool = True) -> str:
     """
@@ -300,20 +304,29 @@ def select_best_image_for_article(title: str, category: str, content: str = "", 
         "biomedical": "/images/healthcare_robots.jpg",
         "entertainment": "/images/sora_generative_video_holodeck_virtual.jpg",
         "cybersecurity": "/images/cybersecurity_neural_shield_defense.jpg",
+        "anthropic": "/images/frontier_llm.jpg",
+        "google": "/images/frontier_ai_reasoning_architecture.jpg",
+        "openai": "/images/openai_o3.jpg",
+        "deepseek": "/images/frontier_llm_reasoning_thought_graph.jpg",
+        "meta": "/images/frontier_llm.jpg",
         "tesla_optimus": "/images/humanoid_robot_gigafactory_assembly.jpg",
         "figure": "/images/humanoid_semiconductor_cleanroom.jpg",
         "boston_dynamics": "/images/dexterous_bipedal_robot_warehouse_logistics.jpg",
         "nvidia": "/images/blackwell_gpu_interposer_chip_macro.jpg",
         "cerebras": "/images/gpu_silicon_die_architecture.jpg",
+        "coding_agent": "/images/autonomous_ai_coding_swarm_ide.jpg",
+        "photonics": "/images/cpo_silicon_photonics_chip_v2.jpg",
         "energy": "/images/gigawatt_ai_datacenter_liquid_cooling.jpg",
+        "gaming": "/images/gta_6_ai_revolution.jpg",
+        "video": "/images/sora_generative_video_holodeck_virtual.jpg",
+        "bci": "/images/neuralink_bci_microthread_chip.jpg",
+        "quantum": "/images/quantum_cryogenic_chandelier.jpg",
         "foundry": "/images/semiconductor_fab_lithography.jpg",
-        "quantum": "/images/quantum_cryogenic_chandelier.jpg"
+        "general": LOCAL_FALLBACK_IMAGE
     }
 
-    base_img_url = best["url"]
-    if target_entity in ENTITY_LOCAL_DEFAULTS and (best["score"] < 40 or best.get("entity") != target_entity):
-        base_img_url = ENTITY_LOCAL_DEFAULTS[target_entity]
-        print(f"   [Entity Override] Using dedicated high-res entity visual: {base_img_url}")
+    base_img_url = ENTITY_LOCAL_DEFAULTS.get(target_entity, LOCAL_FALLBACK_IMAGE)
+    print(f"   [Local Visual] Using dedicated high-res entity visual: {base_img_url}")
 
     # Mark as used in pool
     best_idx = best["index"]
@@ -328,7 +341,7 @@ def select_best_image_for_article(title: str, category: str, content: str = "", 
 
     # Generate custom news headline hook banner
     if render_headline:
-        custom_hook_url = create_headline_hook_banner(base_img_url, title, category)
+        custom_hook_url = create_headline_hook_banner(base_img_url, title, category, slug=slug)
         return custom_hook_url
     
     return base_img_url

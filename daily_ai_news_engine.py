@@ -185,10 +185,9 @@ Compare verified benchmark figures (SWE-bench, MATH, MMLU-Pro), token throughput
 
 def generate_and_upload_catbox_banner(title, category, slug, content=""):
     """
-    100% Free Smart-Tagging Editorial Matcher:
-    Selects the 100% exact-match photorealistic editorial AI photograph from the
-    verified AI Editorial Pool based on semantic topic keywords and LRU rotation.
-    Zero generic geometric drawings. Zero repetitions. Zero API costs.
+    Smart-Tagging Editorial Matcher:
+    Selects the exact-match editorial visual and renders the headline hook banner
+    locally under public/images/generated/. No external image host is required.
     """
     try:
         from smart_image_matcher import select_best_image_for_article
@@ -796,8 +795,6 @@ def assemble_full_article_page(topic_meta, body_html):
   <meta property="article:modified_time" content="{pub_iso}">
   <meta property="article:section" content="{category}">
   <meta property="article:author" content="Paresh Padsala">
-  <link rel="preconnect" href="https://files.catbox.moe" crossorigin>
-  <link rel="dns-prefetch" href="https://files.catbox.moe">
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
@@ -1254,7 +1251,7 @@ def update_index_page(topic_meta, hero_img):
             <span>•</span>
             <span>{read_time}</span>
             <span>•</span>
-            <span style="color:#22c55e;">● Verified Data</span>
+            <span style="color:#22c55e;">● Editorial Analysis</span>
           </div>
           <h1 class="lead-title">
             <a href="/articles/{slug}">
@@ -1472,10 +1469,10 @@ def run_pipeline():
     print(f"   Category: {topic_meta['category']}")
     print(f"   Slug: {topic_meta['slug']}")
 
-    print("\n🖼️ Step 1.5: Synthesizing HD AI Tech Banner & uploading to Catbox (Zero Firebase Overhead)...")
-    catbox_img = generate_and_upload_catbox_banner(topic_meta["title"], topic_meta["category"], topic_meta["slug"])
-    topic_meta["hero_image"] = catbox_img
-    print(f"   Catbox Cloud URL: {catbox_img}")
+    print("\n🖼️ Step 1.5: Rendering HD AI Tech Banner locally (no external image host)...")
+    local_hero_img = generate_and_upload_catbox_banner(topic_meta["title"], topic_meta["category"], topic_meta["slug"])
+    topic_meta["hero_image"] = local_hero_img
+    print(f"   Local Hero Image: {local_hero_img}")
 
     print("\n✍️ Step 2: Writing 1500-2000+ words technical journalism report...")
     body_html = write_ai_news_article_body(topic_meta)

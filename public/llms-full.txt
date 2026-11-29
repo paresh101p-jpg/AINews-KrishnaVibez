@@ -1,5 +1,19 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms
+Published: 2026-11-29T11:01:08.200247+05:30
+Category: FRONTIER LLMS
+
+DeepSeek-R1 open-weights release shatters traditional inference pricing benchmarks, forcing a radical cost and scaling reset across Silicon Valley labs.
+
+## Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions
+URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid
+Published: 2026-11-29T10:01:10.646410+05:30
+Category: SILICON & GPUS
+
+Nvidia's liquid-cooled GB200 NVL72 superclusters push 120kW per rack, forcing Big Tech to fund Small Modular Nuclear Reactors for grid stability.
+
 ## Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors
 URL: https://ainews.krishnavibez.in/articles/humanoid-industrial-scale-up-atlas-figure-tesla-deployment
 Published: 2026-11-29T09:00:51.742619+05:30

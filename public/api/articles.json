@@ -1,5 +1,23 @@
 [
   {
+    "title": "DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics",
+    "category": "FRONTIER LLMS",
+    "date": "November 29, 2026",
+    "url": "/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms",
+    "excerpt": "DeepSeek-R1 open-weights release shatters traditional inference pricing benchmarks, forcing a radical cost and scaling reset across Silicon Valley labs.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_llm_reasoning_thought_graph.jpg",
+    "badge": "LATEST"
+  },
+  {
+    "title": "Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions",
+    "category": "SILICON & GPUS",
+    "date": "November 29, 2026",
+    "url": "/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid",
+    "excerpt": "Nvidia's liquid-cooled GB200 NVL72 superclusters push 120kW per rack, forcing Big Tech to fund Small Modular Nuclear Reactors for grid stability.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors",
     "category": "ROBOTICS",
     "date": "November 29, 2026",
@@ -15,7 +33,7 @@
     "url": "/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos",
     "excerpt": "Silicon Valley security labs deploy autonomous AI defense grids to combat a 300% surge in real-time deepfake video conferencing fraud and CEO scams.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI-Discovered Antibiotics Enter Human Trials to Fight Superbugs",
@@ -24,7 +42,7 @@
     "url": "/articles/ai-discovered-antibiotics-tackle-superbugs-hospital-trials",
     "excerpt": "Discover how advanced generative models are discovering novel antibiotics in days, entering clinical trials to combat deadly antimicrobial resistance.",
     "image": "https://ainews.krishnavibez.in/images/ai_breakthrough.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Clusters for Indic LLMs",

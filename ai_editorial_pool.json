@@ -576,8 +576,10 @@
       "hardware",
       "microchip"
     ],
-    "used_in_articles": [],
-    "last_used_date": null
+    "used_in_articles": [
+      "nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid"
+    ],
+    "last_used_date": "2026-11-29T04:30:48.036504"
   },
   {
     "id": "Silicon_neural_processing_core_g\u2026_466c85fe",
@@ -1315,7 +1317,7 @@
   },
   {
     "id": "Holographic_thought_graph_branching_ae77956f",
-    "url": "https://files.catbox.moe/dnvzf5.jpg",
+    "url": "https://ainews.krishnavibez.in/images/frontier_llm_reasoning_thought_graph.jpg",
     "category": "FRONTIER LLMS",
     "badge": "REASONING FRONTIER",
     "subtopic": "frontier_llm_reasoning",
@@ -1337,8 +1339,10 @@
       "o3",
       "cot"
     ],
-    "used_in_articles": [],
-    "last_used_date": null
+    "used_in_articles": [
+      "deepseek-r1-open-weights-reasoning-shockwave-frontier-llms"
+    ],
+    "last_used_date": "2026-11-29T05:30:45.553492"
   },
   {
     "id": "Holographic_thought_graph_branching_504e655c",
