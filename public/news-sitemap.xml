@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T21:02:34.142186+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-11-29T22:02:00.097235+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T22:02:00+05:30</news:publication_date>
+      <news:title>How AI Tutors Are Finally Closing the Global Education Gap for Millions</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>How AI Tutors Are Finally Closing the Global Education Gap for Millions</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/sovereign-silicon-the-global-race-for-national-compute-autonomy</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>AMD&#x27;s Instinct MI400 and SMR Integration: Solving the 1-Gigawatt Power Wall</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-robotics-shift</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T22:00:53+05:30</news:publication_date>
-      <news:title>Tesla Optimus Gen 3 Enters Mass Production: The Factory Workforce Revolution</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Tesla Optimus Gen 3 Enters Mass Production: The Factory Workforce Revolution</image:title>
     </image:image>
   </url>
 </urlset>
