@@ -12169,11 +12169,14 @@
     "image_number": 2,
     "prompt": "Futuristic documentary wide shot showing AI Compute Access Fund hits $1 billion as Ottawa backs 45 more firms deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark",
     "status": "active",
-    "last_used_date": "2026-11-28T16:48:30.591227+00:00",
+    "last_used_date": "2026-11-29T00:30:47.722438",
     "flow_job_id": "job_1795884510_world_ai_news_5_img2",
     "generated_at": "2026-11-28T16:48:30.591233+00:00",
     "cdn_uploaded": true,
-    "uploaded_at": "2026-11-28T16:48:30.591237+00:00"
+    "uploaded_at": "2026-11-28T16:48:30.591237+00:00",
+    "used_in_articles": [
+      "big-tech-250b-capex-surge-wall-street-roi-scrutiny-2027"
+    ]
   },
   {
     "id": "world_ai_news_6_img1",
