@@ -1,5 +1,14 @@
 [
   {
+    "title": "How AI-Driven Precision Radiotherapy is Revolutionizing Cancer Patient Recovery",
+    "category": "REAL-WORLD IMPACT",
+    "date": "November 29, 2026",
+    "url": "/articles/ai-powered-precision-radiotherapy-reduces-cancer-treatment-times",
+    "excerpt": "Discover how advanced AI modeling is optimizing cancer radiotherapy, cutting treatment planning time by 80% and improving patient survival outcomes globally.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Nations Bet Billions on Sovereign Compute as Chip Protectionism Hardens",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge",
     "excerpt": "Major IT firms like TCS, Infosys, and Accenture pivot global workforces, retraining 500k employees for enterprise AI agent integration and high-end tech roles.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics",
