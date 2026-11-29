@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beyond Coding: The $500K Rise of Context Engineers and Agentic Architects",
+    "category": "JOBS & CAREERS",
+    "date": "November 30, 2026",
+    "url": "/articles/the-age-of-agentic-workforce-redefining-career-paths-and-compensation",
+    "excerpt": "As automation replaces entry-level coding, high-paying roles for AI Architects and Context Engineers are surging. Discover the new roadmap for career",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek-R1 Shatters Benchmarks: The Open-Weights Frontier Revolution",
     "category": "FRONTIER LLMS",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/humanoid-robotics-industrial-scale-deployment-surge",
     "excerpt": "From Unitree G1 mass production to autonomous fleets, discover how humanoid robotics and VLA models are driving the next wave of industrial automation.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense",
