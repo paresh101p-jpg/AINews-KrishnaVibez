@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Secures Massive Credit Line as Infrastructure Capital Costs Skyrocket
+URL: https://ainews.krishnavibez.in/articles/openai-secures-multibillion-credit-facility-amid-surging-compute-expenditures
+Published: 2026-11-29T13:00:56.346726+05:30
+Category: BUSINESS & FINANCE
+
+OpenAI shores up a massive multibillion-dollar revolving credit facility as enterprise compute expenditures and infrastructure scaling costs hit record highs.
+
 ## IT Giants Pivot: TCS, Infosys & Accenture Retrain 500k Staff for AI Agents
 URL: https://ainews.krishnavibez.in/articles/enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge
 Published: 2026-11-29T12:16:23.308175+05:30

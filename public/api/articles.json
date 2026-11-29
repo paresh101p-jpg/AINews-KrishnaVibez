@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Secures Massive Credit Line as Infrastructure Capital Costs Skyrocket",
+    "category": "BUSINESS & FINANCE",
+    "date": "November 29, 2026",
+    "url": "/articles/openai-secures-multibillion-credit-facility-amid-surging-compute-expenditures",
+    "excerpt": "OpenAI shores up a massive multibillion-dollar revolving credit facility as enterprise compute expenditures and infrastructure scaling costs hit record highs.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "IT Giants Pivot: TCS, Infosys & Accenture Retrain 500k Staff for AI Agents",
     "category": "JOBS & CAREERS",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid",
     "excerpt": "Nvidia's liquid-cooled GB200 NVL72 superclusters push 120kW per rack, forcing Big Tech to fund Small Modular Nuclear Reactors for grid stability.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors",
