@@ -12585,13 +12585,14 @@
     "image_number": 1,
     "prompt": "Cinematic editorial photograph of HSBC reshuffles India operations, hundreds of roles may be hit, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography",
     "status": "active",
-    "last_used_date": "2026-11-28T18:30:41.059690",
+    "last_used_date": "2026-11-29T08:30:40.268992",
     "flow_job_id": "job_1795884510_world_ai_news_15_img1",
     "generated_at": "2026-11-28T16:48:30.591644+00:00",
     "cdn_uploaded": true,
     "uploaded_at": "2026-11-28T16:48:30.591648+00:00",
     "used_in_articles": [
-      "sovereign-ai-gold-rush-middle-east-energy-infrastructure-dominance"
+      "sovereign-ai-gold-rush-middle-east-energy-infrastructure-dominance",
+      "sovereign-silicon-the-global-arms-race-for-compute-independence"
     ]
   },
   {

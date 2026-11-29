@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nations Bet Billions on Sovereign Compute as Chip Protectionism Hardens
+URL: https://ainews.krishnavibez.in/articles/sovereign-silicon-the-global-arms-race-for-compute-independence
+Published: 2026-11-29T14:00:59.527988+05:30
+Category: WORLD & GEOPOLITICS
+
+From UAE’s gigawatt hubs to India’s $1.2B mission, nations are decoupling from global chip supply chains to secure AI dominance in an era of trade wars.
+
 ## OpenAI Secures Massive Credit Line as Infrastructure Capital Costs Skyrocket
 URL: https://ainews.krishnavibez.in/articles/openai-secures-multibillion-credit-facility-amid-surging-compute-expenditures
 Published: 2026-11-29T13:00:56.346726+05:30
