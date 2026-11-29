@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T19:01:39.697805+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-11-29T20:00:46.732719+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-sovereign-ai-infrastructure-capital-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:00:46+05:30</news:publication_date>
+      <news:title>SoftBank Leads $40B Sovereign AI Infrastructure Funding Wave as Capex Soars</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank Leads $40B Sovereign AI Infrastructure Funding Wave as Capex Soars</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-500k-context-engineer-boom-how-enterprises-are-restructuring-workforces</loc>
     <news:news>

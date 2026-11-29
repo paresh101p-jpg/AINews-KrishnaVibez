@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads $40B Sovereign AI Infrastructure Funding Wave as Capex Soars
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-sovereign-ai-infrastructure-capital-surge
+Published: 2026-11-29T20:00:46.713143+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank secures $40B for new compute-heavy infrastructure, signaling a massive shift in capital allocation for sovereign AI clusters and data center scale.
+
 ## The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay
 URL: https://ainews.krishnavibez.in/articles/the-500k-context-engineer-boom-how-enterprises-are-restructuring-workforces
 Published: 2026-11-29T19:01:39.680415+05:30
