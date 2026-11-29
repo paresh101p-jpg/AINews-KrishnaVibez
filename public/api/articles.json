@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beyond the Classroom: How AI Tutors are Democratizing Ivy League Education",
+    "category": "REAL-WORLD IMPACT",
+    "date": "November 30, 2026",
+    "url": "/articles/ai-driven-personalized-tutoring-closes-the-global-learning-gap",
+    "excerpt": "Discover how AI-powered Socratic tutoring is providing 1-on-1 personalized learning to millions, bridging the educational divide for students worldwide.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Sovereign Silicon: How Nations Are Rebuilding Their Digital Infrastructure",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/the-age-of-agentic-workforce-redefining-career-paths-and-compensation",
     "excerpt": "As automation replaces entry-level coding, high-paying roles for AI Architects and Context Engineers are surging. Discover the new roadmap for career",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "DeepSeek-R1 Shatters Benchmarks: The Open-Weights Frontier Revolution",
