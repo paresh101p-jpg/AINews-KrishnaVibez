@@ -12881,11 +12881,14 @@
     "image_number": 2,
     "prompt": "Futuristic documentary wide shot showing Automated Red-Teaming Frameworks Auditing Frontier Models for Alignment deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark",
     "status": "active",
-    "last_used_date": "2026-11-28T22:48:56.284722",
+    "last_used_date": "2026-11-29T17:31:22.791020",
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.275850",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "used_in_articles": [
+      "synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense"
+    ]
   },
   {
     "id": "world_ai_news_22_img1",

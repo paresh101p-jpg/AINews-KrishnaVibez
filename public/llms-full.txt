@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense
+Published: 2026-11-29T23:01:33.697738+05:30
+Category: ETHICS & SECURITY
+
+Explore the double-edged sword of AI safety as enterprises combat multimillion-dollar deepfake scams with advanced autonomous cyber defense systems.
+
 ## How AI Tutors Are Finally Closing the Global Education Gap for Millions
 URL: https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap
 Published: 2026-11-29T22:02:00.072430+05:30

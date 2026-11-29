@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T22:02:00.097235+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-11-29T23:01:33.713172+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T23:01:33+05:30</news:publication_date>
+      <news:title>Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://files.catbox.moe/s5cpy5.jpg</image:loc>
       <image:title>DeepSeek-R1 Shatters Benchmarks: The New King of Open-Weights Reasoning</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/amd-instinct-mi400-nuclear-smr-integration-datacenter-revolution</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T23:00:52+05:30</news:publication_date>
-      <news:title>AMD&#x27;s Instinct MI400 and SMR Integration: Solving the 1-Gigawatt Power Wall</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>AMD&#x27;s Instinct MI400 and SMR Integration: Solving the 1-Gigawatt Power Wall</image:title>
     </image:image>
   </url>
 </urlset>
