@@ -12746,11 +12746,14 @@
     "image_number": 1,
     "prompt": "Cinematic editorial photograph of Autonomous Reconnaissance Drone Swarm with Mesh Laser Communication, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography",
     "status": "active",
-    "last_used_date": "2026-11-28T22:48:56.284700",
+    "last_used_date": "2026-11-29T02:30:46.320399",
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.275276",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "used_in_articles": [
+      "autonomous-ai-cyber-defense-grid-vs-deepfake-ceos-2026"
+    ]
   },
   {
     "id": "world_ai_news_19_img2",
