@@ -1187,6 +1187,8 @@ def update_index_page(topic_meta, hero_img):
     category = topic_meta.get("category", "FRONTIER LLMS").upper()
     meta_desc = topic_meta["meta_desc"]
     read_time = topic_meta.get("read_time", "6 min read")
+    # Use the smaller locally-optimized WebP for the above-the-fold lead image.
+    lead_img = hero_img.replace("datacenter_liquid_cooling_cluster.jpg", "datacenter_liquid_cooling_cluster.webp")
     now_ist = datetime.now(_IST)
     now_iso = now_ist.isoformat()
     display_date = now_ist.strftime("%B %d, %Y")
@@ -1250,7 +1252,7 @@ def update_index_page(topic_meta, hero_img):
         <div class="lead-img-wrap">
           <span class="category-tag">SPECIAL INVESTIGATION // {category}</span>
           <a href="/articles/{slug}">
-            <img src="{hero_img}" alt="{title}" width="1376" height="768" loading="eager" fetchpriority="high">
+            <img src="{lead_img}" alt="{title}" width="1376" height="768" loading="eager" fetchpriority="high" decoding="async">
           </a>
         </div>
         <div class="lead-content">
@@ -1285,6 +1287,13 @@ def update_index_page(topic_meta, hero_img):
     # Replace old lead story
     if old_lead_match:
         html = html[:old_lead_match.start()] + new_lead_story + html[old_lead_match.end():]
+
+    # Keep the lead-image preload in sync with the current lead story.
+    lead_preload = f'<link rel="preload" as="image" href="{lead_img}" fetchpriority="high">'
+    if re.search(r'<link rel="preload" as="image"[^>]*fetchpriority="high">', html):
+        html = re.sub(r'<link rel="preload" as="image"[^>]*fetchpriority="high">', lead_preload, html, count=1)
+    else:
+        html = html.replace('</head>', f'  {lead_preload}\n</head>', 1)
 
     # 3. Update Top News Wire Ticker
     html = re.sub(
