@@ -1366,4 +1366,22 @@
       <image:title>Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms</loc>
+    <lastmod>2026-11-29T11:01:08+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T11:01:08+05:30</news:publication_date>
+      <news:title>DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://files.catbox.moe/dnvzf5.jpg</image:loc>
+      <image:title>DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics</image:title>
+    </image:image>
+  </url>
 </urlset>
