@@ -196,13 +196,28 @@
         "type": 301
       },
       {
+        "source": "/articles/deepseek-r1-open-weights-frontier-parity.html",
+        "destination": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough",
+        "type": 301
+      },
+      {
         "source": "/articles/deepseek-r1-open-weights-frontier-parity",
         "destination": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough",
         "type": 301
       },
       {
+        "source": "/articles/nvidia-blackwell-gb200-nvl72-deployment.html",
+        "destination": "/articles/nvidia-blackwell-b200-scale-deployment-us-data-centers",
+        "type": 301
+      },
+      {
         "source": "/articles/nvidia-blackwell-gb200-nvl72-deployment",
         "destination": "/articles/nvidia-blackwell-b200-scale-deployment-us-data-centers",
+        "type": 301
+      },
+      {
+        "source": "/articles/tesla-optimus-gen3-giga-texas.html",
+        "destination": "/articles/tesla-optimus-gen-3-industrial-mass-production-robotics-shift",
         "type": 301
       },
       {
