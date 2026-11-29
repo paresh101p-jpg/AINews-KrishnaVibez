@@ -605,8 +605,10 @@
       "hardware",
       "microchip"
     ],
-    "used_in_articles": [],
-    "last_used_date": null
+    "used_in_articles": [
+      "wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters"
+    ],
+    "last_used_date": "2026-11-29T11:30:47.412727"
   },
   {
     "id": "Silicon_neural_processing_core_g\u2026_68c6b021",

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution",
+    "category": "SILICON & GPUS",
+    "date": "November 29, 2026",
+    "url": "/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters",
+    "excerpt": "Discover how wafer-scale processors and SMR nuclear energy are overcoming the physical constraints of massive 1-Gigawatt scale AI infrastructure.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor",
     "category": "ROBOTICS",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-powered-precision-radiotherapy-reduces-cancer-treatment-times",
     "excerpt": "Discover how advanced AI modeling is optimizing cancer radiotherapy, cutting treatment planning time by 80% and improving patient survival outcomes globally.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Nations Bet Billions on Sovereign Compute as Chip Protectionism Hardens",

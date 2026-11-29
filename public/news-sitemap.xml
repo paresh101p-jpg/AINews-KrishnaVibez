@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T16:00:55.491807+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-29T17:00:54.711921+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:00:54+05:30</news:publication_date>
+      <news:title>Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/robotic-workforce-evolution-beyond-the-factory-floor</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://files.catbox.moe/s5iv6u.jpg</image:loc>
       <image:title>xAI Nears $60B Valuation as Musk Pushes for Massive Compute Infrastructure Capex</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/six-figure-salaries-for-ai-safety-evaluators-surge-in-silicon-valley</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:55:07+05:30</news:publication_date>
-      <news:title>The $500k AI Safety Evaluator: Why Top Talent is Abandoning Coding for Policy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://files.catbox.moe/yhw9ge.jpg</image:loc>
-      <image:title>The $500k AI Safety Evaluator: Why Top Talent is Abandoning Coding for Policy</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/anthropic-claude-3-7-sonnet-agentic-workflow-breakthrough</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:30:24+05:30</news:publication_date>
-      <news:title>Anthropic Unveils Claude 3.7 Sonnet: The First Native Agentic Reasoning Engine</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://files.catbox.moe/f6dq0n.jpg</image:loc>
-      <image:title>Anthropic Unveils Claude 3.7 Sonnet: The First Native Agentic Reasoning Engine</image:title>
     </image:image>
   </url>
 </urlset>

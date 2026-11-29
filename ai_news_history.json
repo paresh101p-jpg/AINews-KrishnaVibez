@@ -460,5 +460,11 @@
     "title": "Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor",
     "category": "ROBOTICS",
     "created_at": "2026-11-29T16:00:57.083478+05:30"
+  },
+  {
+    "slug": "wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters",
+    "title": "Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-11-29T17:00:56.278205+05:30"
   }
 ]

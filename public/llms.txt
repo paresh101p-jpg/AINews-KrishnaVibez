@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution](https://ainews.krishnavibez.in/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters): Discover how wafer-scale processors and SMR nuclear energy are overcoming the physical constraints of massive 1-Gigawatt scale AI infrastructure.
 - [Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor](https://ainews.krishnavibez.in/articles/robotic-workforce-evolution-beyond-the-factory-floor): Discover how next-gen humanoid fleets and autonomous navigation systems are scaling to replace manual labor in global logistics and manufacturing sectors.
 - [The Synthetic Siege: Inside the War Between AI Deepfake Scams and Cyber Defense](https://ainews.krishnavibez.in/articles/the-shadow-of-synthesis-navigating-ai-deepfake-fraud-and-cyber-defense): As deepfake scams hit record levels, discover how autonomous AI defense systems are evolving to protect global power grids and corporate data from cyber war.
 - [How AI-Driven Precision Radiotherapy is Revolutionizing Cancer Patient Recovery](https://ainews.krishnavibez.in/articles/ai-powered-precision-radiotherapy-reduces-cancer-treatment-times): Discover how advanced AI modeling is optimizing cancer radiotherapy, cutting treatment planning time by 80% and improving patient survival outcomes globally.
@@ -24,7 +25,6 @@
 - [DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms): DeepSeek-R1 open-weights release shatters traditional inference pricing benchmarks, forcing a radical cost and scaling reset across Silicon Valley labs.
 - [Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid): Nvidia's liquid-cooled GB200 NVL72 superclusters push 120kW per rack, forcing Big Tech to fund Small Modular Nuclear Reactors for grid stability.
 - [Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors](https://ainews.krishnavibez.in/articles/humanoid-industrial-scale-up-atlas-figure-tesla-deployment): Humanoid robots scale to mass production in 2026. Tesla, Figure, and Boston Dynamics redefine industrial automation with new VLA-powered physical workforce.
-- [Autonomous Cyber Defense Faces Off Against Multimillion-Dollar AI Deepfakes](https://ainews.krishnavibez.in/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos): Silicon Valley security labs deploy autonomous AI defense grids to combat a 300% surge in real-time deepfake video conferencing fraud and CEO scams.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

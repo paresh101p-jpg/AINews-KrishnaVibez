@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution
+URL: https://ainews.krishnavibez.in/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters
+Published: 2026-11-29T17:00:54.698263+05:30
+Category: SILICON & GPUS
+
+Discover how wafer-scale processors and SMR nuclear energy are overcoming the physical constraints of massive 1-Gigawatt scale AI infrastructure.
+
 ## Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor
 URL: https://ainews.krishnavibez.in/articles/robotic-workforce-evolution-beyond-the-factory-floor
 Published: 2026-11-29T16:00:55.468519+05:30
