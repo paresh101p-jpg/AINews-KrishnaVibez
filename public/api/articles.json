@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning",
+    "category": "FRONTIER LLMS",
+    "date": "November 29, 2026",
+    "url": "/articles/google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy",
+    "excerpt": "Google DeepMind launches Gemini Flash Thinking, pushing boundaries in native multimodal reasoning and test-time compute efficiency for enterprise workflows.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution",
     "category": "SILICON & GPUS",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/the-shadow-of-synthesis-navigating-ai-deepfake-fraud-and-cyber-defense",
     "excerpt": "As deepfake scams hit record levels, discover how autonomous AI defense systems are evolving to protect global power grids and corporate data from cyber war.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "How AI-Driven Precision Radiotherapy is Revolutionizing Cancer Patient Recovery",

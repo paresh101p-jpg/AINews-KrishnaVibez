@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning](https://ainews.krishnavibez.in/articles/google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy): Google DeepMind launches Gemini Flash Thinking, pushing boundaries in native multimodal reasoning and test-time compute efficiency for enterprise workflows.
 - [Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution](https://ainews.krishnavibez.in/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters): Discover how wafer-scale processors and SMR nuclear energy are overcoming the physical constraints of massive 1-Gigawatt scale AI infrastructure.
 - [Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor](https://ainews.krishnavibez.in/articles/robotic-workforce-evolution-beyond-the-factory-floor): Discover how next-gen humanoid fleets and autonomous navigation systems are scaling to replace manual labor in global logistics and manufacturing sectors.
 - [The Synthetic Siege: Inside the War Between AI Deepfake Scams and Cyber Defense](https://ainews.krishnavibez.in/articles/the-shadow-of-synthesis-navigating-ai-deepfake-fraud-and-cyber-defense): As deepfake scams hit record levels, discover how autonomous AI defense systems are evolving to protect global power grids and corporate data from cyber war.
@@ -24,7 +25,6 @@
 - [IT Giants Pivot: TCS, Infosys & Accenture Retrain 500k Staff for AI Agents](https://ainews.krishnavibez.in/articles/enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge): Major IT firms like TCS, Infosys, and Accenture pivot global workforces, retraining 500k employees for enterprise AI agent integration and high-end tech roles.
 - [DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms): DeepSeek-R1 open-weights release shatters traditional inference pricing benchmarks, forcing a radical cost and scaling reset across Silicon Valley labs.
 - [Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid): Nvidia's liquid-cooled GB200 NVL72 superclusters push 120kW per rack, forcing Big Tech to fund Small Modular Nuclear Reactors for grid stability.
-- [Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors](https://ainews.krishnavibez.in/articles/humanoid-industrial-scale-up-atlas-figure-tesla-deployment): Humanoid robots scale to mass production in 2026. Tesla, Figure, and Boston Dynamics redefine industrial automation with new VLA-powered physical workforce.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

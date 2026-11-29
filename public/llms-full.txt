@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning
+URL: https://ainews.krishnavibez.in/articles/google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy
+Published: 2026-11-29T18:01:21.477631+05:30
+Category: FRONTIER LLMS
+
+Google DeepMind launches Gemini Flash Thinking, pushing boundaries in native multimodal reasoning and test-time compute efficiency for enterprise workflows.
+
 ## Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution
 URL: https://ainews.krishnavibez.in/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters
 Published: 2026-11-29T17:00:54.698263+05:30

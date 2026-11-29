@@ -466,5 +466,11 @@
     "title": "Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution",
     "category": "SILICON & GPUS",
     "created_at": "2026-11-29T17:00:56.278205+05:30"
+  },
+  {
+    "slug": "google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy",
+    "title": "Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-11-29T18:01:23.070555+05:30"
   }
 ]
