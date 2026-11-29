@@ -476,7 +476,7 @@ def generate_fallback_article_body(topic_meta):
 
     body_html = f"""<section class="article-content">
 <div class="tldr-box" id="executive-brief">
-    <h3>Executive Brief (TL;DR)</h3>
+    <h2 class="tldr-heading">Executive Brief (TL;DR)</h2>
     <ul>
         <li><strong>Core Milestone:</strong> {title} establishes a new technical baseline for {category.lower()} across enterprise production workloads.</li>
         <li><strong>Performance Benchmarks:</strong> Delivers significant throughput and efficiency advantages ({stats}), redefining price-to-performance curves.</li>
@@ -743,7 +743,7 @@ def assemble_full_article_page(topic_meta, body_html):
             },
             "speakable": {
                 "@type": "SpeakableSpecification",
-                "cssSelector": [".article-headline", ".article-deck", ".lead-paragraph"]
+                "cssSelector": [".article-title", ".tldr-box li"]
             }
         },
         {
@@ -760,7 +760,7 @@ def assemble_full_article_page(topic_meta, body_html):
                     "@type": "ListItem",
                     "position": 2,
                     "name": "Intelligence",
-                    "item": "https://ainews.krishnavibez.in/#news"
+                    "item": "https://ainews.krishnavibez.in/"
                 },
                 {
                     "@type": "ListItem",
@@ -820,7 +820,6 @@ def assemble_full_article_page(topic_meta, body_html):
   <meta name="googlebot" content="index, follow, max-image-preview:large">
 
   <!-- Audience & Locale -->
-  <meta property="og:locale" content="en_US">
   <meta name="target" content="all">
   <meta name="coverage" content="Worldwide">
   <meta name="distribution" content="Global">
@@ -846,7 +845,7 @@ def assemble_full_article_page(topic_meta, body_html):
 {json_ld_str}
   </script>
 
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/style.css?v=3.8">
   <style>
     .article-wrap {{
       max-width: 860px;
@@ -1039,7 +1038,7 @@ def assemble_full_article_page(topic_meta, body_html):
       </div>
       <nav class="main-nav">
         <a href="/">Top Stories</a>
-        <a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough" class="active">{category}</a>
+        <a href="{canonical_url}" class="active">{category}</a>
         <a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents">Agents &amp; Coding</a>
         <a href="/articles/nvidia-blackwell-b300-superchip-architecture-unveiled">Silicon &amp; GPUs</a>
         <a href="/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly">Robotics</a>
@@ -1060,7 +1059,7 @@ def assemble_full_article_page(topic_meta, body_html):
   </header>
   <div id="readingProgress"></div>
 
-  <div class="article-wrap">
+  <main class="article-wrap">
     <div class="article-header">
       <div class="article-badge">⚡ {category}</div>
       <h1 class="article-title">{title}</h1>
@@ -1119,7 +1118,7 @@ def assemble_full_article_page(topic_meta, body_html):
     <div style="text-align:center; margin-top:40px;">
       <a href="/" style="color:var(--cyan); font-weight:700; text-decoration:none;">← Back to Latest AI News</a>
     </div>
-  </div>
+  </main>
 
   <!-- Editorial Footer -->
   <footer class="site-footer">
@@ -1132,7 +1131,7 @@ def assemble_full_article_page(topic_meta, body_html):
           </p>
         </div>
         <div class="footer-col">
-          <h4>Coverage</h4>
+          <h3>Coverage</h3>
           <ul>
             <li><a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough">Frontier LLMs</a></li>
             <li><a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents">Autonomous Agents</a></li>
@@ -1141,7 +1140,7 @@ def assemble_full_article_page(topic_meta, body_html):
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Feeds &amp; Index</h4>
+          <h3>Feeds &amp; Index</h3>
           <ul>
             <li><a href="/rss.xml">RSS Feed</a></li>
             <li><a href="/sitemap.xml">XML Sitemap</a></li>
@@ -1149,7 +1148,7 @@ def assemble_full_article_page(topic_meta, body_html):
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Editorial &amp; Legal</h4>
+          <h3>Editorial &amp; Legal</h3>
           <ul>
             <li><a href="/about">About Us</a></li>
             <li><a href="/ethics">Editorial Standards</a></li>
@@ -1251,7 +1250,7 @@ def update_index_page(topic_meta, hero_img):
         <div class="lead-img-wrap">
           <span class="category-tag">SPECIAL INVESTIGATION // {category}</span>
           <a href="/articles/{slug}">
-            <img src="{hero_img}" alt="{title}" width="1376" height="768" loading="eager">
+            <img src="{hero_img}" alt="{title}" width="1376" height="768" loading="eager" fetchpriority="high">
           </a>
         </div>
         <div class="lead-content">

@@ -12,11 +12,14 @@
   --border-active: #06b6d4;
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-muted: #94a3b8;
   --accent-cyan: #06b6d4;
   --accent-red: #ef4444;
   --accent-violet: #8b5cf6;
   --accent-amber: #f59e0b;
+  --cyan: var(--accent-cyan);
+  --text-light: var(--text-primary);
+  --border-color: var(--border-subtle);
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-serif: Georgia, "Times New Roman", Times, serif;
 }
@@ -419,7 +422,7 @@ a:hover {
 .wire-num {
   font-size: 1.25rem;
   font-weight: 900;
-  color: var(--border-subtle);
+  color: var(--text-secondary);
   line-height: 1;
   min-width: 24px;
   padding-top: 2px;
@@ -469,6 +472,7 @@ a:hover {
 }
 
 .wire-item-headline {
+  margin: 1em 0;
   font-size: 0.96rem;
   font-weight: 700;
   line-height: 1.4;
@@ -511,7 +515,7 @@ a:hover {
 
 .articles-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(350px, 100%), 1fr));
   gap: 26px;
 }
 
@@ -617,7 +621,7 @@ a:hover {
   line-height: 1.6;
 }
 
-.footer-col h4 {
+.footer-col h4, .footer-col h3 {
   color: #fff;
   font-size: 0.92rem;
   font-weight: 700;
@@ -927,4 +931,18 @@ a:hover {
 }
 .author-bio-card .author-card-links a:hover {
   text-decoration: underline;
+}
+
+
+/* ---- Accessibility + anchor UX (visually neutral) ---- */
+[id] { scroll-margin-top: 100px; }
+body .live-badge { color: #0b0e14; }
+body .share-tw { background: #0b6391; }
+body .share-rd { background: #b23a0b; }
+body .article-content h2.tldr-heading {
+  color: var(--cyan);
+  font-size: 1.25rem;
+  margin: 26px 0 12px;
+  padding-bottom: 0;
+  border-bottom: 0;
 }

@@ -129,7 +129,7 @@
       },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": [".article-headline", ".article-deck", ".lead-paragraph"]
+        "cssSelector": [".article-title", ".tldr-box li"]
       }
     },
     {
@@ -146,7 +146,7 @@
           "@type": "ListItem",
           "position": 2,
           "name": "Intelligence",
-          "item": "https://ainews.krishnavibez.in/#news"
+          "item": "https://ainews.krishnavibez.in/"
         },
         {
           "@type": "ListItem",
@@ -206,7 +206,7 @@
 }
   </script>
 
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/style.css?v=3.8">
   <style>
     .article-wrap {
       max-width: 860px;
@@ -400,7 +400,7 @@
       </div>
       <nav class="main-nav">
         <a href="/">Top Stories</a>
-        <a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough" class="active">Frontier LLMs</a>
+        <a href="https://ainews.krishnavibez.in/articles/openai-o3-reasoning-breakthrough-system-2-thinking" class="active">Frontier LLMs</a>
         <a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents">Agents &amp; Coding</a>
         <a href="/articles/nvidia-blackwell-b300-superchip-architecture-unveiled">Silicon &amp; GPUs</a>
         <a href="/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly">Robotics</a>
@@ -421,7 +421,7 @@
   </header>
   <div id="readingProgress"></div>
 
-  <div class="article-wrap">
+  <main class="article-wrap">
     <div class="article-header">
       <div class="article-badge">⚡ FRONTIER LLMS</div>
       <h1 class="article-title">OpenAI o3: First Multi-Day Autonomous Reasoning Model</h1>
@@ -454,7 +454,7 @@
       <section class="article-content">
 
 <div class="tldr-box" id="executive-brief">
-    <h3>Executive Brief: The o3 Paradigm Shift</h3>
+    <h2 class="tldr-heading">Executive Brief: The o3 Paradigm Shift</h2>
     <ul>
         <li><strong>Persistent Reasoning:</strong> OpenAI’s o3 model introduces a "System 2" cognitive architecture, capable of maintaining autonomous reasoning chains over multi-day windows rather than relying on millisecond inference.</li>
         <li><strong>Iterative R&D Loop:</strong> The model functions as a synthetic research agent, capable of self-correcting, executing multi-step code simulations, and synthesizing large-scale data sets without human intervention.</li>
@@ -570,7 +570,7 @@
     <div style="text-align:center; margin-top:40px;">
       <a href="/" style="color:var(--cyan); font-weight:700; text-decoration:none;">← Back to Latest AI News</a>
     </div>
-  </div>
+  </main>
 
   <!-- Editorial Footer -->
   <footer class="site-footer">
@@ -583,7 +583,7 @@
           </p>
         </div>
         <div class="footer-col">
-          <h4>Coverage</h4>
+          <h3>Coverage</h3>
           <ul>
             <li><a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough">Frontier LLMs</a></li>
             <li><a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents">Autonomous Agents</a></li>
@@ -592,7 +592,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Feeds &amp; Index</h4>
+          <h3>Feeds &amp; Index</h3>
           <ul>
             <li><a href="/rss.xml">RSS Feed</a></li>
             <li><a href="/sitemap.xml">XML Sitemap</a></li>
@@ -600,7 +600,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Editorial &amp; Legal</h4>
+          <h3>Editorial &amp; Legal</h3>
           <ul>
             <li><a href="/about">About Us</a></li>
             <li><a href="/ethics">Editorial Standards</a></li>

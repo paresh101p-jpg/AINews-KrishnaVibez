@@ -137,7 +137,7 @@ def rebuild_news_sitemap(public: Path, articles):
             "        <news:name>AINews</news:name>",
             "        <news:language>en</news:language>",
             "      </news:publication>",
-            f"      <news:publication_date>{a['published_dt'].isoformat()}</news:publication_date>",
+            f"      <news:publication_date>{a['published_dt'].isoformat(timespec='seconds')}</news:publication_date>",
             f"      <news:title>{escape(a['title'])}</news:title>",
             "    </news:news>",
         ]
@@ -198,6 +198,14 @@ def rebuild_sitemap(public: Path, articles):
             article_locs.add(loc)
             root.remove(url)
     article_locs.update(a["url"] for a in articles)
+    if articles:
+        newest = max(a["modified_dt"] for a in articles)
+        for url in list(root):
+            if _text(url.find(f"{{{NS_S}}}loc")) == BASE + "/":
+                lm = url.find(f"{{{NS_S}}}lastmod")
+                if lm is not None:
+                    lm.text = newest.isoformat(timespec="seconds")
+                break
     for a in articles:
         url = ET.SubElement(root, f"{{{NS_S}}}url")
         ET.SubElement(url, f"{{{NS_S}}}loc").text = a["url"]
@@ -244,7 +252,14 @@ def rebuild_rss(public: Path, articles):
         ET.SubElement(item, "category").text = a["category"]
         ET.SubElement(item, "description").text = a["description"]
         if a["image"]:
-            ET.SubElement(item, "enclosure", url=a["image"], type="image/jpeg", length="153600")
+            enclosure_len = 153600
+            if a["image"].startswith(BASE + "/"):
+                local_img = public / a["image"][len(BASE) + 1:]
+                try:
+                    enclosure_len = local_img.stat().st_size
+                except OSError:
+                    pass
+            ET.SubElement(item, "enclosure", url=a["image"], type="image/jpeg", length=str(enclosure_len))
             ET.SubElement(item, f"{{{NS_MEDIA}}}content",
                           url=a["image"], medium="image", width="1376", height="768")
     strip_xml_trailing_ws(tree.getroot())

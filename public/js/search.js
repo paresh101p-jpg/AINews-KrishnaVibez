@@ -123,6 +123,15 @@
       }
     });
 
+    // SERP SearchBox: prefill and run the ?s= query from Google
+    try {
+      const serpQuery = new URLSearchParams(window.location.search).get('s');
+      if (serpQuery) {
+        input.value = serpQuery;
+        loadIndex().then(() => performSearch(serpQuery.trim().toLowerCase()));
+      }
+    } catch (e) {}
+
     function escapeHtml(str) {
       if (!str) return '';
       return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -221,14 +230,42 @@
       }
     }
 
-    function refreshHomepageCounts() {
-      cache.clear();
-      document.querySelectorAll('[data-view-key]').forEach(el => {
-        const key = el.getAttribute('data-view-key');
-        fetchViews(key, false).then(count => {
-          el.textContent = fmt(count > 0 ? count : 1);
-        });
+    const VIEW_TTL = 5 * 60 * 1000;
+    let viewSession;
+    try { viewSession = JSON.parse(sessionStorage.getItem('ainews-view-counts') || '{}'); }
+    catch (e) { viewSession = {}; }
+
+    function getViewsCached(key) {
+      const rec = viewSession[key];
+      if (rec && (Date.now() - rec.t) < VIEW_TTL) return Promise.resolve(rec.v);
+      return fetchViews(key, false).then(v => {
+        viewSession[key] = { t: Date.now(), v: v };
+        try { sessionStorage.setItem('ainews-view-counts', JSON.stringify(viewSession)); } catch (e) {}
+        return v;
       });
+    }
+
+    function paintViewCount(el) {
+      const key = el.getAttribute('data-view-key');
+      if (!key) return;
+      getViewsCached(key).then(count => { el.textContent = fmt(count > 0 ? count : 1); });
+    }
+
+    function refreshHomepageCounts() {
+      const nodes = Array.prototype.slice.call(document.querySelectorAll('[data-view-key]'));
+      if (!nodes.length) return;
+      if (!('IntersectionObserver' in window)) {
+        nodes.forEach(paintViewCount);
+        return;
+      }
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          io.unobserve(entry.target);
+          paintViewCount(entry.target);
+        });
+      }, { rootMargin: '200px' });
+      nodes.forEach(el => io.observe(el));
     }
 
     // Homepage Lead Story
