@@ -645,11 +645,49 @@ Use proper HTML tags:
         body_html = re.sub(rf'<h2>({pattern}[^<]*)</h2>', rf'<h2 id="{s_id}">\1</h2>', body_html, flags=re.IGNORECASE)
     return body_html
 
+def seo_truncate_description(text, max_length=155):
+    """Keep meta descriptions within SERP display length without cutting words."""
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(text) <= max_length:
+        return text
+    kept = []
+    for word in text.split():
+        if len(" ".join(kept + [word])) > max_length:
+            break
+        kept.append(word)
+    return " ".join(kept).rstrip(" ,;:–—-")
+
+
+_TITLE_TRAILING_STOPWORDS = {
+    "a", "an", "the", "and", "or", "but", "to", "of", "for", "in", "on", "at",
+    "by", "with", "from", "as", "is", "are", "into", "via", "its", "their",
+}
+
+def seo_truncate_title(text, max_length=60, suffix=" — AINews"):
+    """Keep <title> SERP-friendly (<=60 chars) without dangling words."""
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    budget = max_length - len(suffix) - 1  # reserve one char for the ellipsis
+    if len(text) <= max_length - len(suffix):
+        return text + suffix
+    words = text.split()
+    kept = []
+    for word in words:
+        if len(" ".join(kept + [word])) > budget:
+            break
+        kept.append(word)
+    while kept and kept[-1].lower().strip(" ,;:–—-") in _TITLE_TRAILING_STOPWORDS:
+        kept.pop()
+    clipped = " ".join(kept).rstrip(" ,;:–—-") or text[:budget].rstrip()
+    return clipped + "…" + suffix
+
+
 def assemble_full_article_page(topic_meta, body_html):
     slug = topic_meta["slug"]
     title = topic_meta["title"]
+    seo_title = seo_truncate_title(title)
+    seo_headline = seo_title[:-len(" — AINews")]
     category = topic_meta["category"]
-    meta_desc = topic_meta["meta_desc"]
+    meta_desc = seo_truncate_description(topic_meta["meta_desc"])
     keywords = topic_meta["keywords"]
     read_time = topic_meta.get("read_time", "6 min read")
     canonical_url = f"https://ainews.krishnavibez.in/articles/{slug}"
@@ -786,7 +824,7 @@ def assemble_full_article_page(topic_meta, body_html):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{title} — AINews</title>
+  <title>{seo_title}</title>
   <meta name="description" content="{meta_desc}">
   <meta name="author" content="Paresh Padsala (AINews)">
   <link rel="canonical" href="{canonical_url}">
@@ -797,7 +835,7 @@ def assemble_full_article_page(topic_meta, body_html):
   <meta property="og:site_name" content="AINews">
   <meta property="og:type" content="article">
   <meta property="og:url" content="{canonical_url}">
-  <meta property="og:title" content="{title}">
+  <meta property="og:title" content="{seo_headline}">
   <meta property="og:description" content="{meta_desc}">
   <meta property="og:image" content="{hero_img}">
   <meta property="og:image:alt" content="{title} - Editorial Tech Analysis &amp; Investigation">
@@ -811,7 +849,7 @@ def assemble_full_article_page(topic_meta, body_html):
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{title}">
+  <meta name="twitter:title" content="{seo_headline}">
   <meta name="twitter:description" content="{meta_desc}">
   <meta name="twitter:image" content="{hero_img}">
 
