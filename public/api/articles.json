@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $1 Trillion Capex Gamble: Why Investors Are Demanding AI ROI Now",
+    "category": "BUSINESS & FINANCE",
+    "date": "November 30, 2026",
+    "url": "/articles/wall-street-capital-crunch-ai-capex-returns-under-microscope",
+    "excerpt": "Big Tech's $200B+ infrastructure spend faces investor scrutiny. Can enterprise AI revenue justify the massive capital expenditure and silicon burn rates?",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond Coding: The $500K Rise of Context Engineers and Agentic Architects",
     "category": "JOBS & CAREERS",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/silicon-sovereignty-tsmc-2nm-and-the-gigawatt-nuclear-power-rush",
     "excerpt": "As TSMC 2nm node production accelerates, the industry pivots to SMRs and geothermal power to sustain 100kW+ rack densities for next-gen GPU superclusters.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally",

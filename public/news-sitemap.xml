@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T02:01:45.621585+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-11-30T03:00:52.993412+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/wall-street-capital-crunch-ai-capex-returns-under-microscope</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T03:00:52+05:30</news:publication_date>
+      <news:title>The $1 Trillion Capex Gamble: Why Investors Are Demanding AI ROI Now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>The $1 Trillion Capex Gamble: Why Investors Are Demanding AI ROI Now</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-age-of-agentic-workforce-redefining-career-paths-and-compensation</loc>
     <news:news>
