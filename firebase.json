@@ -111,6 +111,11 @@
     ],
     "redirects": [
       {
+        "source": "/articles/enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge-2026",
+        "destination": "/articles/enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge",
+        "type": 301
+      },
+      {
         "source": "/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos-2026",
         "destination": "/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos",
         "type": 301

@@ -360,6 +360,17 @@ def get_quarantined_entities(history):
                 banned.add(ent.capitalize())
     return list(banned)
 
+def sanitize_evergreen_slug(value, existing=None):
+    """Strip year/timestamp tokens so article URLs never expire visually."""
+    slug = re.sub(r"[^a-z0-9\-]", "-", str(value).lower()).strip("-")
+    parts = [part for part in slug.split("-") if part]
+    parts = [part for part in parts if not (part.isdigit() and len(part) >= 4)]
+    slug = "-".join(parts) or "ai-news-update"
+    if existing and slug in existing:
+        slug = f"{slug}-{uuid.uuid4().hex[:6]}"
+    return slug
+
+
 def determine_today_ai_news_topic():
     existing = get_existing_slugs()
     now_ist = datetime.now(_IST)
@@ -403,7 +414,7 @@ STRICT NEGATIVE CONSTRAINTS:
 OUTPUT FORMAT:
 Output ONLY a valid JSON object with this exact structure:
 {{
-  "slug": "url-friendly-lowercase-slug-without-html",
+  "slug": "evergreen-url-friendly-lowercase-slug-without-html-and-WITHOUT-any-year-number",
   "title": "Compelling, high-CTR news headline between 60 to 90 characters (The Verge / TechCrunch style)",
   "category": "{chosen_pillar['category']}",
   "meta_desc": "Engaging summary between 140 to 160 characters optimized for Google Search and Discover",
@@ -418,7 +429,7 @@ Output ONLY a valid JSON object with this exact structure:
         clean_json = re.sub(r"^```json\s*", "", raw.strip(), flags=re.MULTILINE)
         clean_json = re.sub(r"\s*```$", "", clean_json.strip(), flags=re.MULTILINE)
         data = json.loads(clean_json)
-        data["slug"] = re.sub(r"[^a-z0-9\-]", "-", data["slug"].lower()).strip("-")
+        data["slug"] = sanitize_evergreen_slug(data.get("slug", ""), existing)
         data["category"] = chosen_pillar["category"]
         return data
     except Exception as e:
@@ -431,6 +442,7 @@ Output ONLY a valid JSON object with this exact structure:
         ]
         if pillar_emergency:
             chosen = dict(random.choice(pillar_emergency))
+            chosen["slug"] = sanitize_evergreen_slug(chosen.get("slug", ""), existing)
             print(f"   [Fallback Selected] Curated emergency topic: {chosen['title']}")
             return chosen
 
@@ -440,6 +452,7 @@ Output ONLY a valid JSON object with this exact structure:
         ]
         if available_emergency:
             chosen = dict(random.choice(available_emergency))
+            chosen["slug"] = sanitize_evergreen_slug(chosen.get("slug", ""), existing)
             print(f"   [Fallback Selected] Generic emergency topic: {chosen['title']}")
             return chosen
 
