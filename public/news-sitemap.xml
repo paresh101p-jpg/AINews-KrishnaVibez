@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T23:01:33.713172+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-11-29T23:25:45.625980+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/humanoid-robotics-industrial-scale-deployment-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T23:25:45+05:30</news:publication_date>
+      <news:title>The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense</loc>
     <news:news>

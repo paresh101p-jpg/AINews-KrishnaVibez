@@ -2384,8 +2384,10 @@
       "assembly",
       "manipulation"
     ],
-    "used_in_articles": [],
-    "last_used_date": null
+    "used_in_articles": [
+      "humanoid-robotics-industrial-scale-deployment-surge"
+    ],
+    "last_used_date": "2026-11-29T17:54:51.047882"
   },
   {
     "id": "Humanoid_robots_assembling_autom\u2026_53aeb36a",

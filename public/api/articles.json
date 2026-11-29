@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally",
+    "category": "ROBOTICS",
+    "date": "November 29, 2026",
+    "url": "/articles/humanoid-robotics-industrial-scale-deployment-surge",
+    "excerpt": "From Unitree G1 mass production to autonomous fleets, discover how humanoid robotics and VLA models are driving the next wave of industrial automation.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense",
     "category": "ETHICS & SECURITY",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/sovereign-silicon-the-global-race-for-national-compute-autonomy",
     "excerpt": "Explore how nations from India to the UAE are building sovereign AI infrastructure to bypass compute blockades and secure digital independence by 2027.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "SoftBank Leads $40B Sovereign AI Infrastructure Funding Wave as Capex Soars",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally
+URL: https://ainews.krishnavibez.in/articles/humanoid-robotics-industrial-scale-deployment-surge
+Published: 2026-11-29T23:25:45.608284+05:30
+Category: ROBOTICS
+
+From Unitree G1 mass production to autonomous fleets, discover how humanoid robotics and VLA models are driving the next wave of industrial automation.
+
 ## Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense
 URL: https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense
 Published: 2026-11-29T23:01:33.697738+05:30
