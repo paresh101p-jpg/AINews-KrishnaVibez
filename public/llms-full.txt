@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## IT Giants Pivot: TCS, Infosys & Accenture Retrain 500k Staff for AI Agents
+URL: https://ainews.krishnavibez.in/articles/enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge-2026
+Published: 2026-11-29T12:16:23.308175+05:30
+Category: JOBS & CAREERS
+
+Major IT firms like TCS, Infosys, and Accenture pivot global workforces, retraining 500k employees for enterprise AI agent integration and high-end tech roles.
+
 ## DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms
 Published: 2026-11-29T11:01:08.200247+05:30

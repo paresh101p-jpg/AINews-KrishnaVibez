@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T11:35:16.990758+05:30 | rolling 48h window | 50 articles -->
+  <!-- Generated 2026-11-29T12:16:23.327689+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:16:23.308175+05:30</news:publication_date>
+      <news:title>IT Giants Pivot: TCS, Infosys &amp; Accenture Retrain 500k Staff for AI Agents</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>IT Giants Pivot: TCS, Infosys &amp; Accenture Retrain 500k Staff for AI Agents</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms</loc>
     <news:news>

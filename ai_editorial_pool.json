@@ -11998,11 +11998,14 @@
     "image_number": 2,
     "prompt": "Futuristic documentary wide shot showing AI will create more jobs, people just need to re-skill: Diego Castresana deployed in high-tech research facility, atmospheric volumetric reflections, 16:9 widescreen, clean aesthetic, no text, no watermark",
     "status": "active",
-    "last_used_date": "2026-11-28T16:48:30.591018+00:00",
+    "last_used_date": "2026-11-29T06:46:07.182184",
     "flow_job_id": "job_1795884510_world_ai_news_1_img2",
     "generated_at": "2026-11-28T16:48:30.591029+00:00",
     "cdn_uploaded": true,
-    "uploaded_at": "2026-11-28T16:48:30.591035+00:00"
+    "uploaded_at": "2026-11-28T16:48:30.591035+00:00",
+    "used_in_articles": [
+      "enterprise-it-hiring-pivot-tcs-infosys-accenture-reskilling-surge-2026"
+    ]
   },
   {
     "id": "world_ai_news_2_img1",
