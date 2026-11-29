@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Google Search & News Crawlers
 User-agent: Googlebot
@@ -51,9 +52,6 @@ Allow: /
 
 User-agent: DuckDuckBot
 Allow: /
-
-# Disallow internal API data endpoints from being indexed as raw pages
-Disallow: /api/
 
 # Sitemaps & LLMs Discovery
 Sitemap: https://ainews.krishnavibez.in/sitemap.xml

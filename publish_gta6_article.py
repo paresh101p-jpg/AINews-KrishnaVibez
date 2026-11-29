@@ -287,7 +287,6 @@ full_html = f"""<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>{title} | AINews</title>
   <meta name="description" content="{meta_desc}">
-  <meta name="keywords" content="{keywords}">
   <meta name="author" content="Paresh Padsala">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="{canonical_url}">

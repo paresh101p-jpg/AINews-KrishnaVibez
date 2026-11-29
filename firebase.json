@@ -86,7 +86,103 @@
         "source": "/sitemap",
         "destination": "/sitemap.xml"
       }
+    ],
+    "redirects": [
+      {
+        "source": "/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos-2026",
+        "destination": "/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos",
+        "type": 301
+      },
+      {
+        "source": "/articles/big-tech-250b-capex-surge-wall-street-roi-scrutiny-2027",
+        "destination": "/articles/big-tech-250b-capex-surge-wall-street-roi-scrutiny",
+        "type": 301
+      },
+      {
+        "source": "/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents-2026",
+        "destination": "/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents",
+        "type": 301
+      },
+      {
+        "source": "/articles/enterprise-cloud-roi-crunch-aws-azure-capex-scrutiny-2026",
+        "destination": "/articles/enterprise-cloud-roi-crunch-aws-azure-capex-scrutiny",
+        "type": 301
+      },
+      {
+        "source": "/articles/factory-floor-takeover-humanoid-robotics-mass-production-milestone-2026",
+        "destination": "/articles/factory-floor-takeover-humanoid-robotics-mass-production-milestone",
+        "type": 301
+      },
+      {
+        "source": "/articles/global-ai-sovereignty-race-2026-datacenter-expansion-and-silicon-blockades",
+        "destination": "/articles/global-ai-sovereignty-race-datacenter-expansion-and-silicon-blockades",
+        "type": 301
+      },
+      {
+        "source": "/articles/global-ai-sovereignty-race-2027-the-great-semiconductor-decoupling",
+        "destination": "/articles/global-ai-sovereignty-race-the-great-semiconductor-decoupling",
+        "type": 301
+      },
+      {
+        "source": "/articles/global-chip-wars-sovereign-ai-infrastructure-2026",
+        "destination": "/articles/global-chip-wars-sovereign-ai-infrastructure",
+        "type": 301
+      },
+      {
+        "source": "/articles/humanoid-industrial-scale-up-2026-atlas-figure-tesla-deployment",
+        "destination": "/articles/humanoid-industrial-scale-up-atlas-figure-tesla-deployment",
+        "type": 301
+      },
+      {
+        "source": "/articles/humanoid-robotics-industrial-scale-shift-2026",
+        "destination": "/articles/humanoid-robotics-industrial-scale-shift",
+        "type": 301
+      },
+      {
+        "source": "/articles/silicon-valley-capex-crunch-institutional-investors-demand-ai-roi-2027",
+        "destination": "/articles/silicon-valley-capex-crunch-institutional-investors-demand-ai-roi",
+        "type": 301
+      },
+      {
+        "source": "/articles/silicon-valley-hiring-pivot-2027-the-death-of-junior-devs-and-the-600k-rise",
+        "destination": "/articles/silicon-valley-hiring-pivot-the-death-of-junior-devs-and-the-600k-rise",
+        "type": 301
+      },
+      {
+        "source": "/articles/sovereign-ai-geopolitics-2027-national-compute-clusters-race",
+        "destination": "/articles/sovereign-ai-geopolitics-national-compute-clusters-race",
+        "type": 301
+      },
+      {
+        "source": "/articles/tsmc-n2-node-nvl72-superclusters-nuclear-power-grid-2027-outlook",
+        "destination": "/articles/tsmc-n2-node-nvl72-superclusters-nuclear-power-grid-outlook",
+        "type": 301
+      },
+      {
+        "source": "/articles/anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture-202611270539",
+        "destination": "/articles/anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture",
+        "type": 301
+      },
+      {
+        "source": "/articles/anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture-202611250930",
+        "destination": "/articles/anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture",
+        "type": 301
+      },
+      {
+        "source": "/articles/deepseek-r1-open-weights-frontier-parity",
+        "destination": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough",
+        "type": 301
+      },
+      {
+        "source": "/articles/nvidia-blackwell-gb200-nvl72-deployment",
+        "destination": "/articles/nvidia-blackwell-b200-scale-deployment-us-data-centers",
+        "type": 301
+      },
+      {
+        "source": "/articles/tesla-optimus-gen3-giga-texas",
+        "destination": "/articles/tesla-optimus-gen-3-industrial-mass-production-robotics-shift",
+        "type": 301
+      }
     ]
   }
 }
-

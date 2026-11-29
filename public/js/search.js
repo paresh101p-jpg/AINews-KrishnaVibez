@@ -45,11 +45,18 @@
     async function loadIndex() {
       if (isIndexLoaded) return;
       try {
-        const res = await fetch('/search-index.json');
-        if (res.ok) {
-          searchIndex = await res.json();
-          isIndexLoaded = true;
-        }
+        const res = await fetch('/api/articles.json');
+        if (!res.ok) return;
+        const data = await res.json();
+        const items = Array.isArray(data) ? data : (data.articles || []);
+        searchIndex = items.map(item => ({
+          title: String(item.title || ''),
+          snippet: String(item.excerpt || item.snippet || item.description || ''),
+          category: String(item.category || item.badge || 'ANALYSIS'),
+          date: String(item.date || ''),
+          url: String(item.url || '')
+        })).filter(item => item.url);
+        isIndexLoaded = true;
       } catch (err) {
         console.warn('Search index load error:', err);
       }
@@ -101,7 +108,7 @@
       }
 
       dropdown.innerHTML = results.map(res => `
-        <a href="${res.url}" class="search-item">
+        <a href="${escapeHtml(res.url)}" class="search-item">
           <div class="search-item-cat">${escapeHtml(res.category || 'ANALYSIS')}</div>
           <div class="search-item-title">${escapeHtml(res.title)}</div>
           <div class="search-item-snip">${escapeHtml(res.snippet)}</div>
@@ -277,7 +284,7 @@
   // 6. Cookie Consent Banner
   function initCookieConsent() {
     if (localStorage.getItem('ainews_cookie_consent')) return;
-    
+
     const banner = document.createElement('div');
     banner.id = 'ainews-cookie-banner';
     banner.style.cssText = `

@@ -3,7 +3,7 @@
     "title": "Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors",
     "category": "ROBOTICS",
     "date": "November 29, 2026",
-    "url": "/articles/humanoid-industrial-scale-up-2026-atlas-figure-tesla-deployment.html",
+    "url": "/articles/humanoid-industrial-scale-up-atlas-figure-tesla-deployment",
     "excerpt": "Humanoid robots scale to mass production in 2026. Tesla, Figure, and Boston Dynamics redefine industrial automation with new VLA-powered physical workforce.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
     "badge": "LATEST"
@@ -12,433 +12,424 @@
     "title": "Autonomous Cyber Defense Faces Off Against Multimillion-Dollar AI Deepfakes",
     "category": "ETHICS & SECURITY",
     "date": "November 29, 2026",
-    "url": "/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos-2026.html",
+    "url": "/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos",
     "excerpt": "Silicon Valley security labs deploy autonomous AI defense grids to combat a 300% surge in real-time deepfake video conferencing fraud and CEO scams.",
-    "image": "https://files.catbox.moe/world_ai_news_19_img1.jpg",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
     "badge": "LATEST"
   },
   {
     "title": "AI-Discovered Antibiotics Enter Human Trials to Fight Superbugs",
     "category": "REAL-WORLD IMPACT",
     "date": "November 29, 2026",
-    "url": "/articles/ai-discovered-antibiotics-tackle-superbugs-hospital-trials.html",
+    "url": "/articles/ai-discovered-antibiotics-tackle-superbugs-hospital-trials",
     "excerpt": "Discover how advanced generative models are discovering novel antibiotics in days, entering clinical trials to combat deadly antimicrobial resistance.",
-    "image": "https://files.catbox.moe/8uyos9.jpg",
+    "image": "https://ainews.krishnavibez.in/images/ai_breakthrough.jpg",
     "badge": "LATEST"
   },
   {
     "title": "India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Clusters for Indic LLMs",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 29, 2026",
-    "url": "/articles/india-sovereign-ai-mission-1-2b-gpu-clusters-indic-llm.html",
+    "url": "/articles/india-sovereign-ai-mission-1-2b-gpu-clusters-indic-llm",
     "excerpt": "India accelerates its $1.2B sovereign AI mission, rolling out public-private 10,000+ GPU supercomputing clusters to power native Indic language models.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "Big Tech's $250B AI Capex Triggers Wall Street ROI Showdown",
     "category": "BUSINESS & FINANCE",
     "date": "November 29, 2026",
-    "url": "/articles/big-tech-250b-capex-surge-wall-street-roi-scrutiny-2027.html",
+    "url": "/articles/big-tech-250b-capex-surge-wall-street-roi-scrutiny",
     "excerpt": "Wall Street demands ROI as Microsoft, Google, AWS, and Meta pour $250B+ into data center infrastructure, sparking intense enterprise monetization debate.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "The Silicon Valley Talent Reset: Why Enterprises Are Hunting AI Architects",
     "category": "JOBS & CAREERS",
     "date": "November 29, 2026",
-    "url": "/articles/the-silicon-valley-talent-reset-enterprise-hiring-shifts-to-ai-architects.html",
+    "url": "/articles/the-silicon-valley-talent-reset-enterprise-hiring-shifts-to-ai-architects",
     "excerpt": "Tech giants pivot hiring as legacy roles vanish. Discover why AI Architects are commanding $550k+ and how the workforce is reskilling for the agentic era.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "xAI Unveils Grok-3: Scaling Frontier Reasoning on the Colossus Supercluster",
     "category": "FRONTIER LLMS",
     "date": "November 29, 2026",
-    "url": "/articles/xai-grok-3-colossus-cluster-compute-scaling-milestone.html",
+    "url": "/articles/xai-grok-3-colossus-cluster-compute-scaling-milestone",
     "excerpt": "xAI launches Grok-3, leveraging the 100k Colossus cluster to redefine test-time compute. See how it shatters current MATH and SWE-bench performance records.",
-    "image": "https://files.catbox.moe/3dnmdq.jpg",
-    "badge": "LATEST"
+    "image": "https://ainews.krishnavibez.in/images/gpu_silicon_die_architecture.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Cerebras CS-3 & SMR Nuclear Grids Power 1GW AI Superclusters",
     "category": "SILICON & GPUS",
     "date": "November 29, 2026",
-    "url": "/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power.html",
+    "url": "/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power",
     "excerpt": "Discover how Cerebras CS-3 wafer-scale silicon and nuclear SMR energy grids solve the 1-Gigawatt datacenter power crisis for extreme training.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Factory Floor Takeover: Humanoid Robots Hit Full-Scale Industrial Production",
     "category": "ROBOTICS",
     "date": "November 29, 2026",
-    "url": "/articles/factory-floor-takeover-humanoid-robotics-mass-production-milestone-2026.html",
+    "url": "/articles/factory-floor-takeover-humanoid-robotics-mass-production-milestone",
     "excerpt": "Humanoid robots from Tesla and Figure officially enter mass production for industrial sites. Discover the shift in autonomy, battery, and DOF capabilities.",
     "image": "https://files.catbox.moe/4zxk7k.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The AI Arms Race: How Autonomous Shields Are Fighting the Deepfake Epidemic",
     "category": "ETHICS & SECURITY",
     "date": "November 29, 2026",
-    "url": "/articles/the-quantum-arms-race-ai-driven-deepfakes-vs-autonomous-network-shields.html",
+    "url": "/articles/the-quantum-arms-race-ai-driven-deepfakes-vs-autonomous-network-shields",
     "excerpt": "As deepfake fraud costs hit record highs, we investigate the shift toward autonomous cyber defense systems securing critical infrastructure and banking.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "Neural Decoding Breakthrough: AI Restores Natural Speech to Paralyzed Patients",
     "category": "REAL-WORLD IMPACT",
     "date": "November 29, 2026",
-    "url": "/articles/ai-neural-decoding-restores-natural-speech-to-paralyzed-patients.html",
+    "url": "/articles/ai-neural-decoding-restores-natural-speech-to-paralyzed-patients",
     "excerpt": "New AI-driven neural interfaces are decoding brain signals in real-time, allowing paralyzed individuals to speak naturally with 95% accuracy and human emotion.",
-    "image": "https://files.catbox.moe/y7q5du.jpg",
-    "badge": "LATEST"
+    "image": "https://ainews.krishnavibez.in/images/neuralink_bci_microthread_chip.jpg",
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Middle East Sovereign AI: The $100B Race for Gigawatt Datacenter Sovereignty",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 29, 2026",
-    "url": "/articles/sovereign-ai-gold-rush-middle-east-energy-infrastructure-dominance.html",
+    "url": "/articles/sovereign-ai-gold-rush-middle-east-energy-infrastructure-dominance",
     "excerpt": "Middle East sovereign wealth funds surge past Western benchmarks, deploying $100B into gigawatt-scale infrastructure to secure global AI independence by 2028.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "The $300B Infrastructure Bet: Wall Street Demands AI ROI as Capex Peaks",
     "category": "BUSINESS & FINANCE",
     "date": "November 28, 2026",
-    "url": "/articles/silicon-valley-capex-crunch-institutional-investors-demand-ai-roi-2027.html",
+    "url": "/articles/silicon-valley-capex-crunch-institutional-investors-demand-ai-roi",
     "excerpt": "Institutional investors are pivoting as Big Tech's $300B annual infrastructure spend faces intense scrutiny over stagnant enterprise AI revenue yields.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "The Hiring Paradox: Corporations Slash Junior Roles for $500K AI Specialists",
     "category": "JOBS & CAREERS",
     "date": "November 28, 2026",
-    "url": "/articles/the-great-enterprise-hiring-paradox-c-suite-slashes-junior-roles-for-ai-ops.html",
+    "url": "/articles/the-great-enterprise-hiring-paradox-c-suite-slashes-junior-roles-for-ai-ops",
     "excerpt": "Tech giants are thinning junior ranks to fund massive AI-specialist hiring. Discover the shift in enterprise workforce strategy and the new $500k gold standard.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3: A New Frontier in Test-Time Compute and Reasoning Agency",
     "category": "FRONTIER LLMS",
     "date": "November 28, 2026",
-    "url": "/articles/openai-o3-reasoning-model-debut-sets-new-standard-for-autonomous-agents.html",
+    "url": "/articles/openai-o3-reasoning-model-debut-sets-new-standard-for-autonomous-agents",
     "excerpt": "OpenAI launches o3, a breakthrough reasoning model leveraging advanced test-time compute to shatter benchmarks in complex multi-step agentic workflows.",
     "image": "https://files.catbox.moe/ei1408.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
-    "title": "Nvidia\u2019s GB200 NVL72 Superclusters Demand Massive Nuclear Energy Overhaul",
+    "title": "Nvidia’s GB200 NVL72 Superclusters Demand Massive Nuclear Energy Overhaul",
     "category": "SILICON & GPUS",
     "date": "November 28, 2026",
-    "url": "/articles/blackwell-nvl72-power-grid-scaling-nuclear-integration.html",
-    "excerpt": "Nvidia\u2019s GB200 NVL72 racks hit 120kW, forcing a shift to SMRs and nuclear power. Discover how hardware scaling is rewriting the datacenter energy playbook.",
+    "url": "/articles/blackwell-nvl72-power-grid-scaling-nuclear-integration",
+    "excerpt": "Nvidia’s GB200 NVL72 racks hit 120kW, forcing a shift to SMRs and nuclear power. Discover how hardware scaling is rewriting the datacenter energy playbook.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Unitree G1 Hits Mass Production: The Global Race for Industrial Humanoid Scale",
     "category": "ROBOTICS",
     "date": "November 28, 2026",
-    "url": "/articles/unitree-g1-mass-production-humanoid-industrial-sovereignty.html",
+    "url": "/articles/unitree-g1-mass-production-humanoid-industrial-sovereignty",
     "excerpt": "Unitree G1 enters mass production, signaling a shift in industrial robotics. We analyze the specs and implications for global manufacturing automation in 2026.",
     "image": "https://files.catbox.moe/v5tk18.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Synthetic Siege: How AI Deepfakes and Cyber-Defense Shields Are Colliding",
     "category": "ETHICS & SECURITY",
     "date": "November 28, 2026",
-    "url": "/articles/the-age-of-synthetic-deception-inside-the-escalating-war-for-digital-truth.html",
+    "url": "/articles/the-age-of-synthetic-deception-inside-the-escalating-war-for-digital-truth",
     "excerpt": "As deepfake CEO impersonations surge, we investigate how autonomous AI defense agents are winning the high-stakes battle for corporate and national security.",
-    "image": "https://flow.google.com/asb/ANqvLObfDyGiR6wSgP9fVAB5eXXrBOTJEfuxBYnE6WmhjIlG5LSHTLVnuo2oEBNGE9xJn6xjsfQxmr9TLsmrZ2Q-DrX2ZGDrgZqeBwiAIc9Ae52mMEnCkyOX8-tbamOINapwq9Ek3UVcSD8nrfoVfxXGPT5v8Za926BB__hgI042_w=s1600-rw",
-    "badge": "LATEST"
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "How Adaptive AI Tutors Are Eradicating Educational Inequality Worldwide",
     "category": "REAL-WORLD IMPACT",
     "date": "November 28, 2026",
-    "url": "/articles/ai-driven-personalized-tutoring-closes-global-literacy-gap-for-millions.html",
+    "url": "/articles/ai-driven-personalized-tutoring-closes-global-literacy-gap-for-millions",
     "excerpt": "Discover how AI-powered Socratic tutoring platforms are delivering Ivy League-quality personalized learning to millions, closing global literacy gaps by 2026.",
-    "image": "https://files.catbox.moe/943xm9.jpg",
-    "badge": "LATEST"
+    "image": "https://ainews.krishnavibez.in/images/943xm9.jpg",
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "The Global Sovereignty Pivot: How Nations are Building Independent AI Clouds",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 28, 2026",
-    "url": "/articles/sovereign-ai-geopolitics-2027-national-compute-clusters-race.html",
+    "url": "/articles/sovereign-ai-geopolitics-national-compute-clusters-race",
     "excerpt": "Explore how India, the UAE, and the EU are building sovereign AI infrastructure to bypass US-China dependencies and secure national digital autonomy by 2027.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "Wall Street Turns Bearish on $200B AI Capex Amid Stagnant Enterprise ROI Data",
     "category": "BUSINESS & FINANCE",
     "date": "November 28, 2026",
-    "url": "/articles/silicon-valley-capex-scrutiny-investors-demand-roi-from-cloud-giants.html",
-    "excerpt": "Institutional investors challenge big tech\u2019s $200B+ infrastructure spend as enterprise ROI metrics remain elusive in the latest quarterly fiscal reports.",
+    "url": "/articles/silicon-valley-capex-scrutiny-investors-demand-roi-from-cloud-giants",
+    "excerpt": "Institutional investors challenge big tech’s $200B+ infrastructure spend as enterprise ROI metrics remain elusive in the latest quarterly fiscal reports.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "The $500K Context Engineer: Why Enterprises Are Pivoting Beyond Code",
     "category": "JOBS & CAREERS",
     "date": "November 28, 2026",
-    "url": "/articles/the-great-enterprise-pivot-why-context-engineers-are-the-new-gold-standard.html",
+    "url": "/articles/the-great-enterprise-pivot-why-context-engineers-are-the-new-gold-standard",
     "excerpt": "As coding roles stabilize, enterprises shift budgets toward Context Engineers. Discover why these high-paying roles are reshaping the 2027 tech workforce.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "DeepSeek-R1 Shatters Open Weights Benchmarks with New Reasoning Architecture",
     "category": "FRONTIER LLMS",
     "date": "November 28, 2026",
-    "url": "/articles/deepseek-r1-open-weights-benchmark-shockwave-reasoning-scaling.html",
+    "url": "/articles/deepseek-r1-open-weights-benchmark-shockwave-reasoning-scaling",
     "excerpt": "DeepSeek-R1 enters the frontier race, delivering state-of-the-art reasoning performance and challenging closed-source giants with breakthrough open weights.",
     "image": "https://files.catbox.moe/xu4y1i.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Beyond Moore: How Wafer-Scale Engines and SMRs Are Rewriting Datacenter Physics",
     "category": "SILICON & GPUS",
     "date": "November 28, 2026",
-    "url": "/articles/wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-datacenters.html",
+    "url": "/articles/wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-datacenters",
     "excerpt": "Cerebras CS-3 pushes compute density as 1-gigawatt SMR clusters emerge. Discover how liquid-cooled silicon and nuclear power are defining 2027 infrastructure.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Humanoid Workforce Hits the Factory Floor: Tesla and Unitree Scale Up in 2026",
     "category": "ROBOTICS",
     "date": "November 28, 2026",
-    "url": "/articles/humanoid-robotics-industrial-scale-shift-2026.html",
+    "url": "/articles/humanoid-robotics-industrial-scale-shift",
     "excerpt": "As Tesla Optimus Gen 3 and Unitree G1 enter mass production, discover how humanoid robots are reshaping industrial manufacturing and labor efficiency today.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Age of Synthetic Deception: Inside the Multi-Billion Dollar Deepfake Heist",
     "category": "ETHICS & SECURITY",
     "date": "November 28, 2026",
-    "url": "/articles/the-age-of-synthetic-deception-inside-the-multi-billion-dollar-deepfake-heist-epidemic.html",
+    "url": "/articles/the-age-of-synthetic-deception-inside-the-multi-billion-dollar-deepfake-heist-epidemic",
     "excerpt": "As AI-driven CEO impersonations surge, we investigate how hyper-targeted voice cloning and deepfakes are forcing a massive shift in corporate cybersecurity.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Stabilizes Nuclear Fusion Plasma, Paving Way for Limitless Clean Energy",
     "category": "REAL-WORLD IMPACT",
     "date": "November 28, 2026",
-    "url": "/articles/ai-fusion-plasma-stability-breakthrough-net-energy-gain.html",
+    "url": "/articles/ai-fusion-plasma-stability-breakthrough-net-energy-gain",
     "excerpt": "Researchers are using AI to master fusion plasma stability, achieving record-breaking net energy gains to bring carbon-free power to the global grid by 2030.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Global AI Sovereignty: The 2027 Geopolitical Shift in Semiconductor Control",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 28, 2026",
-    "url": "/articles/global-ai-sovereignty-race-2027-the-great-semiconductor-decoupling.html",
+    "url": "/articles/global-ai-sovereignty-race-the-great-semiconductor-decoupling",
     "excerpt": "Explore the 2027 race for AI sovereignty as nations scramble for compute independence amidst tightened export controls and sovereign infrastructure investment.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
-    "title": "SoftBank\u2019s New $100B Infrastructure Fund Targets Next-Gen Sovereign AI Clouds",
+    "title": "SoftBank’s New $100B Infrastructure Fund Targets Next-Gen Sovereign AI Clouds",
     "category": "BUSINESS & FINANCE",
     "date": "November 28, 2026",
-    "url": "/articles/softbank-vision-fund-3-infrastructure-bet-enterprise-compute-scaling.html",
+    "url": "/articles/softbank-vision-fund-3-infrastructure-bet-enterprise-compute-scaling",
     "excerpt": "SoftBank launches a $100B vehicle focused on sovereign compute infrastructure. Investors analyze the shift toward localized enterprise data ROI in 2027.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "The $600K Pivot: Why Tech Giants Are Trading 10 Junior Devs for One AI Lead",
     "category": "JOBS & CAREERS",
     "date": "November 28, 2026",
-    "url": "/articles/silicon-valley-hiring-pivot-2027-the-death-of-junior-devs-and-the-600k-rise.html",
+    "url": "/articles/silicon-valley-hiring-pivot-the-death-of-junior-devs-and-the-600k-rise",
     "excerpt": "As tech giants slash junior roles, salaries for Embodied AI and Context Engineers are soaring to $600k. Discover how the 2027 workforce is fundamentally shifting.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3: A Leap in Test-Time Compute and Reasoning Architecture",
     "category": "FRONTIER LLMS",
     "date": "November 28, 2026",
-    "url": "/articles/openai-o3-reasoning-benchmark-dominance-test-time-compute.html",
+    "url": "/articles/openai-o3-reasoning-benchmark-dominance-test-time-compute",
     "excerpt": "OpenAI launches o3, a new reasoning model utilizing breakthrough test-time compute scaling to shatter previous MATH and SWE-bench performance records.",
     "image": "https://files.catbox.moe/bge7mi.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
-    "title": "Nvidia\u2019s GB200 NVL72 and the 1GW Nuclear Pivot: Powering the 2nm Era",
+    "title": "Nvidia’s GB200 NVL72 and the 1GW Nuclear Pivot: Powering the 2nm Era",
     "category": "SILICON & GPUS",
     "date": "November 28, 2026",
-    "url": "/articles/tsmc-n2-node-nvl72-superclusters-nuclear-power-grid-2027-outlook.html",
-    "excerpt": "As TSMC ramps 2nm N2 production, Big Tech turns to SMR nuclear plants to fuel the 120kW-per-rack demands of Nvidia\u2019s GB200 liquid-cooled superclusters.",
+    "url": "/articles/tsmc-n2-node-nvl72-superclusters-nuclear-power-grid-outlook",
+    "excerpt": "As TSMC ramps 2nm N2 production, Big Tech turns to SMR nuclear plants to fuel the 120kW-per-rack demands of Nvidia’s GB200 liquid-cooled superclusters.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Unitree G1 Hits Mass Production as Industrial Humanoid Autonomy Takes Root",
     "category": "ROBOTICS",
     "date": "November 28, 2026",
-    "url": "/articles/unitree-g1-scale-humanoid-deployment-industrial-autonomy-breakthrough.html",
+    "url": "/articles/unitree-g1-scale-humanoid-deployment-industrial-autonomy-breakthrough",
     "excerpt": "Unitree G1 enters mass production, marking a turning point for affordable humanoid labor in manufacturing and complex industrial warehouse environments.",
     "image": "https://files.catbox.moe/vpni6w.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The AI Shadow War: How Autonomous Defense Shields Infrastructure from Deepfakes",
     "category": "ETHICS & SECURITY",
     "date": "November 28, 2026",
-    "url": "/articles/ai-shadow-war-autonomous-defense-vs-deepfake-syndicates.html",
+    "url": "/articles/ai-shadow-war-autonomous-defense-vs-deepfake-syndicates",
     "excerpt": "As deepfake scams target global finance, a new wave of autonomous cyber-defense AI is emerging to secure critical grids and enterprise networks from attack.",
     "image": "https://files.catbox.moe/x7qb6z.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Solves Antibiotic Resistance: New Molecule Eliminates Drug-Resistant Bacteria",
     "category": "REAL-WORLD IMPACT",
     "date": "November 28, 2026",
-    "url": "/articles/ai-accelerated-drug-discovery-antibiotic-breakthrough.html",
+    "url": "/articles/ai-accelerated-drug-discovery-antibiotic-breakthrough",
     "excerpt": "Researchers leverage AI to identify a novel class of antibiotics, marking a critical turning point in the global fight against drug-resistant superbugs.",
-    "image": "https://files.catbox.moe/drsbcz.jpg",
-    "badge": "LATEST"
+    "image": "https://ainews.krishnavibez.in/images/drsbcz.jpg",
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "The Great AI Power Shift: How Nations Are Winning the Sovereign Compute War",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 28, 2026",
-    "url": "/articles/global-ai-sovereignty-race-2026-datacenter-expansion-and-silicon-blockades.html",
-    "excerpt": "From UAE\u2019s gigawatt infrastructure to India\u2019s $1.2B compute mission, explore how nations are securing digital independence in the global AI sovereignty race.",
+    "url": "/articles/global-ai-sovereignty-race-datacenter-expansion-and-silicon-blockades",
+    "excerpt": "From UAE’s gigawatt infrastructure to India’s $1.2B compute mission, explore how nations are securing digital independence in the global AI sovereignty race.",
     "image": "https://files.catbox.moe/2bcdk2.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "Cloud Giants Face $200B Capex Reckoning as Enterprise AI ROI Targets Tighten",
     "category": "BUSINESS & FINANCE",
     "date": "November 28, 2026",
-    "url": "/articles/enterprise-cloud-roi-crunch-aws-azure-capex-scrutiny-2026.html",
+    "url": "/articles/enterprise-cloud-roi-crunch-aws-azure-capex-scrutiny",
     "excerpt": "As cloud infrastructure spending hits record highs, institutional investors are demanding proof of profitability for enterprise AI deployments in 2026.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Embodied AI Specialists Command $600K Salaries as Enterprise Hiring Pivots",
     "category": "JOBS & CAREERS",
     "date": "November 28, 2026",
-    "url": "/articles/embodied-ai-specialists-command-600k-salaries-as-enterprise-hiring-pivots.html",
+    "url": "/articles/embodied-ai-specialists-command-600k-salaries-as-enterprise-hiring-pivots",
     "excerpt": "Tech giants are slashing junior dev roles while aggressively recruiting Embodied AI and Context Engineers. Discover the shifting salary landscape for 2027.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "DeepSeek-R1 Shatters Benchmarks: The New King of Open-Weights Reasoning",
     "category": "FRONTIER LLMS",
     "date": "November 28, 2026",
-    "url": "/articles/deepseek-r1-open-weights-benchmark-shocker.html",
+    "url": "/articles/deepseek-r1-open-weights-benchmark-shocker",
     "excerpt": "DeepSeek-R1 challenges closed-source hegemony with record-breaking R1 reasoning scores, proving open-weights architectures can outpace proprietary titans.",
     "image": "https://files.catbox.moe/s5cpy5.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "AMD's Instinct MI400 and SMR Integration: Solving the 1-Gigawatt Power Wall",
     "category": "SILICON & GPUS",
     "date": "November 27, 2026",
-    "url": "/articles/amd-instinct-mi400-nuclear-smr-integration-datacenter-revolution.html",
+    "url": "/articles/amd-instinct-mi400-nuclear-smr-integration-datacenter-revolution",
     "excerpt": "AMD debuts the Instinct MI400 on TSMC's N2 node, pairing 3D V-Cache with SMR nuclear power to sustain massive 150kW/rack datacenter cooling demands.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Mass Production: The Factory Workforce Revolution",
     "category": "ROBOTICS",
     "date": "November 27, 2026",
-    "url": "/articles/tesla-optimus-gen-3-industrial-mass-production-robotics-shift.html",
+    "url": "/articles/tesla-optimus-gen-3-industrial-mass-production-robotics-shift",
     "excerpt": "Tesla launches Optimus Gen 3 into full industrial production, marking a historic shift for humanoid utility in high-volume manufacturing environments today.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The AI Paradox: Autonomous Malware vs. Next-Gen Shielding in 2026",
     "category": "ETHICS & SECURITY",
     "date": "November 27, 2026",
-    "url": "/articles/the-ai-paradox-autonomous-malware-versus-next-gen-cyber-defense.html",
+    "url": "/articles/the-ai-paradox-autonomous-malware-versus-next-gen-cyber-defense",
     "excerpt": "As deepfake fraud hits record highs, we investigate the surge of autonomous cyber defense systems protecting critical infrastructure from neural malware.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "New AI-Driven Protein Discovery Eradicates Drug-Resistant Superbugs Worldwide",
     "category": "REAL-WORLD IMPACT",
     "date": "November 27, 2026",
-    "url": "/articles/ai-protein-folding-breakthrough-eliminates-antibiotic-resistance.html",
+    "url": "/articles/ai-protein-folding-breakthrough-eliminates-antibiotic-resistance",
     "excerpt": "Researchers are using generative protein design to identify novel antibiotics, effectively neutralizing antibiotic-resistant bacteria in clinical trials.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Global AI Race 2026: Chip Wars and Sovereign Infrastructure Overhaul",
     "category": "WORLD & GEOPOLITICS",
     "date": "November 27, 2026",
-    "url": "/articles/global-chip-wars-sovereign-ai-infrastructure-2026.html",
+    "url": "/articles/global-chip-wars-sovereign-ai-infrastructure",
     "excerpt": "Explore the 2026 global AI race as nations enforce strict export controls, build sovereign supercomputing clusters, and reshape geopolitics.",
-    "image": "https://files.catbox.moe/al8okt.jpg",
-    "badge": "LATEST"
+    "image": "https://ainews.krishnavibez.in/images/al8okt.jpg",
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "xAI Nears $60B Valuation as Musk Pushes for Massive Compute Infrastructure Capex",
     "category": "BUSINESS & FINANCE",
     "date": "November 27, 2026",
-    "url": "/articles/xai-series-d-valuation-surge-compute-infrastructure-capex.html",
+    "url": "/articles/xai-series-d-valuation-surge-compute-infrastructure-capex",
     "excerpt": "xAI targets a $60B valuation as capital markets fuel massive compute build-outs. Investors weigh infrastructure ROI against soaring hardware expenditures.",
     "image": "https://files.catbox.moe/s5iv6u.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "The $500k AI Safety Evaluator: Why Top Talent is Abandoning Coding for Policy",
     "category": "JOBS & CAREERS",
     "date": "November 27, 2026",
-    "url": "/articles/six-figure-salaries-for-ai-safety-evaluators-surge-in-silicon-valley.html",
+    "url": "/articles/six-figure-salaries-for-ai-safety-evaluators-surge-in-silicon-valley",
     "excerpt": "Tech giants are pivoting hiring budgets to AI Safety Evaluators and Context Engineers, offering salaries up to $600k as traditional coding roles face cuts.",
     "image": "https://files.catbox.moe/yhw9ge.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "Anthropic Unveils Claude 3.7 Sonnet: The First Native Agentic Reasoning Engine",
     "category": "FRONTIER LLMS",
     "date": "November 27, 2026",
-    "url": "/articles/anthropic-claude-3-7-sonnet-agentic-workflow-breakthrough.html",
+    "url": "/articles/anthropic-claude-3-7-sonnet-agentic-workflow-breakthrough",
     "excerpt": "Anthropic launches Claude 3.7 Sonnet, featuring native 'Agentic Orchestration' for autonomous enterprise workflows. Redefining accuracy in complex coding.",
-    "badge": "LATEST",
-    "image": "/images/frontier_ai_reasoning_architecture.jpg"
+    "image": "https://files.catbox.moe/f6dq0n.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Anthropic Debuts Claude 3.7 Opus: The First Asynchronous Reasoning Model",
     "category": "FRONTIER LLMS",
     "date": "November 27, 2026",
-    "url": "/articles/anthropic-claude-3-7-opus-launch-asynchronous-reasoning-breakthrough.html",
+    "url": "/articles/anthropic-claude-3-7-opus-launch-asynchronous-reasoning-breakthrough",
     "excerpt": "Anthropic unveils Claude 3.7 Opus, featuring breakthrough asynchronous reasoning for complex enterprise workflows. Redefining logic in US-based AI agents.",
-    "badge": "LATEST",
-    "image": "/images/frontier_ai_reasoning_architecture.jpg"
-  },
-  {
-    "title": "Anthropic Claude 3.7 Sonnet Unveiled: The Hybrid Reasoning Paradigm",
-    "category": "FRONTIER LLMS",
-    "date": "November 27, 2026",
-    "url": "/articles/anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture",
-    "excerpt": "Anthropic reveals Claude 3.7 Sonnet, introducing dynamic token-budget reasoning that bridges lightning fast reflex responses with multi-step math and coding logic.",
-    "badge": "LATEST",
-    "image": "/images/frontier_llm_reasoning_thought_graph.jpg"
+    "image": "https://files.catbox.moe/d9kn9v.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "OpenAI Launches o3: The First Reasoning Model Optimized for Enterprise Workflows",
@@ -446,215 +437,196 @@
     "date": "November 25, 2026",
     "url": "/articles/openai-o3-reasoning-model-enterprise-deployment",
     "excerpt": "OpenAI officially releases o3, a breakthrough reasoning model engineered for high-stakes enterprise decision-making and complex technical system architecture.",
-    "badge": "LATEST",
-    "image": "/images/openai_o3.jpg"
+    "image": "https://files.catbox.moe/e40ktk.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Nvidia Unveils Blackwell B300: The 1.2 Terawatt-Class AI Inference Powerhouse",
     "category": "SILICON & GPUS",
     "date": "November 24, 2026",
     "url": "/articles/nvidia-blackwell-b300-superchip-architecture-unveiled",
-    "excerpt": "Nvidia\u2019s B300 Superchip arrives with 4x memory bandwidth and liquid-cooled density, set to define the infrastructure standard for 2027 enterprise AI scaling.",
-    "badge": "LATEST",
-    "image": "/images/gpu_silicon_die_architecture.jpg"
+    "excerpt": "Nvidia’s B300 Superchip arrives with 4x memory bandwidth and liquid-cooled density, set to define the infrastructure standard for 2027 enterprise AI scaling.",
+    "image": "https://files.catbox.moe/mbp71l.jpg",
+    "badge": "SILICON & GPUS"
   },
   {
-    "title": "Anthropic Drops Claude 4 Haiku: The World\u2019s Fastest Reasoning Model at Scale",
+    "title": "Anthropic Drops Claude 4 Haiku: The World’s Fastest Reasoning Model at Scale",
     "category": "FRONTIER LLMS",
     "date": "November 23, 2026",
     "url": "/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough",
-    "excerpt": "Anthropic\u2019s Claude 4 Haiku arrives, delivering sub-second reasoning and agentic accuracy, setting a new industry benchmark for enterprise-grade low-latency AI.",
-    "badge": "LATEST",
-    "image": "/images/openai_o3.jpg"
+    "excerpt": "Anthropic’s Claude 4 Haiku arrives, delivering sub-second reasoning and agentic accuracy, setting a new industry benchmark for enterprise-grade low-latency AI.",
+    "image": "https://files.catbox.moe/e40ktk.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
-    "slug": "gta-6-ai-revolution-rockstar-rage-9-neural-patents-npc-simulation",
-    "title": "GTA 6 & The AI Revolution: How Rockstar\u2019s RAGE 9 Neural Patents & Machine Learning NPCs Are Reinventing Open Worlds",
-    "description": "An investigative breakdown of Rockstar",
+    "title": "GTA 6 AI Revolution: RAGE 9 Neural Patents",
     "category": "NEURAL GRAPHICS & AI",
-    "image": "/images/sora_generative_video_holodeck_virtual.jpg",
-    "pub_iso": "2026-11-22T11:39:34.364843+05:30",
-    "read_time": "9 min read",
-    "url": "/articles/gta-6-ai-revolution-rockstar-rage-9-neural-patents-npc-simulation"
+    "date": "November 22, 2026",
+    "url": "/articles/gta-6-ai-revolution-rockstar-rage-9-neural-patents-npc-simulation",
+    "excerpt": "An investigative breakdown of Rockstar's RAGE 9 engine, Patent US11684855B2, neural motion matching, and how machine learning simulation powers GTA 6's living world.",
+    "image": "https://files.catbox.moe/8mlkp0.jpg",
+    "badge": "NEURAL GRAPHICS & AI"
   },
   {
-    "slug": "mechanistic-interpretability-frontier-ai-safety-alignment",
-    "title": "Mechanistic Interpretability Frontier Ai Safety Alignment",
-    "description": "Researchers map millions of neural features in frontier LLMs using Sparse Autoencoders (SAEs), pinpointing deceptive alignment and sycophancy circuits in real time.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/cybersecurity_neural_shield_defense.jpg",
-    "pub_iso": "2026-11-22T10:52:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/mechanistic-interpretability-frontier-ai-safety-alignment"
+    "title": "Mechanistic Interpretability: Black Box of Frontier AI",
+    "category": "FRONTIER LLMS",
+    "date": "November 22, 2026",
+    "url": "/articles/mechanistic-interpretability-frontier-ai-safety-alignment",
+    "excerpt": "Researchers map millions of neural features in frontier LLMs using Sparse Autoencoders (SAEs), pinpointing deceptive alignment and sycophancy circuits in real time.",
+    "image": "https://files.catbox.moe/h6sxoy.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
-    "slug": "enterprise-small-language-models-fortune-500-local-7b",
-    "title": "Enterprise Small Language Models Fortune 500 Local 7B",
-    "description": "Enterprises increasingly abandon $20/million-token frontier APIs in favor of distilled 3B-8B local parameter models running privately on internal hardware.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/autonomous_coding_agents.jpg",
-    "pub_iso": "2026-11-22T10:46:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/enterprise-small-language-models-fortune-500-local-7b"
+    "title": "Enterprise SLMs: Why Fortune 500s Move to 7B Models",
+    "category": "FRONTIER LLMS",
+    "date": "November 22, 2026",
+    "url": "/articles/enterprise-small-language-models-fortune-500-local-7b",
+    "excerpt": "Enterprises increasingly abandon $20/million-token frontier APIs in favor of distilled 3B-8B local parameter models running privately on internal hardware.",
+    "image": "https://files.catbox.moe/pf5al6.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
-    "slug": "boston-dynamics-electric-atlas-commercial-warehouse-swivel",
-    "title": "Boston Dynamics Electric Atlas Commercial Warehouse Swivel",
-    "description": "Boston Dynamics transitions its fully electric Atlas humanoid into live automotive logistics, demonstrating continuous 360-degree joint rotation and non-human kinematics.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "https://files.catbox.moe/av74fd.jpg",
-    "pub_iso": "2026-11-22T10:40:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/boston-dynamics-electric-atlas-commercial-warehouse-swivel"
+    "title": "Boston Dynamics Electric Atlas: Warehouse Automation",
+    "category": "ROBOTICS",
+    "date": "November 22, 2026",
+    "url": "/articles/boston-dynamics-electric-atlas-commercial-warehouse-swivel",
+    "excerpt": "Boston Dynamics transitions its fully electric Atlas humanoid into live automotive logistics, demonstrating continuous 360-degree joint rotation and non-human kinematics.",
+    "image": "https://files.catbox.moe/kh5mc9.jpg",
+    "badge": "ROBOTICS"
   },
   {
-    "slug": "neuromorphic-event-silicon-microwatt-edge-intelligence",
-    "title": "Neuromorphic Event Silicon Microwatt Edge Intelligence",
-    "description": "Brain-inspired spiking neural network (SNN) chips enter commercial production, enabling continuous sensory keyword and vision intelligence on micro-watt batteries.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/autonomous_vehicle_sensor_fleet_robotaxi.jpg",
-    "pub_iso": "2026-11-22T10:34:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/neuromorphic-event-silicon-microwatt-edge-intelligence"
+    "title": "Neuromorphic Edge AI: Micro-Watt Intelligence",
+    "category": "SILICON & GPUS",
+    "date": "November 22, 2026",
+    "url": "/articles/neuromorphic-event-silicon-microwatt-edge-intelligence",
+    "excerpt": "Brain-inspired spiking neural network (SNN) chips enter commercial production, enabling continuous sensory keyword and vision intelligence on micro-watt batteries.",
+    "image": "https://files.catbox.moe/w01ost.jpg",
+    "badge": "SILICON & GPUS"
   },
   {
-    "slug": "photonic-optical-computing-light-speed-neural-accelerators",
-    "title": "Photonic Optical Computing Light Speed Neural Accelerators",
-    "description": "Silicon photonics startups achieve commercial matrix multiplication using optical waveguides and phase change modulators, bypassing electronic copper heat limits.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/cpo_silicon_photonics_chip_bench.jpg",
-    "pub_iso": "2026-11-22T10:28:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/photonic-optical-computing-light-speed-neural-accelerators"
+    "title": "Photonic Computing: Light-Based Neural Accelerators",
+    "category": "SILICON & GPUS",
+    "date": "November 22, 2026",
+    "url": "/articles/photonic-optical-computing-light-speed-neural-accelerators",
+    "excerpt": "Silicon photonics startups achieve commercial matrix multiplication using optical waveguides and phase change modulators, bypassing electronic copper heat limits.",
+    "image": "https://files.catbox.moe/xb59t5.jpg",
+    "badge": "SILICON & GPUS"
   },
   {
-    "slug": "cognition-ai-devin-2-swe-bench-verified-engineering",
-    "title": "Cognition Ai Devin 2 Swe Bench Verified Engineering",
-    "description": "Cognition AI releases Devin 2.0 with a verified 67% resolution rate on SWE-bench Verified, integrating sandboxed browser debugging and enterprise repo indexing.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/ai_swarm_intelligence_mesh.jpg",
-    "pub_iso": "2026-11-22T10:22:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/cognition-ai-devin-2-swe-bench-verified-engineering"
+    "title": "Cognition AI Devin 2.0: 67% SWE-Bench Resolution",
+    "category": "AGENTS & CODING",
+    "date": "November 22, 2026",
+    "url": "/articles/cognition-ai-devin-2-swe-bench-verified-engineering",
+    "excerpt": "Cognition AI releases Devin 2.0 with a verified 67% resolution rate on SWE-bench Verified, integrating sandboxed browser debugging and enterprise repo indexing.",
+    "image": "https://files.catbox.moe/9r53ne.jpg",
+    "badge": "AGENTS & CODING"
   },
   {
-    "slug": "ai-datacenter-gigawatt-energy-crisis-smr-nuclear-reactors",
-    "title": "Ai Datacenter Gigawatt Energy Crisis Smr Nuclear Reactors",
-    "description": "Big tech firms commit over $100 billion to small modular nuclear reactors (SMRs) and geothermal contracts as US electric grid capacity bottlenecks AI training clusters.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "https://files.catbox.moe/3s15o2.jpg",
-    "pub_iso": "2026-11-22T10:16:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/ai-datacenter-gigawatt-energy-crisis-smr-nuclear-reactors"
+    "title": "AI Datacenter Power Crisis: SMR Nuclear Reactors",
+    "category": "SILICON & GPUS",
+    "date": "November 22, 2026",
+    "url": "/articles/ai-datacenter-gigawatt-energy-crisis-smr-nuclear-reactors",
+    "excerpt": "Big tech firms commit over $100 billion to small modular nuclear reactors (SMRs) and geothermal contracts as US electric grid capacity bottlenecks AI training clusters.",
+    "image": "https://files.catbox.moe/rrcjj3.jpg",
+    "badge": "SILICON & GPUS"
   },
   {
-    "slug": "meta-llama-4-multimodal-moe-400b-architecture-preview",
-    "title": "Meta Llama 4 Multimodal Moe 400B Architecture Preview",
-    "description": "Meta AI leaks architecture details for Llama 4, unveiling a native multi-token prediction Mixture-of-Experts design trained across 100,000 Nvidia H100 clusters.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/open_source_ai.jpg",
-    "pub_iso": "2026-11-22T10:10:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/meta-llama-4-multimodal-moe-400b-architecture-preview"
+    "title": "Meta Llama 4: Native Multimodal MoE at 400B Scale",
+    "category": "OPEN SOURCE",
+    "date": "November 22, 2026",
+    "url": "/articles/meta-llama-4-multimodal-moe-400b-architecture-preview",
+    "excerpt": "Meta AI leaks architecture details for Llama 4, unveiling a native multi-token prediction Mixture-of-Experts design trained across 100,000 Nvidia H100 clusters.",
+    "image": "https://files.catbox.moe/sx3l2u.jpg",
+    "badge": "OPEN SOURCE"
   },
   {
-    "slug": "figure-02-humanoid-100k-hours-bmw-manufacturing-analysis",
-    "title": "Figure 02 Humanoid 100K Hours Bmw Manufacturing Analysis",
-    "description": "Figure AI announces landmark milestone as Figure 02 humanoid robots surpass 100,000 commercial operational hours handling precision sheet metal and sub-assemblies at BMW.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/humanoid_semiconductor_cleanroom.jpg",
-    "pub_iso": "2026-11-22T10:04:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/figure-02-humanoid-100k-hours-bmw-manufacturing-analysis"
+    "title": "Figure 02 Humanoids: 100,000 Hours at BMW Plants",
+    "category": "ROBOTICS",
+    "date": "November 22, 2026",
+    "url": "/articles/figure-02-humanoid-100k-hours-bmw-manufacturing-analysis",
+    "excerpt": "Figure AI announces landmark milestone as Figure 02 humanoid robots surpass 100,000 commercial operational hours handling precision sheet metal and sub-assemblies at BMW.",
+    "image": "https://files.catbox.moe/y3fsj2.jpg",
+    "badge": "ROBOTICS"
   },
   {
-    "slug": "google-gemini-2-flash-thinking-realtime-multimodal-reasoning",
-    "title": "Google Gemini 2 Flash Thinking Realtime Multimodal Reasoning",
-    "description": "Google DeepMind launches Gemini 2.0 Flash Thinking, merging sub-second conversational latency with internal scratchpad reasoning across video, audio, and code.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "https://files.catbox.moe/hpcdl3.jpg",
-    "pub_iso": "2026-11-22T09:58:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/google-gemini-2-flash-thinking-realtime-multimodal-reasoning"
+    "title": "Google Gemini 2.0 Flash Thinking: Multimodal Reasoning",
+    "category": "FRONTIER LLMS",
+    "date": "November 22, 2026",
+    "url": "/articles/google-gemini-2-flash-thinking-realtime-multimodal-reasoning",
+    "excerpt": "Google DeepMind launches Gemini 2.0 Flash Thinking, merging sub-second conversational latency with internal scratchpad reasoning across video, audio, and code.",
+    "image": "https://files.catbox.moe/vomhsm.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
-    "slug": "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training",
-    "title": "Cerebras Cs 3 Wafer Scale Clusters 100X Gpu Training",
-    "description": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor throughput.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/datacenter_liquid_cooling_cluster.jpg",
-    "pub_iso": "2026-11-22T09:52:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training"
+    "title": "Cerebras CS-3: Wafer-Scale Engines vs GPU Clusters",
+    "category": "SILICON & GPUS",
+    "date": "November 22, 2026",
+    "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training",
+    "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor throughput.",
+    "image": "https://files.catbox.moe/2xgtf6.jpg",
+    "badge": "SILICON & GPUS"
   },
   {
-    "slug": "tesla-optimus-gen-3-industrial-trials-automotive-assembly",
-    "title": "Tesla Optimus Gen 3 Industrial Trials Automotive Assembly",
-    "description": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous manipulation.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/humanoid_robot_gigafactory_assembly.jpg",
-    "pub_iso": "2026-11-22T09:46:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly"
+    "title": "Tesla Optimus Gen 3: Factory Robotics Breakthrough",
+    "category": "ROBOTICS",
+    "date": "November 22, 2026",
+    "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly",
+    "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous manipulation.",
+    "image": "https://files.catbox.moe/olxzjg.jpg",
+    "badge": "ROBOTICS"
   },
   {
-    "slug": "deepseek-r1-open-weights-reasoning-moe-breakthrough",
-    "title": "Deepseek R1 Open Weights Reasoning Moe Breakthrough",
-    "description": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/cpo_silicon_photonics_chip_v2.jpg",
-    "pub_iso": "2026-11-22T09:40:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough"
+    "title": "DeepSeek R1: Open-Weights Reasoning Architectures",
+    "category": "OPEN SOURCE",
+    "date": "November 22, 2026",
+    "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough",
+    "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
+    "image": "https://files.catbox.moe/xlefmu.jpg",
+    "badge": "OPEN SOURCE"
   },
   {
-    "slug": "cursor-vs-windsurf-vs-devin-autonomous-coding-agents-2026",
-    "title": "Cursor Vs Windsurf Vs Devin Autonomous Coding Agents 2026",
-    "description": "An in-depth benchmark analysis of Cursor, Codeium Windsurf, and Cognition Devin 2.0 as autonomous software engineering transforms global development teams.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/autonomous_agents.jpg",
-    "pub_iso": "2026-11-22T09:34:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents-2026"
+    "title": "Cursor vs Windsurf vs Devin: AI Coding Agents 2026",
+    "category": "AGENTS & CODING",
+    "date": "November 22, 2026",
+    "url": "/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents",
+    "excerpt": "An in-depth benchmark analysis of Cursor, Codeium Windsurf, and Cognition Devin 2.0 as autonomous software engineering transforms global development teams.",
+    "image": "https://files.catbox.moe/xknf0g.jpg",
+    "badge": "AGENTS & CODING"
   },
   {
-    "slug": "anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture",
-    "title": "Anthropic Claude 3 7 Sonnet Hybrid Reasoning Architecture",
-    "description": "Anthropic reveals Claude 3.7 Sonnet, introducing dynamic token-budget reasoning that bridges lightning fast reflex responses with multi-step math and coding logic.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "pub_iso": "2026-11-22T09:28:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture"
+    "title": "Anthropic Claude 3.7 Sonnet: Hybrid Reasoning",
+    "category": "FRONTIER LLMS",
+    "date": "November 22, 2026",
+    "url": "/articles/anthropic-claude-3-7-sonnet-hybrid-reasoning-architecture",
+    "excerpt": "Anthropic reveals Claude 3.7 Sonnet, introducing dynamic token-budget reasoning that bridges lightning fast reflex responses with multi-step math and coding logic.",
+    "image": "https://files.catbox.moe/z19i1t.jpg",
+    "badge": "FRONTIER LLMS"
   },
   {
-    "slug": "nvidia-blackwell-b200-scale-deployment-us-data-centers",
-    "title": "Nvidia Blackwell B200 Scale Deployment Us Data Centers",
-    "description": "Nvidia\u2019s Blackwell B200 clusters are officially hitting US data centers, triggering a gigawatt-scale surge in enterprise AI compute and training efficiency.",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/gpu_silicon_die_architecture.jpg",
-    "pub_iso": "2026-11-22T09:22:39.901479+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/nvidia-blackwell-b200-scale-deployment-us-data-centers"
+    "title": "Nvidia Blackwell B200: Gigawatt Era Data Centers",
+    "category": "SILICON & GPUS",
+    "date": "November 22, 2026",
+    "url": "/articles/nvidia-blackwell-b200-scale-deployment-us-data-centers",
+    "excerpt": "Nvidia’s Blackwell B200 clusters are officially hitting US data centers, triggering a gigawatt-scale surge in enterprise AI compute and training efficiency.",
+    "image": "https://files.catbox.moe/3pef57.jpg",
+    "badge": "SILICON & GPUS"
   },
   {
-    "slug": "nvidia-blackwell-b300-massive-scale-deployment",
-    "title": "Nvidia Blackwell B300 Massive Scale Deployment",
-    "description": "NVIDIA launches the Blackwell B300, delivering a 4x performance jump for massive frontier model training. Silicon Valley",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/neuralink_bci_microthread_chip.jpg",
-    "pub_iso": "2026-11-21T23:04:54.572251+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/nvidia-blackwell-b300-massive-scale-deployment"
+    "title": "NVIDIA Blackwell B300: Zettascale AI Data Centers",
+    "category": "SILICON & GPUS",
+    "date": "November 21, 2026",
+    "url": "/articles/nvidia-blackwell-b300-massive-scale-deployment",
+    "excerpt": "NVIDIA launches the Blackwell B300, delivering a 4x performance jump for massive frontier model training. Silicon Valley's race to Zettascale officially begins.",
+    "image": "https://files.catbox.moe/zrpxkr.jpg",
+    "badge": "SILICON & GPUS"
   },
   {
-    "slug": "openai-o3-reasoning-breakthrough-system-2-thinking",
-    "title": "Openai O3 Reasoning Breakthrough System 2 Thinking",
-    "description": "OpenAI",
-    "category": "ARTIFICIAL INTELLIGENCE",
-    "image": "/images/openai_o3.jpg",
-    "pub_iso": "2026-11-21T13:01:26+05:30",
-    "read_time": "7 min read",
-    "url": "/articles/openai-o3-reasoning-breakthrough-system-2-thinking"
+    "title": "OpenAI o3: First Multi-Day Autonomous Reasoning Model",
+    "category": "Frontier LLMs",
+    "date": "November 21, 2026",
+    "url": "/articles/openai-o3-reasoning-breakthrough-system-2-thinking",
+    "excerpt": "OpenAI's new o3 model introduces breakthrough chain-of-thought capabilities, enabling autonomous complex problem solving over extended multi-day workflows.",
+    "image": "https://files.catbox.moe/sqqcuk.jpg",
+    "badge": "Frontier LLMs"
   }
 ]

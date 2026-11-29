@@ -18,10 +18,14 @@ import random
 import requests
 import subprocess
 import time
+import uuid
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 from google import genai
+
+sys.path.insert(0, REPO_ROOT if "REPO_ROOT" in globals() else os.path.dirname(os.path.abspath(__file__)))
+from sync_discovery import sync_all
 
 if sys.stdout and hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -52,7 +56,7 @@ if not GEMINI_API_KEY:
         except Exception:
             pass
 
-# 100% Copyright-Free Cloud-Hosted High-Def 1200x675 AI Tech Images (Catbox CDN & Local Tier-1 Assets)
+# 100% Copyright-Free Cloud-Hosted High-Def 1376x768 AI Tech Images (Catbox CDN & Local Tier-1 Assets)
 CATEGORY_IMAGES_MAP = {
     "JOBS & CAREERS": "/images/autonomous_coding_agents.jpg",
     "BUSINESS & FINANCE": "/images/datacenter_liquid_cooling_cluster.jpg",
@@ -194,7 +198,7 @@ def generate_and_upload_catbox_banner(title, category, slug, content=""):
             return chosen_url
     except Exception as e:
         print(f"   [Warning] Smart Matcher notice: {e}. Using category verified visual.")
-    
+
     return CATEGORY_IMAGES_MAP.get(category.upper(), DEFAULT_TECH_HERO_IMAGE)
 
 def call_gemini(prompt):
@@ -223,7 +227,7 @@ def call_gemini(prompt):
 # High-Authority Curated Breaking Topics across all 8 AI pillars for 100% fail-safe offline fallback
 EMERGENCY_AI_NEWS_TOPIC_POOL = [
     {
-        "slug": "ai-job-market-transformation-2026-salaries-displacement",
+        "slug": "ai-job-market-transformation-salaries-displacement",
         "title": "The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts",
         "category": "JOBS & CAREERS",
         "meta_desc": "An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for AI Safety Evaluators and Context Engineers.",
@@ -378,7 +382,7 @@ def determine_today_ai_news_topic():
     print(f"   Target Category: {chosen_pillar['category']} ({chosen_pillar['name']})")
     print(f"   Quarantined Entities (Banned): {quarantined[:8]}")
 
-    prompt = f"""You are the US Bureau Chief & Editor-in-Chief of AINews (ainews.krishnavibez.in) based in Silicon Valley, San Francisco, CA.
+    prompt = f"""You are the Editor-in-Chief of AINews (ainews.krishnavibez.in), an independent digital publication published by Krishna Vibez Network.
 Today's Date: {date_str}.
 
 TARGET EDITORIAL PILLAR:
@@ -442,7 +446,7 @@ Output ONLY a valid JSON object with this exact structure:
 
         least_recent = random.choice(EMERGENCY_AI_NEWS_TOPIC_POOL)
         chosen = dict(least_recent)
-        chosen["slug"] = f"{chosen['slug']}-{now_ist.strftime('%Y%m%d%H%M')}"
+        chosen["slug"] = f"{chosen['slug']}-{uuid.uuid4().hex[:8]}"
         print(f"   [Fallback Selected] Fresh rotating topic: {chosen['title']}")
         return chosen
 
@@ -568,7 +572,7 @@ def generate_fallback_article_body(topic_meta):
     return body_html
 
 def write_ai_news_article_body(topic_meta):
-    prompt = f"""You are an elite Silicon Valley technical journalist writing for AINews (US Bureau, San Francisco).
+    prompt = f"""You are an elite technical journalist writing for AINews, an independent digital publication published by Krishna Vibez Network.
 Write a comprehensive, highly authoritative, 1500 to 2000+ word technical news breakdown tailored for the US Tech market on:
 TITLE: {topic_meta['title']}
 CATEGORY: {topic_meta['category']}
@@ -609,18 +613,21 @@ Use proper HTML tags:
 
     # Strip any conflicting inline backgrounds (like white/f4f4f4/e7f3fe) so dark theme looks 100% premium
     body_html = re.sub(r'<div class="tldr-box"[^>]*>', '<div class="tldr-box" id="executive-brief">', body_html)
+    if 'id="executive-brief"' not in body_html:
+        body_html = re.sub(r'(<h2\b)', '<span id="executive-brief"></span>\\1', body_html, count=1)
     body_html = re.sub(r'<div class="tech-callout"[^>]*>', '<div class="tech-callout">', body_html)
     body_html = re.sub(r'style="[^"]*(?:background|#f4f4f4|#fff|#e7f3fe|#b3d7ff)[^"]*"', '', body_html)
 
-    # Ensure section IDs exist for Table of Contents & Google Jump-to-Section SEO
+    # Ensure section IDs exist for Table of Contents & Google Jump-to-Section SEO.
+    # Handles both "Section 1:" and "1." heading styles returned by the model.
     sec_id_map = {
-        r"Section 1": "breakthrough",
-        r"Section 2": "architecture",
-        r"Section 3": "benchmarks",
-        r"Section 4": "industry-impact",
-        r"Section 5": "limitations",
-        r"Section 6": "faq",
-        r"Section 7": "outlook"
+        r"(?:Section\s*)?1[.):]": "breakthrough",
+        r"(?:Section\s*)?2[.):]": "architecture",
+        r"(?:Section\s*)?3[.):]": "benchmarks",
+        r"(?:Section\s*)?4[.):]": "industry-impact",
+        r"(?:Section\s*)?5[.):]": "limitations",
+        r"(?:Section\s*)?6[.):]": "faq",
+        r"(?:Section\s*)?7[.):]": "outlook"
     }
     for pattern, s_id in sec_id_map.items():
         body_html = re.sub(rf'<h2>({pattern}[^<]*)</h2>', rf'<h2 id="{s_id}">\1</h2>', body_html, flags=re.IGNORECASE)
@@ -696,13 +703,14 @@ def assemble_full_article_page(topic_meta, body_html):
             "image": hero_img,
             "datePublished": date_iso,
             "dateModified": date_iso,
+            "isAccessibleForFree": True,
             "inLanguage": "en-US",
             "mainEntityOfPage": canonical_url,
             "author": {
                 "@type": "Person",
                 "name": "Paresh Padsala",
                 "jobTitle": "Senior Technology Correspondent",
-                "url": "https://ainews.krishnavibez.in/authors/paresh-padsala.html"
+                "url": "https://ainews.krishnavibez.in/authors/paresh-padsala"
             },
             "about": entity_about,
             "publisher": {
@@ -716,11 +724,10 @@ def assemble_full_article_page(topic_meta, body_html):
                     "height": 160
                 },
                 "sameAs": [
-                    "https://krishnavibez.in/",
-                    "https://twitter.com/ainews_intel"
+                    "https://krishnavibez.in/"
                 ],
-                "publishingPrinciples": "https://ainews.krishnavibez.in/ethics.html",
-                "correctionsPolicy": "https://ainews.krishnavibez.in/ethics.html"
+                "publishingPrinciples": "https://ainews.krishnavibez.in/ethics",
+                "correctionsPolicy": "https://ainews.krishnavibez.in/ethics"
             },
             "speakable": {
                 "@type": "SpeakableSpecification",
@@ -769,7 +776,6 @@ def assemble_full_article_page(topic_meta, body_html):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title} — AINews</title>
   <meta name="description" content="{meta_desc}">
-  <meta name="keywords" content="{keywords}">
   <meta name="author" content="Paresh Padsala (AINews)">
   <link rel="canonical" href="{canonical_url}">
   <link rel="alternate" type="application/rss+xml" title="AINews — Frontier AI Intelligence RSS Feed" href="https://ainews.krishnavibez.in/rss.xml">
@@ -783,8 +789,8 @@ def assemble_full_article_page(topic_meta, body_html):
   <meta property="og:description" content="{meta_desc}">
   <meta property="og:image" content="{hero_img}">
   <meta property="og:image:alt" content="{title} - Editorial Tech Analysis &amp; Investigation">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="675">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
   <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="{pub_iso}">
   <meta property="article:modified_time" content="{pub_iso}">
@@ -803,11 +809,7 @@ def assemble_full_article_page(topic_meta, body_html):
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-image-preview:large">
 
-  <!-- USA Market Targeting & Geo Meta Tags -->
-  <meta name="geo.region" content="US-CA">
-  <meta name="geo.placename" content="San Francisco, California">
-  <meta name="geo.position" content="37.7749;-122.4194">
-  <meta name="ICBM" content="37.7749, -122.4194">
+  <!-- Audience & Locale -->
   <meta property="og:locale" content="en_US">
   <meta name="target" content="all">
   <meta name="coverage" content="Worldwide">
@@ -1027,10 +1029,10 @@ def assemble_full_article_page(topic_meta, body_html):
       </div>
       <nav class="main-nav">
         <a href="/">Top Stories</a>
-        <a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough.html" class="active">{category}</a>
-        <a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents-2026.html">Agents &amp; Coding</a>
-        <a href="/articles/nvidia-blackwell-b300-superchip-architecture-unveiled.html">Silicon &amp; GPUs</a>
-        <a href="/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly.html">Robotics</a>
+        <a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough" class="active">{category}</a>
+        <a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents">Agents &amp; Coding</a>
+        <a href="/articles/nvidia-blackwell-b300-superchip-architecture-unveiled">Silicon &amp; GPUs</a>
+        <a href="/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly">Robotics</a>
         <a href="/rss.xml">RSS Feed</a>
       </nav>
       <div class="header-actions">
@@ -1053,14 +1055,14 @@ def assemble_full_article_page(topic_meta, body_html):
       <div class="article-badge">⚡ {category}</div>
       <h1 class="article-title">{title}</h1>
       <div class="meta-bar">
-        <span>✍️ By <a href="/authors/paresh-padsala" style="color:var(--cyan); text-decoration:none; font-weight:600;">Paresh Padsala</a> (US Bureau, San Francisco)</span>
+        <span>✍️ By <a href="/authors/paresh-padsala" style="color:var(--cyan); text-decoration:none; font-weight:600;">Paresh Padsala</a></span>
         <span>📅 {display_date}</span>
         <span>⏱️ {read_time}</span>
       </div>
     </div>
 
     <div class="hero-img-box">
-      <img src="{hero_img}" alt="{title} - 16:9 Editorial AI Tech Analysis &amp; Research ({category})" fetchpriority="high" loading="eager" width="1200" height="675">
+      <img src="{hero_img}" alt="{title} - 16:9 Editorial AI Tech Analysis &amp; Research ({category})" fetchpriority="high" loading="eager" width="1376" height="768">
     </div>
 
     <nav class="article-toc" aria-label="Table of Contents">
@@ -1086,14 +1088,13 @@ def assemble_full_article_page(topic_meta, body_html):
       <div class="author-avatar">PP</div>
       <div class="author-info">
         <div class="author-name"><a href="/authors/paresh-padsala">Paresh Padsala</a></div>
-        <div class="author-title">Founder &amp; Senior Technology Correspondent · US Bureau (San Francisco)</div>
+        <div class="author-title">Founder &amp; Senior Technology Correspondent</div>
         <div class="author-bio-text">
           Investigating frontier machine intelligence, reasoning architectures (System-2 deliberation), high-density datacenter silicon, and autonomous humanoid robotics. Verified technical analyst and founder of AINews.
         </div>
         <div class="author-card-links">
           <a href="/authors/paresh-padsala">View Full Profile &amp; Dispatches →</a>
           <a href="mailto:editorial@ainews.krishnavibez.in">editorial@ainews.krishnavibez.in</a>
-          <a href="https://twitter.com/ainews_intel" target="_blank">@ainews_intel</a>
         </div>
       </div>
     </div>
@@ -1123,10 +1124,10 @@ def assemble_full_article_page(topic_meta, body_html):
         <div class="footer-col">
           <h4>Coverage</h4>
           <ul>
-            <li><a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough.html">Frontier LLMs</a></li>
-            <li><a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents-2026.html">Autonomous Agents</a></li>
-            <li><a href="/articles/nvidia-blackwell-b300-superchip-architecture-unveiled.html">Silicon &amp; GPUs</a></li>
-            <li><a href="/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly.html">Humanoid Robotics</a></li>
+            <li><a href="/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough">Frontier LLMs</a></li>
+            <li><a href="/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents">Autonomous Agents</a></li>
+            <li><a href="/articles/nvidia-blackwell-b300-superchip-architecture-unveiled">Silicon &amp; GPUs</a></li>
+            <li><a href="/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly">Humanoid Robotics</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -1240,7 +1241,7 @@ def update_index_page(topic_meta, hero_img):
         <div class="lead-img-wrap">
           <span class="category-tag">SPECIAL INVESTIGATION // {category}</span>
           <a href="/articles/{slug}">
-            <img src="{hero_img}" alt="{title}" width="1200" height="675" loading="eager">
+            <img src="{hero_img}" alt="{title}" width="1376" height="768" loading="eager">
           </a>
         </div>
         <div class="lead-content">
@@ -1325,7 +1326,7 @@ def cleanup_old_articles(retention_days=180):
                 break
             except Exception:
                 pass
-        
+
         if art_date and art_date < cutoff:
             # Delete html file
             slug = art.get("url", "").replace("/articles/", "").replace(".html", "")
@@ -1379,11 +1380,8 @@ def update_sitemap(topic_meta, hero_img=""):
         with open(SITEMAP_FILE, "w", encoding="utf-8") as f:
             f.write(xml)
         print("✅ Updated sitemap.xml with Google News & Discover tags.")
-        # Also sync news-sitemap.xml
-        news_sitemap_file = os.path.join(PUBLIC_DIR, "news-sitemap.xml")
-        if os.path.exists(news_sitemap_file):
-            with open(news_sitemap_file, "w", encoding="utf-8") as nf:
-                nf.write(xml)
+        # news-sitemap.xml is rebuilt separately by sync_discovery.sync_all()
+        # so it never inherits non-news pages or stale 48h-window articles.
 
 def update_rss(topic_meta, hero_img):
     if not os.path.exists(RSS_FILE):
@@ -1404,11 +1402,12 @@ def update_rss(topic_meta, hero_img):
       <category>{category}</category>
       <description><![CDATA[{meta_desc}]]></description>
       <enclosure url="{html.escape(hero_img, quote=True)}" type="image/jpeg" length="153600" />
-      <media:content url="{html.escape(hero_img, quote=True)}" medium="image" width="1200" height="675" />
+      <media:content url="{html.escape(hero_img, quote=True)}" medium="image" width="1376" height="768" />
     </item>
 """
     with open(RSS_FILE, "r", encoding="utf-8") as f:
         xml = f.read()
+    xml = re.sub(r'<lastBuildDate>.*?</lastBuildDate>', f'<lastBuildDate>{now_rfc}</lastBuildDate>', xml, count=1)
     if article_url not in xml:
         match = re.search(r'(<atom:link[^>]+/>)', xml)
         if match:
@@ -1489,37 +1488,14 @@ def run_pipeline():
         f.write(page_html)
     print(f"   Saved article to: {article_path}")
 
-    print("\n📡 Step 4: Updating index.html, sitemap.xml & rss.xml...")
+    print("\n📡 Step 4: Instant-syncing index, sitemaps, RSS, JSON API & llms.txt...")
     update_index_page(topic_meta, hero_img)
     update_sitemap(topic_meta, hero_img)
     update_rss(topic_meta, hero_img)
-    ping_search_engines_and_hubs(f"https://ainews.krishnavibez.in/articles/{topic_meta['slug']}.html")
-
-    # Update Global Search JSON index
-    try:
-        api_dir = os.path.join(PUBLIC_DIR, "api")
-        os.makedirs(api_dir, exist_ok=True)
-        api_file = os.path.join(api_dir, "articles.json")
-        search_items = []
-        if os.path.exists(api_file):
-            with open(api_file, "r", encoding="utf-8") as af:
-                search_items = json.load(af)
-        new_entry = {
-            "title": topic_meta["title"],
-            "category": topic_meta["category"],
-            "date": datetime.now(_IST).strftime("%B %d, %Y"),
-            "url": f"/articles/{topic_meta['slug']}.html",
-            "excerpt": topic_meta["meta_desc"],
-            "image": hero_img,
-            "badge": "LATEST"
-        }
-        if not any(a.get("url") == new_entry["url"] for a in search_items):
-            search_items.insert(0, new_entry)
-            with open(api_file, "w", encoding="utf-8") as af:
-                json.dump(search_items, af, indent=2)
-            print("✅ Updated /api/articles.json for Global Instant Search.")
-    except Exception as e:
-        print(f"   [Notice] Search index error: {e}")
+    # ONE call refreshes news-sitemap (rolling 48h), sitemap, RSS, API,
+    # llms.txt, llms-full.txt and robots.txt — no stale or duplicate URLs.
+    sync_all()
+    ping_search_engines_and_hubs(f"https://ainews.krishnavibez.in/articles/{topic_meta['slug']}")
 
     # Save to history
     hist = []
@@ -1546,7 +1522,7 @@ def run_pipeline():
 
     print("\n" + "=" * 70)
     print("🎉 AI NEWS ARTICLE READY FOR DEPLOYMENT!")
-    print(f"   Article: https://ainews.krishnavibez.in/articles/{topic_meta['slug']}.html")
+    print(f"   Article: https://ainews.krishnavibez.in/articles/{topic_meta['slug']}")
     print("=" * 70)
     return True
 

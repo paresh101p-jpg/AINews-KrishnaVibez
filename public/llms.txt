@@ -4,9 +4,9 @@
 
 - [Website](https://ainews.krishnavibez.in/): Live global news wire, technical analyses, and silicon benchmarks.
 - [RSS Feed](https://ainews.krishnavibez.in/rss.xml): Syndicated feed for AI and feed aggregators.
-- [Lead Editor & Author: Paresh Padsala](https://ainews.krishnavibez.in/authors/paresh-padsala.html): Principal editor, AI researcher, and technical journalist.
-- [Editorial Ethics & Fact-Checking](https://ainews.krishnavibez.in/ethics.html): Strict editorial independence and verification standards.
-- [Contact & Newsroom](https://ainews.krishnavibez.in/contact.html): Editorial inquiries and tip line.
+- [Lead Editor & Author: Paresh Padsala](https://ainews.krishnavibez.in/authors/paresh-padsala): Principal editor, AI researcher, and technical journalist.
+- [Editorial Ethics & Fact-Checking](https://ainews.krishnavibez.in/ethics): Strict editorial independence and verification standards.
+- [Contact & Newsroom](https://ainews.krishnavibez.in/contact): Editorial inquiries and tip line.
 
 ## Key Subject Matter & Core Focus
 - Frontier LLMs & Test-Time Compute (OpenAI o1/o3, Gemini 2.0, DeepSeek-R1, Claude 3.5)
@@ -15,11 +15,19 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
-- [OpenAI Unveils o3: The First AI Model Capable of Multi-Day Autonomous Reasoning](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-breakthrough-system-2-thinking.html):
-  Detailed exploration of System 2 search, ARC-AGI 87.5% milestone, test-time compute economics, self-correction traces, and real-world deployment challenges.
-
+- [Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors](https://ainews.krishnavibez.in/articles/humanoid-industrial-scale-up-atlas-figure-tesla-deployment): Humanoid robots scale to mass production in 2026. Tesla, Figure, and Boston Dynamics redefine industrial automation with new VLA-powered physical workforce.
+- [Autonomous Cyber Defense Faces Off Against Multimillion-Dollar AI Deepfakes](https://ainews.krishnavibez.in/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos): Silicon Valley security labs deploy autonomous AI defense grids to combat a 300% surge in real-time deepfake video conferencing fraud and CEO scams.
+- [AI-Discovered Antibiotics Enter Human Trials to Fight Superbugs](https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-tackle-superbugs-hospital-trials): Discover how advanced generative models are discovering novel antibiotics in days, entering clinical trials to combat deadly antimicrobial resistance.
+- [India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Clusters for Indic LLMs](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-clusters-indic-llm): India accelerates its $1.2B sovereign AI mission, rolling out public-private 10,000+ GPU supercomputing clusters to power native Indic language models.
+- [Big Tech's $250B AI Capex Triggers Wall Street ROI Showdown](https://ainews.krishnavibez.in/articles/big-tech-250b-capex-surge-wall-street-roi-scrutiny): Wall Street demands ROI as Microsoft, Google, AWS, and Meta pour $250B+ into data center infrastructure, sparking intense enterprise monetization debate.
+- [The Silicon Valley Talent Reset: Why Enterprises Are Hunting AI Architects](https://ainews.krishnavibez.in/articles/the-silicon-valley-talent-reset-enterprise-hiring-shifts-to-ai-architects): Tech giants pivot hiring as legacy roles vanish. Discover why AI Architects are commanding $550k+ and how the workforce is reskilling for the agentic era.
+- [xAI Unveils Grok-3: Scaling Frontier Reasoning on the Colossus Supercluster](https://ainews.krishnavibez.in/articles/xai-grok-3-colossus-cluster-compute-scaling-milestone): xAI launches Grok-3, leveraging the 100k Colossus cluster to redefine test-time compute. See how it shatters current MATH and SWE-bench performance records.
+- [Cerebras CS-3 & SMR Nuclear Grids Power 1GW AI Superclusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power): Discover how Cerebras CS-3 wafer-scale silicon and nuclear SMR energy grids solve the 1-Gigawatt datacenter power crisis for extreme training.
+- [Factory Floor Takeover: Humanoid Robots Hit Full-Scale Industrial Production](https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoid-robotics-mass-production-milestone): Humanoid robots from Tesla and Figure officially enter mass production for industrial sites. Discover the shift in autonomy, battery, and DOF capabilities.
+- [The AI Arms Race: How Autonomous Shields Are Fighting the Deepfake Epidemic](https://ainews.krishnavibez.in/articles/the-quantum-arms-race-ai-driven-deepfakes-vs-autonomous-network-shields): As deepfake fraud costs hit record highs, we investigate the shift toward autonomous cyber defense systems securing critical infrastructure and banking.
 ## Machine-Readable Endpoints
-- News Sitemap: https://ainews.krishnavibez.in/sitemap.xml
+- Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
+- Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
 - RSS 2.0 Feed: https://ainews.krishnavibez.in/rss.xml
 - Articles JSON API: https://ainews.krishnavibez.in/api/articles.json
 - Complete LLM Text Archive: https://ainews.krishnavibez.in/llms-full.txt
