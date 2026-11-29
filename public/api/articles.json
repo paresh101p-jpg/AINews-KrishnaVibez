@@ -1,5 +1,14 @@
 [
   {
+    "title": "Sovereign Silicon: How Nations Are Rebuilding Their Digital Infrastructure",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "November 30, 2026",
+    "url": "/articles/sovereign-silicon-the-race-for-national-compute-autonomy",
+    "excerpt": "Explore how global powers are prioritizing AI sovereignty through domestic chip manufacturing, national GPU clusters, and strict regulatory frameworks",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The $1 Trillion Capex Gamble: Why Investors Are Demanding AI ROI Now",
     "category": "BUSINESS & FINANCE",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-disruption-and-inference-scaling-economics",
     "excerpt": "DeepSeek-R1 disrupts the AI landscape with massive reasoning capabilities, challenging proprietary giants via unprecedented test-time compute efficiency.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Silicon Sovereignty: TSMC 2nm Ramps and the Race for Gigawatt Nuclear Power",
