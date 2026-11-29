@@ -1294,4 +1294,22 @@
       <image:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10,000+ GPU Clusters for Indic LLMs</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-tackle-superbugs-hospital-trials</loc>
+    <lastmod>2026-11-29T07:01:04+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T07:01:04+05:30</news:publication_date>
+      <news:title>AI-Discovered Antibiotics Enter Human Trials to Fight Superbugs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://files.catbox.moe/8uyos9.jpg</image:loc>
+      <image:title>AI-Discovered Antibiotics Enter Human Trials to Fight Superbugs</image:title>
+    </image:image>
+  </url>
 </urlset>
