@@ -154,9 +154,43 @@ def rebuild_news_sitemap(public: Path, articles):
     return len(fresh)
 
 
+STATIC_SITEMAP_URLS = (
+    ("/", "2026-11-21T15:35:00+05:30", "hourly", "1.0"),
+    ("/authors/paresh-padsala", "2026-11-21T15:48:00+05:30", "weekly", "0.8"),
+    ("/about", "2026-11-21T15:40:00+05:30", "monthly", "0.7"),
+    ("/ethics", "2026-11-21T15:40:00+05:30", "monthly", "0.7"),
+    ("/contact", "2026-11-21T15:40:00+05:30", "monthly", "0.7"),
+    ("/privacy", "2026-11-24T00:00:00+05:30", "monthly", "0.5"),
+    ("/terms", "2026-11-24T00:00:00+05:30", "monthly", "0.5"),
+    ("/disclaimer", "2026-11-27T08:00:00+00:00", "monthly", "0.5"),
+)
+
+
+def _parse_sitemap_root(path: Path):
+    """Parse sitemap.xml even if a legacy publisher left stray news:* tags."""
+    text = path.read_text(encoding="utf-8", errors="replace")
+    try:
+        return ET.fromstring(text)
+    except ET.ParseError:
+        cleaned = re.sub(r"<news:.*?</news:>", "", text, flags=re.S)
+        cleaned = re.sub(r"<news:[^>]*/>", "", cleaned)
+        try:
+            return ET.fromstring(cleaned)
+        except ET.ParseError:
+            print("[sync_discovery] sitemap.xml unreadable; rebuilding static shell")
+            root = ET.Element(f"{{{NS_S}}}urlset")
+            for path_part, lastmod, freq, priority in STATIC_SITEMAP_URLS:
+                url = ET.SubElement(root, f"{{{NS_S}}}url")
+                ET.SubElement(url, f"{{{NS_S}}}loc").text = BASE + path_part
+                ET.SubElement(url, f"{{{NS_S}}}lastmod").text = lastmod
+                ET.SubElement(url, f"{{{NS_S}}}changefreq").text = freq
+                ET.SubElement(url, f"{{{NS_S}}}priority").text = priority
+            return root
+
+
 def rebuild_sitemap(public: Path, articles):
     path = public / "sitemap.xml"
-    root = ET.parse(path).getroot()
+    root = _parse_sitemap_root(path)
     article_locs = set()
     for url in list(root):
         loc = _text(url.find(f"{{{NS_S}}}loc"))

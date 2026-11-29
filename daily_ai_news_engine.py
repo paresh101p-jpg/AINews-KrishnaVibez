@@ -1351,19 +1351,14 @@ def update_sitemap(topic_meta, hero_img=""):
     hero_img_esc = html.escape(hero_img, quote=True)
     now_ist = datetime.now(_IST)
     iso_date = now_ist.strftime("%Y-%m-%dT%H:%M:%S+05:30")
+    # Plain sitemap entry only. Google News tags belong exclusively in
+    # news-sitemap.xml (rebuilt by sync_discovery.sync_all()). Adding news:*
+    # here without an xmlns:news declaration made sitemap.xml unparseable.
     new_entry = f"""  <url>
     <loc>https://ainews.krishnavibez.in/articles/{slug}</loc>
     <lastmod>{iso_date}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>{iso_date}</news:publication_date>
-      <news:title>{title}</news:title>
-    </news:news>
     <image:image>
       <image:loc>{hero_img_esc}</image:loc>
       <image:title>{title}</image:title>

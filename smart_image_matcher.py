@@ -23,8 +23,29 @@ POOL_FILE = os.path.join(BASE_DIR, "ai_editorial_pool.json")
 PUBLIC_DIR = os.path.join(BASE_DIR, "public")
 FONT_BOLD = r"C:\Windows\Fonts\arialbd.ttf"
 FONT_SEMI = r"C:\Windows\Fonts\segoeuib.ttf"
+FONT_CANDIDATES_BOLD = (
+    FONT_BOLD,
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    "/Library/Fonts/Arial Bold.ttf",
+)
+FONT_CANDIDATES_SEMI = (
+    FONT_SEMI,
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+    "/Library/Fonts/Arial.ttf",
+)
 LOCAL_FALLBACK_IMAGE = "/images/frontier_ai_reasoning_architecture.jpg"
 GENERATED_IMAGE_DIR = os.path.join(PUBLIC_DIR, "images", "generated")
+
+def _load_font(candidates, size):
+    """Use a real font when available; never break the publisher on Linux CI."""
+    for font_path in candidates:
+        try:
+            return ImageFont.truetype(font_path, size)
+        except Exception:
+            continue
+    return ImageFont.load_default()
 
 def load_editorial_pool():
     if not os.path.exists(POOL_FILE):
@@ -166,9 +187,9 @@ def create_headline_hook_banner(base_visual: str, title: str, category: str, slu
             alpha = int(225 * ((y - (target_h - 200)) / 200.0)**1.25)
             draw.line([(0, y), (target_w, y)], fill=(8, 12, 22, alpha))
 
-        font_badge = ImageFont.truetype(FONT_BOLD, 20)
-        font_hook = ImageFont.truetype(FONT_BOLD, 42)
-        font_sub = ImageFont.truetype(FONT_SEMI, 22)
+        font_badge = _load_font(FONT_CANDIDATES_BOLD, 20)
+        font_hook = _load_font(FONT_CANDIDATES_BOLD, 42)
+        font_sub = _load_font(FONT_CANDIDATES_SEMI, 22)
 
         badge_text, badge_color, hook1, hook2 = derive_hooks_from_title(title, category)
 
