@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Sovereign Silicon: How Nations Are Rewriting the Global Compute Order
+URL: https://ainews.krishnavibez.in/articles/sovereign-silicon-the-global-race-for-national-compute-autonomy
+Published: 2026-11-29T21:02:34.122799+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore how nations from India to the UAE are building sovereign AI infrastructure to bypass compute blockades and secure digital independence by 2027.
+
 ## SoftBank Leads $40B Sovereign AI Infrastructure Funding Wave as Capex Soars
 URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-sovereign-ai-infrastructure-capital-surge
 Published: 2026-11-29T20:00:46.713143+05:30

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-29T20:00:46.732719+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-29T21:02:34.142186+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/sovereign-silicon-the-global-race-for-national-compute-autonomy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T21:02:34+05:30</news:publication_date>
+      <news:title>Sovereign Silicon: How Nations Are Rewriting the Global Compute Order</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Sovereign Silicon: How Nations Are Rewriting the Global Compute Order</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-sovereign-ai-infrastructure-capital-surge</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>Tesla Optimus Gen 3 Enters Mass Production: The Factory Workforce Revolution</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-ai-paradox-autonomous-malware-versus-next-gen-cyber-defense</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:01:11+05:30</news:publication_date>
-      <news:title>The AI Paradox: Autonomous Malware vs. Next-Gen Shielding in 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The AI Paradox: Autonomous Malware vs. Next-Gen Shielding in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-protein-folding-breakthrough-eliminates-antibiotic-resistance</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T20:00:51+05:30</news:publication_date>
-      <news:title>New AI-Driven Protein Discovery Eradicates Drug-Resistant Superbugs Worldwide</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>New AI-Driven Protein Discovery Eradicates Drug-Resistant Superbugs Worldwide</image:title>
     </image:image>
   </url>
 </urlset>
