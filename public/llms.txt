@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Silicon Sovereignty: TSMC 2nm Ramps and the Race for Gigawatt Nuclear Power](https://ainews.krishnavibez.in/articles/silicon-sovereignty-tsmc-2nm-and-the-gigawatt-nuclear-power-rush): As TSMC 2nm node production accelerates, the industry pivots to SMRs and geothermal power to sustain 100kW+ rack densities for next-gen GPU superclusters.
 - [The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally](https://ainews.krishnavibez.in/articles/humanoid-robotics-industrial-scale-deployment-surge): From Unitree G1 mass production to autonomous fleets, discover how humanoid robotics and VLA models are driving the next wave of industrial automation.
 - [Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense): Explore the double-edged sword of AI safety as enterprises combat multimillion-dollar deepfake scams with advanced autonomous cyber defense systems.
 - [How AI Tutors Are Finally Closing the Global Education Gap for Millions](https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap): Discover how AI-powered Socratic tutoring platforms are democratizing elite-level education, providing 1-on-1 personalized learning to students worldwide
@@ -24,7 +25,6 @@
 - [Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning](https://ainews.krishnavibez.in/articles/google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy): Google DeepMind launches Gemini Flash Thinking, pushing boundaries in native multimodal reasoning and test-time compute efficiency for enterprise
 - [Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution](https://ainews.krishnavibez.in/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters): Discover how wafer-scale processors and SMR nuclear energy are overcoming the physical constraints of massive 1-Gigawatt scale AI infrastructure.
 - [Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor](https://ainews.krishnavibez.in/articles/robotic-workforce-evolution-beyond-the-factory-floor): Discover how next-gen humanoid fleets and autonomous navigation systems are scaling to replace manual labor in global logistics and manufacturing sectors.
-- [The Synthetic Siege: Inside the War Between AI Deepfake Scams and Cyber Defense](https://ainews.krishnavibez.in/articles/the-shadow-of-synthesis-navigating-ai-deepfake-fraud-and-cyber-defense): As deepfake scams hit record levels, discover how autonomous AI defense systems are evolving to protect global power grids and corporate data from cyber
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

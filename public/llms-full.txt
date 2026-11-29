@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Silicon Sovereignty: TSMC 2nm Ramps and the Race for Gigawatt Nuclear Power
+URL: https://ainews.krishnavibez.in/articles/silicon-sovereignty-tsmc-2nm-and-the-gigawatt-nuclear-power-rush
+Published: 2026-11-30T00:00:54.098849+05:30
+Category: SILICON & GPUS
+
+As TSMC 2nm node production accelerates, the industry pivots to SMRs and geothermal power to sustain 100kW+ rack densities for next-gen GPU superclusters.
+
 ## The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally
 URL: https://ainews.krishnavibez.in/articles/humanoid-robotics-industrial-scale-deployment-surge
 Published: 2026-11-29T23:25:45.608284+05:30

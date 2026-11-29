@@ -1,5 +1,14 @@
 [
   {
+    "title": "Silicon Sovereignty: TSMC 2nm Ramps and the Race for Gigawatt Nuclear Power",
+    "category": "SILICON & GPUS",
+    "date": "November 30, 2026",
+    "url": "/articles/silicon-sovereignty-tsmc-2nm-and-the-gigawatt-nuclear-power-rush",
+    "excerpt": "As TSMC 2nm node production accelerates, the industry pivots to SMRs and geothermal power to sustain 100kW+ rack densities for next-gen GPU superclusters.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Era of Embodied Labor: How Humanoids are Reshaping Factory Floors Globally",
     "category": "ROBOTICS",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-personalized-education-bridge-global-literacy-gap",
     "excerpt": "Discover how AI-powered Socratic tutoring platforms are democratizing elite-level education, providing 1-on-1 personalized learning to students worldwide",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Sovereign Silicon: How Nations Are Rewriting the Global Compute Order",
