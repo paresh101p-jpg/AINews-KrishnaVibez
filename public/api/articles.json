@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor",
+    "category": "ROBOTICS",
+    "date": "November 29, 2026",
+    "url": "/articles/robotic-workforce-evolution-beyond-the-factory-floor",
+    "excerpt": "Discover how next-gen humanoid fleets and autonomous navigation systems are scaling to replace manual labor in global logistics and manufacturing sectors.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Synthetic Siege: Inside the War Between AI Deepfake Scams and Cyber Defense",
     "category": "ETHICS & SECURITY",
     "date": "November 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/sovereign-silicon-the-global-arms-race-for-compute-independence",
     "excerpt": "From UAE’s gigawatt hubs to India’s $1.2B mission, nations are decoupling from global chip supply chains to secure AI dominance in an era of trade wars.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "OpenAI Secures Massive Credit Line as Infrastructure Capital Costs Skyrocket",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor
+URL: https://ainews.krishnavibez.in/articles/robotic-workforce-evolution-beyond-the-factory-floor
+Published: 2026-11-29T16:00:55.468519+05:30
+Category: ROBOTICS
+
+Discover how next-gen humanoid fleets and autonomous navigation systems are scaling to replace manual labor in global logistics and manufacturing sectors.
+
 ## The Synthetic Siege: Inside the War Between AI Deepfake Scams and Cyber Defense
 URL: https://ainews.krishnavibez.in/articles/the-shadow-of-synthesis-navigating-ai-deepfake-fraud-and-cyber-defense
 Published: 2026-11-29T15:00:52.226180+05:30
