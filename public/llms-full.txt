@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Synthetic Siege: Inside the War Between AI Deepfake Scams and Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/the-shadow-of-synthesis-navigating-ai-deepfake-fraud-and-cyber-defense
+Published: 2026-11-29T15:00:52.226180+05:30
+Category: ETHICS & SECURITY
+
+As deepfake scams hit record levels, discover how autonomous AI defense systems are evolving to protect global power grids and corporate data from cyber war.
+
 ## How AI-Driven Precision Radiotherapy is Revolutionizing Cancer Patient Recovery
 URL: https://ainews.krishnavibez.in/articles/ai-powered-precision-radiotherapy-reduces-cancer-treatment-times
 Published: 2026-11-29T14:19:42.291757+05:30
