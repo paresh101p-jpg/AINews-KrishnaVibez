@@ -8,6 +8,18 @@
     <lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0530</lastBuildDate>
     <atom:link href="https://ainews.krishnavibez.in/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions</title>
+      <link>https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid</link>
+      <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid</guid>
+      <pubDate>Sun, 29 Nov 2026 10:01:10 +0530</pubDate>
+      <dc:creator>Paresh Padsala (AINews)</dc:creator>
+      <category>SILICON &amp; GPUS</category>
+      <description><![CDATA[Nvidia's liquid-cooled GB200 NVL72 superclusters push 120kW per rack, forcing Big Tech to fund Small Modular Nuclear Reactors for grid stability.]]></description>
+      <enclosure url="https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg" type="image/jpeg" length="153600" />
+      <media:content url="https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg" medium="image" width="1200" height="675" />
+    </item>
+
+    <item>
       <title>Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors</title>
       <link>https://ainews.krishnavibez.in/articles/humanoid-industrial-scale-up-2026-atlas-figure-tesla-deployment</link>
       <guid isPermaLink="true">https://ainews.krishnavibez.in/articles/humanoid-industrial-scale-up-2026-atlas-figure-tesla-deployment</guid>
