@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek-R1 Shatters Benchmarks: The Open-Weights Frontier Revolution
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-disruption-and-inference-scaling-economics
+Published: 2026-11-30T01:00:51.727331+05:30
+Category: FRONTIER LLMS
+
+DeepSeek-R1 disrupts the AI landscape with massive reasoning capabilities, challenging proprietary giants via unprecedented test-time compute efficiency.
+
 ## Silicon Sovereignty: TSMC 2nm Ramps and the Race for Gigawatt Nuclear Power
 URL: https://ainews.krishnavibez.in/articles/silicon-sovereignty-tsmc-2nm-and-the-gigawatt-nuclear-power-rush
 Published: 2026-11-30T00:00:54.098849+05:30
