@@ -22,7 +22,11 @@
 | पिछले 24 घंटे में usage | 1 |
 | अनुमानित बचा हुआ स्टॉक | 199.0 दिन |
 | कुल generation/upload runs | 7 |
-| editorial pool entries | 771 |
+| editorial pool entries (कुल) | 771 |
+| उपयोगी verify pool images | 200 |
+| बिना verify flag वाले Catbox URLs | 483 |
+| खराब/placeholder Catbox URLs | 70 |
+| बिना http URL वाली entries | 18 |
 | editorial_catbox_urls.txt लाइनें | 445 |
 | GitHub में track image फ़ाइलें | 185 |
 | world_ai_images_uploaded tracker | 200 |

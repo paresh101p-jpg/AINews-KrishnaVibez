@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
@@ -52,6 +53,24 @@ def build() -> str:
     url_file = ROOT / "editorial_catbox_urls.txt"
     url_lines = len(url_file.read_text(encoding="utf-8", errors="replace").splitlines()) if url_file.exists() else 0
 
+    catbox_pattern = re.compile(r"^https://files\.catbox\.moe/[A-Za-z0-9]{4,}\.[A-Za-z0-9]{2,5}$")
+    pool_entries = pool if isinstance(pool, list) else []
+    pool_verified = 0
+    pool_unverified = 0
+    pool_bad_catbox = 0
+    pool_no_http = 0
+    for entry in pool_entries:
+        url = str(entry.get("url") or "")
+        if not url.startswith("http"):
+            pool_no_http += 1
+        elif catbox_pattern.match(url):
+            if entry.get("url_verified"):
+                pool_verified += 1
+            else:
+                pool_unverified += 1
+        else:
+            pool_bad_catbox += 1
+
     total = int(summary.get("total_images") or 0)
     verified = int(summary.get("verified_urls") or 0)
     unused = int(summary.get("unused_ready") or 0)
@@ -93,7 +112,11 @@ def build() -> str:
         f"| पिछले 24 घंटे में usage | {summary.get('usage_last_24h', 0)} |",
         f"| अनुमानित बचा हुआ स्टॉक | {summary.get('days_of_images_left', 0)} दिन |",
         f"| कुल generation/upload runs | {runs_count} |",
-        f"| editorial pool entries | {len(pool) if isinstance(pool, list) else value_len(pool)} |",
+        f"| editorial pool entries (कुल) | {len(pool_entries)} |",
+        f"| उपयोगी verify pool images | {pool_verified} |",
+        f"| बिना verify flag वाले Catbox URLs | {pool_unverified} |",
+        f"| खराब/placeholder Catbox URLs | {pool_bad_catbox} |",
+        f"| बिना http URL वाली entries | {pool_no_http} |",
         f"| editorial_catbox_urls.txt लाइनें | {url_lines} |",
         f"| GitHub में track image फ़ाइलें | {git_tracked_images()} |",
         f"| world_ai_images_uploaded tracker | {value_len(uploaded.get('items'))} |",

@@ -5,4 +5,5 @@
 - खोलें: [`latest_data_table.md`](latest_data_table.md)
 - दोबारा बनाने के लिए repo root से चलाएँ: `python ainews_data_table.py`
 - स्क्रिप्ट `ainews_image_summary.json`, `ainews_image_manifest.json`, `world_ai_images_uploaded.json` और `ai_editorial_pool.json` से सिर्फ़ verify डेटा पढ़ती है।
+- टेबल में कुल pool entries और उपयोगी `url_verified` entries अलग-अलग दिखती हैं; बिना verify flag वाली URLs आगे नहीं चुनी जातीं।
 - यह फ़ोल्डर केवल data/display के लिए है; site UI को छूता नहीं।
