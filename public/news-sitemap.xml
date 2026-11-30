@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T17:00:49.667409+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-30T18:01:11.726464+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/baidu-weighs-first-cash-dividend-as-china-s-tech-giants-face-ai-return</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T18:01:11+05:30</news:publication_date>
+      <news:title>Baidu weighs first cash dividend as China’s tech giants face AI returns pressure</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Baidu weighs first cash dividend as China’s tech giants face AI returns pressure</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/britain-s-national-supercomputer-shut-down-after-funding-cut</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://files.catbox.moe/v5tk18.jpg</image:loc>
       <image:title>Unitree G1 Hits Mass Production: The Global Race for Industrial Humanoid Scale</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-age-of-synthetic-deception-inside-the-escalating-war-for-digital-truth</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T18:01:09+05:30</news:publication_date>
-      <news:title>The Synthetic Siege: How AI Deepfakes and Cyber-Defense Shields Are Colliding</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Synthetic Siege: How AI Deepfakes and Cyber-Defense Shields Are Colliding</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-driven-personalized-tutoring-closes-global-literacy-gap-for-millions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T17:01:10+05:30</news:publication_date>
-      <news:title>How Adaptive AI Tutors Are Eradicating Educational Inequality Worldwide</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/943xm9.jpg</image:loc>
-      <image:title>How Adaptive AI Tutors Are Eradicating Educational Inequality Worldwide</image:title>
     </image:image>
   </url>
 </urlset>
