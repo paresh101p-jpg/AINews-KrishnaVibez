@@ -12717,7 +12717,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tQTFLQ2lpS2dDSVNkWnE3M2lScGllWHlMUEltZkVqUEZWbzBqWGZGT1FYQ0haR01UOHRkZllwaXlTSlBMRUdqZmFMcURUUURqM1JuY2xJNFFmN0M2NTVxM0RGMF9mZy1LcnBCQzRMQQ?oc=5",
-    "uploaded_at": "2026-11-30T05:34:02.927563+00:00"
+    "uploaded_at": "2026-11-30T05:34:02.927563+00:00",
+    "used_in_articles": [
+      "justin-yifu-lin-on-how-the-global-south-can-catch-up"
+    ],
+    "last_used_date": "2026-11-30T09:54:04.624707"
   },
   {
     "id": "ain_189920f8f4ee_img2",

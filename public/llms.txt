@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Justin Yifu Lin on How the Global South Can Catch Up](https://ainews.krishnavibez.in/articles/justin-yifu-lin-on-how-the-global-south-can-catch-up): Justin Yifu Lin on How the Global South Can Catch Up
 - [U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says](https://ainews.krishnavibez.in/articles/u-s-should-tighten-access-to-ai-chips-if-they-re-in-bad-hands-trump-ad): U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says
 - [Samsung Prepares to Unveil Humanoid Robot Model](https://ainews.krishnavibez.in/articles/samsung-prepares-to-unveil-humanoid-robot-model): Samsung Prepares to Unveil Humanoid Robot Model
 - [The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-against-synthetic-deception-in-the-enterprise): As deepfake fraud hits corporate boardrooms, we examine the volatile shift between AI-driven cyber threats and the automated defense systems neutralizing
@@ -24,7 +25,6 @@
 - [Beyond Coding: Why AI Architects Are Commanding $550K Salaries in 2027](https://ainews.krishnavibez.in/articles/the-rise-of-ai-architects-and-the-new-half-million-dollar-salary-bracket): Discover why top enterprises are slashing legacy roles to hire elite AI Architects. Learn how to secure high-paying positions in the shifting job market.
 - [Google Gemini 2.0 Flash Thinking Shatters Reasoning Benchmarks in Live Tests](https://ainews.krishnavibez.in/articles/google-gemini-pro-thinking-benchmark-shift): Google's new Gemini 2.0 Flash Thinking model delivers a massive leap in reasoning benchmarks, outperforming top-tier closed systems with test-time compute.
 - [Beyond the 1GW Wall: Nvidia’s GB200 Clusters Meet the SMR Nuclear Revolution](https://ainews.krishnavibez.in/articles/next-gen-compute-density-and-the-gigawatt-nuclear-energy-imperative): Explore how GB200 liquid-cooled superclusters and 2nm fabrication are forcing a transition to SMR nuclear energy to solve the global datacenter power
-- [Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors](https://ainews.krishnavibez.in/articles/the-industrial-humanoid-standard-tesla-figure-and-atlas-redefine-factory-floor): Tesla Optimus Gen 3 and Figure 02 are moving from labs to production lines. Explore how embodied AI is transforming global industrial automation today.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
