@@ -16064,7 +16064,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE0zdlBrcHh3XzRwcVdRSUp3ajc5TFF0Z2NqYW5TT0FuRXlqM3o5SlVKYnVqNno2RnZyclFKVEQ0RlQxdzRFMkNOQ3l2Um9BUXhNZTFvb0MxVHhoeUYyMUNXZElVT1ZSNVpVb05XbndVYVQxLWdFdUJDUXZJTW1BRWtKaDJia2VwTHpEX2ZKNTJOMEdacWVRbzN4TlU2d01KWFF1eGRtTjVVWEhF?oc=5",
-    "uploaded_at": "2026-11-30T05:35:53.700911+00:00"
+    "uploaded_at": "2026-11-30T05:35:53.700911+00:00",
+    "used_in_articles": [
+      "britain-s-national-supercomputer-shut-down-after-funding-cut"
+    ],
+    "last_used_date": "2026-11-30T11:30:41.427310"
   },
   {
     "id": "ain_0f25abaa1d5c_img2",
