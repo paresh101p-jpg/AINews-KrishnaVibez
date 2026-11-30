@@ -642,6 +642,8 @@ Use proper HTML tags:
         body_html = re.sub(r'(<h2\b)', '<span id="executive-brief"></span>\\1', body_html, count=1)
     body_html = re.sub(r'<div class="tech-callout"[^>]*>', '<div class="tech-callout">', body_html)
     body_html = re.sub(r'style="[^"]*(?:background|#f4f4f4|#fff|#e7f3fe|#b3d7ff)[^"]*"', '', body_html)
+    # The article template already renders the only H1. Remove duplicated H1s from model body.
+    body_html = re.sub(r'<h1\b[^>]*>.*?</h1>', '', body_html, flags=re.IGNORECASE | re.DOTALL)
 
     # Ensure section IDs exist for Table of Contents & Google Jump-to-Section SEO.
     # Handles both "Section 1:" and "1." heading styles returned by the model.
@@ -657,6 +659,13 @@ Use proper HTML tags:
     for pattern, s_id in sec_id_map.items():
         body_html = re.sub(rf'<h2>({pattern}[^<]*)</h2>', rf'<h2 id="{s_id}">\1</h2>', body_html, flags=re.IGNORECASE)
     return body_html
+
+def optimized_image_url(url: str) -> str:
+    """Use generated WebP twins of local AINews images; original stays as onerror fallback."""
+    if not url:
+        return url
+    return re.sub(r"\.(jpg|jpeg|png)(?=$|[?#])", ".webp", str(url), flags=re.IGNORECASE)
+
 
 def seo_truncate_description(text, max_length=155):
     """Keep meta descriptions within SERP display length without cutting words."""
@@ -1122,7 +1131,7 @@ def assemble_full_article_page(topic_meta, body_html):
     </div>
 
     <div class="hero-img-box">
-      <img src="{hero_img}" alt="{title} - 16:9 Editorial AI Tech Analysis &amp; Research ({category})" fetchpriority="high" loading="eager" width="1376" height="768">
+      <img src="{optimized_image_url(hero_img)}" alt="{title} - 16:9 Editorial AI Tech Analysis &amp; Research ({category})" fetchpriority="high" loading="eager" width="1376" height="768" onerror="this.onerror=null;this.src='{hero_img}';">
     </div>
 
     <nav class="article-toc" aria-label="Table of Contents">
@@ -1239,7 +1248,7 @@ def update_index_page(topic_meta, hero_img):
     meta_desc = topic_meta["meta_desc"]
     read_time = topic_meta.get("read_time", "6 min read")
     # Use the smaller locally-optimized WebP for the above-the-fold lead image.
-    lead_img = hero_img.replace("datacenter_liquid_cooling_cluster.jpg", "datacenter_liquid_cooling_cluster.webp")
+    lead_img = optimized_image_url(hero_img)
     now_ist = datetime.now(_IST)
     now_iso = now_ist.isoformat()
     display_date = now_ist.strftime("%B %d, %Y")
