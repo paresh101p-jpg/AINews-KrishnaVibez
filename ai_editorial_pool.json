@@ -13551,11 +13551,14 @@
     "image_number": 1,
     "prompt": "Cinematic editorial photograph of Real-Time Zero-Latency Multilingual Voice AI with Emotional Prosody, hyper-realistic, photorealistic lighting, 8k resolution, 16:9 widescreen, no text, no watermark, professional high-end tech photography",
     "status": "active",
-    "last_used_date": "2026-11-28T22:48:56.285572",
+    "last_used_date": "2026-11-30T00:20:23.900678",
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.280190",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "used_in_articles": [
+      "the-digital-doppelganger-crisis-navigating-ai-voice-cloning-and-defense"
+    ]
   },
   {
     "id": "world_ai_news_37_img2",

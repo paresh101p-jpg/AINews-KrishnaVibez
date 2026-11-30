@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Digital Doppelganger Crisis: How AI Voice Cloning is Overhauling Cyber Defense",
+    "category": "ETHICS & SECURITY",
+    "date": "November 30, 2026",
+    "url": "/articles/the-digital-doppelganger-crisis-navigating-ai-voice-cloning-and-defense",
+    "excerpt": "From deepfake CEO impersonations to autonomous network shielding, explore how the AI arms race is redefining trust, security, and digital identity for",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond the Classroom: How AI Tutors are Democratizing Ivy League Education",
     "category": "REAL-WORLD IMPACT",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/wall-street-capital-crunch-ai-capex-returns-under-microscope",
     "excerpt": "Big Tech's $200B+ infrastructure spend faces investor scrutiny. Can enterprise AI revenue justify the massive capital expenditure and silicon burn rates?",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Beyond Coding: The $500K Rise of Context Engineers and Agentic Architects",
