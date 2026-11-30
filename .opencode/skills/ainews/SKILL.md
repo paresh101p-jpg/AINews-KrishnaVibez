@@ -25,7 +25,7 @@ Send a short live update at each of these 5 stages (no fabricated numbers):
 2. Optional source-image reference: for a story's `link` in `world_ai_news_50.json`, open it in the browser and inspect its lead image. Use it only to understand the topic/style. Generate original images — never copy a copyrighted photo, logo, or watermark.
 
 3. Google Flow (browser):
-   - Open a new tab at `https://flow.google.com`. Record the project name you create/use. If login, 2FA, captcha or payment appears, call `handoff` and stop; free tier only, no upgrades.
+   - Always create a **new Google Flow project for this run** — never reuse an old project, old tab, or old prompt history. Open a fresh browser tab with a new group label at `https://flow.google.com`, create the new project, and immediately record its exact project name/ID from the DOM. If login, 2FA, captcha or payment appears, call `handoff` and stop; free tier only, no upgrades.
    - 16:9 settings: `button[aria-label="Settings trigger"]`, then the `16:9` menu item. If missing, continue with the current setting and verify the generated ratio later.
    - Prompt editor: `div.ProseMirror`. Work in **5 batches of 20 prompts** in ID order from `flow_prompts_to_generate.json`.
    - **Fast path (use this first):** paste all 20 numbered prompts into the editor as ONE message, e.g. `Generate exactly 20 separate 16:9 images, one per numbered prompt, same order, no text/logos/watermark:` followed by `1. ... 2. ...` through `20. ...`. Click `button[aria-label="Start generation"]` once per batch and wait for 20 new images.
@@ -59,13 +59,13 @@ Send a short live update at each of these 5 stages (no fabricated numbers):
    Reports new URLs added, verified/pending, unused (still to pick), days left at the observed hourly rate, and how many images were used 1x / 2x / 3x / 4+ times. Saved to `ainews_image_summary.md` and `.json`.
 
 7. Cleanup, only after URLs are verified:
-   - In Google Flow, delete **only the project created/used in this run** (never another project).
+   - In Google Flow, delete **only the new project created in step 3 of this run** (never another project). Verify in the DOM that its name no longer appears in the project list before giving the final report.
    ```sh
    python ainews_image_pipeline.py cleanup
    ```
    This deletes every verified-run JPEG from all known PC download folders (`AppData/Local/Temp/opencode`, Windows `Downloads`, and the desktop image folder), plus `ainews_images_batch.zip`. Only files whose exact ID is in the verified manifest are removed; never delete local Tier-1 site images.
 
-8. Commit + push to `main` (no force push). Final report: concise Hinglish with verified counts only.
+8. Commit + push to `main` (no force push). Final report: concise Devanagari Hindi with verified counts only.
 
 ## Hourly repository run
 
