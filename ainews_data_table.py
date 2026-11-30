@@ -142,6 +142,7 @@ def build() -> str:
         f"| 3 बार इस्तेमाल | {usage.get(3, 0)} |",
         f"| 4+ बार इस्तेमाल | {usage.get(4, 0)} |",
         f"| कुल इस्तेमाल हुईं | {verified_used} |",
+        f"| कुल images (verify) | {len(verified_pool)} |",
         "",
         "## अन्य verify विवरण",
         "",
