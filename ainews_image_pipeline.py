@@ -22,6 +22,7 @@ import os
 import re
 import shutil
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
@@ -434,18 +435,23 @@ def cmd_attach():
 
 def catbox_upload(path):
     import requests
-    with open(path, "rb") as f:
-        resp = requests.post(
-            "https://catbox.moe/user/api.php",
-            data={"reqtype": "fileupload"},
-            files={"fileToUpload": (Path(path).name, f, "image/jpeg")},
-            headers={"User-Agent": "Mozilla/5.0"},
-            timeout=90,
-        )
-    text = (resp.text or "").strip()
-    if resp.status_code == 200 and text.startswith("https://files.catbox.moe/"):
-        return text
-    raise RuntimeError(f"catbox {resp.status_code}: {text[:120]}")
+    last_error = "catbox upload failed"
+    for attempt in range(4):
+        with open(path, "rb") as f:
+            resp = requests.post(
+                "https://catbox.moe/user/api.php",
+                data={"reqtype": "fileupload"},
+                files={"fileToUpload": (Path(path).name, f, "image/jpeg")},
+                headers={"User-Agent": "Mozilla/5.0"},
+                timeout=90,
+            )
+        text = (resp.text or "").strip()
+        if resp.status_code == 200 and text.startswith("https://files.catbox.moe/"):
+            return text
+        last_error = f"catbox {resp.status_code}: {text[:120]}"
+        if attempt < 3:
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(last_error)
 
 
 def catbox_verify(url):
@@ -489,6 +495,7 @@ def cmd_upload():
                 raise RuntimeError("verification failed")
         except Exception as exc:
             failed.append({"id": pid, "error": str(exc)[:160]})
+            time.sleep(2)
             continue
         img["url"] = url
         img["url_verified"] = True
@@ -496,6 +503,7 @@ def cmd_upload():
         img["uploaded_at"] = now_iso()
         sync_pool_url(pid, url, True)
         uploaded += 1
+        time.sleep(1.2)
 
     if uploaded:
         items = []
