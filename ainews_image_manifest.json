@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T12:30:50.658161+00:00",
+  "updated_at": "2026-11-30T13:30:40.666347+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -1422,7 +1422,8 @@
       "image_ids": [
         "ain_40ff8813946a_img1",
         "ain_40ff8813946a_img2"
-      ]
+      ],
+      "last_picked_at": "2026-11-30T13:30:40.642732+00:00"
     },
     "80b137ae9d86": {
       "news_key": "80b137ae9d86",
@@ -5577,9 +5578,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T11:03:00.433018+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no"
+      ],
+      "last_used_date": "2026-11-30T13:30:40.666334+00:00",
       "uploaded_at": "2026-11-30T11:42:37.912303+00:00"
     },
     "ain_40ff8813946a_img2": {

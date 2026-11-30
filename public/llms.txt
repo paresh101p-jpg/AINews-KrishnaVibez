@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)](https://ainews.krishnavibez.in/articles/state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no): State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)
 - [Baidu weighs first cash dividend as China’s tech giants face AI returns pressure](https://ainews.krishnavibez.in/articles/baidu-weighs-first-cash-dividend-as-china-s-tech-giants-face-ai-return): Baidu weighs first cash dividend as China’s tech giants face AI returns pressure
 - [Britain’s national supercomputer shut down after funding cut](https://ainews.krishnavibez.in/articles/britain-s-national-supercomputer-shut-down-after-funding-cut): Britain’s national supercomputer shut down after funding cut
 - [Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs](https://ainews.krishnavibez.in/articles/ramaphosa-heads-to-silicon-valley-to-secure-ai-investment-and-protect): Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs
@@ -24,7 +25,6 @@
 - [The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-against-synthetic-deception-in-the-enterprise): As deepfake fraud hits corporate boardrooms, we examine the volatile shift between AI-driven cyber threats and the automated defense systems neutralizing
 - [The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models](https://ainews.krishnavibez.in/articles/the-dermatologist-standard-a-proposed-framework-for-evaluating-consume): The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models
 - [The Great Compute Partition: How Nations are Building Sovereign AI Clusters](https://ainews.krishnavibez.in/articles/sovereign-ai-infrastructure-nations-race-for-compute-independence): Nations are racing to secure silicon independence through state-backed GPU clusters and strategic energy reserves to bypass global supply chain volatility.
-- [VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny](https://ainews.krishnavibez.in/articles/venture-capital-pivot-the-150b-valuation-bottleneck-in-agentic-startups): Investors are demanding clear fiscal pathways as startup valuations hit $150B. Discover why enterprise ROI is replacing growth-at-all-costs in the AI
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
