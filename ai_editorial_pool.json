@@ -28937,7 +28937,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Mbkhabjc0bUxmVjNhWGRQOG53aVZXb25fQnVKOTJUVEhFNnFoZ0Juc3c1dkNpMHNfaE1KNHNmeTVZaTgtd3lYZHNKWGEwNXpMYm9pNzdHYnpBSW9VbF91aGN0dXlFQURjTFU3OTQwd2hFLVRk?oc=5",
-    "uploaded_at": "2026-11-30T15:11:16.241349+00:00"
+    "uploaded_at": "2026-11-30T15:11:16.241349+00:00",
+    "used_in_articles": [
+      "would-you-trust-an-ai-powered-robot-to-be-your-coworker"
+    ],
+    "last_used_date": "2026-11-30T23:26:34.474823"
   },
   {
     "id": "ain_829db05d40b2_img2",

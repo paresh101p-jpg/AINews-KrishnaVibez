@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Would you trust an AI-powered robot to be your coworker?
+URL: https://ainews.krishnavibez.in/articles/would-you-trust-an-ai-powered-robot-to-be-your-coworker
+Published: 2026-12-01T04:56:44.605665+05:30
+Category: ROBOTICS
+
+Would you trust an AI-powered robot to be your coworker?
+
 ## The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos
 URL: https://ainews.krishnavibez.in/articles/the-adversarial-arms-race-securing-digital-trust-in-the-age-of-synthetic-fraud
 Published: 2026-12-01T04:01:23.637493+05:30
