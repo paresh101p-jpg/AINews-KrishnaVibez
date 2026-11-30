@@ -23,8 +23,8 @@
 | अनुमानित बचा हुआ स्टॉक | 199.0 दिन |
 | कुल generation/upload runs | 7 |
 | editorial pool entries (कुल) | 771 |
-| उपयोगी verify pool images | 200 |
-| बिना verify flag वाले Catbox URLs | 483 |
+| उपयोगी verify pool images | 641 |
+| बिना verify flag वाले Catbox URLs | 42 |
 | खराब/placeholder Catbox URLs | 70 |
 | बिना http URL वाली entries | 18 |
 | editorial_catbox_urls.txt लाइनें | 445 |
