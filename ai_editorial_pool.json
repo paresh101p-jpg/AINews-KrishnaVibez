@@ -1605,7 +1605,7 @@
   },
   {
     "id": "Holographic_thought_graph_branching_ae77956f",
-    "url": "https://ainews.krishnavibez.in/images/frontier_llm_reasoning_thought_graph.jpg",
+    "url": "https://files.catbox.moe/wkm2ci.jpg",
     "category": "FRONTIER LLMS",
     "badge": "REASONING FRONTIER",
     "subtopic": "frontier_llm_reasoning",
@@ -1630,7 +1630,14 @@
     "used_in_articles": [
       "deepseek-r1-open-weights-reasoning-shockwave-frontier-llms"
     ],
-    "last_used_date": "2026-11-29T05:30:45.553492"
+    "last_used_date": "2026-11-29T05:30:45.553492",
+    "url_verified": true,
+    "verification_ok": true,
+    "verified_at": "2026-11-30T10:23:09.541713+00:00",
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00",
+    "status": "active",
+    "cdn_uploaded": true,
+    "rescue_source": "site_image_uploaded_to_catbox"
   },
   {
     "id": "Holographic_thought_graph_branching_504e655c",
@@ -14173,7 +14180,7 @@
   },
   {
     "id": "gemini_multimodal_omni_tensor",
-    "url": "https://ainews.krishnavibez.in/images/frontier_llm_reasoning_thought_graph.jpg",
+    "url": "https://files.catbox.moe/wkm2ci.jpg",
     "category": "FRONTIER LLMS",
     "subtopic": "omni_multimodal_reasoning",
     "keywords": [
@@ -14186,7 +14193,14 @@
       "tpu v6",
       "quantum core"
     ],
-    "used_in_articles": []
+    "used_in_articles": [],
+    "url_verified": true,
+    "verification_ok": true,
+    "verified_at": "2026-11-30T10:23:09.541713+00:00",
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00",
+    "status": "active",
+    "cdn_uploaded": true,
+    "rescue_source": "cached_remote"
   },
   {
     "id": "nvidia_rubin_ultra_accelerator",
@@ -14772,7 +14786,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_61224dbb6eb5_img2",
@@ -14798,7 +14814,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_e1d8d7b67545_img1",
@@ -14825,7 +14843,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_e1d8d7b67545_img2",
@@ -14852,7 +14872,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_3a9b39620976_img1",
@@ -14877,7 +14899,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_3a9b39620976_img2",
@@ -14902,7 +14926,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_18e66d67d926_img1",
@@ -14927,7 +14953,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_18e66d67d926_img2",
@@ -14952,7 +14980,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_3312ff13dd29_img1",
@@ -14976,7 +15006,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_3312ff13dd29_img2",
@@ -15000,7 +15032,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_dfba4cb8c2a3_img1",
@@ -15023,7 +15057,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_dfba4cb8c2a3_img2",
@@ -15046,7 +15082,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_cb5fe35eb02a_img1",
@@ -15071,7 +15109,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_cb5fe35eb02a_img2",
@@ -15096,7 +15136,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_00db4c49b13e_img1",
@@ -15119,7 +15161,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_00db4c49b13e_img2",
@@ -15142,7 +15186,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_4ef812270db6_img1",
@@ -15166,7 +15212,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_4ef812270db6_img2",
@@ -15190,7 +15238,9 @@
     "status": "pending_generation",
     "cdn_uploaded": false,
     "url_verified": false,
-    "news_link": ""
+    "news_link": "",
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_2b48e5646d7a_img1",
@@ -17703,7 +17753,7 @@
   },
   {
     "id": "world_ai_news_3_img1",
-    "url": "https://ainews.krishnavibez.in/images/gpu_silicon_die_architecture.jpg",
+    "url": "https://files.catbox.moe/iqpvf9.jpg",
     "category": "FRONTIER LLMS",
     "subtopic": "is_ubi_the_solution_to_mass",
     "keywords": [
@@ -17723,7 +17773,12 @@
     "uploaded_at": "2026-11-28T16:48:30.591118+00:00",
     "used_in_articles": [
       "xai-grok-3-colossus-cluster-compute-scaling-milestone"
-    ]
+    ],
+    "url_verified": true,
+    "verification_ok": true,
+    "verified_at": "2026-11-30T10:23:09.541713+00:00",
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00",
+    "rescue_source": "site_image_uploaded_to_catbox"
   },
   {
     "id": "world_ai_news_3_img2",
@@ -17751,7 +17806,7 @@
   },
   {
     "id": "world_ai_news_4_img1",
-    "url": "https://ainews.krishnavibez.in/images/neuralink_bci_microthread_chip.jpg",
+    "url": "https://files.catbox.moe/gh1ea1.jpg",
     "category": "REAL-WORLD IMPACT",
     "subtopic": "malaysia_considers_ai_wealth_fund_to",
     "keywords": [
@@ -17773,11 +17828,16 @@
       "ai-neural-decoding-restores-natural-speech-to-paralyzed-patients",
       "ai-powered-precision-radiotherapy-reduces-cancer-treatment-times",
       "ai-driven-personalized-tutoring-closes-the-global-learning-gap"
-    ]
+    ],
+    "url_verified": true,
+    "verification_ok": true,
+    "verified_at": "2026-11-30T10:23:09.541713+00:00",
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00",
+    "rescue_source": "site_image_uploaded_to_catbox"
   },
   {
     "id": "world_ai_news_4_img2",
-    "url": "https://ainews.krishnavibez.in/images/ai_breakthrough.jpg",
+    "url": "https://files.catbox.moe/2n0mmr.jpg",
     "category": "REAL-WORLD IMPACT",
     "subtopic": "malaysia_considers_ai_wealth_fund_to",
     "keywords": [
@@ -17798,7 +17858,12 @@
     "used_in_articles": [
       "ai-discovered-antibiotics-tackle-superbugs-hospital-trials",
       "ai-driven-personalized-education-bridge-global-literacy-gap"
-    ]
+    ],
+    "url_verified": true,
+    "verification_ok": true,
+    "verified_at": "2026-11-30T10:23:09.541713+00:00",
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00",
+    "rescue_source": "site_image_uploaded_to_catbox"
   },
   {
     "id": "world_ai_news_5_img1",
@@ -18486,11 +18551,14 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.275092",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_19_img1",
-    "url": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "url": "https://files.catbox.moe/fzw8fj.jpg",
     "category": "DEFENSE & AI",
     "subtopic": "autonomous_reconnaissance_drone_swarm_with_mesh",
     "keywords": [
@@ -18505,11 +18573,16 @@
     "last_used_date": "2026-11-29T02:30:46.320399",
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.275276",
-    "cdn_uploaded": false,
+    "cdn_uploaded": true,
     "uploaded_at": null,
     "used_in_articles": [
       "autonomous-ai-cyber-defense-grid-vs-deepfake-ceos-2026"
-    ]
+    ],
+    "url_verified": true,
+    "verification_ok": true,
+    "verified_at": "2026-11-30T10:23:09.541713+00:00",
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00",
+    "rescue_source": "site_image_uploaded_to_catbox"
   },
   {
     "id": "world_ai_news_19_img2",
@@ -18532,7 +18605,10 @@
     "uploaded_at": null,
     "used_in_articles": [
       "the-shadow-of-synthesis-navigating-ai-deepfake-fraud-and-cyber-defense"
-    ]
+    ],
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_20_img1",
@@ -18553,7 +18629,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.275562",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_20_img2",
@@ -18574,7 +18653,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.275575",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_21_img1",
@@ -18598,7 +18680,10 @@
     "uploaded_at": null,
     "used_in_articles": [
       "the-quantum-arms-race-ai-driven-deepfakes-vs-autonomous-network-shields"
-    ]
+    ],
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_21_img2",
@@ -18622,7 +18707,10 @@
     "uploaded_at": null,
     "used_in_articles": [
       "synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense"
-    ]
+    ],
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_22_img1",
@@ -18642,7 +18730,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276104",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_22_img2",
@@ -18662,7 +18753,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276112",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_23_img1",
@@ -18683,7 +18777,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276365",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_23_img2",
@@ -18704,7 +18801,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276373",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_24_img1",
@@ -18725,7 +18825,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276631",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_24_img2",
@@ -18746,7 +18849,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276639",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_25_img1",
@@ -18767,7 +18873,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276896",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_25_img2",
@@ -18788,7 +18897,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.276903",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_26_img1",
@@ -18810,7 +18922,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277159",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_26_img2",
@@ -18832,7 +18947,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277170",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_27_img1",
@@ -18853,7 +18971,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277429",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_27_img2",
@@ -18874,7 +18995,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277436",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_28_img1",
@@ -18895,7 +19019,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277698",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_28_img2",
@@ -18916,7 +19043,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277706",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_29_img1",
@@ -18937,7 +19067,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277966",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_29_img2",
@@ -18958,7 +19091,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.277973",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_30_img1",
@@ -18980,7 +19116,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.278232",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_30_img2",
@@ -19002,7 +19141,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.278240",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_31_img1",
@@ -19023,7 +19165,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.278500",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_31_img2",
@@ -19044,7 +19189,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.278514",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_32_img1",
@@ -19066,7 +19214,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.278811",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_32_img2",
@@ -19088,7 +19239,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.278820",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_33_img1",
@@ -19110,7 +19264,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279083",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_33_img2",
@@ -19132,7 +19289,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279091",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_34_img1",
@@ -19153,7 +19313,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279353",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_34_img2",
@@ -19174,7 +19337,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279361",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_35_img1",
@@ -19195,7 +19361,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279627",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_35_img2",
@@ -19216,7 +19385,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279635",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_36_img1",
@@ -19237,7 +19409,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279900",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_36_img2",
@@ -19258,7 +19433,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.279918",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_37_img1",
@@ -19282,7 +19460,10 @@
     "uploaded_at": null,
     "used_in_articles": [
       "the-digital-doppelganger-crisis-navigating-ai-voice-cloning-and-defense"
-    ]
+    ],
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_37_img2",
@@ -19303,7 +19484,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.280200",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_38_img1",
@@ -19324,7 +19508,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.280479",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_38_img2",
@@ -19345,7 +19532,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.280490",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_39_img1",
@@ -19366,7 +19556,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.280765",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_39_img2",
@@ -19387,7 +19580,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.280774",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_40_img1",
@@ -19408,7 +19604,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.281078",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_40_img2",
@@ -19429,7 +19628,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.281087",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_41_img1",
@@ -19451,7 +19653,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.281361",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_41_img2",
@@ -19473,7 +19678,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.281380",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_42_img1",
@@ -19494,7 +19702,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.281746",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_42_img2",
@@ -19515,7 +19726,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.281771",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_43_img1",
@@ -19536,7 +19750,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.282057",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_43_img2",
@@ -19557,7 +19774,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.282073",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_44_img1",
@@ -19578,7 +19798,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.282363",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_44_img2",
@@ -19599,7 +19822,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.282379",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_45_img1",
@@ -19620,7 +19846,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.282665",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_45_img2",
@@ -19641,7 +19870,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.282682",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_46_img1",
@@ -19662,7 +19894,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.283047",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_46_img2",
@@ -19683,7 +19918,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.283080",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_47_img1",
@@ -19704,7 +19942,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.283385",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_47_img2",
@@ -19725,7 +19966,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.283403",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_48_img1",
@@ -19746,7 +19990,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.283695",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_48_img2",
@@ -19767,7 +20014,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.283716",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_49_img1",
@@ -19788,7 +20038,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.284011",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_49_img2",
@@ -19809,7 +20062,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.284029",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_50_img1",
@@ -19830,7 +20086,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.284331",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "world_ai_news_50_img2",
@@ -19851,7 +20110,10 @@
     "flow_job_id": "job_1795886336_world_ai",
     "generated_at": "2026-11-28T22:48:56.284349",
     "cdn_uploaded": false,
-    "uploaded_at": null
+    "uploaded_at": null,
+    "url_verified": false,
+    "verification_ok": false,
+    "verification_checked_at": "2026-11-30T10:23:09.541713+00:00"
   },
   {
     "id": "ain_c88ffae621d8_img1",
