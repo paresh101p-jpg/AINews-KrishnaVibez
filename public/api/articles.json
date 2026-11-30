@@ -1,5 +1,14 @@
 [
   {
+    "title": "The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft",
+    "category": "ETHICS & SECURITY",
+    "date": "November 30, 2026",
+    "url": "/articles/the-ai-paradox-defending-against-synthetic-deception-in-the-enterprise",
+    "excerpt": "As deepfake fraud hits corporate boardrooms, we examine the volatile shift between AI-driven cyber threats and the automated defense systems neutralizing",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
     "category": "REAL-WORLD IMPACT",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/venture-capital-pivot-the-150b-valuation-bottleneck-in-agentic-startups",
     "excerpt": "Investors are demanding clear fiscal pathways as startup valuations hit $150B. Discover why enterprise ROI is replacing growth-at-all-costs in the AI",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Beyond Coding: Why AI Architects Are Commanding $550K Salaries in 2027",

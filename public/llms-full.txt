@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft
+URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-against-synthetic-deception-in-the-enterprise
+Published: 2026-11-30T13:04:35.408971+05:30
+Category: ETHICS & SECURITY
+
+As deepfake fraud hits corporate boardrooms, we examine the volatile shift between AI-driven cyber threats and the automated defense systems neutralizing
+
 ## The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models
 URL: https://ainews.krishnavibez.in/articles/the-dermatologist-standard-a-proposed-framework-for-evaluating-consume
 Published: 2026-11-30T12:00:56.253989+05:30
