@@ -183,7 +183,7 @@ Compare verified benchmark figures (SWE-bench, MATH, MMLU-Pro), token throughput
     }
 ]
 
-def generate_and_upload_catbox_banner(title, category, slug, content=""):
+def generate_and_upload_catbox_banner(title, category, slug, content="", image_ids=None):
     """
     Smart-Tagging Editorial Matcher:
     Selects the exact-match editorial visual and renders the headline hook banner
@@ -191,7 +191,10 @@ def generate_and_upload_catbox_banner(title, category, slug, content=""):
     """
     try:
         from smart_image_matcher import select_best_image_for_article
-        chosen_url = select_best_image_for_article(title, category, content=content, slug=slug)
+        chosen_url = select_best_image_for_article(
+            title, category, content=content, slug=slug,
+            render_headline=True, allowed_ids=image_ids,
+        )
         if chosen_url and chosen_url.startswith("http"):
             print(f"   [Smart Editorial Matcher] Selected 100% Matched Image: {chosen_url}")
             return chosen_url
@@ -1534,7 +1537,10 @@ def run_pipeline():
     print(f"   Slug: {topic_meta['slug']}")
 
     print("\n🖼️ Step 1.5: Rendering HD AI Tech Banner locally (no external image host)...")
-    local_hero_img = generate_and_upload_catbox_banner(topic_meta["title"], topic_meta["category"], topic_meta["slug"])
+    local_hero_img = generate_and_upload_catbox_banner(
+        topic_meta["title"], topic_meta["category"], topic_meta["slug"],
+        image_ids=topic_meta.get("image_ids"),
+    )
     topic_meta["hero_image"] = local_hero_img
     print(f"   Local Hero Image: {local_hero_img}")
 

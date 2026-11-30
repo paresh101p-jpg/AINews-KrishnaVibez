@@ -9,9 +9,10 @@ Commands:
   verify    re-check all stored URLs and mark dead ones invalid
   sync      rebuild world_ai_images_uploaded.json from verified manifest URLs only
   zip       collect all downloaded Flow JPEGs into one ZIP after 5 batches
+  unzip     extract the verified ZIP back into the attach folder before upload
   prune     drop stale pending images from earlier aborted runs
   summary   write ainews_image_summary.md / .json with usage inventory
-  cleanup   delete local temp downloads and ZIP after URLs are verified
+  cleanup   delete PC downloads, local temp JPEGs and ZIP after URLs are verified
   status    print compact JSON status
 """
 
@@ -41,6 +42,11 @@ SUMMARY_MD = ROOT / "ainews_image_summary.md"
 SUMMARY_JSON = ROOT / "ainews_image_summary.json"
 TEMP_IMAGES = ROOT / "public" / "images" / "world_ai_news"
 DOWNLOADS = Path(r"C:\Users\Admin\AppData\Local\Temp\opencode")
+PC_DOWNLOAD_DIRS = (
+    DOWNLOADS,
+    Path.home() / "Downloads",
+    Path.home() / "OneDrive" / "Desktop" / "aaaaaaaaaaaaaaaaaa",
+)
 ZIP_FILE = ROOT / "ainews_images_batch.zip"
 HISTORY = ROOT / "ai_news_history.json"
 
@@ -567,28 +573,52 @@ def mark_image_used(image_id_value, slug):
 
 
 def pick_fresh_topic(category=None):
+    """Pick an unseen story whose own verified images strictly match its category."""
     manifest = load_manifest()
     history_titles = {norm_title(x.get("title", "")) for x in load_json(HISTORY, []) or []}
     candidates = []
     for key, news in manifest["news"].items():
         if norm_title(news.get("title", "")) in history_titles:
             continue
-        usable = [i for i in news.get("image_ids", []) if manifest["images"].get(i, {}).get("url_verified")]
+        news_cat = str(news.get("category", "")).upper()
+        if category and news_cat != str(category).upper():
+            continue
+
+        usable = []
+        for image_id in news.get("image_ids", []):
+            img = manifest["images"].get(image_id)
+            if not img:
+                continue
+            url = str(img.get("url", ""))
+            if not (img.get("url_verified") and url.startswith("https://files.catbox.moe/")):
+                continue
+            if str(img.get("category", "")).upper() != news_cat:
+                continue
+            usable.append((
+                int(img.get("use_count", 0) or 0),
+                str(img.get("last_used_date") or ""),
+                image_id,
+                img,
+            ))
         if not usable:
             continue
-        if category and news.get("category", "").upper() != category.upper():
-            continue
-        candidates.append((news.get("last_picked_at", ""), key, news))
+        usable.sort(key=lambda x: (x[0], x[1], x[2]))
+        candidates.append((news.get("last_picked_at", ""), key, news, usable))
+
     if not candidates:
         return None
-    candidates.sort()
-    _, key, news = candidates[0]
+
+    candidates.sort(key=lambda x: (x[0], x[1]))
+    _, key, news, usable = candidates[0]
     manifest["news"][key]["last_picked_at"] = now_iso()
     manifest["updated_at"] = now_iso()
     save_json(MANIFEST, manifest)
+
     title = news["title"]
     slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:70].rstrip("-") or f"ainews-{key}"
     slug = re.sub(r"-\d{4}(-|$)", r"\1", slug)
+    hero_id = usable[0][2]
+    hero_img = usable[0][3]
     return {
         "slug": slug,
         "title": title,
@@ -599,7 +629,9 @@ def pick_fresh_topic(category=None):
         "key_stats": "Verified AI news brief",
         "topic_summary": f"Fresh world AI news: {title}",
         "news_key": key,
-        "image_ids": news["image_ids"],
+        "image_ids": [item[2] for item in usable],
+        "hero_image_id": hero_id,
+        "hero_image": hero_img["url"],
     }
 
 
@@ -704,6 +736,52 @@ def cmd_zip():
     return 0
 
 
+def cmd_unzip():
+    """Extract the batch ZIP back into TEMP_IMAGES so upload uses the zipped originals."""
+    manifest = load_manifest()
+    images = manifest["images"]
+    by_id = {v.get("id"): k for k, v in images.items()}
+    if not ZIP_FILE.exists():
+        print(json.dumps({"zip_missing": True, "zip_file": ZIP_FILE.name}))
+        return 1
+
+    TEMP_IMAGES.mkdir(parents=True, exist_ok=True)
+    extracted, skipped = [], []
+    with zipfile.ZipFile(ZIP_FILE) as zf:
+        for name in zf.namelist():
+            if Path(name).name != name or not name.lower().endswith(".jpg"):
+                skipped.append(name)
+                continue
+            pid = Path(name).stem
+            if pid not in by_id:
+                skipped.append(name)
+                continue
+            target = TEMP_IMAGES / name
+            with zf.open(name) as src, open(target, "wb") as dst:
+                shutil.copyfileobj(src, dst)
+            try:
+                from PIL import Image
+                with Image.open(target) as im:
+                    im.verify()
+            except Exception as exc:
+                target.unlink(missing_ok=True)
+                skipped.append(f"{name}: {exc}")
+                continue
+            images[by_id[pid]]["local_path"] = str(target)
+            images[by_id[pid]]["status"] = "downloaded"
+            extracted.append(name)
+
+    manifest["updated_at"] = now_iso()
+    save_json(MANIFEST, manifest)
+    print(json.dumps({
+        "zip_file": ZIP_FILE.name,
+        "extracted": len(extracted),
+        "skipped": skipped[:20],
+        "skipped_count": len(skipped),
+    }))
+    return 0 if extracted else 1
+
+
 def cmd_prune():
     """Remove pending images/news left by aborted runs that are not in the current batch."""
     manifest = load_manifest()
@@ -741,31 +819,43 @@ def cmd_prune():
 
 
 def cmd_cleanup():
+    """Delete only verified-run JPEGs from every known PC download folder, plus the ZIP."""
     manifest = load_manifest()
-    deleted = 0
-    for img in manifest["images"].values():
-        if not img.get("url_verified"):
-            continue
-        path = img.get("local_path")
-        if not path:
-            continue
-        p = Path(path)
-        if TEMP_IMAGES in p.parents and p.exists():
-            p.unlink()
-            deleted += 1
-            img["local_path"] = ""
+    verified_ids = {
+        pid for pid, img in manifest["images"].items()
+        if img.get("url_verified") and str(img.get("url", "")).startswith("https://files.catbox.moe/")
+    }
+    search_dirs = [TEMP_IMAGES, *PC_DOWNLOAD_DIRS]
+    deleted_by_folder = Counter()
+    checked = set()
+    for pid in verified_ids:
+        for base in search_dirs:
+            target = base / f"{pid}.jpg"
+            key = str(target)
+            if key in checked:
+                continue
+            checked.add(key)
+            if target.exists():
+                try:
+                    target.unlink()
+                    deleted_by_folder[str(base)] += 1
+                except OSError:
+                    pass
+        manifest["images"][pid]["local_path"] = ""
+
     zip_deleted = False
     if ZIP_FILE.exists():
         ZIP_FILE.unlink()
         zip_deleted = True
-    deleted_downloads = 0
-    if DOWNLOADS.exists():
-        for src in DOWNLOADS.glob("ain_*.jpg"):
-            src.unlink()
-            deleted_downloads += 1
+
     manifest["updated_at"] = now_iso()
     save_json(MANIFEST, manifest)
-    print(json.dumps({"deleted_local_images": deleted, "deleted_flow_downloads": deleted_downloads, "deleted_zip": zip_deleted, "note": "Flow project deletion must be done by the agent via browser after URL verification"}))
+    print(json.dumps({
+        "deleted_verified_pc_images": sum(deleted_by_folder.values()),
+        "deleted_by_folder": dict(deleted_by_folder),
+        "deleted_zip": zip_deleted,
+        "note": "Flow project deletion must be done by the agent via browser after URL verification",
+    }))
     return 0
 
 
@@ -781,6 +871,7 @@ COMMANDS = {
     "verify": cmd_verify,
     "sync": cmd_sync,
     "zip": cmd_zip,
+    "unzip": cmd_unzip,
     "prune": cmd_prune,
     "summary": cmd_summary,
     "cleanup": cmd_cleanup,

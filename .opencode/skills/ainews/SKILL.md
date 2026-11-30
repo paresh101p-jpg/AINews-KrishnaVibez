@@ -37,11 +37,12 @@ Send a short live update at each of these 5 stages (no fabricated numbers):
      ```
      This writes `ainews_images_batch.zip` in the repo root. The ZIP is temporary and is deleted by `cleanup` after URLs are verified.
 
-4. Attach + real upload (no simulation):
+4. Unzip + real upload (no simulation):
    ```sh
-   python ainews_image_pipeline.py attach
+   python ainews_image_pipeline.py unzip
    python ainews_image_pipeline.py upload
    ```
+   The ZIP from step 3 is the upload source. Only if `unzip` extracts 0 images, run `python ainews_image_pipeline.py attach` as a fallback.
    Only URLs starting with `https://files.catbox.moe/` that pass an HTTP image check are counted. Never use `generate_world_ai_images.py` — it fabricates generation and URLs.
 
 5. Verify + sync the legacy tracker:
@@ -62,17 +63,18 @@ Send a short live update at each of these 5 stages (no fabricated numbers):
    ```sh
    python ainews_image_pipeline.py cleanup
    ```
-   This deletes only temp JPEGs in `public/images/world_ai_news/` with verified URLs, the matching downloads in the local temp folder, and `ainews_images_batch.zip`. Never delete local Tier-1 site images.
+   This deletes every verified-run JPEG from all known PC download folders (`AppData/Local/Temp/opencode`, Windows `Downloads`, and the desktop image folder), plus `ainews_images_batch.zip`. Only files whose exact ID is in the verified manifest are removed; never delete local Tier-1 site images.
 
 8. Commit + push to `main` (no force push). Final report: concise Hinglish with verified counts only.
 
 ## Hourly repository run
 
-`.github/workflows/daily_ai_news.yml` runs hourly. `daily_ai_news_engine.py` now prefers a fresh, unused story from `ainews_image_manifest.json` with a verified image; `smart_image_matcher.py` picks by category/entity from the verified pool and records usage (1x/2x/3x/4+). Unused-image supply and run-out estimate come from `summary`.
+`.github/workflows/daily_ai_news.yml` runs hourly. `daily_ai_news_engine.py` prefers a fresh, unused story from `ainews_image_manifest.json` with a verified, same-category image, then passes that story's own image IDs to `smart_image_matcher.py`. The matcher has a hard category gate and records usage (1x/2x/3x/4+). The workflow commits the manifest so the next run cannot repeat the same story. Unused-image supply and run-out estimate come from `summary`.
 
 ## Guardrails
 
 - Free tier only; no paid tool/API/upgrade or billing action without explicit user confirmation.
 - Never solve captcha/payment; use `handoff`.
 - No fabricated counts, no placeholder URLs, no year numbers in slugs/URLs.
+- Hourly GitHub run must use the fresh story's own verified image IDs with a strict category gate; never attach a mismatched-category image. The workflow commits `ainews_image_manifest.json` so each run's pick/usage state survives.
 - Keep site UI untouched; only pipeline data/scripts change.

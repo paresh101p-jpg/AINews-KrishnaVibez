@@ -2,7 +2,7 @@
 smart_image_matcher.py
 ======================
 Next-Generation High-Precision Editorial Image Matcher & Dynamic Headline Hook Engine.
-1. Strictly maps articles to true topic-specific editorial visuals (No repetitive blue graphics).
+1. Strict category gate + fresh story's own image IDs (never a mismatched category visual).
 2. Deep entity recognition (Claude vs OpenAI vs Gemini vs DeepSeek vs Optimus vs Blackwell vs Devin).
 3. Brand mismatch quarantine & strict recency isolation (Zero consecutive duplicate images).
 4. Tier 1 Clean local visual priority with dynamic headline rendering.
@@ -225,7 +225,7 @@ def create_headline_hook_banner(base_visual: str, title: str, category: str, slu
 
     return LOCAL_FALLBACK_IMAGE
 
-def select_best_image_for_article(title: str, category: str, content: str = "", slug: str = "", render_headline: bool = True) -> str:
+def select_best_image_for_article(title: str, category: str, content: str = "", slug: str = "", render_headline: bool = True, allowed_ids=None) -> str:
     """
     High-Precision Topic Matcher:
     1. Extracts target entity (Claude, OpenAI, Gemini, Blackwell, etc.).
@@ -239,19 +239,49 @@ def select_best_image_for_article(title: str, category: str, content: str = "", 
         return "/images/frontier_llm.jpg"
 
     full_pool = list(pool)
+    category_name = str(category or "").upper()
+
+    # A fresh story carries its own generated image IDs. When present, never
+    # look outside those images: the article must use its own category-matched
+    # visual, not a random or loosely related pool entry.
+    if allowed_ids:
+        allowed = set(allowed_ids)
+        allowed_pool = [
+            x for x in full_pool
+            if x.get("id") in allowed and str(x.get("url", "")).startswith("http")
+        ]
+        verified_allowed = [x for x in allowed_pool if x.get("url_verified")]
+        if verified_allowed:
+            allowed_pool = verified_allowed
+        if allowed_pool:
+            pool = allowed_pool
+
     verified_pool = [x for x in pool if x.get("url_verified") and str(x.get("url", "")).startswith("http")]
     if verified_pool:
         pool = verified_pool
 
+    # Hard category gate: a JOBS story can only use a JOBS image, and so on.
+    category_pool = [
+        x for x in pool if str(x.get("category", "")).upper() == category_name
+    ]
+    if category_pool:
+        pool = category_pool
+    elif category_name:
+        print(f"[Smart Image Matcher] No verified {category_name} image available; refusing mismatched visual.")
+        return LOCAL_FALLBACK_IMAGE
+
+    if not pool:
+        print("[Smart Image Matcher] No usable verified image. Using safe fallback.")
+        return LOCAL_FALLBACK_IMAGE
+
     text_to_search = f"{title} {category} {content[:1200]}".lower()
-    clean_words = set(re.findall(r"\b[a-z0-9_-]{3,}\b", text_to_search))
     title_words = set(re.findall(r"\b[a-z0-9_-]{3,}\b", title.lower()))
-    
+
     target_entity = detect_article_entity(text_to_search)
 
-    # Collect recently used images to enforce strict quarantine
+    # Collect recently used images from the full pool to enforce strict quarantine
     recently_used_ids = []
-    for item in pool:
+    for item in full_pool:
         used_list = item.get("used_in_articles", [])
         if used_list:
             recently_used_ids.append((item.get("id"), item.get("last_used_date", "")))
@@ -264,11 +294,7 @@ def select_best_image_for_article(title: str, category: str, content: str = "", 
         item_id = item.get("id", f"img_{idx}")
         score = 0
 
-        # Category match
-        if item.get("category", "").upper() == category.upper():
-            score += 25
-
-        # Entity matching
+        # Entity matching (category is already guaranteed by the hard gate).
         item_entity = item.get("entity", "")
         if target_entity and target_entity != "general":
             if item_entity == target_entity:
