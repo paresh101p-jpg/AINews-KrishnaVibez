@@ -29,13 +29,13 @@ Send a short live update at each of these 5 stages (no fabricated numbers):
    - 16:9 settings: `button[aria-label="Settings trigger"]`, then the `16:9` menu item. If missing, continue with the current setting and verify the generated ratio later.
    - Prompt editor: `div.ProseMirror`. Work in **5 batches of 20 prompts** in ID order from `flow_prompts_to_generate.json`.
    - **Fast path (use this first):** paste all 20 numbered prompts into the editor as ONE message, e.g. `Generate exactly 20 separate 16:9 images, one per numbered prompt, same order, no text/logos/watermark:` followed by `1. ... 2. ...` through `20. ...`. Click `button[aria-label="Start generation"]` once per batch and wait for 20 new images.
-   - Harvest with `img[src*="flow.google.com/asb/"]`; match each generated image to its prompt by the `alt` text, save full-resolution JPEGs to `public/images/world_ai_news/<id>.jpg`, and verify each is a real JPEG and ~16:9.
+   - Harvest with `img[src*="flow.google.com/asb/"]`; match each generated image to its prompt by the `alt` text, save full-resolution JPEGs to `E:\OpenCode\ainews-images\<id>.jpg` (PC scratch store, never inside the repo), and verify each is a real JPEG and ~16:9.
    - Only if the combined 20-prompt message fails or produces fewer than 20 images, retry the missing ones one at a time. Still report batches 1-5 by prompt ranges.
    - **After batches 1-5 finish, collect every downloaded image at once into a ZIP:**
      ```sh
      python ainews_image_pipeline.py zip
      ```
-     This writes `ainews_images_batch.zip` in the repo root. The ZIP is temporary and is deleted by `cleanup` after URLs are verified.
+     This writes `E:\OpenCode\ainews_images_batch.zip` in the PC scratch store. The ZIP is temporary and is deleted by `cleanup` after URLs are verified.
 
 4. Unzip + real upload (no simulation):
    ```sh
@@ -63,7 +63,7 @@ Send a short live update at each of these 5 stages (no fabricated numbers):
    ```sh
    python ainews_image_pipeline.py cleanup
    ```
-   This deletes every verified-run JPEG from all known PC download folders (`AppData/Local/Temp/opencode`, Windows `Downloads`, and the desktop image folder), plus `ainews_images_batch.zip`. Only files whose exact ID is in the verified manifest are removed; never delete local Tier-1 site images.
+   This deletes every verified-run JPEG from `E:\OpenCode\ainews-images`, `E:\OpenCode\ainews-downloads`, legacy `AppData/Local/Temp/opencode`, Windows `Downloads`, and the desktop image folder, plus `E:\OpenCode\ainews_images_batch.zip`. Only files whose exact ID is in the verified manifest are removed; never delete local Tier-1 site images.
 
 8. Commit + push to `main` (no force push). Final report: concise Devanagari Hindi with verified counts only.
 
@@ -77,4 +77,5 @@ Send a short live update at each of these 5 stages (no fabricated numbers):
 - Never solve captcha/payment; use `handoff`.
 - No fabricated counts, no placeholder URLs, no year numbers in slugs/URLs.
 - Hourly GitHub run must use the fresh story's own verified image IDs with a strict category gate; never attach a mismatched-category image. The workflow commits `ainews_image_manifest.json` so each run's pick/usage state survives.
+- All throwaway Flow downloads, working JPEGs and the ZIP live under `E:\OpenCode`; never put temporary files in the repo or the user's normal Downloads folder.
 - Keep site UI untouched; only pipeline data/scripts change.

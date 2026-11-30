@@ -40,14 +40,16 @@ UPLOADED = ROOT / "world_ai_images_uploaded.json"
 STATE = ROOT / ".ainews_image_state.json"
 SUMMARY_MD = ROOT / "ainews_image_summary.md"
 SUMMARY_JSON = ROOT / "ainews_image_summary.json"
-TEMP_IMAGES = ROOT / "public" / "images" / "world_ai_news"
-DOWNLOADS = Path(r"C:\Users\Admin\AppData\Local\Temp\opencode")
+SCRATCH = Path(r"E:\OpenCode")
+TEMP_IMAGES = SCRATCH / "ainews-images"
+DOWNLOADS = SCRATCH / "ainews-downloads"
+ZIP_FILE = SCRATCH / "ainews_images_batch.zip"
 PC_DOWNLOAD_DIRS = (
     DOWNLOADS,
+    Path(r"C:\Users\Admin\AppData\Local\Temp\opencode"),  # legacy scratch, still cleaned
     Path.home() / "Downloads",
     Path.home() / "OneDrive" / "Desktop" / "aaaaaaaaaaaaaaaaaa",
 )
-ZIP_FILE = ROOT / "ainews_images_batch.zip"
 HISTORY = ROOT / "ai_news_history.json"
 
 SCENES = {
@@ -273,7 +275,7 @@ def cmd_fresh():
         "# Google Flow Prompts - AINews (fresh batch)",
         "",
         f"Generated: {now_iso()} | News: {len(news_items)} | Prompts: {len(prompts)}",
-        "Aspect ratio: 16:9 | Save each download as the exact `id` below + `.jpg` into `public/images/world_ai_news/`.",
+        r"Aspect ratio: 16:9 | Save each download as the exact `id` below + `.jpg` into `E:\OpenCode\ainews-images`.",
         "",
         "## Batches (20 prompts each)",
         "",
