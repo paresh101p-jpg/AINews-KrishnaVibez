@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Market volatility expanding amid AI uncertainties: financial authorities](https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie): Market volatility expanding amid AI uncertainties: financial authorities
 - [Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path](https://ainews.krishnavibez.in/articles/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path): Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path
 - [Opinion | You May Not Know It, but You Are Financing the A.I. Boom](https://ainews.krishnavibez.in/articles/opinion-you-may-not-know-it-but-you-are-financing-the-a-i-boom): Opinion | You May Not Know It, but You Are Financing the A.I. Boom
 - [Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets](https://ainews.krishnavibez.in/articles/nvidia-backed-sakana-ai-ceo-says-foundation-models-are-among-history-s): Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets
@@ -24,7 +25,6 @@
 - [Baidu weighs first cash dividend as China’s tech giants face AI returns pressure](https://ainews.krishnavibez.in/articles/baidu-weighs-first-cash-dividend-as-china-s-tech-giants-face-ai-return): Baidu weighs first cash dividend as China’s tech giants face AI returns pressure
 - [Britain’s national supercomputer shut down after funding cut](https://ainews.krishnavibez.in/articles/britain-s-national-supercomputer-shut-down-after-funding-cut): Britain’s national supercomputer shut down after funding cut
 - [Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs](https://ainews.krishnavibez.in/articles/ramaphosa-heads-to-silicon-valley-to-secure-ai-investment-and-protect): Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs
-- [Justin Yifu Lin on How the Global South Can Catch Up](https://ainews.krishnavibez.in/articles/justin-yifu-lin-on-how-the-global-south-can-catch-up): Justin Yifu Lin on How the Global South Can Catch Up
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T00:00:53.737990+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-01T01:00:53.948233+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T01:00:53+05:30</news:publication_date>
+      <news:title>Market volatility expanding amid AI uncertainties: financial authorities</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Market volatility expanding amid AI uncertainties: financial authorities</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The AI Arms Race: How Autonomous Shields Are Fighting the Deepfake Epidemic</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-neural-decoding-restores-natural-speech-to-paralyzed-patients</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:28:50+05:30</news:publication_date>
-      <news:title>Neural Decoding Breakthrough: AI Restores Natural Speech to Paralyzed Patients</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/neuralink_bci_microthread_chip.jpg</image:loc>
-      <image:title>Neural Decoding Breakthrough: AI Restores Natural Speech to Paralyzed Patients</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/sovereign-ai-gold-rush-middle-east-energy-infrastructure-dominance</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T00:00:54+05:30</news:publication_date>
-      <news:title>Middle East Sovereign AI: The $100B Race for Gigawatt Datacenter Sovereignty</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Middle East Sovereign AI: The $100B Race for Gigawatt Datacenter Sovereignty</image:title>
     </image:image>
   </url>
 </urlset>
