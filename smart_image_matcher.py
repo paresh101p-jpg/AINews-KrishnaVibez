@@ -238,6 +238,11 @@ def select_best_image_for_article(title: str, category: str, content: str = "", 
         print("[Smart Image Matcher] Warning: Editorial pool is empty. Using fallback.")
         return "/images/frontier_llm.jpg"
 
+    full_pool = list(pool)
+    verified_pool = [x for x in pool if x.get("url_verified") and str(x.get("url", "")).startswith("http")]
+    if verified_pool:
+        pool = verified_pool
+
     text_to_search = f"{title} {category} {content[:1200]}".lower()
     clean_words = set(re.findall(r"\b[a-z0-9_-]{3,}\b", text_to_search))
     title_words = set(re.findall(r"\b[a-z0-9_-]{3,}\b", title.lower()))
@@ -346,19 +351,28 @@ def select_best_image_for_article(title: str, category: str, content: str = "", 
         "general": LOCAL_FALLBACK_IMAGE
     }
 
-    base_img_url = ENTITY_LOCAL_DEFAULTS.get(target_entity, LOCAL_FALLBACK_IMAGE)
-    print(f"   [Local Visual] Using dedicated high-res entity visual: {base_img_url}")
+    # Prefer the verified, category-filtered pool URL. Hardcoded local visuals are
+    # only a fallback when the selected pool entry has no verified CDN URL.
+    base_img_url = best.get("url", "") if str(best.get("url", "")).startswith("http") else ENTITY_LOCAL_DEFAULTS.get(target_entity, LOCAL_FALLBACK_IMAGE)
+    print(f"   [Selected Visual] Using pool/entity visual: {base_img_url}")
 
-    # Mark as used in pool
-    best_idx = best["index"]
+    try:
+        from ainews_image_pipeline import mark_image_used
+        mark_image_used(best["id"], slug)
+    except Exception as usage_err:
+        print(f"   [Usage Notice] Could not record image usage: {usage_err}")
+
+    # Mark as used in the full pool (never save the filtered candidate list).
     now_iso = datetime.utcnow().isoformat()
     if slug:
-        if "used_in_articles" not in pool[best_idx]:
-            pool[best_idx]["used_in_articles"] = []
-        if slug not in pool[best_idx]["used_in_articles"]:
-            pool[best_idx]["used_in_articles"].append(slug)
-        pool[best_idx]["last_used_date"] = now_iso
-        save_editorial_pool(pool)
+        target_entry = next((x for x in full_pool if x.get("id") == best["id"]), None)
+        if target_entry is not None:
+            if "used_in_articles" not in target_entry:
+                target_entry["used_in_articles"] = []
+            if slug not in target_entry["used_in_articles"]:
+                target_entry["used_in_articles"].append(slug)
+            target_entry["last_used_date"] = now_iso
+            save_editorial_pool(full_pool)
 
     # Generate custom news headline hook banner
     if render_headline:

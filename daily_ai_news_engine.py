@@ -388,6 +388,16 @@ def determine_today_ai_news_topic():
     chosen_pillar = get_next_pillar(hist)
     quarantined = get_quarantined_entities(hist)
 
+    # Fresh-news first: use an unseen RSS story with a verified image when one exists.
+    try:
+        from ainews_image_pipeline import pick_fresh_topic
+        fresh_topic = pick_fresh_topic(chosen_pillar["category"])
+        if fresh_topic:
+            print(f"\n[AI News Orchestrator] Fresh news selected: {fresh_topic['title']}")
+            return fresh_topic
+    except Exception as fresh_err:
+        print(f"   [Fresh News Notice] {fresh_err}. Falling back to generated topic.")
+
     print(f"\n[AI News Orchestrator] Enforcing 8-Pillar Rotation:")
     print(f"   Target Category: {chosen_pillar['category']} ({chosen_pillar['name']})")
     print(f"   Quarantined Entities (Banned): {quarantined[:8]}")
