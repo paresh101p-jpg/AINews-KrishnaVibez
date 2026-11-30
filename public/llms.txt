@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Why school librarians matter more in age of AI](https://ainews.krishnavibez.in/articles/why-school-librarians-matter-more-in-age-of-ai): Why school librarians matter more in age of AI
 - [Africa’s legal sovereignty in the age of AI](https://ainews.krishnavibez.in/articles/africa-s-legal-sovereignty-in-the-age-of-ai): Africa’s legal sovereignty in the age of AI
 - [Market volatility expanding amid AI uncertainties: financial authorities](https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie): Market volatility expanding amid AI uncertainties: financial authorities
 - [Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path](https://ainews.krishnavibez.in/articles/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path): Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path
@@ -24,7 +25,6 @@
 - [The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense](https://ainews.krishnavibez.in/articles/the-phantom-threat-rise-of-ai-driven-executive-impersonation-and-cyber-warfare): As deepfake video and voice scams bypass enterprise security, we examine the legal battles and the rise of autonomous cyber defense shielding global grids.
 - [State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)](https://ainews.krishnavibez.in/articles/state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no): State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)
 - [Baidu weighs first cash dividend as China’s tech giants face AI returns pressure](https://ainews.krishnavibez.in/articles/baidu-weighs-first-cash-dividend-as-china-s-tech-giants-face-ai-return): Baidu weighs first cash dividend as China’s tech giants face AI returns pressure
-- [Britain’s national supercomputer shut down after funding cut](https://ainews.krishnavibez.in/articles/britain-s-national-supercomputer-shut-down-after-funding-cut): Britain’s national supercomputer shut down after funding cut
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
