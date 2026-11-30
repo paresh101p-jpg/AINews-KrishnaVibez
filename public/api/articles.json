@@ -1,5 +1,14 @@
 [
   {
+    "title": "Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors",
+    "category": "ROBOTICS",
+    "date": "November 30, 2026",
+    "url": "/articles/the-industrial-humanoid-standard-tesla-figure-and-atlas-redefine-factory-floor",
+    "excerpt": "Tesla Optimus Gen 3 and Figure 02 are moving from labs to production lines. Explore how embodied AI is transforming global industrial automation today.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Digital Doppelganger Crisis: How AI Voice Cloning is Overhauling Cyber Defense",
     "category": "ETHICS & SECURITY",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/sovereign-silicon-the-race-for-national-compute-autonomy",
     "excerpt": "Explore how global powers are prioritizing AI sovereignty through domestic chip manufacturing, national GPU clusters, and strict regulatory frameworks",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "The $1 Trillion Capex Gamble: Why Investors Are Demanding AI ROI Now",

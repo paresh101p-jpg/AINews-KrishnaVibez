@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T05:50:34.240514+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-30T06:00:53.457924+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-industrial-humanoid-standard-tesla-figure-and-atlas-redefine-factory-floor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T06:00:53+05:30</news:publication_date>
+      <news:title>Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-digital-doppelganger-crisis-navigating-ai-voice-cloning-and-defense</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://files.catbox.moe/bge7mi.jpg</image:loc>
       <image:title>OpenAI Unveils o3: A Leap in Test-Time Compute and Reasoning Architecture</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tsmc-n2-node-nvl72-superclusters-nuclear-power-grid-outlook</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T06:00:47+05:30</news:publication_date>
-      <news:title>Nvidia’s GB200 NVL72 and the 1GW Nuclear Pivot: Powering the 2nm Era</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Nvidia’s GB200 NVL72 and the 1GW Nuclear Pivot: Powering the 2nm Era</image:title>
     </image:image>
   </url>
 </urlset>
