@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Samsung Prepares to Unveil Humanoid Robot Model
+URL: https://ainews.krishnavibez.in/articles/samsung-prepares-to-unveil-humanoid-robot-model
+Published: 2026-11-30T14:00:49.320340+05:30
+Category: ROBOTICS
+
+Samsung Prepares to Unveil Humanoid Robot Model
+
 ## The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft
 URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-against-synthetic-deception-in-the-enterprise
 Published: 2026-11-30T13:04:35.408971+05:30

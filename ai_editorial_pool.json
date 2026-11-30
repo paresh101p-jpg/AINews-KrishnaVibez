@@ -14208,7 +14208,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
-    "uploaded_at": "2026-11-30T05:38:34.096549+00:00"
+    "uploaded_at": "2026-11-30T05:38:34.096549+00:00",
+    "used_in_articles": [
+      "samsung-prepares-to-unveil-humanoid-robot-model"
+    ],
+    "last_used_date": "2026-11-30T08:30:41.951996"
   },
   {
     "id": "ain_fd23389083b0_img2",
