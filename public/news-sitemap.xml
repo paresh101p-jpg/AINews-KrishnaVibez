@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T19:00:48.734331+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-30T20:01:25.551624+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-phantom-threat-rise-of-ai-driven-executive-impersonation-and-cyber-warfare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T20:01:25+05:30</news:publication_date>
+      <news:title>The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://files.catbox.moe/ei1408.jpg</image:loc>
       <image:title>OpenAI Unveils o3: A New Frontier in Test-Time Compute and Reasoning Agency</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/blackwell-nvl72-power-grid-scaling-nuclear-integration</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:00:55+05:30</news:publication_date>
-      <news:title>Nvidia’s GB200 NVL72 Superclusters Demand Massive Nuclear Energy Overhaul</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Nvidia’s GB200 NVL72 Superclusters Demand Massive Nuclear Energy Overhaul</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/unitree-g1-mass-production-humanoid-industrial-sovereignty</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:01:13+05:30</news:publication_date>
-      <news:title>Unitree G1 Hits Mass Production: The Global Race for Industrial Humanoid Scale</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://files.catbox.moe/v5tk18.jpg</image:loc>
-      <image:title>Unitree G1 Hits Mass Production: The Global Race for Industrial Humanoid Scale</image:title>
     </image:image>
   </url>
 </urlset>

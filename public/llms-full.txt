@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense
+URL: https://ainews.krishnavibez.in/articles/the-phantom-threat-rise-of-ai-driven-executive-impersonation-and-cyber-warfare
+Published: 2026-11-30T20:01:25.528659+05:30
+Category: ETHICS & SECURITY
+
+As deepfake video and voice scams bypass enterprise security, we examine the legal battles and the rise of autonomous cyber defense shielding global grids.
+
 ## State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)
 URL: https://ainews.krishnavibez.in/articles/state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no
 Published: 2026-11-30T19:00:48.708458+05:30

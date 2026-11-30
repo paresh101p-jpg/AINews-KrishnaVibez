@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense",
+    "category": "ETHICS & SECURITY",
+    "date": "November 30, 2026",
+    "url": "/articles/the-phantom-threat-rise-of-ai-driven-executive-impersonation-and-cyber-warfare",
+    "excerpt": "As deepfake video and voice scams bypass enterprise security, we examine the legal battles and the rise of autonomous cyber defense shielding global grids.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)",
     "category": "REAL-WORLD IMPACT",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/britain-s-national-supercomputer-shut-down-after-funding-cut",
     "excerpt": "Britain’s national supercomputer shut down after funding cut",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs",
