@@ -4,12 +4,29 @@
 
 ये टेबल सिर्फ़ लोकल verify की गई फ़ाइलों से बनती है। कोई अनुमान या नकली संख्या नहीं।
 
-## आख़िरी रन
+## मुख्य सारांश (verify)
 
 | मेट्रिक | संख्या |
 |---|---:|
-| आख़िरी fresh रन में बनीं images | 100 |
-| आख़िरी upload रन में नए URLs | 100 |
+| आख़िरी fresh रन में बनीं images / आख़िरी upload रन में नए URLs | 100 / 100 |
+| अभी unused — पूरा verify pool | 571 |
+| पूरा verify pool, 1 image/1 न्यूज़ (24/दिन) | 23.8 दिन |
+| 1 बार इस्तेमाल | 71 |
+| 2 बार इस्तेमाल | 4 |
+| 3 बार इस्तेमाल | 1 |
+| 4+ बार इस्तेमाल | 0 |
+| कुल इस्तेमाल हुईं | 76 |
+
+## अन्य verify विवरण
+
+| मेट्रिक | संख्या |
+|---|---:|
+| कुल verify pool images | 647 |
+| इसमें fresh-news manifest images | 200 |
+| अभी unused — fresh-news rotation | 196 |
+| पूरा verify pool, 2 images/न्यूज़ (48/दिन) | 11.9 दिन |
+| सिर्फ़ fresh-news rotation, 1 image/न्यूज़ (24/दिन) | 8.2 दिन |
+| सिर्फ़ fresh-news rotation, 2 images/न्यूज़ (48/दिन) | 4.1 दिन |
 | ताज़ा खबरें (manifest) | 100 |
 | prompts/images (manifest) | 200 |
 | verify Catbox URLs (manifest) | 200 |
@@ -23,30 +40,7 @@
 | GitHub में track image फ़ाइलें | 188 |
 | world_ai_images_uploaded tracker | 200 |
 
-## कुल इमेज स्टॉक (verify)
-
-| मेट्रिक | संख्या |
-|---|---:|
-| कुल verify pool images | 647 |
-| इसमें fresh-news manifest images | 200 |
-| अभी unused — पूरा verify pool | 571 |
-| अभी unused — fresh-news rotation | 196 |
-| 1 बार इस्तेमाल | 71 |
-| 2 बार इस्तेमाल | 4 |
-| 3 बार इस्तेमाल | 1 |
-| 4+ बार इस्तेमाल | 0 |
-| कुल इस्तेमाल हुईं (verify) | 76 |
-
-## 24 न्यूज़/दिन के हिसाब से स्टॉक
-
-| हिसाब | बचा हुआ स्टॉक | दिन |
-|---|---:|---:|
-| पूरा verify pool, 1 image/न्यूज़ (24/दिन) | 571 | 23.8 दिन |
-| पूरा verify pool, 2 image/न्यूज़ (48/दिन) | 571 | 11.9 दिन |
-| सिर्फ़ fresh-news rotation, 1 image/न्यूज़ (24/दिन) | 196 | 8.2 दिन |
-| सिर्फ़ fresh-news rotation, 2 image/न्यूज़ (48/दिन) | 196 | 4.1 दिन |
-
-नोट: पिछले 24 घंटे में वास्तविक usage (summary) 4 है; ऊपर वाला हिसाब परेश के तय किए 24 न्यूज़/दिन पर आधारित है।
+नोट: पिछले 24 घंटे में वास्तविक usage (summary) 4 है; मुख्य सारांश परेश के तय किए 24 न्यूज़/दिन पर आधारित है।
 
 ## कैटेगरी वाइज़ verify URLs (पूरा pool)
 

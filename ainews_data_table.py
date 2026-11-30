@@ -130,12 +130,29 @@ def build() -> str:
         "",
         "ये टेबल सिर्फ़ लोकल verify की गई फ़ाइलों से बनती है। कोई अनुमान या नकली संख्या नहीं।",
         "",
-        "## आख़िरी रन",
+        "## मुख्य सारांश (verify)",
         "",
         "| मेट्रिक | संख्या |",
         "|---|---:|",
-        f"| आख़िरी fresh रन में बनीं images | {int(last_fresh.get('new_images') or 0)} |",
-        f"| आख़िरी upload रन में नए URLs | {int(last_upload.get('urls_added') or 0)} |",
+        f"| आख़िरी fresh रन में बनीं images / आख़िरी upload रन में नए URLs | {int(last_fresh.get('new_images') or 0)} / {int(last_upload.get('urls_added') or 0)} |",
+        f"| अभी unused — पूरा verify pool | {verified_unused} |",
+        f"| पूरा verify pool, 1 image/1 न्यूज़ ({DAILY_NEWS}/दिन) | {verified_unused / DAILY_NEWS:.1f} दिन |",
+        f"| 1 बार इस्तेमाल | {usage.get(1, 0)} |",
+        f"| 2 बार इस्तेमाल | {usage.get(2, 0)} |",
+        f"| 3 बार इस्तेमाल | {usage.get(3, 0)} |",
+        f"| 4+ बार इस्तेमाल | {usage.get(4, 0)} |",
+        f"| कुल इस्तेमाल हुईं | {verified_used} |",
+        "",
+        "## अन्य verify विवरण",
+        "",
+        "| मेट्रिक | संख्या |",
+        "|---|---:|",
+        f"| कुल verify pool images | {len(verified_pool)} |",
+        f"| इसमें fresh-news manifest images | {len(manifest_verified)} |",
+        f"| अभी unused — fresh-news rotation | {manifest_unused} |",
+        f"| पूरा verify pool, 2 images/न्यूज़ ({DAILY_NEWS * 2}/दिन) | {verified_unused / (DAILY_NEWS * 2):.1f} दिन |",
+        f"| सिर्फ़ fresh-news rotation, 1 image/न्यूज़ ({DAILY_NEWS}/दिन) | {manifest_unused / DAILY_NEWS:.1f} दिन |",
+        f"| सिर्फ़ fresh-news rotation, 2 images/न्यूज़ ({DAILY_NEWS * 2}/दिन) | {manifest_unused / (DAILY_NEWS * 2):.1f} दिन |",
         f"| ताज़ा खबरें (manifest) | {news_count} |",
         f"| prompts/images (manifest) | {image_count} |",
         f"| verify Catbox URLs (manifest) | {verified_manifest} |",
@@ -149,39 +166,10 @@ def build() -> str:
         f"| GitHub में track image फ़ाइलें | {git_tracked_images()} |",
         f"| world_ai_images_uploaded tracker | {value_len(uploaded.get('items'))} |",
         "",
-        "## कुल इमेज स्टॉक (verify)",
-        "",
-        "| मेट्रिक | संख्या |",
-        "|---|---:|",
-        f"| कुल verify pool images | {len(verified_pool)} |",
-        f"| इसमें fresh-news manifest images | {len(manifest_verified)} |",
-        f"| अभी unused — पूरा verify pool | {verified_unused} |",
-        f"| अभी unused — fresh-news rotation | {manifest_unused} |",
-        f"| 1 बार इस्तेमाल | {usage.get(1, 0)} |",
-        f"| 2 बार इस्तेमाल | {usage.get(2, 0)} |",
-        f"| 3 बार इस्तेमाल | {usage.get(3, 0)} |",
-        f"| 4+ बार इस्तेमाल | {usage.get(4, 0)} |",
-        f"| कुल इस्तेमाल हुईं (verify) | {verified_used} |",
-        "",
-        f"## {DAILY_NEWS} न्यूज़/दिन के हिसाब से स्टॉक",
-        "",
-        "| हिसाब | बचा हुआ स्टॉक | दिन |",
-        "|---|---:|---:|",
+        f"नोट: पिछले 24 घंटे में वास्तविक usage (summary) {usage_24h} है; मुख्य सारांश परेश के तय किए {DAILY_NEWS} न्यूज़/दिन पर आधारित है।",
     ]
-    for images_per_news in IMAGES_PER_NEWS:
-        per_day = DAILY_NEWS * images_per_news
-        lines.append(
-            f"| पूरा verify pool, {images_per_news} image/न्यूज़ ({per_day}/दिन) | {verified_unused} | {verified_unused / per_day:.1f} दिन |"
-        )
-    for images_per_news in IMAGES_PER_NEWS:
-        per_day = DAILY_NEWS * images_per_news
-        lines.append(
-            f"| सिर्फ़ fresh-news rotation, {images_per_news} image/न्यूज़ ({per_day}/दिन) | {manifest_unused} | {manifest_unused / per_day:.1f} दिन |"
-        )
     lines.extend(
         [
-            "",
-            f"नोट: पिछले 24 घंटे में वास्तविक usage (summary) {usage_24h} है; ऊपर वाला हिसाब परेश के तय किए {DAILY_NEWS} न्यूज़/दिन पर आधारित है।",
             "",
             "## कैटेगरी वाइज़ verify URLs (पूरा pool)",
             "",
