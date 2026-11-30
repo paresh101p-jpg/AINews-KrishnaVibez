@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?](https://ainews.krishnavibez.in/articles/from-a-responding-robot-to-an-executing-agent-why-are-gulf-companies-b): From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?
 - [The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense](https://ainews.krishnavibez.in/articles/the-phantom-threat-rise-of-ai-driven-executive-impersonation-and-cyber-warfare): As deepfake video and voice scams bypass enterprise security, we examine the legal battles and the rise of autonomous cyber defense shielding global grids.
 - [State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)](https://ainews.krishnavibez.in/articles/state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no): State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)
 - [Baidu weighs first cash dividend as China’s tech giants face AI returns pressure](https://ainews.krishnavibez.in/articles/baidu-weighs-first-cash-dividend-as-china-s-tech-giants-face-ai-return): Baidu weighs first cash dividend as China’s tech giants face AI returns pressure
@@ -24,7 +25,6 @@
 - [U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says](https://ainews.krishnavibez.in/articles/u-s-should-tighten-access-to-ai-chips-if-they-re-in-bad-hands-trump-ad): U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says
 - [Samsung Prepares to Unveil Humanoid Robot Model](https://ainews.krishnavibez.in/articles/samsung-prepares-to-unveil-humanoid-robot-model): Samsung Prepares to Unveil Humanoid Robot Model
 - [The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-against-synthetic-deception-in-the-enterprise): As deepfake fraud hits corporate boardrooms, we examine the volatile shift between AI-driven cyber threats and the automated defense systems neutralizing
-- [The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models](https://ainews.krishnavibez.in/articles/the-dermatologist-standard-a-proposed-framework-for-evaluating-consume): The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

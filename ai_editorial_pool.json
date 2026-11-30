@@ -17854,7 +17854,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjRTQmJMeWl2Sk01ejU4V2Y1bjJLZ0V2UU5INXNpUnJhMlNkQ3g3Smd6Qlg5NjFVTS1vTjFDZTYzajhQcEVaX3gyME5XSldPeXF1VW5fNjJDQ1dlLWFrQ2dWRHdUNzZvejNsLU5rd01Wc2FtVkNuZVFVdGJtZWEzVUNjLXhrcGt5Sm4yMEFmWDhwemNEeFdXVg?oc=5",
-    "uploaded_at": "2026-11-30T09:06:28.925129+00:00"
+    "uploaded_at": "2026-11-30T09:06:28.925129+00:00",
+    "used_in_articles": [
+      "from-a-responding-robot-to-an-executing-agent-why-are-gulf-companies-b"
+    ],
+    "last_used_date": "2026-11-30T15:30:48.605401"
   },
   {
     "id": "ain_b2a3cf578d8d_img2",
