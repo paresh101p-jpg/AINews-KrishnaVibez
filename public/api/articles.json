@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Great Compute Partition: How Nations are Building Sovereign AI Clusters",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "November 30, 2026",
+    "url": "/articles/sovereign-ai-infrastructure-nations-race-for-compute-independence",
+    "excerpt": "Nations are racing to secure silicon independence through state-backed GPU clusters and strategic energy reserves to bypass global supply chain volatility.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny",
     "category": "BUSINESS & FINANCE",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/google-gemini-pro-thinking-benchmark-shift",
     "excerpt": "Google's new Gemini 2.0 Flash Thinking model delivers a massive leap in reasoning benchmarks, outperforming top-tier closed systems with test-time compute.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Beyond the 1GW Wall: Nvidia’s GB200 Clusters Meet the SMR Nuclear Revolution",

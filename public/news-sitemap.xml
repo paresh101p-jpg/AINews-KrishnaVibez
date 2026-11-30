@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T10:01:38.884938+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-11-30T11:01:48.777188+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/sovereign-ai-infrastructure-nations-race-for-compute-independence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T11:01:48+05:30</news:publication_date>
+      <news:title>The Great Compute Partition: How Nations are Building Sovereign AI Clusters</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Great Compute Partition: How Nations are Building Sovereign AI Clusters</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/venture-capital-pivot-the-150b-valuation-bottleneck-in-agentic-startups</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>Humanoid Workforce Hits the Factory Floor: Tesla and Unitree Scale Up in 2026</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-age-of-synthetic-deception-inside-the-multi-billion-dollar-deepfake-heist-epidemic</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T11:00:49+05:30</news:publication_date>
-      <news:title>The Age of Synthetic Deception: Inside the Multi-Billion Dollar Deepfake Heist</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Age of Synthetic Deception: Inside the Multi-Billion Dollar Deepfake Heist</image:title>
     </image:image>
   </url>
 </urlset>
