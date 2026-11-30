@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T16:30:42.760633+00:00",
+  "updated_at": "2026-11-30T17:30:43.275226+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -1244,7 +1244,8 @@
       "image_ids": [
         "ain_0a464d1f3e43_img1",
         "ain_0a464d1f3e43_img2"
-      ]
+      ],
+      "last_picked_at": "2026-11-30T17:30:43.245583+00:00"
     },
     "bc154396101a": {
       "news_key": "bc154396101a",
@@ -5704,9 +5705,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T11:03:00.433018+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "opinion-you-may-not-know-it-but-you-are-financing-the-a-i-boom"
+      ],
+      "last_used_date": "2026-11-30T17:30:43.275208+00:00",
       "uploaded_at": "2026-11-30T11:39:59.362688+00:00"
     },
     "ain_0a464d1f3e43_img2": {

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Opinion | You May Not Know It, but You Are Financing the A.I. Boom](https://ainews.krishnavibez.in/articles/opinion-you-may-not-know-it-but-you-are-financing-the-a-i-boom): Opinion | You May Not Know It, but You Are Financing the A.I. Boom
 - [Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets](https://ainews.krishnavibez.in/articles/nvidia-backed-sakana-ai-ceo-says-foundation-models-are-among-history-s): Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets
 - [From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?](https://ainews.krishnavibez.in/articles/from-a-responding-robot-to-an-executing-agent-why-are-gulf-companies-b): From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?
 - [The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense](https://ainews.krishnavibez.in/articles/the-phantom-threat-rise-of-ai-driven-executive-impersonation-and-cyber-warfare): As deepfake video and voice scams bypass enterprise security, we examine the legal battles and the rise of autonomous cyber defense shielding global grids.
@@ -24,7 +25,6 @@
 - [Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs](https://ainews.krishnavibez.in/articles/ramaphosa-heads-to-silicon-valley-to-secure-ai-investment-and-protect): Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs
 - [Justin Yifu Lin on How the Global South Can Catch Up](https://ainews.krishnavibez.in/articles/justin-yifu-lin-on-how-the-global-south-can-catch-up): Justin Yifu Lin on How the Global South Can Catch Up
 - [U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says](https://ainews.krishnavibez.in/articles/u-s-should-tighten-access-to-ai-chips-if-they-re-in-bad-hands-trump-ad): U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says
-- [Samsung Prepares to Unveil Humanoid Robot Model](https://ainews.krishnavibez.in/articles/samsung-prepares-to-unveil-humanoid-robot-model): Samsung Prepares to Unveil Humanoid Robot Model
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

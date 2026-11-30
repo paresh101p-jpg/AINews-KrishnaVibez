@@ -23014,7 +23014,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFabTBBRHhfYk9TSTZORnRnakdFT3g0eWNKMWhtTzJUSGNtQ1lPekp1QWZSTnBTYVJhM2hpQmlvTXFsT2F5TGM2ZWh6SzJxREZicE15WFZ6Q1ZpRTBpdks3VHYtX0FCRGtqT2d5SEZfTzR4cVBJUWh1MTlXbXRuc3VsVWFKZFhKejk2akphV1U?oc=5",
-    "uploaded_at": "2026-11-30T11:39:59.399829+00:00"
+    "uploaded_at": "2026-11-30T11:39:59.399829+00:00",
+    "used_in_articles": [
+      "opinion-you-may-not-know-it-but-you-are-financing-the-a-i-boom"
+    ],
+    "last_used_date": "2026-11-30T17:30:43.285582"
   },
   {
     "id": "ain_0a464d1f3e43_img2",
