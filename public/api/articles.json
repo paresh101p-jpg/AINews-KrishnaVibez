@@ -1,5 +1,14 @@
 [
   {
+    "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
+    "category": "SILICON & GPUS",
+    "date": "November 30, 2026",
+    "url": "/articles/u-s-should-tighten-access-to-ai-chips-if-they-re-in-bad-hands-trump-ad",
+    "excerpt": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Samsung Prepares to Unveil Humanoid Robot Model",
     "category": "ROBOTICS",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/the-dermatologist-standard-a-proposed-framework-for-evaluating-consume",
     "excerpt": "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "The Great Compute Partition: How Nations are Building Sovereign AI Clusters",

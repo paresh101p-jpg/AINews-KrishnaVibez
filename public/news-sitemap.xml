@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T14:00:49.349313+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-30T15:00:51.731195+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/u-s-should-tighten-access-to-ai-chips-if-they-re-in-bad-hands-trump-ad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:00:51+05:30</news:publication_date>
+      <news:title>U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/samsung-prepares-to-unveil-humanoid-robot-model</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>The $500K Context Engineer: Why Enterprises Are Pivoting Beyond Code</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-benchmark-shockwave-reasoning-scaling</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T14:00:52+05:30</news:publication_date>
-      <news:title>DeepSeek-R1 Shatters Open Weights Benchmarks with New Reasoning Architecture</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://files.catbox.moe/xu4y1i.jpg</image:loc>
-      <image:title>DeepSeek-R1 Shatters Open Weights Benchmarks with New Reasoning Architecture</image:title>
     </image:image>
   </url>
 </urlset>
