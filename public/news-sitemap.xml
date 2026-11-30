@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T15:24:26.735122+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-11-30T16:00:49.575482+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ramaphosa-heads-to-silicon-valley-to-secure-ai-investment-and-protect</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T16:00:49+05:30</news:publication_date>
+      <news:title>Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/justin-yifu-lin-on-how-the-global-south-can-catch-up</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Global Sovereignty Pivot: How Nations are Building Independent AI Clouds</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/silicon-valley-capex-scrutiny-investors-demand-roi-from-cloud-giants</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:00:09+05:30</news:publication_date>
-      <news:title>Wall Street Turns Bearish on $200B AI Capex Amid Stagnant Enterprise ROI Data</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Wall Street Turns Bearish on $200B AI Capex Amid Stagnant Enterprise ROI Data</image:title>
     </image:image>
   </url>
 </urlset>
