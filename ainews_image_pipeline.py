@@ -671,7 +671,7 @@ def inventory():
                 uses_24h += 1
         except Exception:
             pass
-    daily_rate = max(1, min(48, uses_24h or 24))
+    daily_rate = 24  # परेश ने तय किया: daily 24 news publish हो रही हैं
     by_cat = Counter(i["category"] for i in active)
     return {
         "generated_at": now_iso(),
