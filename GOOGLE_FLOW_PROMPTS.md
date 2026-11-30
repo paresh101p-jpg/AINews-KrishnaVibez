@@ -1,7 +1,7 @@
 # Google Flow Prompts - AINews (fresh batch)
 
-Generated: 2026-11-30T03:10:02.143187+00:00 | News: 50 | Prompts: 100
-Aspect ratio: 16:9 | Save each download as the exact `id` below + `.jpg` into `public/images/world_ai_news/`.
+Generated: 2026-11-30T07:37:01.456714+00:00 | News: 50 | Prompts: 100
+Aspect ratio: 16:9 | Save each download as the exact `id` below + `.jpg` into `E:\OpenCode\ainews-images`.
 
 ## Batches (20 prompts each)
 
@@ -11,620 +11,624 @@ Aspect ratio: 16:9 | Save each download as the exact `id` below + `.jpg` into `p
 - Batch 4: prompts 31.1 to 40.2 (20 images)
 - Batch 5: prompts 41.1 to 50.2 (20 images)
 
-## BUSINESS & FINANCE (14 images)
+## WORLD & GEOPOLITICS (10 images)
 
-### ain_834e99bd1574_img1 | news #1 | A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics
-Source: https://news.google.com/rss/articles/CBMikwFBVV95cUxQbm11MFlDSjhwZ2tKYzRhb2hwVkF4dGFrYlhTR1lYaXZSU2xGV2FmU3Jnd3FvbkNaMnZnMUdfdjZYZDc4WEFvb19URFhoSk1FSHlTXzRyakJxcmhfbE4wTFNwUzJRSjB4Y1dqNFR1T1U4R1NqT2E4Qk1PUnVPTVRtN1JJZjBwcDhMMHk3UlF5Zkt4c0U?oc=5
+### ain_c88ffae621d8_img1 | news #1 | Hong Kong finance chief says stability prized as Europe seeks diverse ties
+Source: https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGVfWVBjSTU0Y3RkSm93MG1EMTRsMGs2MXhENjY1NWNBM0gzVi1UUXJPODRvRFIwVjNBTERReVhDLS1ZR1ZYaDhPdkxBSnVJUFVUeS1nZHhuQU1sVWRaUW1IUTQyMllMOS1HOXpldTFnU0tJWkZiVncyZThDeGhQR3U3dnBza0VYVFg2ZGZieHFEekh3NTcwaXM5WGpES2xH?oc=5
 ```
-Cinematic editorial photograph illustrating this AI news story: A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+Cinematic editorial photograph illustrating this AI news story: Hong Kong finance chief says stability prized as Europe seeks diverse ties. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
 ```
 
-### ain_834e99bd1574_img2 | news #1 | A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics
-Source: https://news.google.com/rss/articles/CBMikwFBVV95cUxQbm11MFlDSjhwZ2tKYzRhb2hwVkF4dGFrYlhTR1lYaXZSU2xGV2FmU3Jnd3FvbkNaMnZnMUdfdjZYZDc4WEFvb19URFhoSk1FSHlTXzRyakJxcmhfbE4wTFNwUzJRSjB4Y1dqNFR1T1U4R1NqT2E4Qk1PUnVPTVRtN1JJZjBwcDhMMHk3UlF5Zkt4c0U?oc=5
+### ain_c88ffae621d8_img2 | news #1 | Hong Kong finance chief says stability prized as Europe seeks diverse ties
+Source: https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGVfWVBjSTU0Y3RkSm93MG1EMTRsMGs2MXhENjY1NWNBM0gzVi1UUXJPODRvRFIwVjNBTERReVhDLS1ZR1ZYaDhPdkxBSnVJUFVUeS1nZHhuQU1sVWRaUW1IUTQyMllMOS1HOXpldTFnU0tJWkZiVncyZThDeGhQR3U3dnBza0VYVFg2ZGZieHFEekh3NTcwaXM5WGpES2xH?oc=5
 ```
-Futuristic documentary wide shot visualizing this AI news story: A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+Futuristic documentary wide shot visualizing this AI news story: Hong Kong finance chief says stability prized as Europe seeks diverse ties. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
 ```
 
-### ain_2cbb90430c6f_img1 | news #18 | Financial firms to discuss expanding stock stabilization fund
-Source: https://news.google.com/rss/articles/CBMihAFBVV95cUxNU1gwMi1xdlRzQkpkN1dwcDdIUzRJXzBGMWR4V0c1VG5GLVlUZUJtSEFsRGRicEZ6QWpHbUh3Uk9nUXZnak40bWM1X09KWkxJOU1IWDJsTXAtVnlhRmJBSEFwYzV2TXVhSUsyYjZEbk1oWGUwSjcxWC1oWEN2eVg1cjg1c3U?oc=5
+### ain_bb26cb548ea9_img1 | news #20 | Artificial Intelligence, newspaper subscriptions help keep governments running
+Source: https://news.google.com/rss/articles/CBMihwJBVV95cUxNdW1zbUdtVnFRQUxuREVzZUM4ZEstVTdMWV81VGRhZVlaaURIcGxpbGs1b2hmbFNnQ0RBeWxoYUpnNWQ0cDluTkdtMExXQ0s5WTFIVmxQY3I1Y0MxQkVxOGM0U1FubU8ydW1PMUZmSmg5bFRpWnEyRTZ5cW9MVF91SU9vcHJWa042dzFPZ1ZHS2dfVWlvSzlLVHVibXlhTzUtNDR3ajlVWmFxUUNjemFoZWZSd1dxNlBFMWYtQ1F3TkVJc2pJTkpuM3E2VDlNZkF1aUtGQ00yWkNtTVlPbU1HdkZkZ3ZLVndhcllYSnRLTy1Kc2lpbzQxLVRlWGUxVXN2ajJ2Ri1uNNIBjAJBVV95cUxNZjBlbUFIeFRyWUtIYktSemozV3ZBREZUdWxLV2VBUFFmWnZRMXpOWjI4amlIMVNLdDZpZXpycG8zWUhETVJEd1JwLWViaGgzanBvdEtxT2hsZGtXYXFRVXRXN3pNUHFFRW8xZ1hROERWRkwyR0M2aW5JdTROWS16SzZYTlYtdlc2U0VlNndmZ3NxTzlHQzFVUndJelFVSEsweXl6U3RPRGg3X1FiMGFLSXJUWHZMdDg4Ry1QUUJDNEM4dVl2OGhtNTlWR0F1bWkyQUt5Wk1zVE5qX010QW5QZmhhRk1ZcEJyU3htR0d5X2JPTlU2V2ZRVEljSVNtTWJ3d0NfU21kS3pLS0Nh?oc=5
 ```
-Cinematic editorial photograph illustrating this AI news story: Financial firms to discuss expanding stock stabilization fund. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+Cinematic editorial photograph illustrating this AI news story: Artificial Intelligence, newspaper subscriptions help keep governments running. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
 ```
 
-### ain_2cbb90430c6f_img2 | news #18 | Financial firms to discuss expanding stock stabilization fund
-Source: https://news.google.com/rss/articles/CBMihAFBVV95cUxNU1gwMi1xdlRzQkpkN1dwcDdIUzRJXzBGMWR4V0c1VG5GLVlUZUJtSEFsRGRicEZ6QWpHbUh3Uk9nUXZnak40bWM1X09KWkxJOU1IWDJsTXAtVnlhRmJBSEFwYzV2TXVhSUsyYjZEbk1oWGUwSjcxWC1oWEN2eVg1cjg1c3U?oc=5
+### ain_bb26cb548ea9_img2 | news #20 | Artificial Intelligence, newspaper subscriptions help keep governments running
+Source: https://news.google.com/rss/articles/CBMihwJBVV95cUxNdW1zbUdtVnFRQUxuREVzZUM4ZEstVTdMWV81VGRhZVlaaURIcGxpbGs1b2hmbFNnQ0RBeWxoYUpnNWQ0cDluTkdtMExXQ0s5WTFIVmxQY3I1Y0MxQkVxOGM0U1FubU8ydW1PMUZmSmg5bFRpWnEyRTZ5cW9MVF91SU9vcHJWa042dzFPZ1ZHS2dfVWlvSzlLVHVibXlhTzUtNDR3ajlVWmFxUUNjemFoZWZSd1dxNlBFMWYtQ1F3TkVJc2pJTkpuM3E2VDlNZkF1aUtGQ00yWkNtTVlPbU1HdkZkZ3ZLVndhcllYSnRLTy1Kc2lpbzQxLVRlWGUxVXN2ajJ2Ri1uNNIBjAJBVV95cUxNZjBlbUFIeFRyWUtIYktSemozV3ZBREZUdWxLV2VBUFFmWnZRMXpOWjI4amlIMVNLdDZpZXpycG8zWUhETVJEd1JwLWViaGgzanBvdEtxT2hsZGtXYXFRVXRXN3pNUHFFRW8xZ1hROERWRkwyR0M2aW5JdTROWS16SzZYTlYtdlc2U0VlNndmZ3NxTzlHQzFVUndJelFVSEsweXl6U3RPRGg3X1FiMGFLSXJUWHZMdDg4Ry1QUUJDNEM4dVl2OGhtNTlWR0F1bWkyQUt5Wk1zVE5qX010QW5QZmhhRk1ZcEJyU3htR0d5X2JPTlU2V2ZRVEljSVNtTWJ3d0NfU21kS3pLS0Nh?oc=5
 ```
-Futuristic documentary wide shot visualizing this AI news story: Financial firms to discuss expanding stock stabilization fund. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+Futuristic documentary wide shot visualizing this AI news story: Artificial Intelligence, newspaper subscriptions help keep governments running. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
 ```
 
-### ain_cf651c26ee20_img1 | news #20 | Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28
-Source: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaW5mT3hvUDhkR0lDelZQRGJ3ZzMwVlFFZmF0cGVIZTdNbERLcHN5WVZzYzhZV0U2N2JXekJ3TWVnN2dVb2tBTThrcG00VGNzYzZ3MHc1NVptNHlib1g1UlA4Y2xPd2dnM3lVaWREWURiejVrWkpSenRrUkNQQWNTWVEtNXVGYlhLc1JhNUxhWjNXZDFnQmdhUEtKMjVkWi1LNC0yNmhuUHAxTFZ5dUx5ZXA5cmZCQXhzM1pWT180elJuTVlvemx0OA?oc=5
+### ain_08b3612fdd3a_img1 | news #28 | Baidu weighs first cash dividend as China’s tech giants face AI returns pressure
+Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxNekhSM1FPRXktd25EUG1Qd3h2b0M1dzVETXZRajNnLUNzaV81Nk1VZXlmOGZHN3NzSlN4cVRTSVFwcGo2OHVteFJ4LUs5NHc3Si15dXNiZ3hIVjhBOXF4RlVkUndGOUYtUFZuVEJOMWJsbjV3R1Q2Mm1vM0xWUDVNRVdIcjJpNU5BN0trcHpZNDRKRmRubnIzM19YQXRuVUV2aUNUTzhwUVlJYjR0RTJTbVdzN2lLSm5MWXfSAboBQVVfeXFMTkFWb0t0WFFPZUFGZFNweUFFZmRXR3R4NmlGWlVtQkZrQUpyNGdoWmFPcVlBMkdSUkh2aENGV0dhVGd1U2ptTHlQRHNoWURkQWJzcDNES0NRcjUwNWY0LWpMQWFyaVJrRGFQcHNWNTFKUDZac1FmOTNMN21yT3N4VTRCTHlfWUsxakpERHZpaUVNZ0pSRUtuaksyekJ1RDhvbGpzR2lDbXBYTlh4STdTaXBva2JKZVVud29n?oc=5
 ```
-Cinematic editorial photograph illustrating this AI news story: Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+Cinematic editorial photograph illustrating this AI news story: Baidu weighs first cash dividend as China’s tech giants face AI returns pressure. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
 ```
 
-### ain_cf651c26ee20_img2 | news #20 | Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28
-Source: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaW5mT3hvUDhkR0lDelZQRGJ3ZzMwVlFFZmF0cGVIZTdNbERLcHN5WVZzYzhZV0U2N2JXekJ3TWVnN2dVb2tBTThrcG00VGNzYzZ3MHc1NVptNHlib1g1UlA4Y2xPd2dnM3lVaWREWURiejVrWkpSenRrUkNQQWNTWVEtNXVGYlhLc1JhNUxhWjNXZDFnQmdhUEtKMjVkWi1LNC0yNmhuUHAxTFZ5dUx5ZXA5cmZCQXhzM1pWT180elJuTVlvemx0OA?oc=5
+### ain_08b3612fdd3a_img2 | news #28 | Baidu weighs first cash dividend as China’s tech giants face AI returns pressure
+Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxNekhSM1FPRXktd25EUG1Qd3h2b0M1dzVETXZRajNnLUNzaV81Nk1VZXlmOGZHN3NzSlN4cVRTSVFwcGo2OHVteFJ4LUs5NHc3Si15dXNiZ3hIVjhBOXF4RlVkUndGOUYtUFZuVEJOMWJsbjV3R1Q2Mm1vM0xWUDVNRVdIcjJpNU5BN0trcHpZNDRKRmRubnIzM19YQXRuVUV2aUNUTzhwUVlJYjR0RTJTbVdzN2lLSm5MWXfSAboBQVVfeXFMTkFWb0t0WFFPZUFGZFNweUFFZmRXR3R4NmlGWlVtQkZrQUpyNGdoWmFPcVlBMkdSUkh2aENGV0dhVGd1U2ptTHlQRHNoWURkQWJzcDNES0NRcjUwNWY0LWpMQWFyaVJrRGFQcHNWNTFKUDZac1FmOTNMN21yT3N4VTRCTHlfWUsxakpERHZpaUVNZ0pSRUtuaksyekJ1RDhvbGpzR2lDbXBYTlh4STdTaXBva2JKZVVud29n?oc=5
 ```
-Futuristic documentary wide shot visualizing this AI news story: Industry Seeks Manufacturing Incentives, AI Funding and MSME Support Ahead of Union Budget 2027-28. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+Futuristic documentary wide shot visualizing this AI news story: Baidu weighs first cash dividend as China’s tech giants face AI returns pressure. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
 ```
 
-### ain_4fe0e75af0e7_img1 | news #21 | AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor
-Source: https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmlibkFoRkxXX1hsR3dibHlXZVZzdndYUEFBYThjRmVHeXJmdzJOcWduTnh6UEZhbThKVjh3ZTNYSVFsMkNBTU45Y2tMMU0xVE9GYThDc1dMamNfU3M5cUVzdnBQdWwtdkVBMWVpaDQwRnhDaV9lcDRHQkxHVzA2SUE5QmpTWE4xa3ZELWtSQ05idktUXzI0QUltdVV3aGZDU0xsNUFpTGVzME1tSEpNZXY3dkNxV0VzN3JudmVqT0daZkJwSXN1UlhEX29PeG5hYjI3aFEwa2JieU5qUnhJbTNn0gHiAUFVX3lxTE8yaWJuQWhGTFdfWGxHd2JseVdlVnN2d1hQQUFhOGNGZUd5cmZ3Mk5xZ25OeHpQRmFtOEpWOHdlM1hJUWwyQ0FNTjlja0wxTTFUT0ZhOENzV0xqY19TczlxRXN2cFB1bC12RUExZWloNDBGeENpX2VwNEdCTEdXMDZJQTlCalNYTjFrdkQta1JDTmJ2S1RfMjRBSW11VXdoZkNTTGw1QWlMZXMwTW1ISk1ldjd2Q3FXRXM3cm52ZWpPR1pmQnBJc3VSWERfb094bmFiMjdoUTBrYmJ5TmpSeEltM2c?oc=5
+### ain_170c9700ab95_img1 | news #38 | Africa’s legal sovereignty in the age of AI
+Source: https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1Jc3pFOUZGWGU3dVdLc1dXYzNSVnhmMDFOOEJKQ0JWSkRSQjJXYzhtMHBlTl9mTDN1YXZPRHFQX3FINVU0VldiT0VOUmszQmZ2UjNCWHhqRmhOQXlKMFNwTkk1MmRJalBkQ0ZwOWh3aGozanZFZEZ6d3EwNTE4S1ZFTVFNUEFYZjk4dEdMTWZ0eG5Kc2c?oc=5
 ```
-Cinematic editorial photograph illustrating this AI news story: AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+Cinematic editorial photograph illustrating this AI news story: Africa’s legal sovereignty in the age of AI. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
 ```
 
-### ain_4fe0e75af0e7_img2 | news #21 | AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor
-Source: https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmlibkFoRkxXX1hsR3dibHlXZVZzdndYUEFBYThjRmVHeXJmdzJOcWduTnh6UEZhbThKVjh3ZTNYSVFsMkNBTU45Y2tMMU0xVE9GYThDc1dMamNfU3M5cUVzdnBQdWwtdkVBMWVpaDQwRnhDaV9lcDRHQkxHVzA2SUE5QmpTWE4xa3ZELWtSQ05idktUXzI0QUltdVV3aGZDU0xsNUFpTGVzME1tSEpNZXY3dkNxV0VzN3JudmVqT0daZkJwSXN1UlhEX29PeG5hYjI3aFEwa2JieU5qUnhJbTNn0gHiAUFVX3lxTE8yaWJuQWhGTFdfWGxHd2JseVdlVnN2d1hQQUFhOGNGZUd5cmZ3Mk5xZ25OeHpQRmFtOEpWOHdlM1hJUWwyQ0FNTjlja0wxTTFUT0ZhOENzV0xqY19TczlxRXN2cFB1bC12RUExZWloNDBGeENpX2VwNEdCTEdXMDZJQTlCalNYTjFrdkQta1JDTmJ2S1RfMjRBSW11VXdoZkNTTGw1QWlMZXMwTW1ISk1ldjd2Q3FXRXM3cm52ZWpPR1pmQnBJc3VSWERfb094bmFiMjdoUTBrYmJ5TmpSeEltM2c?oc=5
+### ain_170c9700ab95_img2 | news #38 | Africa’s legal sovereignty in the age of AI
+Source: https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1Jc3pFOUZGWGU3dVdLc1dXYzNSVnhmMDFOOEJKQ0JWSkRSQjJXYzhtMHBlTl9mTDN1YXZPRHFQX3FINVU0VldiT0VOUmszQmZ2UjNCWHhqRmhOQXlKMFNwTkk1MmRJalBkQ0ZwOWh3aGozanZFZEZ6d3EwNTE4S1ZFTVFNUEFYZjk4dEdMTWZ0eG5Kc2c?oc=5
 ```
-Futuristic documentary wide shot visualizing this AI news story: AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+Futuristic documentary wide shot visualizing this AI news story: Africa’s legal sovereignty in the age of AI. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
 ```
 
-### ain_0f25abaa1d5c_img1 | news #22 | Britain’s national supercomputer shut down after funding cut
-Source: https://news.google.com/rss/articles/CBMirAFBVV95cUxONE0zdlBrcHh3XzRwcVdRSUp3ajc5TFF0Z2NqYW5TT0FuRXlqM3o5SlVKYnVqNno2RnZyclFKVEQ0RlQxdzRFMkNOQ3l2Um9BUXhNZTFvb0MxVHhoeUYyMUNXZElVT1ZSNVpVb05XbndVYVQxLWdFdUJDUXZJTW1BRWtKaDJia2VwTHpEX2ZKNTJOMEdacWVRbzN4TlU2d01KWFF1eGRtTjVVWEhF?oc=5
+### ain_1a1b8f4c707f_img1 | news #40 | Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
+Source: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeVpQZnMxb2ZzWjh0Um5xdVZ2dGhqT3NUeWphdGhudUQ5bWxvcWZfVHF2bkVqRW16WjFhaklFWTNPOUl4NUpDeUNqaFRna2Y0Nm1QSFJOTkdSM05WWjJ0MW9FZVdfR0V5WWt3UFBUTlZXS0dUeUp5UVhwZ1VabGNXZm51Nmljb21IS0NnWVl4ZFhmbHVSUlVIMzV2eHNaYllta3pEbm5MaVdaR1Z6UDVpc205Vi0wanVGMXh0dVNhMzBRT2k2T0JzaHUxNngzYndwMEtjVi1jMHdmOEs5SFBsUVA2R25hWHNiaUE?oc=5
 ```
-Cinematic editorial photograph illustrating this AI news story: Britain’s national supercomputer shut down after funding cut. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+Cinematic editorial photograph illustrating this AI news story: Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
 ```
 
-### ain_0f25abaa1d5c_img2 | news #22 | Britain’s national supercomputer shut down after funding cut
-Source: https://news.google.com/rss/articles/CBMirAFBVV95cUxONE0zdlBrcHh3XzRwcVdRSUp3ajc5TFF0Z2NqYW5TT0FuRXlqM3o5SlVKYnVqNno2RnZyclFKVEQ0RlQxdzRFMkNOQ3l2Um9BUXhNZTFvb0MxVHhoeUYyMUNXZElVT1ZSNVpVb05XbndVYVQxLWdFdUJDUXZJTW1BRWtKaDJia2VwTHpEX2ZKNTJOMEdacWVRbzN4TlU2d01KWFF1eGRtTjVVWEhF?oc=5
+### ain_1a1b8f4c707f_img2 | news #40 | Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
+Source: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeVpQZnMxb2ZzWjh0Um5xdVZ2dGhqT3NUeWphdGhudUQ5bWxvcWZfVHF2bkVqRW16WjFhaklFWTNPOUl4NUpDeUNqaFRna2Y0Nm1QSFJOTkdSM05WWjJ0MW9FZVdfR0V5WWt3UFBUTlZXS0dUeUp5UVhwZ1VabGNXZm51Nmljb21IS0NnWVl4ZFhmbHVSUlVIMzV2eHNaYllta3pEbm5MaVdaR1Z6UDVpc205Vi0wanVGMXh0dVNhMzBRT2k2T0JzaHUxNngzYndwMEtjVi1jMHdmOEs5SFBsUVA2R25hWHNiaUE?oc=5
 ```
-Futuristic documentary wide shot visualizing this AI news story: Britain’s national supercomputer shut down after funding cut. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_1be10dae2ab4_img1 | news #23 | Market volatility expanding amid AI uncertainties: financial authorities
-Source: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3c0ZWlJS3hfN2w3VHg0RWdsUHFRYzJMMDZXZWkyajZheXNnTFk1RXRJVlZsYzkwNUlqc1VCWFhoSHFDVXJNQllDV1REaFhtcFQxZ1hoVTMyTHhpM2NSLThRbk5KNTgzUVFpXzlPNjlHNXFGNmRlS2xDdnd0WmQtalB6V2NuQkJEUjZmS005Y2p0MmhVQW5pQ195dldyUXg2NzVXOGJyS0I5YUt2a0xscXZfRUVhNEZZ0gG-AUFVX3lxTFBaNWhLdzJLc1ljSmJ0RzhQRXE0NkRkZmZFVG5abUV3Y1hHanNWRlBpcXhhRkJ1WHgwTnRfaTBodWZELUZYc2VwRUxReFBhY3VYM3hpSm5mYVJUWUF5RUIxY0syUDNRUHFDN1h1WmY3NU9DQi0xVGFtaUNzVDM5azdsMEsteGw3OXc0dExGT1UzcEh0QjI3REZ3cW5QZVE1b0I5cXMtdW15SVdJU05wdDFiMDBYVjRnTUJqcUtIYWc?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Market volatility expanding amid AI uncertainties: financial authorities. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_1be10dae2ab4_img2 | news #23 | Market volatility expanding amid AI uncertainties: financial authorities
-Source: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3c0ZWlJS3hfN2w3VHg0RWdsUHFRYzJMMDZXZWkyajZheXNnTFk1RXRJVlZsYzkwNUlqc1VCWFhoSHFDVXJNQllDV1REaFhtcFQxZ1hoVTMyTHhpM2NSLThRbk5KNTgzUVFpXzlPNjlHNXFGNmRlS2xDdnd0WmQtalB6V2NuQkJEUjZmS005Y2p0MmhVQW5pQ195dldyUXg2NzVXOGJyS0I5YUt2a0xscXZfRUVhNEZZ0gG-AUFVX3lxTFBaNWhLdzJLc1ljSmJ0RzhQRXE0NkRkZmZFVG5abUV3Y1hHanNWRlBpcXhhRkJ1WHgwTnRfaTBodWZELUZYc2VwRUxReFBhY3VYM3hpSm5mYVJUWUF5RUIxY0syUDNRUHFDN1h1WmY3NU9DQi0xVGFtaUNzVDM5azdsMEsteGw3OXc0dExGT1UzcEh0QjI3REZ3cW5QZVE1b0I5cXMtdW15SVdJU05wdDFiMDBYVjRnTUJqcUtIYWc?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Market volatility expanding amid AI uncertainties: financial authorities. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_7d679612e33a_img1 | news #50 | AI can generate $600-700 billion in economic value for SME sector: RBI Governor Sanjay Malhotra
-Source: https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdVR6dFVlVkNpRXY2UWN3dWNkRkJXa1ZfTFFHWlNyUGZ6VGpsUkFieWhKdnVDcE56UjdFQVhnMHU3ZHFtdjI2d2xvOWs5UE81V3kwaGVuZ0dmVTh6LTNNYnpYX05Ecm1xU0owaDlNU21pQThkSC15N0pzM0tGbUs2dlYxYWhpdHUtRi05MUE2Y2tZeEEyQ2tJMnBwWDR1WDFVTGtIcWU5U1lLVlhNN2xzck1BclNjRmFwcE80OXYydGo3SUZhd2U1MkRUSnZpdXRSLU5NNEVLankyejZhMW9CQVNYU1czQTJfU0diZ1RKdm9pQVdteGZKOGk0TnVoSlYyVFFDZVNyUzjSAYICQVVfeXFMTXFMTXpxQmJ6UTBIM1ZpUWNjcjdTSmxiMzBITTZraFlhYVhxREdLaXZUdTFpejcyRW1OMGVta19ySnBuLUR3VXg2UUN2WEVSaWtOWVBQaDV4UThtVU1ZNmItWDNqZE0wNzRRUFJMT1JseDNtRXZCWWl0bklNajRYVjhnRWxQSEhjNWd5cjFqWi14ZGNJT3E2MGJQa1VTZVh2NFZmRm0xYUEtT3JJQkt1RG0wYmZRNDNNZlVIYmZtVFpsNGI3UzJkamItbzk4a0x6VTdickpRaDlRRDRHcnJyUGZqRm1aSU1WWnRGSUVOdjhEdDFmWDFIdDJWajc2b3VWaWtn?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: AI can generate $600-700 billion in economic value for SME sector: RBI Governor Sanjay Malhotra. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_7d679612e33a_img2 | news #50 | AI can generate $600-700 billion in economic value for SME sector: RBI Governor Sanjay Malhotra
-Source: https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdVR6dFVlVkNpRXY2UWN3dWNkRkJXa1ZfTFFHWlNyUGZ6VGpsUkFieWhKdnVDcE56UjdFQVhnMHU3ZHFtdjI2d2xvOWs5UE81V3kwaGVuZ0dmVTh6LTNNYnpYX05Ecm1xU0owaDlNU21pQThkSC15N0pzM0tGbUs2dlYxYWhpdHUtRi05MUE2Y2tZeEEyQ2tJMnBwWDR1WDFVTGtIcWU5U1lLVlhNN2xzck1BclNjRmFwcE80OXYydGo3SUZhd2U1MkRUSnZpdXRSLU5NNEVLankyejZhMW9CQVNYU1czQTJfU0diZ1RKdm9pQVdteGZKOGk0TnVoSlYyVFFDZVNyUzjSAYICQVVfeXFMTXFMTXpxQmJ6UTBIM1ZpUWNjcjdTSmxiMzBITTZraFlhYVhxREdLaXZUdTFpejcyRW1OMGVta19ySnBuLUR3VXg2UUN2WEVSaWtOWVBQaDV4UThtVU1ZNmItWDNqZE0wNzRRUFJMT1JseDNtRXZCWWl0bklNajRYVjhnRWxQSEhjNWd5cjFqWi14ZGNJT3E2MGJQa1VTZVh2NFZmRm0xYUEtT3JJQkt1RG0wYmZRNDNNZlVIYmZtVFpsNGI3UzJkamItbzk4a0x6VTdickpRaDlRRDRHcnJyUGZqRm1aSU1WWnRGSUVOdjhEdDFmWDFIdDJWajc2b3VWaWtn?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: AI can generate $600-700 billion in economic value for SME sector: RBI Governor Sanjay Malhotra. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## JOBS & CAREERS (18 images)
-
-### ain_8b699484b9b3_img1 | news #2 | AI threatens one million jobs in Israel, with high-tech workers among the most exposed
-Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYR1RZZ3FCUjBXbm1RaTVwWXlkOERRblJjdlk3NjkxLXF3ancxdTdUNEV3YUJZeGtNUENvVllCS29Ld0xRTXNLak1uYXhFQkpTbU5DaFllcGM5OXZhS0V2SHhZWFF5QTg?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: AI threatens one million jobs in Israel, with high-tech workers among the most exposed. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_8b699484b9b3_img2 | news #2 | AI threatens one million jobs in Israel, with high-tech workers among the most exposed
-Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYR1RZZ3FCUjBXbm1RaTVwWXlkOERRblJjdlk3NjkxLXF3ancxdTdUNEV3YUJZeGtNUENvVllCS29Ld0xRTXNLak1uYXhFQkpTbU5DaFllcGM5OXZhS0V2SHhZWFF5QTg?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: AI threatens one million jobs in Israel, with high-tech workers among the most exposed. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_2b48e5646d7a_img1 | news #8 | SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry
-Source: https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_2b48e5646d7a_img2 | news #8 | SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry
-Source: https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_d254b564f913_img1 | news #9 | PUBLIC NEWS SERVICE: Indiana touted as ideal spot to meet labor supply demand for tech jobs
-Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHJMazhjdnpJZHNSRzF0dXIyVjU5dFZZamR6eG5aVjdjamRoNDVDRXZpSXd1OHJpTnl4dXdCbkhLMGJhSFZPaDhBOUtWUl83bUNBakE0ZjIzcHRLaktjakNMYWY2ZkZxVklHOEF6eXRPUGRiRGx4Z0NMQlRHS01WMlg0YnNTUVUwOHdhTkdXV1oyczBzQUt1TVNwYlMwV0Q4Nl9OcXRUVEhNVzlZRUVKNUs4bWtEc0dzQmc?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: PUBLIC NEWS SERVICE: Indiana touted as ideal spot to meet labor supply demand for tech jobs. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_d254b564f913_img2 | news #9 | PUBLIC NEWS SERVICE: Indiana touted as ideal spot to meet labor supply demand for tech jobs
-Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHJMazhjdnpJZHNSRzF0dXIyVjU5dFZZamR6eG5aVjdjamRoNDVDRXZpSXd1OHJpTnl4dXdCbkhLMGJhSFZPaDhBOUtWUl83bUNBakE0ZjIzcHRLaktjakNMYWY2ZkZxVklHOEF6eXRPUGRiRGx4Z0NMQlRHS01WMlg0YnNTUVUwOHdhTkdXV1oyczBzQUt1TVNwYlMwV0Q4Nl9OcXRUVEhNVzlZRUVKNUs4bWtEc0dzQmc?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: PUBLIC NEWS SERVICE: Indiana touted as ideal spot to meet labor supply demand for tech jobs. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_6436e6d50890_img1 | news #10 | We opened doors to finance jobs. Now we must change who gets to the top
-Source: https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2dkRy1hOTZyRmFqUEtRQi1GdTg3ZXFhc1pEcXJiakFWSFdmUmZlVXVXWlpsbzNrS0ZzMWZzVGFfLWdJT2tLTjExbVVLdzZXb0tDcWlkcjU3RHdXVVhoLUEtZUJpNFVKblZnVnZqMDRXMEd4b2JwS2ZXNzhUekRHVEt1dmtnbndUNjhKMEk4THMwb29KZXhSRmJYSnRVRDNnbjVFNFE0aGJ1TXcyZVdsYU5UZw?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: We opened doors to finance jobs. Now we must change who gets to the top. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_6436e6d50890_img2 | news #10 | We opened doors to finance jobs. Now we must change who gets to the top
-Source: https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2dkRy1hOTZyRmFqUEtRQi1GdTg3ZXFhc1pEcXJiakFWSFdmUmZlVXVXWlpsbzNrS0ZzMWZzVGFfLWdJT2tLTjExbVVLdzZXb0tDcWlkcjU3RHdXVVhoLUEtZUJpNFVKblZnVnZqMDRXMEd4b2JwS2ZXNzhUekRHVEt1dmtnbndUNjhKMEk4THMwb29KZXhSRmJYSnRVRDNnbjVFNFE0aGJ1TXcyZVdsYU5UZw?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: We opened doors to finance jobs. Now we must change who gets to the top. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_446c907f57d9_img1 | news #12 | AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds
-Source: https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0gxZGFsbVd3SVFhN0M0eHBLd1kyMmpDS0lXeDYtM2V6Qi1ZZGQ3YTdpcDI2MVRaTno1M0d0X0UzUm9qZUd3d1ZKYk5vREZ5WlNfWWMwNDdsOE1WZ2tRYy00WXlHbDJiRUNMRTh4OUphSlBybEY3eGVvMzdIRXBnbnQ4SkVpb3RVSHF1akNSMzlPOHlpeWpDcmlkWElIYjNvd1NlaTVleWp3NjNuVDdLUS1PMTLSAbQBQVVfeXFMUGNIMWRhbG1Xd0lRYTdDNHhwS3dZMjJqQ0tJV3g2LTNlekItWWRkN2E3aXAyNjFUWk56NTNHdF9FM1JvamVHd3dWSmJOb0RGeVpTX1ljMDQ3bDhNVmdrUWMtNFl5R2wyYkVDTEU4eDlKYUpQcmxGN3hlbzM3SEVwZ250OEpFaW90VUhxdWpDUjM5Tzh5aXlqQ3JpZFhJSGIzb3dTZWk1ZXlqdzYzblQ3S1EtTzEy?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_446c907f57d9_img2 | news #12 | AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds
-Source: https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0gxZGFsbVd3SVFhN0M0eHBLd1kyMmpDS0lXeDYtM2V6Qi1ZZGQ3YTdpcDI2MVRaTno1M0d0X0UzUm9qZUd3d1ZKYk5vREZ5WlNfWWMwNDdsOE1WZ2tRYy00WXlHbDJiRUNMRTh4OUphSlBybEY3eGVvMzdIRXBnbnQ4SkVpb3RVSHF1akNSMzlPOHlpeWpDcmlkWElIYjNvd1NlaTVleWp3NjNuVDdLUS1PMTLSAbQBQVVfeXFMUGNIMWRhbG1Xd0lRYTdDNHhwS3dZMjJqQ0tJV3g2LTNlekItWWRkN2E3aXAyNjFUWk56NTNHdF9FM1JvamVHd3dWSmJOb0RGeVpTX1ljMDQ3bDhNVmdrUWMtNFl5R2wyYkVDTEU4eDlKYUpQcmxGN3hlbzM3SEVwZ250OEpFaW90VUhxdWpDUjM5Tzh5aXlqQ3JpZFhJSGIzb3dTZWk1ZXlqdzYzblQ3S1EtTzEy?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_5f012a8b2fff_img1 | news #14 | INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation
-Source: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMUNiWUktY2dITXIxQkpjTi1UUFBzckVvcjh3OEtJX1kwZFVHeWpoTnU1bGFEa0pnNTVmZU5fVHJialRQMDFGWTkxUGRWTEpqWmk3bEJwbV9faDY0aEVQTTA0UXFza2lYcUYxVlZsZEJhUTB0RnhDX2VXRndVTzl5X0luUmNRNHpWRDVoUTVFODQ0eXlld0F2SjVOa1JZbV9EUnhqSDNQNWxxZjdDVjI4NFh6T2xaVGpVYzUxYmVrRHF1VTV5bGZ4UmJvdTVzcTMtQm05ZUY5SkNYZDhZSDJlN19DZmlDdU8y?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_5f012a8b2fff_img2 | news #14 | INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation
-Source: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMUNiWUktY2dITXIxQkpjTi1UUFBzckVvcjh3OEtJX1kwZFVHeWpoTnU1bGFEa0pnNTVmZU5fVHJialRQMDFGWTkxUGRWTEpqWmk3bEJwbV9faDY0aEVQTTA0UXFza2lYcUYxVlZsZEJhUTB0RnhDX2VXRndVTzl5X0luUmNRNHpWRDVoUTVFODQ0eXlld0F2SjVOa1JZbV9EUnhqSDNQNWxxZjdDVjI4NFh6T2xaVGpVYzUxYmVrRHF1VTV5bGZ4UmJvdTVzcTMtQm05ZUY5SkNYZDhZSDJlN19DZmlDdU8y?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_a57ae6167a8c_img1 | news #42 | SAP prepares for AI era with major job cuts: Bloomberg
-Source: https://news.google.com/rss/articles/CBMiakFVX3lxTE5EZzhPVjAyX1ZhbTh0bEtrQ3lLb2VPMk5HaWxvQTFkTTR0RFNFMWVHcnB6TXAzTE40cnNtV2xNdG03S1ltdklBSnByV2VObUFUNE9XYkRaMUpyWlRGcU03Snl1WTVuc3hFbHc?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: SAP prepares for AI era with major job cuts: Bloomberg. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_a57ae6167a8c_img2 | news #42 | SAP prepares for AI era with major job cuts: Bloomberg
-Source: https://news.google.com/rss/articles/CBMiakFVX3lxTE5EZzhPVjAyX1ZhbTh0bEtrQ3lLb2VPMk5HaWxvQTFkTTR0RFNFMWVHcnB6TXAzTE40cnNtV2xNdG03S1ltdklBSnByV2VObUFUNE9XYkRaMUpyWlRGcU03Snl1WTVuc3hFbHc?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: SAP prepares for AI era with major job cuts: Bloomberg. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_a97c42c532d1_img1 | news #45 | Meta Backs Two Nigerian Startups Building Solutions for Jobs and Education
-Source: https://news.google.com/rss/articles/CBMingFBVV95cUxNYTdvWUlraUE5MjhMYmY0dHFva2RtTXU4V3VuQ09BdWFJaThXS1JfenBGNG5zZzEzRTdsZUVQT1ZoLVNKMWNjZXVVNGJPbENQUWpZNy1hU2l0cDRnSUh1V19pMmgyMDk5YXZjc1kxaWxiWUdXX3pYbWROOHpsaDAxckFRUzRzYmxfYU1tN0xEZnB5cTBpbGhzcjd5WXhSZw?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Meta Backs Two Nigerian Startups Building Solutions for Jobs and Education. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_a97c42c532d1_img2 | news #45 | Meta Backs Two Nigerian Startups Building Solutions for Jobs and Education
-Source: https://news.google.com/rss/articles/CBMingFBVV95cUxNYTdvWUlraUE5MjhMYmY0dHFva2RtTXU4V3VuQ09BdWFJaThXS1JfenBGNG5zZzEzRTdsZUVQT1ZoLVNKMWNjZXVVNGJPbENQUWpZNy1hU2l0cDRnSUh1V19pMmgyMDk5YXZjc1kxaWxiWUdXX3pYbWROOHpsaDAxckFRUzRzYmxfYU1tN0xEZnB5cTBpbGhzcjd5WXhSZw?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Meta Backs Two Nigerian Startups Building Solutions for Jobs and Education. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_50075089db31_img1 | news #46 | Canadian Economy Faces GDP, Bank Earnings and Jobs Tests
-Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JcU9LZi1maDRlSVFZNVBQVzE3ZDdDb0VSTDk5ZW1jeWh6eUpheTZ2MVd1ZFE2WlZ1b0NqYUJXb0pqVWp4ZjdSeXJlUW5BeE4wUHpMWGNETXZGVUpQZENTN3FodzhlQWM?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Canadian Economy Faces GDP, Bank Earnings and Jobs Tests. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_50075089db31_img2 | news #46 | Canadian Economy Faces GDP, Bank Earnings and Jobs Tests
-Source: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JcU9LZi1maDRlSVFZNVBQVzE3ZDdDb0VSTDk5ZW1jeWh6eUpheTZ2MVd1ZFE2WlZ1b0NqYUJXb0pqVWp4ZjdSeXJlUW5BeE4wUHpMWGNETXZGVUpQZENTN3FodzhlQWM?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Canadian Economy Faces GDP, Bank Earnings and Jobs Tests. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## FRONTIER LLMS (22 images)
-
-### ain_65ab69aeb384_img1 | news #3 | AI and the New Economy: Why 2027 Matters
-Source: https://news.google.com/rss/articles/CBMiekFVX3lxTFBzZ3JlVjUyc3FtLTFWY00tZW5sRTZxMVZpZEsyODdBS1JOQ09uaEYzSUJ1bG5GX2E2OVg4Vnl3VGp6c0RWc0ptd2kzM2VYZG9jbzNTdEVkN0VKTVFWRDZFLTNDR2xZaUN0VmU1ZHhnYkNzNVlzUVpyZlpR?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: AI and the New Economy: Why 2027 Matters. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_65ab69aeb384_img2 | news #3 | AI and the New Economy: Why 2027 Matters
-Source: https://news.google.com/rss/articles/CBMiekFVX3lxTFBzZ3JlVjUyc3FtLTFWY00tZW5sRTZxMVZpZEsyODdBS1JOQ09uaEYzSUJ1bG5GX2E2OVg4Vnl3VGp6c0RWc0ptd2kzM2VYZG9jbzNTdEVkN0VKTVFWRDZFLTNDR2xZaUN0VmU1ZHhnYkNzNVlzUVpyZlpR?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: AI and the New Economy: Why 2027 Matters. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_189920f8f4ee_img1 | news #11 | Justin Yifu Lin on How the Global South Can Catch Up
-Source: https://news.google.com/rss/articles/CBMib0FVX3lxTE9tQTFLQ2lpS2dDSVNkWnE3M2lScGllWHlMUEltZkVqUEZWbzBqWGZGT1FYQ0haR01UOHRkZllwaXlTSlBMRUdqZmFMcURUUURqM1JuY2xJNFFmN0M2NTVxM0RGMF9mZy1LcnBCQzRMQQ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Justin Yifu Lin on How the Global South Can Catch Up. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_189920f8f4ee_img2 | news #11 | Justin Yifu Lin on How the Global South Can Catch Up
-Source: https://news.google.com/rss/articles/CBMib0FVX3lxTE9tQTFLQ2lpS2dDSVNkWnE3M2lScGllWHlMUEltZkVqUEZWbzBqWGZGT1FYQ0haR01UOHRkZllwaXlTSlBMRUdqZmFMcURUUURqM1JuY2xJNFFmN0M2NTVxM0RGMF9mZy1LcnBCQzRMQQ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Justin Yifu Lin on How the Global South Can Catch Up. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_fa1968055814_img1 | news #13 | Artificial Intelligence as a Catalyst for Poverty Reduction and Inclusive Economic Growth in Ghana
-Source: https://news.google.com/rss/articles/CBMimwFBVV95cUxORXQ3ckFNUDZlQ0kzV1lpZnpkdEtnc2dGNDhFd1hEMkVaQTdSdDFaTTZEb3ducWFyZEJvcWRuUTB2Q1ZuT2RlSzdNNGc4YUhEVHptNEdTcS1JRWt2MUVvU0g4MVdsWEtoTjJaeEhhNDhna1NERXhkUVhRSTNTeW5fd29wZ282WU5jOUxRMVpvdkFwdl9jZ01VRU9VQdIBmgFBVV95cUxNb2M0UUhYY3k1WW43bGNtUGp3dGtlczlaOVpybE9odnlHNDhTeHQwd3NES01YaldKYWhrRHFBT1pEdUFrZmRXei10c1RFM2dKaTUtejh0M1lIeWZmaHZWdFExM25qVENYbzdIbDVHbktxVFlXak54cWNNSjJISnJCTWxmZkJsNHI2YXhmTDlDNE1Kc1BhV05lSVl3?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Artificial Intelligence as a Catalyst for Poverty Reduction and Inclusive Economic Growth in Ghana. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_fa1968055814_img2 | news #13 | Artificial Intelligence as a Catalyst for Poverty Reduction and Inclusive Economic Growth in Ghana
-Source: https://news.google.com/rss/articles/CBMimwFBVV95cUxORXQ3ckFNUDZlQ0kzV1lpZnpkdEtnc2dGNDhFd1hEMkVaQTdSdDFaTTZEb3ducWFyZEJvcWRuUTB2Q1ZuT2RlSzdNNGc4YUhEVHptNEdTcS1JRWt2MUVvU0g4MVdsWEtoTjJaeEhhNDhna1NERXhkUVhRSTNTeW5fd29wZ282WU5jOUxRMVpvdkFwdl9jZ01VRU9VQdIBmgFBVV95cUxNb2M0UUhYY3k1WW43bGNtUGp3dGtlczlaOVpybE9odnlHNDhTeHQwd3NES01YaldKYWhrRHFBT1pEdUFrZmRXei10c1RFM2dKaTUtejh0M1lIeWZmaHZWdFExM25qVENYbzdIbDVHbktxVFlXak54cWNNSjJISnJCTWxmZkJsNHI2YXhmTDlDNE1Kc1BhV05lSVl3?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Artificial Intelligence as a Catalyst for Poverty Reduction and Inclusive Economic Growth in Ghana. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_898350d2b034_img1 | news #15 | Spending Money in This Economy Means Constantly Doing the Math
-Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0Nhanl1bGxsaGFScVhuLWRhR1Vuanp1NWJsMXdNZ01sRzE2WllFY1dKdkNwejFQbFA2X3ZMenN4ckhQUWhVVE53MDdrVHpLN2hwcXZ3ekt4WUJxcVJGcWg4V1lDRGtrQkpNTVhzd0VsUWV0bEVKcDlYTUliXy1XRktpYzg5VGVPdDR1QktwUjFDZFd3YjJGRTc0b0o?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Spending Money in This Economy Means Constantly Doing the Math. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_898350d2b034_img2 | news #15 | Spending Money in This Economy Means Constantly Doing the Math
-Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0Nhanl1bGxsaGFScVhuLWRhR1Vuanp1NWJsMXdNZ01sRzE2WllFY1dKdkNwejFQbFA2X3ZMenN4ckhQUWhVVE53MDdrVHpLN2hwcXZ3ekt4WUJxcVJGcWg4V1lDRGtrQkpNTVhzd0VsUWV0bEVKcDlYTUliXy1XRktpYzg5VGVPdDR1QktwUjFDZFd3YjJGRTc0b0o?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Spending Money in This Economy Means Constantly Doing the Math. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_caec93a573f1_img1 | news #16 | When AI lays off taxpayers, who funds the state?
-Source: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oZ1BsZmxvMU1tbTBUbXVucVZZR2FhX3JSNUdKVDExbEp4anN4cFpFclRBX0RPOHNoRVhUWko1LU0yUlZuWmlRbm5wZFE2Zw?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: When AI lays off taxpayers, who funds the state?. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_caec93a573f1_img2 | news #16 | When AI lays off taxpayers, who funds the state?
-Source: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oZ1BsZmxvMU1tbTBUbXVucVZZR2FhX3JSNUdKVDExbEp4anN4cFpFclRBX0RPOHNoRVhUWko1LU0yUlZuWmlRbm5wZFE2Zw?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: When AI lays off taxpayers, who funds the state?. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_8290d2fc1fc2_img1 | news #17 | The High Political Cost of Trump’s Loyalty to Jensen Huang
-Source: https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0RESWZCNURwWGRtNHhIZTY0OXFScXNJYVk5TUJ2djBDWHVKNXVsZlVmRDZfUmFucEJqTUZBdkF0NkY4Y2JmQUJqZzRfazlhN0dWbnY0WTJCRXJ0X0NQTXAySXE3bGtKNnVWbWJhQ1czWGhJVk1qV1NBM01HMXE2S1J2S2VzTlBmT3VUa2pObFBGMHZzUUtRYkNsNnUzUzc5Ty16OQ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: The High Political Cost of Trump’s Loyalty to Jensen Huang. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_8290d2fc1fc2_img2 | news #17 | The High Political Cost of Trump’s Loyalty to Jensen Huang
-Source: https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0RESWZCNURwWGRtNHhIZTY0OXFScXNJYVk5TUJ2djBDWHVKNXVsZlVmRDZfUmFucEJqTUZBdkF0NkY4Y2JmQUJqZzRfazlhN0dWbnY0WTJCRXJ0X0NQTXAySXE3bGtKNnVWbWJhQ1czWGhJVk1qV1NBM01HMXE2S1J2S2VzTlBmT3VUa2pObFBGMHZzUUtRYkNsNnUzUzc5Ty16OQ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: The High Political Cost of Trump’s Loyalty to Jensen Huang. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_b412daea1e9c_img1 | news #43 | Tyler Cowen and Dwarkesh Patel Predict the Future | Interesting Times｜Interesting Times with Ross Douthat
-Source: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NQ0lmaXJ0c0d0MC1KTGt5Q2FPMlhpVW5SMTR6Q0RKWUV0bk1fRTI3cW85dGI2dlZSejFsVjgwdWFBRmFjSTM0RnQ1bnVPZ2E0TXdkYXBIbzFmWjY4RlhB?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Tyler Cowen and Dwarkesh Patel Predict the Future | Interesting Times｜Interesting Times with Ross Douthat. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_b412daea1e9c_img2 | news #43 | Tyler Cowen and Dwarkesh Patel Predict the Future | Interesting Times｜Interesting Times with Ross Douthat
-Source: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NQ0lmaXJ0c0d0MC1KTGt5Q2FPMlhpVW5SMTR6Q0RKWUV0bk1fRTI3cW85dGI2dlZSejFsVjgwdWFBRmFjSTM0RnQ1bnVPZ2E0TXdkYXBIbzFmWjY4RlhB?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Tyler Cowen and Dwarkesh Patel Predict the Future | Interesting Times｜Interesting Times with Ross Douthat. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_8e0794e9ebb8_img1 | news #44 | The AI apocalypse believers putting their money where their fears are
-Source: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaC1RTVJRbnNKcnRvZE5IckhTSkVuNVhZd3JfNkV2MlVCV0JOcFRUcVYzVmxEWjVwWGhiWEFsVUwxMHZja3dyekl6M1lWMHFYd1dic3lCc3JmUUl3V2pobTZBMlk5RXNHY29UYTdBaW50dXFEZi1Yb2pUVTFNSC1xMTZvaDk3QmZPUEU0Y0libkRRbE5BWEFZVmZEYzM4aHhWSHVuOFQwd1FZTEU?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: The AI apocalypse believers putting their money where their fears are. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_8e0794e9ebb8_img2 | news #44 | The AI apocalypse believers putting their money where their fears are
-Source: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaC1RTVJRbnNKcnRvZE5IckhTSkVuNVhZd3JfNkV2MlVCV0JOcFRUcVYzVmxEWjVwWGhiWEFsVUwxMHZja3dyekl6M1lWMHFYd1dic3lCc3JmUUl3V2pobTZBMlk5RXNHY29UYTdBaW50dXFEZi1Yb2pUVTFNSC1xMTZvaDk3QmZPUEU0Y0libkRRbE5BWEFZVmZEYzM4aHhWSHVuOFQwd1FZTEU?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: The AI apocalypse believers putting their money where their fears are. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_b5134a87a919_img1 | news #47 | Marissa Mayer | Biography, Yahoo!, Lumi Labs, & Facts
-Source: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zU1VjM0NnNnNzLVd0c0M1aDF6ZVJHR2ZBTGtYNHZ6eHVMT05ReDM0TkNuel9ZWHFhN3NKelNLMUQ5WTlfVVJ6WVNPM2txQVVjYm9meERQSW5idw?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Marissa Mayer | Biography, Yahoo!, Lumi Labs, & Facts. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_b5134a87a919_img2 | news #47 | Marissa Mayer | Biography, Yahoo!, Lumi Labs, & Facts
-Source: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zU1VjM0NnNnNzLVd0c0M1aDF6ZVJHR2ZBTGtYNHZ6eHVMT05ReDM0TkNuel9ZWHFhN3NKelNLMUQ5WTlfVVJ6WVNPM2txQVVjYm9meERQSW5idw?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Marissa Mayer | Biography, Yahoo!, Lumi Labs, & Facts. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_9a011d7df633_img1 | news #48 | Black Friday in Georgia: Shoppers hunt for deals as economic concerns shape holiday spending
-Source: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWUNQZzZpamdjUlNfV200c2RFY0Z3bDE1R2x0d2g5QXMySll4Tk5MMFZTXzNueGhHMFFFT2t3cTU5c3ZCWFgyajRCUEdkc21XOUlHbzd6eVpNTk40d2ZLNXFCVXdsX1RwZ1RqcHg1WDRqTnpkTXZJWHlnSmw1LXBlTnNWQWx2bm9Vb2h0TnlBOGFCby1BYlI0U1NYMlhsbS1qQ1Jfb3B6TTJTeVgwTC1UUmRQSEQxQnF0QjRad2dISmVzYWRScWMwY1lfLXd3YWN10gHQAUFVX3lxTE1ZQ1BnNmlqZ2NSU19XbTRzZEVjRndsMTVHbHR3aDlBczJKWXhOTkwwVlNfM254aEcwUUVPa3dxNTlzdkJYWDJqNEJQR2RzbVc5SUdvN3p5Wk1OTjR3Zks1cUJVd2xfVHBnVGpweDVYNGpOemRNdklYeWdKbDUtcGVOc1ZBbHZub1VvaHROeUE4YUJvLUFiUjRTU1gyWGxtLWpDUl9vcHpNMlN5WDBMLVRSZFBIRDFCcXRCNFp3Z0hKZXNhZFJxYzBjWV8td3dhY3U?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Black Friday in Georgia: Shoppers hunt for deals as economic concerns shape holiday spending. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_9a011d7df633_img2 | news #48 | Black Friday in Georgia: Shoppers hunt for deals as economic concerns shape holiday spending
-Source: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWUNQZzZpamdjUlNfV200c2RFY0Z3bDE1R2x0d2g5QXMySll4Tk5MMFZTXzNueGhHMFFFT2t3cTU5c3ZCWFgyajRCUEdkc21XOUlHbzd6eVpNTk40d2ZLNXFCVXdsX1RwZ1RqcHg1WDRqTnpkTXZJWHlnSmw1LXBlTnNWQWx2bm9Vb2h0TnlBOGFCby1BYlI0U1NYMlhsbS1qQ1Jfb3B6TTJTeVgwTC1UUmRQSEQxQnF0QjRad2dISmVzYWRScWMwY1lfLXd3YWN10gHQAUFVX3lxTE1ZQ1BnNmlqZ2NSU19XbTRzZEVjRndsMTVHbHR3aDlBczJKWXhOTkwwVlNfM254aEcwUUVPa3dxNTlzdkJYWDJqNEJQR2RzbVc5SUdvN3p5Wk1OTjR3Zks1cUJVd2xfVHBnVGpweDVYNGpOemRNdklYeWdKbDUtcGVOc1ZBbHZub1VvaHROeUE4YUJvLUFiUjRTU1gyWGxtLWpDUl9vcHpNMlN5WDBMLVRSZFBIRDFCcXRCNFp3Z0hKZXNhZFJxYzBjWV8td3dhY3U?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Black Friday in Georgia: Shoppers hunt for deals as economic concerns shape holiday spending. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_f9aea0bef1d5_img1 | news #49 | Desmond Lachman: An AI Bubble Burst Could Have Serious Consequences
-Source: https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXZjMGlSdkZ5ME95bUtZd1NkU2JmZWN5SGtJS0pxVkRVaGRUWWhRaTBpNEpTcF94eHpvNHZmc0U4bE1yRHg5RU1fbkZvRzlJU3V5N2dJNUpySUY5YndsUmFZYXpsdXoxQXR2NnhCRjV3cWVTdHJXVU9pOGNodE9EMVhOb1BuRmUzU3NvOHhGSkdCWERmRXg4U0gtR2NyYlkzVVNzWnpGY1JMYjE2?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Desmond Lachman: An AI Bubble Burst Could Have Serious Consequences. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_f9aea0bef1d5_img2 | news #49 | Desmond Lachman: An AI Bubble Burst Could Have Serious Consequences
-Source: https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXZjMGlSdkZ5ME95bUtZd1NkU2JmZWN5SGtJS0pxVkRVaGRUWWhRaTBpNEpTcF94eHpvNHZmc0U4bE1yRHg5RU1fbkZvRzlJU3V5N2dJNUpySUY5YndsUmFZYXpsdXoxQXR2NnhCRjV3cWVTdHJXVU9pOGNodE9EMVhOb1BuRmUzU3NvOHhGSkdCWERmRXg4U0gtR2NyYlkzVVNzWnpGY1JMYjE2?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Desmond Lachman: An AI Bubble Burst Could Have Serious Consequences. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## AI DATACENTERS (2 images)
-
-### ain_bed5e4f91495_img1 | news #4 | Opinion | America’s Power Is Eroding, One Bad Decision at a Time
-Source: https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzY2WFZGRktBMHpoOWYzQlFoRTdxZG1meTI3ZUhma0Z5QV9oa2xXeGNKaW12TlhYakNqUVd1UDRGaG05dW1MRG5mTnc0NmV6QmlWZXh1eVJ0cmdIMXg5RmUydEx3OFNMcGJ5TzNxLVJnXzFiYU13NjViNWJnb1RWbE93?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Opinion | America’s Power Is Eroding, One Bad Decision at a Time. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_bed5e4f91495_img2 | news #4 | Opinion | America’s Power Is Eroding, One Bad Decision at a Time
-Source: https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzY2WFZGRktBMHpoOWYzQlFoRTdxZG1meTI3ZUhma0Z5QV9oa2xXeGNKaW12TlhYakNqUVd1UDRGaG05dW1MRG5mTnc0NmV6QmlWZXh1eVJ0cmdIMXg5RmUydEx3OFNMcGJ5TzNxLVJnXzFiYU13NjViNWJnb1RWbE93?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Opinion | America’s Power Is Eroding, One Bad Decision at a Time. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## WORLD & GEOPOLITICS (12 images)
-
-### ain_6746a9f9a27e_img1 | news #5 | Saudi Arabia intercepts missiles as Houthi attacks escalate
-Source: https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjFIeDlFZVdQdjREcWJIdl9zdm1qT0gtb2F3TllKTjJnV2lmakR6TDU3SWp5TDB6cDJKWG5ibjBkeHVaUFotNU53OUZWcEdiRjlOYjRHcVQ3bXlIN255WEc3Nk1YMVpWTi1MUUI4QV9pMTFPX1F3eWJXUmR2MDhCZVZZYllPTTktVlBIT3lPaTVxUHhUdDlkWG1HSy1aSnVuV1pxMQ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Saudi Arabia intercepts missiles as Houthi attacks escalate. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_6746a9f9a27e_img2 | news #5 | Saudi Arabia intercepts missiles as Houthi attacks escalate
-Source: https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjFIeDlFZVdQdjREcWJIdl9zdm1qT0gtb2F3TllKTjJnV2lmakR6TDU3SWp5TDB6cDJKWG5ibjBkeHVaUFotNU53OUZWcEdiRjlOYjRHcVQ3bXlIN255WEc3Nk1YMVpWTi1MUUI4QV9pMTFPX1F3eWJXUmR2MDhCZVZZYllPTTktVlBIT3lPaTVxUHhUdDlkWG1HSy1aSnVuV1pxMQ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Saudi Arabia intercepts missiles as Houthi attacks escalate. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_5738e46442d1_img1 | news #19 | Free parking for two days across three UAE emirates as Parkonic marks National Day
-Source: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUG1ERnRITHFFd2lDTndKbEpiWDRTb2JPOVAwME11S1NvWk9RVkFweEZ1OG93X1pDLU01REtpM0gweElqbzRUZ0J4RTRhZVRkc2dRT0lMZy1TUXRYbkZJQ3RweXgwMVhVUHY4eV9qelRLLVdYMFVDNG9vMk4tOU13dEZqOEdCV3Y0?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Free parking for two days across three UAE emirates as Parkonic marks National Day. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_5738e46442d1_img2 | news #19 | Free parking for two days across three UAE emirates as Parkonic marks National Day
-Source: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUG1ERnRITHFFd2lDTndKbEpiWDRTb2JPOVAwME11S1NvWk9RVkFweEZ1OG93X1pDLU01REtpM0gweElqbzRUZ0J4RTRhZVRkc2dRT0lMZy1TUXRYbkZJQ3RweXgwMVhVUHY4eV9qelRLLVdYMFVDNG9vMk4tOU13dEZqOEdCV3Y0?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Free parking for two days across three UAE emirates as Parkonic marks National Day. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_211827853d1a_img1 | news #24 | UAE National Day: Dubai’s Kite Beach air show postponed
-Source: https://news.google.com/rss/articles/CBMilwFBVV95cUxNUV9GSG14Q1RNci05eW04TzZCLXNnNDRXOHVza0NUY2hZN0JlTnVTeEU2QldpVDBWaGpjeTRFSzl6Skc1OG45ZWFQTFZoaDBHZkJNMFNIaDRkZm1CSVVVb200WGJBX1p1aGJuYzRsMFU0MW1ucHJueC1TdnBaVGxsWEE5R3VVS2hVdXNpbUYtTmZqemk2UlJJ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: UAE National Day: Dubai’s Kite Beach air show postponed. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_211827853d1a_img2 | news #24 | UAE National Day: Dubai’s Kite Beach air show postponed
-Source: https://news.google.com/rss/articles/CBMilwFBVV95cUxNUV9GSG14Q1RNci05eW04TzZCLXNnNDRXOHVza0NUY2hZN0JlTnVTeEU2QldpVDBWaGpjeTRFSzl6Skc1OG45ZWFQTFZoaDBHZkJNMFNIaDRkZm1CSVVVb200WGJBX1p1aGJuYzRsMFU0MW1ucHJueC1TdnBaVGxsWEE5R3VVS2hVdXNpbUYtTmZqemk2UlJJ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: UAE National Day: Dubai’s Kite Beach air show postponed. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_43ecf79b1b2c_img1 | news #25 | Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28
-Source: https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEtIVmpMWkpkcGdQWUJoM1pPczlWbElnS2Vmc1hMTDdsSy1sZUE0d1lHbHFhMlNGaUJoSXF6Tm9qV0E1TlM0ODB3RktSVjd2eUZfd01seVJmZ1cwOTRub21TNC1KbnZORVVfUFdfenZqVGREblNBOV9wRXZvNUVEVkxpSExUMXpGem1BdlJmYjhxU3ZFTFRtakozeWVNSG01RzJnR01ya0liNG1aWHFDTWNfS0E5clpyUlh2TXctMEt6dTA5TlRlUW9lVFprd9IB1AFBVV95cUxObjE5SkNlUlQ3ZTBLZlQ2dFA4eUVPMVFQMW9OWXY3SnhHSjZ6SW92aWVhbHc0RU52ZFpQa2RTMzVoZloxbmhFWWVQeURMUFJzOWRmRUZNSWp5bHNBaHc4c3BxWEgzbVB1QnZsQWxfS0d3MEpIYUhldGJ1dDBkRkZ5SUlTd01TUE1LX21tbG0xU2Y5VzNfN0tBYWVVMEhaMjJiSGdWSHRicVExUjFmUUJFMWVkVkZxd19aeS1RYzRQaFE4SWEzQTFBN1JndW5tSzlhUGVYNg?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_43ecf79b1b2c_img2 | news #25 | Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28
-Source: https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEtIVmpMWkpkcGdQWUJoM1pPczlWbElnS2Vmc1hMTDdsSy1sZUE0d1lHbHFhMlNGaUJoSXF6Tm9qV0E1TlM0ODB3RktSVjd2eUZfd01seVJmZ1cwOTRub21TNC1KbnZORVVfUFdfenZqVGREblNBOV9wRXZvNUVEVkxpSExUMXpGem1BdlJmYjhxU3ZFTFRtakozeWVNSG01RzJnR01ya0liNG1aWHFDTWNfS0E5clpyUlh2TXctMEt6dTA5TlRlUW9lVFprd9IB1AFBVV95cUxObjE5SkNlUlQ3ZTBLZlQ2dFA4eUVPMVFQMW9OWXY3SnhHSjZ6SW92aWVhbHc0RU52ZFpQa2RTMzVoZloxbmhFWWVQeURMUFJzOWRmRUZNSWp5bHNBaHc4c3BxWEgzbVB1QnZsQWxfS0d3MEpIYUhldGJ1dDBkRkZ5SUlTd01TUE1LX21tbG0xU2Y5VzNfN0tBYWVVMEhaMjJiSGdWSHRicVExUjFmUUJFMWVkVkZxd19aeS1RYzRQaFE4SWEzQTFBN1JndW5tSzlhUGVYNg?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_6cb783014024_img1 | news #31 | China-U.S. AI gap could widen as Washington cracks down on chip access
-Source: https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: China-U.S. AI gap could widen as Washington cracks down on chip access. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_6cb783014024_img2 | news #31 | China-U.S. AI gap could widen as Washington cracks down on chip access
-Source: https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: China-U.S. AI gap could widen as Washington cracks down on chip access. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_7742cc4c90da_img1 | news #32 | ‘It’s Not Helping:’ Calls For ‘Guardrails & Regulations As The Use Of Artificial Intelligence Rises At U.S. Retailers’
-Source: https://news.google.com/rss/articles/CBMijANBVV95cUxQc1B5Rm5tdVBoSkoxYlV4Z1JHQTRlTHdoa1FXV0s1cm8tbGE4dy03UlRfWEo5WW5IclJBbC1QdzFhajJEbVVpM0ZMQUVXOWxpMk1hNUdxcTVRUjIxdWdkQUdJcmRuU05NSWRjb1ZDeVlVa0JqQ0VlSHhvTUVuMExrTzZBeVJQQ1VpWnpmYUlUeVJpbVMyR0Q5ZkJPelZFUkJlOWZSRmxENUJ4OW5qNU9BVWpVdUczMk1CclQ2Y1lxNFJlQnBIdkRIRE5mYzZoYjlzOVgwRkJ3RklBR3Q4RkxEbV9vUDBtaE5JSkZUbm1NU1EzZ3lxT2xpNk5tRlM4ZFNwaEthNV9wZi1MWGZQUUZSdTV5UGVqTGlMSjVNOHZLWHc1UGsxeFJod2dTSHIyVVpXMWhsbEF4YlJBZXJhbUxkYzMwalBHNVhuMEM3TlRYb09yNklZQmRaaHB3M0ZTbF9uVWxkOS1STWhOUTFDVzd2dVExaXZxak1PV00zeVVpS0VpVEloSWxJa256eTc?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: ‘It’s Not Helping:’ Calls For ‘Guardrails & Regulations As The Use Of Artificial Intelligence Rises At U.S. Retailers’. Scene: world map with semiconductor supply routes and policy briefing room. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_7742cc4c90da_img2 | news #32 | ‘It’s Not Helping:’ Calls For ‘Guardrails & Regulations As The Use Of Artificial Intelligence Rises At U.S. Retailers’
-Source: https://news.google.com/rss/articles/CBMijANBVV95cUxQc1B5Rm5tdVBoSkoxYlV4Z1JHQTRlTHdoa1FXV0s1cm8tbGE4dy03UlRfWEo5WW5IclJBbC1QdzFhajJEbVVpM0ZMQUVXOWxpMk1hNUdxcTVRUjIxdWdkQUdJcmRuU05NSWRjb1ZDeVlVa0JqQ0VlSHhvTUVuMExrTzZBeVJQQ1VpWnpmYUlUeVJpbVMyR0Q5ZkJPelZFUkJlOWZSRmxENUJ4OW5qNU9BVWpVdUczMk1CclQ2Y1lxNFJlQnBIdkRIRE5mYzZoYjlzOVgwRkJ3RklBR3Q4RkxEbV9vUDBtaE5JSkZUbm1NU1EzZ3lxT2xpNk5tRlM4ZFNwaEthNV9wZi1MWGZQUUZSdTV5UGVqTGlMSjVNOHZLWHc1UGsxeFJod2dTSHIyVVpXMWhsbEF4YlJBZXJhbUxkYzMwalBHNVhuMEM3TlRYb09yNklZQmRaaHB3M0ZTbF9uVWxkOS1STWhOUTFDVzd2dVExaXZxak1PV00zeVVpS0VpVEloSWxJa256eTc?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: ‘It’s Not Helping:’ Calls For ‘Guardrails & Regulations As The Use Of Artificial Intelligence Rises At U.S. Retailers’. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## BIOTECH & AI HEALTH (2 images)
-
-### ain_78320fc0a830_img1 | news #6 | Auchincloss Pushes AI for Lower Medical Costs
-Source: https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWphel9McW93WVFzYnBjSHVyLTFUX0pRVWIzMGo3dHRjZ0RVNkxiRm92Qy0tZ29QSVlBX3lsMXh4LTQtb2ZNZllEckFTTkNZekcyOTk5NG53cHlqQTllTkZXQktTOGJvSm16aWtmdVQ2aHVoZ19WQW93cVBLUGlxZ2JVUVNKUQ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Auchincloss Pushes AI for Lower Medical Costs. Scene: molecular biology laboratory, protein folding visualization, clinical research. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_78320fc0a830_img2 | news #6 | Auchincloss Pushes AI for Lower Medical Costs
-Source: https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWphel9McW93WVFzYnBjSHVyLTFUX0pRVWIzMGo3dHRjZ0RVNkxiRm92Qy0tZ29QSVlBX3lsMXh4LTQtb2ZNZllEckFTTkNZekcyOTk5NG53cHlqQTllTkZXQktTOGJvSm16aWtmdVQ2aHVoZ19WQW93cVBLUGlxZ2JVUVNKUQ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Auchincloss Pushes AI for Lower Medical Costs. Scene: molecular biology laboratory, protein folding visualization, clinical research, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## EDUCATION & EDTECH AI (8 images)
-
-### ain_eea57c300886_img1 | news #7 | Fully Funded PhD Positions 2027 at Munich Center for Machine Learning (MCML), Germany – Three-Year PhD Opportunities in Artificial Intelligence and Machine Learning
-Source: https://news.google.com/rss/articles/CBMia0FVX3lxTE9jajR6cVZxQy1BWTlXVU1RV3BNMjdmQ1d4YjljUHo2X0xoWUc5UXRra3QxcDI5UTBKWWxhN3ZzWERMdkVfUzZNOThLZVFPeVk2aW1QLWR3N2xLcFlUb2tPVUJDWnFRYlNtd0w0?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Fully Funded PhD Positions 2027 at Munich Center for Machine Learning (MCML), Germany – Three-Year PhD Opportunities in Artificial Intelligence and Machine Learning. Scene: personalized AI tutor with students in a modern classroom. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_eea57c300886_img2 | news #7 | Fully Funded PhD Positions 2027 at Munich Center for Machine Learning (MCML), Germany – Three-Year PhD Opportunities in Artificial Intelligence and Machine Learning
-Source: https://news.google.com/rss/articles/CBMia0FVX3lxTE9jajR6cVZxQy1BWTlXVU1RV3BNMjdmQ1d4YjljUHo2X0xoWUc5UXRra3QxcDI5UTBKWWxhN3ZzWERMdkVfUzZNOThLZVFPeVk2aW1QLWR3N2xLcFlUb2tPVUJDWnFRYlNtd0w0?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Fully Funded PhD Positions 2027 at Munich Center for Machine Learning (MCML), Germany – Three-Year PhD Opportunities in Artificial Intelligence and Machine Learning. Scene: personalized AI tutor with students in a modern classroom, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_ea45db8fe3bb_img1 | news #26 | University of Ghana and University of Manchester Announce Fully Funded Dual PhD Scholarships in Development Studies for 2027
-Source: https://news.google.com/rss/articles/CBMibEFVX3lxTE9Na0N5OGZyaHQ4Z1JPbUZ0Qk9wSXRCeFZyT2JCNjNDaVJsVE55cWhYNWpyVl90R3lpRnBUSVJROWdnWUdzb2QzQkNwZldSd1d0aGJHYzU3T2NWZk9XSU9hVnpyTFQtRTFsOUxMXw?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: University of Ghana and University of Manchester Announce Fully Funded Dual PhD Scholarships in Development Studies for 2027. Scene: personalized AI tutor with students in a modern classroom. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_ea45db8fe3bb_img2 | news #26 | University of Ghana and University of Manchester Announce Fully Funded Dual PhD Scholarships in Development Studies for 2027
-Source: https://news.google.com/rss/articles/CBMibEFVX3lxTE9Na0N5OGZyaHQ4Z1JPbUZ0Qk9wSXRCeFZyT2JCNjNDaVJsVE55cWhYNWpyVl90R3lpRnBUSVJROWdnWUdzb2QzQkNwZldSd1d0aGJHYzU3T2NWZk9XSU9hVnpyTFQtRTFsOUxMXw?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: University of Ghana and University of Manchester Announce Fully Funded Dual PhD Scholarships in Development Studies for 2027. Scene: personalized AI tutor with students in a modern classroom, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_50edd2cfe452_img1 | news #28 | Student-run petition raised to stop the incoming Brock Artificial Intelligence degree
-Source: https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xiR1AyT2tfOC1rVU9qdm1vTmZFd29QNDRVZlJMdmNoMFUwZmk5Y1Q0aUZxcVdkNHRiN3NFYXlIcU4zc3FsMlM5czE1R0xNeTItcmJucjJsUG4wSllydEN5NzZjeGtybkI4NUdldWtPNUMwVXBON2tZaFFUWWpXRnRCaUtfbzhkbVk2U2lHQWVNZXFSbFVkWGJveTFDQUdmdkRFYnl5OWsxLVpMYlE?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Student-run petition raised to stop the incoming Brock Artificial Intelligence degree. Scene: personalized AI tutor with students in a modern classroom. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_50edd2cfe452_img2 | news #28 | Student-run petition raised to stop the incoming Brock Artificial Intelligence degree
-Source: https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0xiR1AyT2tfOC1rVU9qdm1vTmZFd29QNDRVZlJMdmNoMFUwZmk5Y1Q0aUZxcVdkNHRiN3NFYXlIcU4zc3FsMlM5czE1R0xNeTItcmJucjJsUG4wSllydEN5NzZjeGtybkI4NUdldWtPNUMwVXBON2tZaFFUWWpXRnRCaUtfbzhkbVk2U2lHQWVNZXFSbFVkWGJveTFDQUdmdkRFYnl5OWsxLVpMYlE?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Student-run petition raised to stop the incoming Brock Artificial Intelligence degree. Scene: personalized AI tutor with students in a modern classroom, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_36d9bbce1fb1_img1 | news #36 | Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption
-Source: https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUJIeC1vSW1haTBGWHhaaVRWM0RGb3NXY0lfbFdUY1B5eUthU3pqRC1oWkpRWklqMjJJb1dXRDVBaVU5d0N0NXlxUkcyelhENjB4bGYxLUE0NHVudTktWUp0R1g5Z2c5ZnlydVJjNHl2Q1dkLVMwdDZaX0Y2cEE2clc4d1VlVFNHUld5QnBGaXhlMGxLSDNLSUIwT3pfejF4cnFWUnNtTUFqM1hGanRRSUE1OTZ0TkVDWnBUYQ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption. Scene: personalized AI tutor with students in a modern classroom. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_36d9bbce1fb1_img2 | news #36 | Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption
-Source: https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUJIeC1vSW1haTBGWHhaaVRWM0RGb3NXY0lfbFdUY1B5eUthU3pqRC1oWkpRWklqMjJJb1dXRDVBaVU5d0N0NXlxUkcyelhENjB4bGYxLUE0NHVudTktWUp0R1g5Z2c5ZnlydVJjNHl2Q1dkLVMwdDZaX0Y2cEE2clc4d1VlVFNHUld5QnBGaXhlMGxLSDNLSUIwT3pfejF4cnFWUnNtTUFqM1hGanRRSUE1OTZ0TkVDWnBUYQ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption. Scene: personalized AI tutor with students in a modern classroom, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## SCIENTIFIC DISCOVERY (4 images)
-
-### ain_90727cf2c121_img1 | news #27 | A.I. Has Upended Math. Is Physics Next?
-Source: https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: A.I. Has Upended Math. Is Physics Next?. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_90727cf2c121_img2 | news #27 | A.I. Has Upended Math. Is Physics Next?
-Source: https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: A.I. Has Upended Math. Is Physics Next?. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-
-### ain_0d3a19f0217d_img1 | news #29 | Provo man charged with tapping AI to make sex abuse material of minors he knew
-Source: https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXEtLXNraFZGYnVSNl9fY0JQRVptNDcwY0tENkhFeUhhM3FnckVuNjJ5Sk9fa0FGaC1PTEtXZ0xzd2Z3cDZRLVQ1dURPMDRrdHVZNncwNFN5ejlRV2dKbjk3YzRCSWxBUXlRLWdDTE1jUlBwZ185TlJ1d1NFdklRWHpwNV9hRmQ3QnhTaldrUkhRaEtJMnRwb0NMRVBFU3FCYzhRRUFweTdCelliZmhWb0NxQnNYQQ?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Provo man charged with tapping AI to make sex abuse material of minors he knew. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_0d3a19f0217d_img2 | news #29 | Provo man charged with tapping AI to make sex abuse material of minors he knew
-Source: https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXEtLXNraFZGYnVSNl9fY0JQRVptNDcwY0tENkhFeUhhM3FnckVuNjJ5Sk9fa0FGaC1PTEtXZ0xzd2Z3cDZRLVQ1dURPMDRrdHVZNncwNFN5ejlRV2dKbjk3YzRCSWxBUXlRLWdDTE1jUlBwZ185TlJ1d1NFdklRWHpwNV9hRmQ3QnhTaldrUkhRaEtJMnRwb0NMRVBFU3FCYzhRRUFweTdCelliZmhWb0NxQnNYQQ?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Provo man charged with tapping AI to make sex abuse material of minors he knew. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## DEFENSE & AI (2 images)
-
-### ain_a7953a974fe5_img1 | news #30 | In first, IDF and US military hold joint cyber defense drill integrating artificial intelligence
-Source: https://news.google.com/rss/articles/CBMibkFVX3lxTE5uMzVHWlFCZjcwbFZlNXFrM21zSDdRSVB4Wjhmb2VwckxpZjMwcTlObmZMTXN1aTdhMUJ4UUJJUjI5R2FZdmFpbVlEbVhFdUVrS0paRm5nQjZRQWpHVDZZeUdndEZ2aTZpLXI3bjl3?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: In first, IDF and US military hold joint cyber defense drill integrating artificial intelligence. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_a7953a974fe5_img2 | news #30 | In first, IDF and US military hold joint cyber defense drill integrating artificial intelligence
-Source: https://news.google.com/rss/articles/CBMibkFVX3lxTE5uMzVHWlFCZjcwbFZlNXFrM21zSDdRSVB4Wjhmb2VwckxpZjMwcTlObmZMTXN1aTdhMUJ4UUJJUjI5R2FZdmFpbVlEbVhFdUVrS0paRm5nQjZRQWpHVDZZeUdndEZ2aTZpLXI3bjl3?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: In first, IDF and US military hold joint cyber defense drill integrating artificial intelligence. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## AGENTS & CODING (2 images)
-
-### ain_9036b94b67fd_img1 | news #33 | Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows
-Source: https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0lXWlktZXFsREdFalpodkE4S3JXdURCclpBeDk1RkNhQUp5WXl3T0J3anA0am9KX0NmYllQSUF2NlRGZEsyOUstSmhwMl85N01hX1RVZ2R6N3lTU01fYmNYb2Y4QmxIeTB5emc2MWVzcXRBQlFXdWFybVhYMU5SQ2JnTjl0aDBHYVZtRU9FUW5MY3p0cmt2Mmc3eEZrMzAwdVBKRFp1SGFKX3NJZDNqX28zSFpUS2hENGhQcGp3?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows. Scene: autonomous coding agents collaborating inside a modern IDE environment. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_9036b94b67fd_img2 | news #33 | Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows
-Source: https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0lXWlktZXFsREdFalpodkE4S3JXdURCclpBeDk1RkNhQUp5WXl3T0J3anA0am9KX0NmYllQSUF2NlRGZEsyOUstSmhwMl85N01hX1RVZ2R6N3lTU01fYmNYb2Y4QmxIeTB5emc2MWVzcXRBQlFXdWFybVhYMU5SQ2JnTjl0aDBHYVZtRU9FUW5MY3p0cmt2Mmc3eEZrMzAwdVBKRFp1SGFKX3NJZDNqX28zSFpUS2hENGhQcGp3?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows. Scene: autonomous coding agents collaborating inside a modern IDE environment, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## OPEN SOURCE (2 images)
-
-### ain_721a7148050e_img1 | news #34 | We Shouldn’t Have One Definition To AI Open Source Models – OpEd
-Source: https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnh4c19NblZPWWRKRFE3SUVLaTJvdDluWGs2SUdUbjFfLUVpeEh4ZnJvbGM2ODZIR2dIQUZMTFMzcHpCbmRpZkZORW1FQ3hzVWZRaWptbVFWTkFUcGxsOEdTcHpBeWNOTmdLRGhHZmo5Y0VkcDFGcXhpMjliVFJWekRsbi1sSkp4WHU5c1l1T2xORlA5WWF4b0g0eTdsMWxDbkQ4?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: We Shouldn’t Have One Definition To AI Open Source Models – OpEd. Scene: open-source community servers and collaborative code visualization. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_721a7148050e_img2 | news #34 | We Shouldn’t Have One Definition To AI Open Source Models – OpEd
-Source: https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnh4c19NblZPWWRKRFE3SUVLaTJvdDluWGs2SUdUbjFfLUVpeEh4ZnJvbGM2ODZIR2dIQUZMTFMzcHpCbmRpZkZORW1FQ3hzVWZRaWptbVFWTkFUcGxsOEdTcHpBeWNOTmdLRGhHZmo5Y0VkcDFGcXhpMjliVFJWekRsbi1sSkp4WHU5c1l1T2xORlA5WWF4b0g0eTdsMWxDbkQ4?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: We Shouldn’t Have One Definition To AI Open Source Models – OpEd. Scene: open-source community servers and collaborative code visualization, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## LEGAL & COMPLIANCE AI (2 images)
-
-### ain_2cf2935dd940_img1 | news #35 | Impeachment Probes, an AI Ban, and a Dog: NH Lawmakers Face Packed Agenda
-Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXVlMk1CcDcwREZCUm5EYTJpM0VDN2NVX2VrcHdiSEY3RDF1d1FpdS0wT2N1ZVUzQjdTNFpqdnNmYWNtM0ZkdDFlMjVEdTdXSGJsNEExLXlFcU9iUTh3MlZtMGk4ZlBmeGpjYVJkSEdUV25oV0praWVpWVY3a0M3LWRjcXdkaFdkY1UzRmc3WVdFaWtGVGdqNg?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: Impeachment Probes, an AI Ban, and a Dog: NH Lawmakers Face Packed Agenda. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_2cf2935dd940_img2 | news #35 | Impeachment Probes, an AI Ban, and a Dog: NH Lawmakers Face Packed Agenda
-Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXVlMk1CcDcwREZCUm5EYTJpM0VDN2NVX2VrcHdiSEY3RDF1d1FpdS0wT2N1ZVUzQjdTNFpqdnNmYWNtM0ZkdDFlMjVEdTdXSGJsNEExLXlFcU9iUTh3MlZtMGk4ZlBmeGpjYVJkSEdUV25oV0praWVpWVY3a0M3LWRjcXdkaFdkY1UzRmc3WVdFaWtGVGdqNg?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Impeachment Probes, an AI Ban, and a Dog: NH Lawmakers Face Packed Agenda. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## OCEAN & MARINE AI (2 images)
-
-### ain_a16633a3c853_img1 | news #37 | New AI platform to bolster Earth science research
-Source: https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ282ZzRKYVVtVE4wdEJTd3F6TU12bG54dFQtak1ndzNqdzRZeG43c1BXT0JqcVAzdVBwVnppWDE0ckQ5eFdxaGJJR0RfYmw5TGRrY2VVQjdGS2V5VFhhdndpNTJLTVpYMlM2Xy1qTzc3bm1iX3Z6QmZIWG9jM0k5dDZR?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: New AI platform to bolster Earth science research. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_a16633a3c853_img2 | news #37 | New AI platform to bolster Earth science research
-Source: https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ282ZzRKYVVtVE4wdEJTd3F6TU12bG54dFQtak1ndzNqdzRZeG43c1BXT0JqcVAzdVBwVnppWDE0ckQ5eFdxaGJJR0RfYmw5TGRrY2VVQjdGS2V5VFhhdndpNTJLTVpYMlM2Xy1qTzc3bm1iX3Z6QmZIWG9jM0k5dDZR?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: New AI platform to bolster Earth science research. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+Futuristic documentary wide shot visualizing this AI news story: Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs. Scene: world map with semiconductor supply routes and policy briefing room, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
 ```
 ## ROBOTICS (2 images)
 
-### ain_fd23389083b0_img1 | news #38 | Samsung Prepares to Unveil Humanoid Robot Model
-Source: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5
+### ain_b2a3cf578d8d_img1 | news #2 | From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?
+Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjRTQmJMeWl2Sk01ejU4V2Y1bjJLZ0V2UU5INXNpUnJhMlNkQ3g3Smd6Qlg5NjFVTS1vTjFDZTYzajhQcEVaX3gyME5XSldPeXF1VW5fNjJDQ1dlLWFrQ2dWRHdUNzZvejNsLU5rd01Wc2FtVkNuZVFVdGJtZWEzVUNjLXhrcGt5Sm4yMEFmWDhwemNEeFdXVg?oc=5
 ```
-Cinematic editorial photograph illustrating this AI news story: Samsung Prepares to Unveil Humanoid Robot Model. Scene: humanoid robot on a precision assembly line, detailed mechanical joints. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_fd23389083b0_img2 | news #38 | Samsung Prepares to Unveil Humanoid Robot Model
-Source: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Samsung Prepares to Unveil Humanoid Robot Model. Scene: humanoid robot on a precision assembly line, detailed mechanical joints, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## AI ETHICS & SAFETY (2 images)
-
-### ain_7acea470f391_img1 | news #39 | University Students Report Notable Weakness in Self-Perceived Artificial Intelligence Ethics
-Source: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckwtSEMxdTFOOEdhQWQ4SEJWajhIZ01ORTJLRHJwTjFRc2FlTUItLTRxdTVOMDlqX3RKazVrU043MnIyalV5ekJWNkFoMkhIUURrWEpXSzJWVFBVVEUtZlZTY0JYYXJNNGFRQzJKNTFPNjNGV2tKcnFBcVhIeDF6OXNoNk9YOEVVWFZ0TEdtYU9QRWZEZDNqQUZmUEdaM1BMdVR0MkxNX3ptRGdFeW8xaFNpVWdZWU1l?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: University Students Report Notable Weakness in Self-Perceived Artificial Intelligence Ethics. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+Cinematic editorial photograph illustrating this AI news story: From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?. Scene: humanoid robot on a precision assembly line, detailed mechanical joints. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
 ```
 
-### ain_7acea470f391_img2 | news #39 | University Students Report Notable Weakness in Self-Perceived Artificial Intelligence Ethics
-Source: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckwtSEMxdTFOOEdhQWQ4SEJWajhIZ01ORTJLRHJwTjFRc2FlTUItLTRxdTVOMDlqX3RKazVrU043MnIyalV5ekJWNkFoMkhIUURrWEpXSzJWVFBVVEUtZlZTY0JYYXJNNGFRQzJKNTFPNjNGV2tKcnFBcVhIeDF6OXNoNk9YOEVVWFZ0TEdtYU9QRWZEZDNqQUZmUEdaM1BMdVR0MkxNX3ptRGdFeW8xaFNpVWdZWU1l?oc=5
+### ain_b2a3cf578d8d_img2 | news #2 | From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?
+Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxQVjRTQmJMeWl2Sk01ejU4V2Y1bjJLZ0V2UU5INXNpUnJhMlNkQ3g3Smd6Qlg5NjFVTS1vTjFDZTYzajhQcEVaX3gyME5XSldPeXF1VW5fNjJDQ1dlLWFrQ2dWRHdUNzZvejNsLU5rd01Wc2FtVkNuZVFVdGJtZWEzVUNjLXhrcGt5Sm4yMEFmWDhwemNEeFdXVg?oc=5
 ```
-Futuristic documentary wide shot visualizing this AI news story: University Students Report Notable Weakness in Self-Perceived Artificial Intelligence Ethics. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+Futuristic documentary wide shot visualizing this AI news story: From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?. Scene: humanoid robot on a precision assembly line, detailed mechanical joints, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
 ```
-## GAMING & SIMULATION AI (2 images)
+## BUSINESS & FINANCE (10 images)
 
-### ain_71e22032d44c_img1 | news #40 | Simulation Shows Burden-Aware Artificial Intelligence Balances Skill Gains Against Human Review Demands
-Source: https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGEyblhqSnk1YTk0WW9INzc2d2tuV19fNlJmTEtXYkpuLUdQRmtPbS1IWEtMTDRseVNFYW9NbkpjUXRGUm96ckc4RGE1YVIyNjJTVG93SDV4Rnp3eUtVZS1SdWpVSlg2V2loODV6Qm54aU9JTEItSFc3ZHhHdG1Dc1g1OTZoWnlhOXloVkcwS2g0M3Y0RkxVcVJyVFZ5S0ZVaUM4aUNKNTdjYzNUZXZPXzAwOVdSeUlxdExOOUIxa3MzX0xkZ2FV?oc=5
+### ain_d6de6f63c4f1_img1 | news #3 | Call for Applications: TEEEM Foundation Community Impact Grant 2026 (Up to $30,000 in Funding)
+Source: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmhIRVhxTzlENTcxYUtVSzYzQmZjVjR5TmpRZV9HVkp5MkNlOHJmckktc2RYdXNiSG9QRlp4alpNSGxfSndBRWx6YndsYnNvc2ozXzQ4LWxJVlF1RkRveVFUU3pWN0drOWlkUGhxblFvNGNtNXBLbmFmMVg2Mm9nX1lIODBtWEFzRWhaVmJnRGt5RWRPTGhOVVM4OFc5cjZPb3JlWGFIM3FfSnowVVdTcGpFcE9nOW9rUjdv?oc=5
 ```
-Cinematic editorial photograph illustrating this AI news story: Simulation Shows Burden-Aware Artificial Intelligence Balances Skill Gains Against Human Review Demands. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
-```
-
-### ain_71e22032d44c_img2 | news #40 | Simulation Shows Burden-Aware Artificial Intelligence Balances Skill Gains Against Human Review Demands
-Source: https://news.google.com/rss/articles/CBMixwFBVV95cUxNUGEyblhqSnk1YTk0WW9INzc2d2tuV19fNlJmTEtXYkpuLUdQRmtPbS1IWEtMTDRseVNFYW9NbkpjUXRGUm96ckc4RGE1YVIyNjJTVG93SDV4Rnp3eUtVZS1SdWpVSlg2V2loODV6Qm54aU9JTEItSFc3ZHhHdG1Dc1g1OTZoWnlhOXloVkcwS2g0M3Y0RkxVcVJyVFZ5S0ZVaUM4aUNKNTdjYzNUZXZPXzAwOVdSeUlxdExOOUIxa3MzX0xkZ2FV?oc=5
-```
-Futuristic documentary wide shot visualizing this AI news story: Simulation Shows Burden-Aware Artificial Intelligence Balances Skill Gains Against Human Review Demands. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
-```
-## REAL-WORLD IMPACT (2 images)
-
-### ain_fa3d2b1d6d13_img1 | news #41 | The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models
-Source: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLVNwSWJFaUFLSndEbnk0QVlNUHlZeXc5MXdtZmdxRmxnb21OY2ZQUTY0SjRWa2h3aHJDbzBLWGRNTU0xc3JTcUFrOXpWN3lRSGpKT2dqZEcwRmpNSUJZRUZ4d1BOUF9JbkpDcjhaM2hmbEV0cXFkTldiaXRMOWNJTHduYW1jT0FVMS1yM25PX2kwYXVxZXBydFBzR3hvQ2dkdTdjSEpNMjVXcWhGTlZIYUtiSnc4SkhJajRFR3hETDNJdEJPVUJZYVUyQVNxYkFlVHYxdWpQNzRXdElFbVdzQjNfenh2Ui0xYWJB?oc=5
-```
-Cinematic editorial photograph illustrating this AI news story: The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+Cinematic editorial photograph illustrating this AI news story: Call for Applications: TEEEM Foundation Community Impact Grant 2026 (Up to $30,000 in Funding). Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
 ```
 
-### ain_fa3d2b1d6d13_img2 | news #41 | The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models
-Source: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLVNwSWJFaUFLSndEbnk0QVlNUHlZeXc5MXdtZmdxRmxnb21OY2ZQUTY0SjRWa2h3aHJDbzBLWGRNTU0xc3JTcUFrOXpWN3lRSGpKT2dqZEcwRmpNSUJZRUZ4d1BOUF9JbkpDcjhaM2hmbEV0cXFkTldiaXRMOWNJTHduYW1jT0FVMS1yM25PX2kwYXVxZXBydFBzR3hvQ2dkdTdjSEpNMjVXcWhGTlZIYUtiSnc4SkhJajRFR3hETDNJdEJPVUJZYVUyQVNxYkFlVHYxdWpQNzRXdElFbVdzQjNfenh2Ui0xYWJB?oc=5
+### ain_d6de6f63c4f1_img2 | news #3 | Call for Applications: TEEEM Foundation Community Impact Grant 2026 (Up to $30,000 in Funding)
+Source: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmhIRVhxTzlENTcxYUtVSzYzQmZjVjR5TmpRZV9HVkp5MkNlOHJmckktc2RYdXNiSG9QRlp4alpNSGxfSndBRWx6YndsYnNvc2ozXzQ4LWxJVlF1RkRveVFUU3pWN0drOWlkUGhxblFvNGNtNXBLbmFmMVg2Mm9nX1lIODBtWEFzRWhaVmJnRGt5RWRPTGhOVVM4OFc5cjZPb3JlWGFIM3FfSnowVVdTcGpFcE9nOW9rUjdv?oc=5
 ```
-Futuristic documentary wide shot visualizing this AI news story: The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+Futuristic documentary wide shot visualizing this AI news story: Call for Applications: TEEEM Foundation Community Impact Grant 2026 (Up to $30,000 in Funding). Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_d63bb6d0fe4a_img1 | news #5 | Financial firms agree to jack up contributions for stock market stabilization fund
+Source: https://news.google.com/rss/articles/CBMixwFBVV95cUxPaU5hUUtTNXdGck80ZEVZUE44VEs4SkJSelhLWmt2OGF2NS1ZWWxLVy1NenA0LVlMX2ltLVVKZnZvWVoxQ0R3c0FPUmJvU0tlTS1FRGhxb3VnaGVKTk1Da05CVjRjSHRPRTZTcFhUWlREdzFBVVVJN1NkcWV6c1U1d2w3WVlGSFRvRk9FN2gxNnQ5aTJ4b2ZpTDhqODU4SUpZYnR1YmVmSHFsRldxeFZNaWJMcVI4ZlF0X0Q3VVZ0S2RmM01PZkVF0gHMAUFVX3lxTFB1MjVvSFdoZEVuNlZpN1M5R1FQM3RBRUpOOW03NUFQbkxIeW9Sdk41Tl9VWS04VjlmUFVhS2NmSXBzRjlkWnVOX0h1T1U1eTJZSmUyRFFHdXFHdkVyNEstQndva0prR2JHUW4xZjZKOFhjMmduV3FLVXlqVi14ZExCbzJoNURNdzFpeDhFVGdDMEVPWkxYcTJxQkE0NGZ0c0ltSmdjRV9PUU4yVzFvYlVsRWEzYkZVVFJHbWQ2T19lVHJOWENfdFg5ZmE0Qg?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Financial firms agree to jack up contributions for stock market stabilization fund. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_d63bb6d0fe4a_img2 | news #5 | Financial firms agree to jack up contributions for stock market stabilization fund
+Source: https://news.google.com/rss/articles/CBMixwFBVV95cUxPaU5hUUtTNXdGck80ZEVZUE44VEs4SkJSelhLWmt2OGF2NS1ZWWxLVy1NenA0LVlMX2ltLVVKZnZvWVoxQ0R3c0FPUmJvU0tlTS1FRGhxb3VnaGVKTk1Da05CVjRjSHRPRTZTcFhUWlREdzFBVVVJN1NkcWV6c1U1d2w3WVlGSFRvRk9FN2gxNnQ5aTJ4b2ZpTDhqODU4SUpZYnR1YmVmSHFsRldxeFZNaWJMcVI4ZlF0X0Q3VVZ0S2RmM01PZkVF0gHMAUFVX3lxTFB1MjVvSFdoZEVuNlZpN1M5R1FQM3RBRUpOOW03NUFQbkxIeW9Sdk41Tl9VWS04VjlmUFVhS2NmSXBzRjlkWnVOX0h1T1U1eTJZSmUyRFFHdXFHdkVyNEstQndva0prR2JHUW4xZjZKOFhjMmduV3FLVXlqVi14ZExCbzJoNURNdzFpeDhFVGdDMEVPWkxYcTJxQkE0NGZ0c0ltSmdjRV9PUU4yVzFvYlVsRWEzYkZVVFJHbWQ2T19lVHJOWENfdFg5ZmE0Qg?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Financial firms agree to jack up contributions for stock market stabilization fund. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_690fc8a7321d_img1 | news #10 | Hungary will reject EU budget deal that cuts its funding, Magyar says
+Source: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnJuOGg2QURLRXAwRGE5VlgtVk5oRlI2MmRnNGE2RGdla29fVTE4ODZUaUR1SkNTdUJuZDhUTGtzYnNlZmg5Rjk3OVpTZk5pRVpmVmNFMWRKZDdTeTdoNHVPaXYtcXdidHJSTTVCOWFZdTYzOXk2aWtiREZfX055blA4QTgybm5EVGppNEQwNEpVM21tSEZuZy1OaXFQN1BmMU11dV93LXZMTDg?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Hungary will reject EU budget deal that cuts its funding, Magyar says. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_690fc8a7321d_img2 | news #10 | Hungary will reject EU budget deal that cuts its funding, Magyar says
+Source: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnJuOGg2QURLRXAwRGE5VlgtVk5oRlI2MmRnNGE2RGdla29fVTE4ODZUaUR1SkNTdUJuZDhUTGtzYnNlZmg5Rjk3OVpTZk5pRVpmVmNFMWRKZDdTeTdoNHVPaXYtcXdidHJSTTVCOWFZdTYzOXk2aWtiREZfX055blA4QTgybm5EVGppNEQwNEpVM21tSEZuZy1OaXFQN1BmMU11dV93LXZMTDg?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Hungary will reject EU budget deal that cuts its funding, Magyar says. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_1f3148f2b673_img1 | news #11 | Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28
+Source: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWm83Y3k1WktMamF5akZXUnZnOUplczFudGZnVWtHLU1UY091M1ZOTzNKZ0RreEFabmdRMV9rUW12UmYtaVhaSy0zVk9rTGl1elQwdzFJM2dheDM5eXptV19vdktxcVBPRm13d2Y4YlBEcWVNZldRZEQwYmloTGtVVTVaSFZGZ0JIMFgzMWZvaDNBM2JmZzRYR2ZOUVpHaG04SFJ2WElsQ1ZjWTZDV3YwbmhUYS1pODFmN2d0Mm9RV3JYLUM5Q0Z5TnhvN0Voc2M?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_1f3148f2b673_img2 | news #11 | Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28
+Source: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWm83Y3k1WktMamF5akZXUnZnOUplczFudGZnVWtHLU1UY091M1ZOTzNKZ0RreEFabmdRMV9rUW12UmYtaVhaSy0zVk9rTGl1elQwdzFJM2dheDM5eXptV19vdktxcVBPRm13d2Y4YlBEcWVNZldRZEQwYmloTGtVVTVaSFZGZ0JIMFgzMWZvaDNBM2JmZzRYR2ZOUVpHaG04SFJ2WElsQ1ZjWTZDV3YwbmhUYS1pODFmN2d0Mm9RV3JYLUM5Q0Z5TnhvN0Voc2M?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_5d326900da1f_img1 | news #16 | UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan
+Source: https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWVMVlJnNk5sMDBpd2pyenJ0a3ZPRFl3aGczVmJFbm03aUZzQVM5S2FnanZhWjM4ZlhRd3hkRGVBTGVaamNCYk9YVEVCQVRKTkxld1A5c2U5b0FUbmk2Nl9CWWdPb2NDUTlvX3U2WnJvb0hqeUxuYVptMXBXOUFsMko5RFJmMFByeV9pQWRpTE1pVVhwd0VKYWtWbDZBaHFQYWtqRXd30gGuAUFVX3lxTE5yS2xkN0F2Yko0aDBKYjMxeGJ6eUVwaEdQRW16Vlk5ZTFWZlBmTUJsTW9JU3BBaUhhNWtnU2VVV2p1SmNBSEc5b2ktRXlBOHpkNUJoZThYZnlUYVZvc0psOXZGTkdLQlpGN3VVNTFNdGRKSmdRQXl0LWJuN2h0dDBNcG5WeUl5WTVyYXJkZEgwaVo5Sm5rT1FjTmNtM2ZGLTZTMlpvLVAwczh6MVJWUQ?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan. Scene: global AI capital markets, trading floor screens and investment flow. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_5d326900da1f_img2 | news #16 | UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan
+Source: https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWVMVlJnNk5sMDBpd2pyenJ0a3ZPRFl3aGczVmJFbm03aUZzQVM5S2FnanZhWjM4ZlhRd3hkRGVBTGVaamNCYk9YVEVCQVRKTkxld1A5c2U5b0FUbmk2Nl9CWWdPb2NDUTlvX3U2WnJvb0hqeUxuYVptMXBXOUFsMko5RFJmMFByeV9pQWRpTE1pVVhwd0VKYWtWbDZBaHFQYWtqRXd30gGuAUFVX3lxTE5yS2xkN0F2Yko0aDBKYjMxeGJ6eUVwaEdQRW16Vlk5ZTFWZlBmTUJsTW9JU3BBaUhhNWtnU2VVV2p1SmNBSEc5b2ktRXlBOHpkNUJoZThYZnlUYVZvc0psOXZGTkdLQlpGN3VVNTFNdGRKSmdRQXl0LWJuN2h0dDBNcG5WeUl5WTVyYXJkZEgwaVo5Sm5rT1FjTmNtM2ZGLTZTMlpvLVAwczh6MVJWUQ?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan. Scene: global AI capital markets, trading floor screens and investment flow, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## JOBS & CAREERS (10 images)
+
+### ain_151fa4ec49e6_img1 | news #4 | Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs
+Source: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOHVmOWVrR1Fuc29WNXFKUkh0Zk9temFLWEFBZjNrQ0o5T0Qwd0R5TExub1hRdk5YWnJIdGhUSFp0ekVwdlAxSzZGSXQydzZKZk54Nmt0Wk92VldsTDJnY1JjanBHNlJ1ZTdpLWQtYmotZmhwS3V0RThTQXhINmtyblAySlE4MGdFZVRoOUdGRF9BVzVwblJTSnpVTndxbThvWVVaUW5HWm1VYjVMZTNsQ1VnR20wRTFTeG1NTTJyWjFIWmRIR1ZscEJWSEhmcnpIS2c?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_151fa4ec49e6_img2 | news #4 | Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs
+Source: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOHVmOWVrR1Fuc29WNXFKUkh0Zk9temFLWEFBZjNrQ0o5T0Qwd0R5TExub1hRdk5YWnJIdGhUSFp0ekVwdlAxSzZGSXQydzZKZk54Nmt0Wk92VldsTDJnY1JjanBHNlJ1ZTdpLWQtYmotZmhwS3V0RThTQXhINmtyblAySlE4MGdFZVRoOUdGRF9BVzVwblJTSnpVTndxbThvWVVaUW5HWm1VYjVMZTNsQ1VnR20wRTFTeG1NTTJyWjFIWmRIR1ZscEJWSEhmcnpIS2c?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_6495adb42624_img1 | news #7 | The Future of AI, Crypto and Autonomous Machines: A World Without Banks or Traditional Jobs
+Source: https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2VwVVVhRUM0YXlwSXh2dUh3RUxZa1dsWUdMWk5VbllYa2tuY1JfOFBFQWNTeFlOUU5WcmhRRzZRM09HM3h6bWNmV0hvenlTUVU1bUVOT0xNMkpGeWF1U1VFZWQ0a1VPVVUzWnNzMlhlSFd0MUt3Uks1OEhDcWNhVExIeDFBUGhUekJlVlJOVWJlZl9tcmZnM090OEZEOURLNnpoS1NqUUtxLXFuVVJWWkhPQm0?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: The Future of AI, Crypto and Autonomous Machines: A World Without Banks or Traditional Jobs. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_6495adb42624_img2 | news #7 | The Future of AI, Crypto and Autonomous Machines: A World Without Banks or Traditional Jobs
+Source: https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2VwVVVhRUM0YXlwSXh2dUh3RUxZa1dsWUdMWk5VbllYa2tuY1JfOFBFQWNTeFlOUU5WcmhRRzZRM09HM3h6bWNmV0hvenlTUVU1bUVOT0xNMkpGeWF1U1VFZWQ0a1VPVVUzWnNzMlhlSFd0MUt3Uks1OEhDcWNhVExIeDFBUGhUekJlVlJOVWJlZl9tcmZnM090OEZEOURLNnpoS1NqUUtxLXFuVVJWWkhPQm0?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: The Future of AI, Crypto and Autonomous Machines: A World Without Banks or Traditional Jobs. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_426df8f60100_img1 | news #12 | Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring
+Source: https://news.google.com/rss/articles/CBMipgFBVV95cUxNdV9rMWgwZHZQMkY1UC1TMG9Cc0RYRUd4UXNBMi0za0RBTGhvQ1dDVWFmc0VsSGxrbnBvWWlhN1IyRzVYZktqVWVZM2FZYTJOb1AxNTR4dWlqQ2NVRnFab1RGZWZldGxUODNkZ2JSUFN4X05ZRHJaTzREUDQ1RHphQVdnaVFDa3dLN3EyYkRxMVdvRjYtaHN4Y05wMTNkWXRjRUNMT0Zn?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_426df8f60100_img2 | news #12 | Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring
+Source: https://news.google.com/rss/articles/CBMipgFBVV95cUxNdV9rMWgwZHZQMkY1UC1TMG9Cc0RYRUd4UXNBMi0za0RBTGhvQ1dDVWFmc0VsSGxrbnBvWWlhN1IyRzVYZktqVWVZM2FZYTJOb1AxNTR4dWlqQ2NVRnFab1RGZWZldGxUODNkZ2JSUFN4X05ZRHJaTzREUDQ1RHphQVdnaVFDa3dLN3EyYkRxMVdvRjYtaHN4Y05wMTNkWXRjRUNMT0Zn?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_c0b900def17f_img1 | news #17 | Microsoft AI Economy Institute Open Call 4: $75,000 Research Grants for Global Researchers – AI, Jobs and the Future of Work (2026–2027)
+Source: https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Microsoft AI Economy Institute Open Call 4: $75,000 Research Grants for Global Researchers – AI, Jobs and the Future of Work (2026–2027). Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_c0b900def17f_img2 | news #17 | Microsoft AI Economy Institute Open Call 4: $75,000 Research Grants for Global Researchers – AI, Jobs and the Future of Work (2026–2027)
+Source: https://news.google.com/rss/articles/CBMibEFVX3lxTFBqRnZST092dVZMUXNhb05WQ2gyMktoSmU1djRlUElQa3o3V2pQV0hLU29XTDM2U3AzYnlUQmFWY1YwOEVRQXVBRUhOQkx5djl4T3FkazNIV0JCaXVWU2ViU29yXzVkM3FINXJQaw?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Microsoft AI Economy Institute Open Call 4: $75,000 Research Grants for Global Researchers – AI, Jobs and the Future of Work (2026–2027). Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_7868aa53c29e_img1 | news #18 | 5 Fully Remote MAGENTA Jobs for December 2026 – Apply Before the Deadlines!
+Source: https://news.google.com/rss/articles/CBMib0FVX3lxTE9oSHJVYnlCS1gyTVlDQVFyajFNNWtrWnJOMGxIbHEzVnZFcVRlNnM2dUlwTzVDLTU4Qm9XT0gyRnNHNXBLZG4tbGtKbTdwS1RFUFdKQlcweUVldjhsWWNXbXVvYkk0VW9GQmwtTE54aw?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: 5 Fully Remote MAGENTA Jobs for December 2026 – Apply Before the Deadlines!. Scene: diverse technology workforce reskilling with AI tools in a bright office. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_7868aa53c29e_img2 | news #18 | 5 Fully Remote MAGENTA Jobs for December 2026 – Apply Before the Deadlines!
+Source: https://news.google.com/rss/articles/CBMib0FVX3lxTE9oSHJVYnlCS1gyTVlDQVFyajFNNWtrWnJOMGxIbHEzVnZFcVRlNnM2dUlwTzVDLTU4Qm9XT0gyRnNHNXBLZG4tbGtKbTdwS1RFUFdKQlcweUVldjhsWWNXbXVvYkk0VW9GQmwtTE54aw?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: 5 Fully Remote MAGENTA Jobs for December 2026 – Apply Before the Deadlines!. Scene: diverse technology workforce reskilling with AI tools in a bright office, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## FRONTIER LLMS (10 images)
+
+### ain_689d06e144a7_img1 | news #6 | Public Growth Fund approves 4.3 trillion won for 5 projects
+Source: https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHhiRUVCeUFkS3BlSzdBUmNZb3VaZmpFQkFFcGhYdUgwZHVFMUtja0dlYlhldThaakt3WFc3WHV1ampHY0wtM1VRUmMyQl9NQ0Noc3k2enpZbjVrUkxuUXYwRERKMG4yNy0xa3Zfd0ZDYi1rb0szUm0zWWhHYXBGedIBlAFBVV95cUxPajMtdXNsai1kaUcxaEVrRkpxNldQTDdFWmxsUHEta0tEbGo2TEpIQmVBa3dYYlhfMnZwcmJRYWZVR0d1aWtVMjBjWjg5YXlVa2tFSndnaFJoZ3RZT1MtUjI1TjhIZWxGVVV1VkY1VExvMGFFNk96aV9CTmNZMFk0dWZMS1dvQmlKR0VqcUEzaThiTGk3?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Public Growth Fund approves 4.3 trillion won for 5 projects. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_689d06e144a7_img2 | news #6 | Public Growth Fund approves 4.3 trillion won for 5 projects
+Source: https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHhiRUVCeUFkS3BlSzdBUmNZb3VaZmpFQkFFcGhYdUgwZHVFMUtja0dlYlhldThaakt3WFc3WHV1ampHY0wtM1VRUmMyQl9NQ0Noc3k2enpZbjVrUkxuUXYwRERKMG4yNy0xa3Zfd0ZDYi1rb0szUm0zWWhHYXBGedIBlAFBVV95cUxPajMtdXNsai1kaUcxaEVrRkpxNldQTDdFWmxsUHEta0tEbGo2TEpIQmVBa3dYYlhfMnZwcmJRYWZVR0d1aWtVMjBjWjg5YXlVa2tFSndnaFJoZ3RZT1MtUjI1TjhIZWxGVVV1VkY1VExvMGFFNk96aV9CTmNZMFk0dWZMS1dvQmlKR0VqcUEzaThiTGk3?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Public Growth Fund approves 4.3 trillion won for 5 projects. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_eb74acc9f9f9_img1 | news #9 | Govt guarantees boost Pinoy business financing
+Source: https://news.google.com/rss/articles/CBMivgFBVV95cUxQTU5iR2cwRHhBa0VwYnQ5VnlQbFJHV2Jwel9JZGdoaGZXZWFYVWFkUVRkOUtETGpQd0FseFQxa3FTaXNfNFRiZWNFWXFwTl9rUUpUWllxbFpvNFBCbGFoWUY4bUUzVFlCWFZBeGZTOTBqbTBMVEpvQ1V5UGpFOVJOeXFUaUJ1SU83c0xvbHA0NGZrNHZUcEt0MnRBei1TUUFOU0VYYjM1cUlwT3VxRGFfQzJyQWFOakRsb3B1SUZn0gHDAUFVX3lxTE0yMF9OSXdBNmhkRTUyVU03TDA2RzNlVkp3UTZza3JFd1VNbXE1TnNadzZGSDg3Zk45NERFRjRLU1UwVnpJbU5OT3o5TFhDY21jU0ZvNGdHaUZNM0lKcFRzNEpyYUx0TTFUZUR3aG5ZWkdRcFJQTXVjTFFsWmxacFkwaXdHZ1JHOVdNTjNCeUlWLU1WVHVDb3lFSnJlcjVGUENfMFpGLW9PTzNKcG9oSzRBVEx3U0lPc3hoVXZkR042MlNHTQ?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Govt guarantees boost Pinoy business financing. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_eb74acc9f9f9_img2 | news #9 | Govt guarantees boost Pinoy business financing
+Source: https://news.google.com/rss/articles/CBMivgFBVV95cUxQTU5iR2cwRHhBa0VwYnQ5VnlQbFJHV2Jwel9JZGdoaGZXZWFYVWFkUVRkOUtETGpQd0FseFQxa3FTaXNfNFRiZWNFWXFwTl9rUUpUWllxbFpvNFBCbGFoWUY4bUUzVFlCWFZBeGZTOTBqbTBMVEpvQ1V5UGpFOVJOeXFUaUJ1SU83c0xvbHA0NGZrNHZUcEt0MnRBei1TUUFOU0VYYjM1cUlwT3VxRGFfQzJyQWFOakRsb3B1SUZn0gHDAUFVX3lxTE0yMF9OSXdBNmhkRTUyVU03TDA2RzNlVkp3UTZza3JFd1VNbXE1TnNadzZGSDg3Zk45NERFRjRLU1UwVnpJbU5OT3o5TFhDY21jU0ZvNGdHaUZNM0lKcFRzNEpyYUx0TTFUZUR3aG5ZWkdRcFJQTXVjTFFsWmxacFkwaXdHZ1JHOVdNTjNCeUlWLU1WVHVDb3lFSnJlcjVGUENfMFpGLW9PTzNKcG9oSzRBVEx3U0lPc3hoVXZkR042MlNHTQ?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Govt guarantees boost Pinoy business financing. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_94ee2361df1e_img1 | news #13 | AI budget gap raises election preparedness fears
+Source: https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUQ1OHQxZTJKRVJ3Tm1PbXFzZzBnVTBmaU9jT25HZlRsSUQtME1tV2dxRG92QVZjRFJRMGViVjVscFlKUmIwOWZUekkxRDRtWEJzTF9ZUWFtZEJmNDRsYkdtS1l4YWVzemE3TjVXT0hhZ3pCYkVSWG5meEVrUmRkaFI2OThpcXVYUnc5Q3ZhXy1wWldxeWQySFhLdDV2MUlGSzlqUlhlbl9LblcxMnZNaXVR?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: AI budget gap raises election preparedness fears. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_94ee2361df1e_img2 | news #13 | AI budget gap raises election preparedness fears
+Source: https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUQ1OHQxZTJKRVJ3Tm1PbXFzZzBnVTBmaU9jT25HZlRsSUQtME1tV2dxRG92QVZjRFJRMGViVjVscFlKUmIwOWZUekkxRDRtWEJzTF9ZUWFtZEJmNDRsYkdtS1l4YWVzemE3TjVXT0hhZ3pCYkVSWG5meEVrUmRkaFI2OThpcXVYUnc5Q3ZhXy1wWldxeWQySFhLdDV2MUlGSzlqUlhlbl9LblcxMnZNaXVR?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: AI budget gap raises election preparedness fears. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_1c59deec9cf1_img1 | news #14 | Singapore Prosus spinout targets US$100 mil debut fund
+Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0xERzByT0FZWmhxQjllMm1tSks1bUpSWlAySS1aSGd6ZTNRMEkxcG84ZFp6ZTdINV9UQzBySUQta2FDc284T2pJeU1NcGxqaHNwcms2TkhMR1JTWElQeGdNdjJsZnd4QWhJczFRZTg3VHVDVW1rNnoxQ25BRUgzMUhzM3oyY013cW9yRDlpRFpVcWV3anpXeUZiSzk?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Singapore Prosus spinout targets US$100 mil debut fund. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_1c59deec9cf1_img2 | news #14 | Singapore Prosus spinout targets US$100 mil debut fund
+Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0xERzByT0FZWmhxQjllMm1tSks1bUpSWlAySS1aSGd6ZTNRMEkxcG84ZFp6ZTdINV9UQzBySUQta2FDc284T2pJeU1NcGxqaHNwcms2TkhMR1JTWElQeGdNdjJsZnd4QWhJczFRZTg3VHVDVW1rNnoxQ25BRUgzMUhzM3oyY013cW9yRDlpRFpVcWV3anpXeUZiSzk?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Singapore Prosus spinout targets US$100 mil debut fund. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_76f42c9f535f_img1 | news #15 | MDEC appoints former MyDigital chief Adrian Marcellus as CEO
+Source: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlotYWZSOXZfZzZ3ZkZhc2lhR1RiSndJSGNTX2lSeTBveTE3c1hvU1ktSlBqUXIwd1lYV0xrYVVoRUY2LWlyMHNId1Rwc25ITFR0TWhlWWlpMWtBdkZfQlpvRk1tamVia2dPakRaTDgzbUVqMEFGQXZ0amw4VkZuUnBGUXVab2xIeklzVFowWFN0T1NXcFd4WlNRN3N5QmE5TWRPVk91UnRNOFQxVF9RczgtcnU5SzM0M2N30gG7AUFVX3lxTFBKWi1hZlI5dl9nNndmRmFzaWFHVGJKd0lIY1NfaVJ5MG95MTdzWG9TWS1KUGpRcjB3WVhXTGthVWhFRjYtaXIwc0h3VHBzbkhMVHRNaGVZaWkxa0F2Rl9CWm9GTW1qZWJrZ09qRFpMODNtRWowQUZBdnRqbDhWRm5ScEZRdVpvbEh6SXNUWjBYU3RPU1dwV3haU1E3c3lCYTlNZE9WT3VSdE04VDFUX1FzOC1ydTlLMzQzY3c?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: MDEC appoints former MyDigital chief Adrian Marcellus as CEO. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_76f42c9f535f_img2 | news #15 | MDEC appoints former MyDigital chief Adrian Marcellus as CEO
+Source: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlotYWZSOXZfZzZ3ZkZhc2lhR1RiSndJSGNTX2lSeTBveTE3c1hvU1ktSlBqUXIwd1lYV0xrYVVoRUY2LWlyMHNId1Rwc25ITFR0TWhlWWlpMWtBdkZfQlpvRk1tamVia2dPakRaTDgzbUVqMEFGQXZ0amw4VkZuUnBGUXVab2xIeklzVFowWFN0T1NXcFd4WlNRN3N5QmE5TWRPVk91UnRNOFQxVF9RczgtcnU5SzM0M2N30gG7AUFVX3lxTFBKWi1hZlI5dl9nNndmRmFzaWFHVGJKd0lIY1NfaVJ5MG95MTdzWG9TWS1KUGpRcjB3WVhXTGthVWhFRjYtaXIwc0h3VHBzbkhMVHRNaGVZaWkxa0F2Rl9CWm9GTW1qZWJrZ09qRFpMODNtRWowQUZBdnRqbDhWRm5ScEZRdVpvbEh6SXNUWjBYU3RPU1dwV3haU1E3c3lCYTlNZE9WT3VSdE04VDFUX1FzOC1ydTlLMzQzY3c?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: MDEC appoints former MyDigital chief Adrian Marcellus as CEO. Scene: abstract neural reasoning architecture, glowing token streams and reasoning graph, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## REAL-WORLD IMPACT (4 images)
+
+### ain_4be91fb24244_img1 | news #8 | From the expansion of Kraken and Columbia University to taking OpenAI into schools
+Source: https://news.google.com/rss/articles/CBMilAJBVV95cUxOeHhSZnRYaTh2X0FHdC1Db241cnJ0NldaSllGMkE0cG1nUG1UM0VWZGwzWWlGVGQwUEQ1T0Z0Wmpfa3kzTndUeTYyRENZMmRyblY4eHdpWl9FdXVhdzBOSFRieU5LY0VUd3RJUkFVeEZiZ1ZFVkp0R1FBWkJzM2puOGhVS3ZmTnJ6TjN0OXlNRlhpTXJCTVVTZFh4RmIwaXdrMi1XR2p0UjZXVHA3blF5WjRoVzdvNlFaMC1IcmR2c2JCNDJRNXU3RDZSMy1fWWlRSGxOUjB6c3JqZF9mNWZsNXQyMGJ4RFFYQmI5WHpoMmRUanp5NV8yS091VjdCeDVneklFNnAzb09JYW1zM1BKLW0xR1g?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: From the expansion of Kraken and Columbia University to taking OpenAI into schools. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_4be91fb24244_img2 | news #8 | From the expansion of Kraken and Columbia University to taking OpenAI into schools
+Source: https://news.google.com/rss/articles/CBMilAJBVV95cUxOeHhSZnRYaTh2X0FHdC1Db241cnJ0NldaSllGMkE0cG1nUG1UM0VWZGwzWWlGVGQwUEQ1T0Z0Wmpfa3kzTndUeTYyRENZMmRyblY4eHdpWl9FdXVhdzBOSFRieU5LY0VUd3RJUkFVeEZiZ1ZFVkp0R1FBWkJzM2puOGhVS3ZmTnJ6TjN0OXlNRlhpTXJCTVVTZFh4RmIwaXdrMi1XR2p0UjZXVHA3blF5WjRoVzdvNlFaMC1IcmR2c2JCNDJRNXU3RDZSMy1fWWlRSGxOUjB6c3JqZF9mNWZsNXQyMGJ4RFFYQmI5WHpoMmRUanp5NV8yS091VjdCeDVneklFNnAzb09JYW1zM1BKLW0xR1g?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: From the expansion of Kraken and Columbia University to taking OpenAI into schools. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_44a8e7912afe_img1 | news #42 | Why school librarians matter more in age of AI
+Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0QwcE8tNlBZTEpwbkF1eEJtZWxzY2ZpZHN1ZG4xeHVTdkZscGktczM5cEtyelhLVEl4RFdMLWZGYWJodzIxSVRMUWNSeHZ3MzNtOW9ySjc3Q2h2UDVGRWJDMVhDaVJSQkoxbFNZNzlJVXl4MUs2QVdrb0xhMWtTX01WWnYtTmlSUDFsV1pKa1ZFcW1Kb3hzRWg0aHXSAZwBQVVfeXFMUFNEMHBPLTZQWUxKcG5BdXhCbWVsc2NmaWRzdWRuMXh1U3ZGbHBpLXMzOXBLcnpYS1RJeERXTC1mRmFiaHcyMUlUTFFjUnh2dzMzbTlvcko3N0NodlA1RkViQzFYQ2lSUkJKMWxTWTc5SVV5eDFLNkFXa29MYTFrU19NVlp2LU5pUlAxbFdaSmtWRXFtSm94c0VoNGh1?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Why school librarians matter more in age of AI. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_44a8e7912afe_img2 | news #42 | Why school librarians matter more in age of AI
+Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0QwcE8tNlBZTEpwbkF1eEJtZWxzY2ZpZHN1ZG4xeHVTdkZscGktczM5cEtyelhLVEl4RFdMLWZGYWJodzIxSVRMUWNSeHZ3MzNtOW9ySjc3Q2h2UDVGRWJDMVhDaVJSQkoxbFNZNzlJVXl4MUs2QVdrb0xhMWtTX01WWnYtTmlSUDFsV1pKa1ZFcW1Kb3hzRWg0aHXSAZwBQVVfeXFMUFNEMHBPLTZQWUxKcG5BdXhCbWVsc2NmaWRzdWRuMXh1U3ZGbHBpLXMzOXBLcnpYS1RJeERXTC1mRmFiaHcyMUlUTFFjUnh2dzMzbTlvcko3N0NodlA1RkViQzFYQ2lSUkJKMWxTWTc5SVV5eDFLNkFXa29MYTFrU19NVlp2LU5pUlAxbFdaSmtWRXFtSm94c0VoNGh1?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Why school librarians matter more in age of AI. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## AI ETHICS & SAFETY (4 images)
+
+### ain_84211500d7a0_img1 | news #19 | SoCal college students and professors navigate ethics of artificial intelligence
+Source: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjladlRDOEFEend5N0d2RU51dW44aFZDQ3E5eXhzU3JEdzRQUmJwM0o4cFRRZHdTemZtSUIxWjhQRzNvd2p2bU1Ib1BVenNOenpaZHNjb3JjWmtIT0NfY3U1LU16MVhkTy12Zkl5SFhZbGFqYlNBN0d5NkNnem5JQUU3LXA4RXpibk5DVElRbnZnVEc3NFkyT3l0cVVaQVXSAacBQVVfeXFMT2ozMjlqbXFVdVV5ckwxemlNNHN2VTFCSlM3X1k2WGd2UHI1cTVYXzY0YzhCcDFVQTdqSnFHaEs5X0ctUXVtRk52bklaQWJxb1BmZXJFU3UyYkYwLWM4dXFJWXphNXRBT0JvQ2tSdDlQVzd0QUpBOFJiZnRHeGN3cXcyb21GUGdYVXZGd1RLQnNWVEhqTXpfaHZZOTFjelVTRy1lbzZpNUk?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: SoCal college students and professors navigate ethics of artificial intelligence. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_84211500d7a0_img2 | news #19 | SoCal college students and professors navigate ethics of artificial intelligence
+Source: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjladlRDOEFEend5N0d2RU51dW44aFZDQ3E5eXhzU3JEdzRQUmJwM0o4cFRRZHdTemZtSUIxWjhQRzNvd2p2bU1Ib1BVenNOenpaZHNjb3JjWmtIT0NfY3U1LU16MVhkTy12Zkl5SFhZbGFqYlNBN0d5NkNnem5JQUU3LXA4RXpibk5DVElRbnZnVEc3NFkyT3l0cVVaQVXSAacBQVVfeXFMT2ozMjlqbXFVdVV5ckwxemlNNHN2VTFCSlM3X1k2WGd2UHI1cTVYXzY0YzhCcDFVQTdqSnFHaEs5X0ctUXVtRk52bklaQWJxb1BmZXJFU3UyYkYwLWM4dXFJWXphNXRBT0JvQ2tSdDlQVzd0QUpBOFJiZnRHeGN3cXcyb21GUGdYVXZGd1RLQnNWVEhqTXpfaHZZOTFjelVTRy1lbzZpNUk?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: SoCal college students and professors navigate ethics of artificial intelligence. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_37d9dd92627d_img1 | news #41 | GOP Rep. Fitzpatrick warns of a "very, very dangerous place" without international AI guardrails
+Source: https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWUtS1N5TzhUclJEOHo1STVYRjUybXFUVk14NHB2M0lPOUMwNEgxQnR0VXVObUpMTkVWZ3ZicXBoNmZVLTBsSzhpaWZ4Q3I0aU9NYjFQYXVaLVlFcEZxakw2Q2lkb05EanJkQnRJdXBSQTJrUUlZREZNRW1ZamFsZTdWR1poT2ZjNm9OSVJoSng?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: GOP Rep. Fitzpatrick warns of a "very, very dangerous place" without international AI guardrails. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_37d9dd92627d_img2 | news #41 | GOP Rep. Fitzpatrick warns of a "very, very dangerous place" without international AI guardrails
+Source: https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWUtS1N5TzhUclJEOHo1STVYRjUybXFUVk14NHB2M0lPOUMwNEgxQnR0VXVObUpMTkVWZ3ZicXBoNmZVLTBsSzhpaWZ4Q3I0aU9NYjFQYXVaLVlFcEZxakw2Q2lkb05EanJkQnRJdXBSQTJrUUlZREZNRW1ZamFsZTdWR1poT2ZjNm9OSVJoSng?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: GOP Rep. Fitzpatrick warns of a "very, very dangerous place" without international AI guardrails. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## AI DATACENTERS (8 images)
+
+### ain_d2dd87222b76_img1 | news #21 | Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?
+Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGlVbVdZb3BtMUVCUldpZ0pSOVN4czFDeWIyeXBmTTJvOUtqYXVfcXJDSnBWbHptZGg0aDQ4Qk0wOG5kZ29nMU5PcFhRelozZmpjeFBrUFJYazBjVlRCblpjcnRhUGE5V2NwTjdBSkJfZDQ1QzNSTGpMbVp4eUpLQ29zS3BpNHR4blhlSTVpaFloRm5MSUVJVkJJTkVwY2lhbE5sd2dDZWU0SGV1SEpROU14SkVEanJTQnc?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_d2dd87222b76_img2 | news #21 | Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?
+Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGlVbVdZb3BtMUVCUldpZ0pSOVN4czFDeWIyeXBmTTJvOUtqYXVfcXJDSnBWbHptZGg0aDQ4Qk0wOG5kZ29nMU5PcFhRelozZmpjeFBrUFJYazBjVlRCblpjcnRhUGE5V2NwTjdBSkJfZDQ1QzNSTGpMbVp4eUpLQ29zS3BpNHR4blhlSTVpaFloRm5MSUVJVkJJTkVwY2lhbE5sd2dDZWU0SGV1SEpROU14SkVEanJTQnc?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_5d13b924dcba_img1 | news #25 | National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models
+Source: https://news.google.com/rss/articles/CBMizgFBVV95cUxNNklTUnpJSXZ6SHR6YzNHZ3hkanN6MC1HVU5DZHpzcFdSb3ZZVURoRlc2LWxJVkJZNEp0bFFXcDVpRnJiOXNzOFdZUWJFRkJaRE14SVVxMDh0MlpPanlLSjVQT2Z2LTNEZzViQ1VVVk1KU3gwMWViWUp6WVczLUZUdmZWbXpWbHFqRDBIVmwzSnBiNTlBUW9DcldGY2lEWEZIeGtKcU9oTy1ERjJJd2JmOXNySEZmaEhJeGNmR2RWSTBkTkYwYXdITkxJODRaQQ?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_5d13b924dcba_img2 | news #25 | National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models
+Source: https://news.google.com/rss/articles/CBMizgFBVV95cUxNNklTUnpJSXZ6SHR6YzNHZ3hkanN6MC1HVU5DZHpzcFdSb3ZZVURoRlc2LWxJVkJZNEp0bFFXcDVpRnJiOXNzOFdZUWJFRkJaRE14SVVxMDh0MlpPanlLSjVQT2Z2LTNEZzViQ1VVVk1KU3gwMWViWUp6WVczLUZUdmZWbXpWbHFqRDBIVmwzSnBiNTlBUW9DcldGY2lEWEZIeGtKcU9oTy1ERjJJd2JmOXNySEZmaEhJeGNmR2RWSTBkTkYwYXdITkxJODRaQQ?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: National Grid Architectures and Data Governance Bound Artificial Intelligence Electricity Forecasting Models. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_de5619687f87_img1 | news #30 | Rep. Marc Veasey of Texas Brings AI Surveillance and Grid Concerns to State Rules Panel
+Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1pxeDhwU0FNcTlPblVnTS1NRnUtQnBzb0Rhbkk5RXZCTGZHWFduRXRVRmpzWXBvbDBpVkNVVWVTRldqQ3dVMmVVLUpTYVg2QzlUVkFTRHFKYXhUVGMxak1DZ0NSNmtOZ1dZSHpwbDBtbmpSODNGNFV6NUEzbU14R3ktYU9uUkFGajNLOW9kckNzNFVoeXFXQnl0UjlyRnJpRVUtTWxDaHJoS0dzUnJlM2hqYjA2Zl9OSWc?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Rep. Marc Veasey of Texas Brings AI Surveillance and Grid Concerns to State Rules Panel. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_de5619687f87_img2 | news #30 | Rep. Marc Veasey of Texas Brings AI Surveillance and Grid Concerns to State Rules Panel
+Source: https://news.google.com/rss/articles/CBMiugFBVV95cUxOY1pxeDhwU0FNcTlPblVnTS1NRnUtQnBzb0Rhbkk5RXZCTGZHWFduRXRVRmpzWXBvbDBpVkNVVWVTRldqQ3dVMmVVLUpTYVg2QzlUVkFTRHFKYXhUVGMxak1DZ0NSNmtOZ1dZSHpwbDBtbmpSODNGNFV6NUEzbU14R3ktYU9uUkFGajNLOW9kckNzNFVoeXFXQnl0UjlyRnJpRVUtTWxDaHJoS0dzUnJlM2hqYjA2Zl9OSWc?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Rep. Marc Veasey of Texas Brings AI Surveillance and Grid Concerns to State Rules Panel. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_baf5f148ea8a_img1 | news #34 | Anthropic zeroes in on Asia’s largest AI data center in South Korea
+Source: https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Anthropic zeroes in on Asia’s largest AI data center in South Korea. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_baf5f148ea8a_img2 | news #34 | Anthropic zeroes in on Asia’s largest AI data center in South Korea
+Source: https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Anthropic zeroes in on Asia’s largest AI data center in South Korea. Scene: hyperscale server halls, liquid cooling pipes and power infrastructure, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## INSURANCE & RISK AI (2 images)
+
+### ain_9d8031043a08_img1 | news #22 | AI model predicts disease risk using only a patient’s body shape
+Source: https://news.google.com/rss/articles/CBMivwFBVV95cUxPeElPYzVHNjltcGNEYkZpVWNFZU5PWGRCZ19FMm1jSGNqVlFRR0hSTjliVHpOZWplT0JGQUFnbTY5TjNEQm95VVNMcUR0c0E2QjZwU2taUGFibDAxUlpsLXE3TVU0Y2IyTU85Y2pKSmVnc1Z6cFRWUUpYWnhiR3NTS3IzRFVQeUF1Sk1IRWxRamYxdjZ3ZmxhMmttcTVvXzl0S1NJdU5CVEc0a2hhWE55WVBUV2IxblNzblJMOXQzZw?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: AI model predicts disease risk using only a patient’s body shape. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_9d8031043a08_img2 | news #22 | AI model predicts disease risk using only a patient’s body shape
+Source: https://news.google.com/rss/articles/CBMivwFBVV95cUxPeElPYzVHNjltcGNEYkZpVWNFZU5PWGRCZ19FMm1jSGNqVlFRR0hSTjliVHpOZWplT0JGQUFnbTY5TjNEQm95VVNMcUR0c0E2QjZwU2taUGFibDAxUlpsLXE3TVU0Y2IyTU85Y2pKSmVnc1Z6cFRWUUpYWnhiR3NTS3IzRFVQeUF1Sk1IRWxRamYxdjZ3ZmxhMmttcTVvXzl0S1NJdU5CVEc0a2hhWE55WVBUV2IxblNzblJMOXQzZw?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: AI model predicts disease risk using only a patient’s body shape. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## BIOTECH & AI HEALTH (8 images)
+
+### ain_27886b2160ba_img1 | news #23 | Competitions Give AI Drug Discovery a Reality Check
+Source: https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Competitions Give AI Drug Discovery a Reality Check. Scene: molecular biology laboratory, protein folding visualization, clinical research. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_27886b2160ba_img2 | news #23 | Competitions Give AI Drug Discovery a Reality Check
+Source: https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Competitions Give AI Drug Discovery a Reality Check. Scene: molecular biology laboratory, protein folding visualization, clinical research, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_ef4d0b5bdbca_img1 | news #29 | Why AI Is Becoming A Game Changer In The Race To Develop New Drugs
+Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzhZU3ZWTlA2MUtaYW1OaXkwX3VvLXJlMjZjYXdBMXdHTHh4T2F0dmoyRkF4UG5yTnhaTFQyV2ZRZWhSQ0J5X2J1Y3lORV92aEJfQXBuTk5DZWFqc1JncGlsVldlVWZCTjNxcWV3THNkUnpfMlNGdlN4MEJGTW9oU1lISEtUSEVoSUFsZ0pFYW5GRDlYZ3FtLQ?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Why AI Is Becoming A Game Changer In The Race To Develop New Drugs. Scene: molecular biology laboratory, protein folding visualization, clinical research. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_ef4d0b5bdbca_img2 | news #29 | Why AI Is Becoming A Game Changer In The Race To Develop New Drugs
+Source: https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzhZU3ZWTlA2MUtaYW1OaXkwX3VvLXJlMjZjYXdBMXdHTHh4T2F0dmoyRkF4UG5yTnhaTFQyV2ZRZWhSQ0J5X2J1Y3lORV92aEJfQXBuTk5DZWFqc1JncGlsVldlVWZCTjNxcWV3THNkUnpfMlNGdlN4MEJGTW9oU1lISEtUSEVoSUFsZ0pFYW5GRDlYZ3FtLQ?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Why AI Is Becoming A Game Changer In The Race To Develop New Drugs. Scene: molecular biology laboratory, protein folding visualization, clinical research, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_026bdd48622c_img1 | news #39 | GPT-4o Outperforms Competing AI Models and Medical Students on Licensing Exam Questions
+Source: https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnZac3A1ZkZYdmR6aUFjU2o3SWo3RWF3b2M0WnQydnVjQ21UTU9KRGhDamNXOUNZRlZlVzN3cGlyTkpMSE1fcm94OXZ4TW5OVndrS05Hd3JsbjlRU0NCRldQQTgyOE5LYkpmYkJBNTdqRHkxTTVzNXo2eWJ0NFVOUkFuTXJMM2xpZTdPaDczYU5qcUw3X0oyOWpCcU50SW4tNTJCUTBDT3E5QWdZNk9OQWhn?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: GPT-4o Outperforms Competing AI Models and Medical Students on Licensing Exam Questions. Scene: molecular biology laboratory, protein folding visualization, clinical research. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_026bdd48622c_img2 | news #39 | GPT-4o Outperforms Competing AI Models and Medical Students on Licensing Exam Questions
+Source: https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnZac3A1ZkZYdmR6aUFjU2o3SWo3RWF3b2M0WnQydnVjQ21UTU9KRGhDamNXOUNZRlZlVzN3cGlyTkpMSE1fcm94OXZ4TW5OVndrS05Hd3JsbjlRU0NCRldQQTgyOE5LYkpmYkJBNTdqRHkxTTVzNXo2eWJ0NFVOUkFuTXJMM2xpZTdPaDczYU5qcUw3X0oyOWpCcU50SW4tNTJCUTBDT3E5QWdZNk9OQWhn?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: GPT-4o Outperforms Competing AI Models and Medical Students on Licensing Exam Questions. Scene: molecular biology laboratory, protein folding visualization, clinical research, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_f3e307ac18dd_img1 | news #44 | XJTLU opens Centre of Excellence for AI-native drug discovery
+Source: https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0Y5Mk5yVWZRVElqbzgzcGtsN1A0dVVLa2lLLTV2OEV0ZktSVTJKY3RFMlhVTXdYUDA5M1dBRjBMNlhwa2hISzZrZXZmTFZoSm41REIyTHBtNVVkNi1nT292WjBreW9QS2s3NkhmdUhaV0s5YXVzb1NUTEYxOGw2a29YNmRXdVNVS0JqV1pLVklJS0E0MWdvS0Zzd0tqWkhPWmdYQg?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: XJTLU opens Centre of Excellence for AI-native drug discovery. Scene: molecular biology laboratory, protein folding visualization, clinical research. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_f3e307ac18dd_img2 | news #44 | XJTLU opens Centre of Excellence for AI-native drug discovery
+Source: https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0Y5Mk5yVWZRVElqbzgzcGtsN1A0dVVLa2lLLTV2OEV0ZktSVTJKY3RFMlhVTXdYUDA5M1dBRjBMNlhwa2hISzZrZXZmTFZoSm41REIyTHBtNVVkNi1nT292WjBreW9QS2s3NkhmdUhaV0s5YXVzb1NUTEYxOGw2a29YNmRXdVNVS0JqV1pLVklJS0E0MWdvS0Zzd0tqWkhPWmdYQg?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: XJTLU opens Centre of Excellence for AI-native drug discovery. Scene: molecular biology laboratory, protein folding visualization, clinical research, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## SUPPLY CHAIN & LOGISTICS (2 images)
+
+### ain_f578ab48e040_img1 | news #24 | 3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support
+Source: https://news.google.com/rss/articles/CBMilgFBVV95cUxNN19HaE1TZ09DcFlUVDV2eHFiWU92b1MwWHRteEVGc3dRNFlQcFVzUVcwUUVoUDlObTkwY0RiNmpXbV9HNVdGSXE2M19qR2NackV5VElXdHBROWFJZGlNQWx6M0Q3d0ZNcVhTT2lxelFWX0tySjBqOVRGUVJaMml6bUM4QWk3LUotcUVjS0ZrSGVLRGR4a3c?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: 3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_f578ab48e040_img2 | news #24 | 3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support
+Source: https://news.google.com/rss/articles/CBMilgFBVV95cUxNN19HaE1TZ09DcFlUVDV2eHFiWU92b1MwWHRteEVGc3dRNFlQcFVzUVcwUUVoUDlObTkwY0RiNmpXbV9HNVdGSXE2M19qR2NackV5VElXdHBROWFJZGlNQWx6M0Q3d0ZNcVhTT2lxelFWX0tySjBqOVRGUVJaMml6bUM4QWk3LUotcUVjS0ZrSGVLRGR4a3c?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: 3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## EDUCATION & EDTECH AI (2 images)
+
+### ain_cf46dddde763_img1 | news #26 | Students, Professors Share Mixed Reactions to Cornell’s Rollout of Free AI Tools
+Source: https://news.google.com/rss/articles/CBMivwFBVV95cUxQYnBuY255eXRldUwzSVFhV2JtREVFNm8tZHExQkR5WjdYY2Qwdkc0c19oQlFKaGRyV0E0S2I1LWp4Z0tqVjQwZEpadnFEckY5YjZNWU1EWkl6emdkX0l4eFhPQVBCRFJSX1gtRTZpUHNneFVKSUdYZHVQczJ2TEota3BIbWV3aFFMdUl4WXVqQzN1TWpNX04yd3BlRFpOdEFJYS1mQ1hzYkdQWWZ4ZHo3ckhiTGhPZ2JzVnVuR0Rndw?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Students, Professors Share Mixed Reactions to Cornell’s Rollout of Free AI Tools. Scene: personalized AI tutor with students in a modern classroom. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_cf46dddde763_img2 | news #26 | Students, Professors Share Mixed Reactions to Cornell’s Rollout of Free AI Tools
+Source: https://news.google.com/rss/articles/CBMivwFBVV95cUxQYnBuY255eXRldUwzSVFhV2JtREVFNm8tZHExQkR5WjdYY2Qwdkc0c19oQlFKaGRyV0E0S2I1LWp4Z0tqVjQwZEpadnFEckY5YjZNWU1EWkl6emdkX0l4eFhPQVBCRFJSX1gtRTZpUHNneFVKSUdYZHVQczJ2TEota3BIbWV3aFFMdUl4WXVqQzN1TWpNX04yd3BlRFpOdEFJYS1mQ1hzYkdQWWZ4ZHo3ckhiTGhPZ2JzVnVuR0Rndw?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Students, Professors Share Mixed Reactions to Cornell’s Rollout of Free AI Tools. Scene: personalized AI tutor with students in a modern classroom, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## JOURNALISM & PUBLISHING (2 images)
+
+### ain_6e5a81ab5694_img1 | news #27 | Hammerman ’30: To overcome AI’s threats to writing, Brown needs a journalism concentration
+Source: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUUVhZlpGa1NQa1A5anlLUl9EaUZOVjN0ZFZBSl9aejNZVXF5Z0M0N3JyU2JWanNPbzdfN0dEcHV5UFVldDlwYjVhZjlqdGxNYkNjSFpYeC1xQTBMbThxRWhoeENobHQ1X3JNUjJIR2FwRTkzdW9zTVk0cHhvWU5LZENPc29SZDZRS0RTbzZsVUtFRFJ2R0R1RU9kaHVabDVGNkR5bUdFX0ctamppM0ZTT1psaGtYS0c3Sk01Xy1QTmI?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Hammerman ’30: To overcome AI’s threats to writing, Brown needs a journalism concentration. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_6e5a81ab5694_img2 | news #27 | Hammerman ’30: To overcome AI’s threats to writing, Brown needs a journalism concentration
+Source: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUUVhZlpGa1NQa1A5anlLUl9EaUZOVjN0ZFZBSl9aejNZVXF5Z0M0N3JyU2JWanNPbzdfN0dEcHV5UFVldDlwYjVhZjlqdGxNYkNjSFpYeC1xQTBMbThxRWhoeENobHQ1X3JNUjJIR2FwRTkzdW9zTVk0cHhvWU5LZENPc29SZDZRS0RTbzZsVUtFRFJ2R0R1RU9kaHVabDVGNkR5bUdFX0ctamppM0ZTT1psaGtYS0c3Sk01Xy1QTmI?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Hammerman ’30: To overcome AI’s threats to writing, Brown needs a journalism concentration. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## RETAIL & ECOMMERCE AI (2 images)
+
+### ain_c82b4ee2b8c7_img1 | news #31 | AI Goes on a Shopping Spree, but Amazon Isn’t A-Muse-d (Yet)
+Source: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2JKZWR1amJCOWZFdnNHWlRFWGNpeWRkejRzS1lfN005Vm9FQzBwV1RjWUxJYVotZWljbjFPSXhRMXMtRG53bW44ejFiTkhuREhCVV90cVdDOWJyYUhXa0dwaGVyWGVCZG1kZXZKQUhFdTBJV0drcFlDVTU3OVUtNllfUTJ3RDRIVENKYnNaUy1aMVdra1UyLV9oX05keUIzVUJlUVU0bWpYYm55Y1FRcE9GWGN6Y19YbGRpTDdETWo?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: AI Goes on a Shopping Spree, but Amazon Isn’t A-Muse-d (Yet). Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_c82b4ee2b8c7_img2 | news #31 | AI Goes on a Shopping Spree, but Amazon Isn’t A-Muse-d (Yet)
+Source: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2JKZWR1amJCOWZFdnNHWlRFWGNpeWRkejRzS1lfN005Vm9FQzBwV1RjWUxJYVotZWljbjFPSXhRMXMtRG53bW44ejFiTkhuREhCVV90cVdDOWJyYUhXa0dwaGVyWGVCZG1kZXZKQUhFdTBJV0drcFlDVTU3OVUtNllfUTJ3RDRIVENKYnNaUy1aMVdra1UyLV9oX05keUIzVUJlUVU0bWpYYm55Y1FRcE9GWGN6Y19YbGRpTDdETWo?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: AI Goes on a Shopping Spree, but Amazon Isn’t A-Muse-d (Yet). Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## SILICON & GPUS (4 images)
+
+### ain_56988d59ee01_img1 | news #32 | Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets
+Source: https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzhhQVJTY292aVpoZ3dZQ1Rib2h0NzVZcDQtbW0xZmpzU01qVk96WVJVOHl4a2Jwdm5pTDcycXp5eVQ4aE90dTdqcmdCM1hwMUFXZWE1SHdJcGVKYmF0Q0ZFY1F0b2ltSWRjOTVmT09DLXRPWWhJOC1USXBGMnhub0dUWkVFOXVsYWc?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets. Scene: semiconductor fabrication cleanroom, macro wafer and GPU interposer details. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_56988d59ee01_img2 | news #32 | Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets
+Source: https://news.google.com/rss/articles/CBMiigFBVV95cUxNUzhhQVJTY292aVpoZ3dZQ1Rib2h0NzVZcDQtbW0xZmpzU01qVk96WVJVOHl4a2Jwdm5pTDcycXp5eVQ4aE90dTdqcmdCM1hwMUFXZWE1SHdJcGVKYmF0Q0ZFY1F0b2ltSWRjOTVmT09DLXRPWWhJOC1USXBGMnhub0dUWkVFOXVsYWc?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets. Scene: semiconductor fabrication cleanroom, macro wafer and GPU interposer details, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_08362ef203c2_img1 | news #35 | U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says
+Source: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says. Scene: semiconductor fabrication cleanroom, macro wafer and GPU interposer details. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_08362ef203c2_img2 | news #35 | U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says
+Source: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says. Scene: semiconductor fabrication cleanroom, macro wafer and GPU interposer details, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## AGENTS & CODING (4 images)
+
+### ain_533ad04d9bd4_img1 | news #33 | AI Screening Review Finds Stronger Evidence for Depression Than Anxiety
+Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHlzOFlEVElWbFhYeko2b1RIWTAwVUtzMU5Zc2oyRm1NSENseTYyeGN1eVN3QmNQYmU0ZlAxWExJQy1mR2kzeWtTVGRvanVjR2lUQVpIVW9EeGJWd0hXTl9WU0JXR0RVSVBKSzEwNFk3Q3pGbFA3dlVFbGt5RWd2OFM0dW1aMXhXUUE2dzFMclVVUWlzOUlESWtrMTg?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: AI Screening Review Finds Stronger Evidence for Depression Than Anxiety. Scene: autonomous coding agents collaborating inside a modern IDE environment. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_533ad04d9bd4_img2 | news #33 | AI Screening Review Finds Stronger Evidence for Depression Than Anxiety
+Source: https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHlzOFlEVElWbFhYeko2b1RIWTAwVUtzMU5Zc2oyRm1NSENseTYyeGN1eVN3QmNQYmU0ZlAxWExJQy1mR2kzeWtTVGRvanVjR2lUQVpIVW9EeGJWd0hXTl9WU0JXR0RVSVBKSzEwNFk3Q3pGbFA3dlVFbGt5RWd2OFM0dW1aMXhXUUE2dzFMclVVUWlzOUlESWtrMTg?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: AI Screening Review Finds Stronger Evidence for Depression Than Anxiety. Scene: autonomous coding agents collaborating inside a modern IDE environment, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_2fa287ac6804_img1 | news #37 | Shared his plan with AI app: Katzrin resident charged with intending to murder his wife
+Source: https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MHk5Z2NkUzRLV0FJenNkMnVCbjBoaVVMYkdTWlIyRUt5N20ybGZOYXBVdHhhSFoyWW44NGxVYnBPdF95SmNyUUM5ZFlrZHdVZy16NA?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Shared his plan with AI app: Katzrin resident charged with intending to murder his wife. Scene: autonomous coding agents collaborating inside a modern IDE environment. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_2fa287ac6804_img2 | news #37 | Shared his plan with AI app: Katzrin resident charged with intending to murder his wife
+Source: https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MHk5Z2NkUzRLV0FJenNkMnVCbjBoaVVMYkdTWlIyRUt5N20ybGZOYXBVdHhhSFoyWW44NGxVYnBPdF95SmNyUUM5ZFlrZHdVZy16NA?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Shared his plan with AI app: Katzrin resident charged with intending to murder his wife. Scene: autonomous coding agents collaborating inside a modern IDE environment, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## FINTECH & TRADING AI (4 images)
+
+### ain_d1f4dd7aab88_img1 | news #36 | Want More Out of Your AI Spend? Start with the Outcome Your Bank Wants
+Source: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmRQanRycVM0T3U1ZVRBbzdPd0theGdwMFFXT044R3BTakV2Z2VfQVNlR2JLc0NTd1ItOXV3MkFlNGZacGRtdG8zRHFPOTVScmM5YkhoRE8wbW5xZHB1bHA3NDZzeXlObkx0cGNDWHIwZ05KeExKNVlLZFJ2QXNfNWRLNmMyYmxSaHlkRk5DRFlGQkhuTklKendjSGRvdHlNbERudUpYMnkzVk1yRFJONWc5OXlhNEtNaXlfZDlfa21WcW9BUDFxdG0wQVBTczhiTEN3aEU3bFlGWWc?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Want More Out of Your AI Spend? Start with the Outcome Your Bank Wants. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_d1f4dd7aab88_img2 | news #36 | Want More Out of Your AI Spend? Start with the Outcome Your Bank Wants
+Source: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmRQanRycVM0T3U1ZVRBbzdPd0theGdwMFFXT044R3BTakV2Z2VfQVNlR2JLc0NTd1ItOXV3MkFlNGZacGRtdG8zRHFPOTVScmM5YkhoRE8wbW5xZHB1bHA3NDZzeXlObkx0cGNDWHIwZ05KeExKNVlLZFJ2QXNfNWRLNmMyYmxSaHlkRk5DRFlGQkhuTklKendjSGRvdHlNbERudUpYMnkzVk1yRFJONWc5OXlhNEtNaXlfZDlfa21WcW9BUDFxdG0wQVBTczhiTEN3aEU3bFlGWWc?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Want More Out of Your AI Spend? Start with the Outcome Your Bank Wants. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_8f9f3fed1ced_img1 | news #48 | Hedge Fund Manager Secretly Recorded Dates With Granola's AI Notetaker
+Source: https://news.google.com/rss/articles/CBMingFBVV95cUxNX2EwLVhjLVI4bHJGdjNzVU9KX0NMVUdNclpWV19QUWlfMnNrTmZSdWFxMHZObkNoRmE2Tl83R3dPMW9GaVctajNsbkRQTmZvVUN3Uk04b2VZZ1FXQTJ2UFI0WF90aDItekhDUmYxc1JXdV9vSjJLdlNsN2NwU0xDQzhSR0FXU19hbXVNZFd4ZW1BUlBjX1R5bUsweW1NZw?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Hedge Fund Manager Secretly Recorded Dates With Granola's AI Notetaker. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_8f9f3fed1ced_img2 | news #48 | Hedge Fund Manager Secretly Recorded Dates With Granola's AI Notetaker
+Source: https://news.google.com/rss/articles/CBMingFBVV95cUxNX2EwLVhjLVI4bHJGdjNzVU9KX0NMVUdNclpWV19QUWlfMnNrTmZSdWFxMHZObkNoRmE2Tl83R3dPMW9GaVctajNsbkRQTmZvVUN3Uk04b2VZZ1FXQTJ2UFI0WF90aDItekhDUmYxc1JXdV9vSjJLdlNsN2NwU0xDQzhSR0FXU19hbXVNZFd4ZW1BUlBjX1R5bUsweW1NZw?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Hedge Fund Manager Secretly Recorded Dates With Granola's AI Notetaker. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## WEARABLES & BCI (4 images)
+
+### ain_0bf36c429f15_img1 | news #43 | The Real Progress Bar of an AI City: Tracking Tangible Development Milestones in Smart Urban Construction
+Source: https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5SUg1ZGZaMzNTM3pGc3hkb3N4UUxJVG9FMFlmNHFGSG1fT3ZVY1YtQVV5UVowM0VBS01nTVgtdmU0MEp2OE1qakpQQ0FmanE2LUln?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: The Real Progress Bar of an AI City: Tracking Tangible Development Milestones in Smart Urban Construction. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_0bf36c429f15_img2 | news #43 | The Real Progress Bar of an AI City: Tracking Tangible Development Milestones in Smart Urban Construction
+Source: https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5SUg1ZGZaMzNTM3pGc3hkb3N4UUxJVG9FMFlmNHFGSG1fT3ZVY1YtQVV5UVowM0VBS01nTVgtdmU0MEp2OE1qakpQQ0FmanE2LUln?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: The Real Progress Bar of an AI City: Tracking Tangible Development Milestones in Smart Urban Construction. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_0e0e949ee1a4_img1 | news #47 | Week in Review: Most popular stories on GeekWire for the week of Nov. 22, 2026
+Source: https://news.google.com/rss/articles/CBMic0FVX3lxTFBiQkp5S0laZ0RzenhqTzhFWWk1WDJrRFFmUTltWkh4aFVYMnE2UXo1M3RaUnhURnVCT2Nmekc5eWUzaUQ2ZGUyd2JDOWFVWVNPcUtxNVUwNXZpTjlZWnJVQWVieTJhYWFZbzlWeHc5T0h3Z3M?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Week in Review: Most popular stories on GeekWire for the week of Nov. 22, 2026. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_0e0e949ee1a4_img2 | news #47 | Week in Review: Most popular stories on GeekWire for the week of Nov. 22, 2026
+Source: https://news.google.com/rss/articles/CBMic0FVX3lxTFBiQkp5S0laZ0RzenhqTzhFWWk1WDJrRFFmUTltWkh4aFVYMnE2UXo1M3RaUnhURnVCT2Nmekc5eWUzaUQ2ZGUyd2JDOWFVWVNPcUtxNVUwNXZpTjlZWnJVQWVieTJhYWFZbzlWeHc5T0h3Z3M?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Week in Review: Most popular stories on GeekWire for the week of Nov. 22, 2026. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## LEGAL & COMPLIANCE AI (4 images)
+
+### ain_26f899993cc2_img1 | news #45 | Cellular AI Noise Scaling Law Published in Nature
+Source: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXJMd0FFNEN2Nk1laHBlN2c1THRGQVRUZTJXQzU0UkR2OWhMNTJGMkdFdkVhbkVWclJvQXRIMzdnNDAxcVJtZkV5M3hnbk96eWhsTXZ2VXBraUxvVTlwLWR2d3VzY3NBaFZHTVZBQ3hlVVdoRENxNkNMdy02b296ekRUQTFrcEpMZTUzWjN3N3FFSDRTYmJDamtsSEJKWXV0YmtoUUtpVVhabTRSZjhIV3M1ZkVrdXp0bzY4?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Cellular AI Noise Scaling Law Published in Nature. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_26f899993cc2_img2 | news #45 | Cellular AI Noise Scaling Law Published in Nature
+Source: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXJMd0FFNEN2Nk1laHBlN2c1THRGQVRUZTJXQzU0UkR2OWhMNTJGMkdFdkVhbkVWclJvQXRIMzdnNDAxcVJtZkV5M3hnbk96eWhsTXZ2VXBraUxvVTlwLWR2d3VzY3NBaFZHTVZBQ3hlVVdoRENxNkNMdy02b296ekRUQTFrcEpMZTUzWjN3N3FFSDRTYmJDamtsSEJKWXV0YmtoUUtpVVhabTRSZjhIV3M1ZkVrdXp0bzY4?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Cellular AI Noise Scaling Law Published in Nature. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+
+### ain_e93ea6192b31_img1 | news #46 | Rappler. . Nobel Committee chair on AI, humanity, and meaning of Nobel Peace Prize WATCH: Nobel Committee chair Jørgen Watne Frydnes talks about what the Nobel Peace Prize means in the age of AI, at a time when the rule of law is bent and taken adva
+Source: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU3RTTGdBQXB5X1h5TmZLcXRxU3U0VVFDZG01N24yem1IdmxyZFNjM3pvdVdhUHZBbnY2bi0wRXhRT2JvMzd1QXNGODJEQnpHbm5MLU1MM1haWUczSHJ4T1Fpb0dHbHBSQkoyV0dwLTI3b0FmMjVEa0l6Z2UtdU0tR3h2cE5aSDQyZHYycUlpaVI3TnFES095MUFyc29QeHpBdUY4REJCdmxUTEo2MHlCSFRDN2ZjeUpNYS1xRUxVVFByMXRhSFRROVJUdkZwU2hpS3RDbWViWTA0N0k1?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Rappler. . Nobel Committee chair on AI, humanity, and meaning of Nobel Peace Prize WATCH: Nobel Committee chair Jørgen Watne Frydnes talks about what the Nobel Peace Prize means in the age of AI, at a time when the rule of law is bent and taken adva. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_e93ea6192b31_img2 | news #46 | Rappler. . Nobel Committee chair on AI, humanity, and meaning of Nobel Peace Prize WATCH: Nobel Committee chair Jørgen Watne Frydnes talks about what the Nobel Peace Prize means in the age of AI, at a time when the rule of law is bent and taken adva
+Source: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU3RTTGdBQXB5X1h5TmZLcXRxU3U0VVFDZG01N24yem1IdmxyZFNjM3pvdVdhUHZBbnY2bi0wRXhRT2JvMzd1QXNGODJEQnpHbm5MLU1MM1haWUczSHJ4T1Fpb0dHbHBSQkoyV0dwLTI3b0FmMjVEa0l6Z2UtdU0tR3h2cE5aSDQyZHYycUlpaVI3TnFES095MUFyc29QeHpBdUY4REJCdmxUTEo2MHlCSFRDN2ZjeUpNYS1xRUxVVFByMXRhSFRROVJUdkZwU2hpS3RDbWViWTA0N0k1?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Rappler. . Nobel Committee chair on AI, humanity, and meaning of Nobel Peace Prize WATCH: Nobel Committee chair Jørgen Watne Frydnes talks about what the Nobel Peace Prize means in the age of AI, at a time when the rule of law is bent and taken adva. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## QUANTUM COMPUTING (2 images)
+
+### ain_1cdb5f913882_img1 | news #49 | Quantum and AI raise stakes for banking encryption
+Source: https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUQzXzZFU2dCZjVnb3M3Q2pfWllPUURZOVk2RTVWNGVKQVZ2eWZJRkMtRTVvWE5XeGdOYlhXVExjT2o2NWR4Ulh1bGk5YXowRzJlQzFCNl9OUk82bzQ2RHBqeXdZMGF1YU10cGdGd1RwM3JoUmViMDhScEZOWF9iaVphZkZCZllMbXJUODBkbjltQ2o4Z256M2FkUWZ3ZHFRSkhHMEdyRzZwakttY09oZlhhZw?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Quantum and AI raise stakes for banking encryption. Scene: cryogenic quantum chandelier with superconducting qubit array. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_1cdb5f913882_img2 | news #49 | Quantum and AI raise stakes for banking encryption
+Source: https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUQzXzZFU2dCZjVnb3M3Q2pfWllPUURZOVk2RTVWNGVKQVZ2eWZJRkMtRTVvWE5XeGdOYlhXVExjT2o2NWR4Ulh1bGk5YXowRzJlQzFCNl9OUk82bzQ2RHBqeXdZMGF1YU10cGdGd1RwM3JoUmViMDhScEZOWF9iaVphZkZCZllMbXJUODBkbjltQ2o4Z256M2FkUWZ3ZHFRSkhHMEdyRzZwakttY09oZlhhZw?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Quantum and AI raise stakes for banking encryption. Scene: cryogenic quantum chandelier with superconducting qubit array, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
+```
+## OCEAN & MARINE AI (2 images)
+
+### ain_2b1854213fcd_img1 | news #50 | Moonshot's Kimi K4 could slip to mid-2027 if it loses overseas computing
+Source: https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDRpbGY0MkFqSkh0MmxmXzk2bGZYR0J0bGRJN0VlWkVaOGF6blZuN2U2dTlBbWVObkZ4TlhJeFUwOE5GWWhOUGJwSWM5TTN5VlZDWXdsWS1BcDhBXzhVd0p3ZnlNQkZjQ1MyQlJ1MXpjMHUxT3dKSVM0dzA0WGdrUTQ5OTRXYndtcGtHRFNDTzQ0NndNWGVBcE9LVWtqc05a?oc=5
+```
+Cinematic editorial photograph illustrating this AI news story: Moonshot's Kimi K4 could slip to mid-2027 if it loses overseas computing. Scene: high-tech AI research facility, clean editorial documentary lighting. Original composition, hyper-realistic, natural photographic lighting, 16:9 widescreen, no text, no logos, no watermark, no copied source photo
+```
+
+### ain_2b1854213fcd_img2 | news #50 | Moonshot's Kimi K4 could slip to mid-2027 if it loses overseas computing
+Source: https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDRpbGY0MkFqSkh0MmxmXzk2bGZYR0J0bGRJN0VlWkVaOGF6blZuN2U2dTlBbWVObkZ4TlhJeFUwOE5GWWhOUGJwSWM5TTN5VlZDWXdsWS1BcDhBXzhVd0p3ZnlNQkZjQ1MyQlJ1MXpjMHUxT3dKSVM0dzA0WGdrUTQ5OTRXYndtcGtHRFNDTzQ0NndNWGVBcE9LVWtqc05a?oc=5
+```
+Futuristic documentary wide shot visualizing this AI news story: Moonshot's Kimi K4 could slip to mid-2027 if it loses overseas computing. Scene: high-tech AI research facility, clean editorial documentary lighting, atmospheric volumetric light, clean high-end editorial style, 16:9 widescreen, no text, no logos, no watermark, original artwork
 ```
