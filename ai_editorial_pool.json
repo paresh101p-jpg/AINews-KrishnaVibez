@@ -1432,8 +1432,10 @@
       "o3",
       "cot"
     ],
-    "used_in_articles": [],
-    "last_used_date": null
+    "used_in_articles": [
+      "google-gemini-pro-thinking-benchmark-shift"
+    ],
+    "last_used_date": "2026-11-30T02:30:44.574709"
   },
   {
     "id": "AI_workstation_displaying_neural\u2026_3e6b580e",

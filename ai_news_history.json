@@ -562,5 +562,11 @@
     "title": "Beyond the 1GW Wall: Nvidia\u2019s GB200 Clusters Meet the SMR Nuclear Revolution",
     "category": "SILICON & GPUS",
     "created_at": "2026-11-30T07:00:52.126673+05:30"
+  },
+  {
+    "slug": "google-gemini-pro-thinking-benchmark-shift",
+    "title": "Google Gemini 2.0 Flash Thinking Shatters Reasoning Benchmarks in Live Tests",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-11-30T08:00:55.888871+05:30"
   }
 ]
