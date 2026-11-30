@@ -1,5 +1,14 @@
 [
   {
+    "title": "VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny",
+    "category": "BUSINESS & FINANCE",
+    "date": "November 30, 2026",
+    "url": "/articles/venture-capital-pivot-the-150b-valuation-bottleneck-in-agentic-startups",
+    "excerpt": "Investors are demanding clear fiscal pathways as startup valuations hit $150B. Discover why enterprise ROI is replacing growth-at-all-costs in the AI",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond Coding: Why AI Architects Are Commanding $550K Salaries in 2027",
     "category": "JOBS & CAREERS",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/next-gen-compute-density-and-the-gigawatt-nuclear-energy-imperative",
     "excerpt": "Explore how GB200 liquid-cooled superclusters and 2nm fabrication are forcing a transition to SMR nuclear energy to solve the global datacenter power",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors",

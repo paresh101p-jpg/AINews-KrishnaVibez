@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-11-30T09:01:03.795422+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-11-30T10:01:38.884938+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/venture-capital-pivot-the-150b-valuation-bottleneck-in-agentic-startups</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T10:01:38+05:30</news:publication_date>
+      <news:title>VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-rise-of-ai-architects-and-the-new-half-million-dollar-salary-bracket</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Age of Synthetic Deception: Inside the Multi-Billion Dollar Deepfake Heist</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-fusion-plasma-stability-breakthrough-net-energy-gain</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T10:01:30+05:30</news:publication_date>
-      <news:title>AI Stabilizes Nuclear Fusion Plasma, Paving Way for Limitless Clean Energy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AI Stabilizes Nuclear Fusion Plasma, Paving Way for Limitless Clean Energy</image:title>
     </image:image>
   </url>
 </urlset>
