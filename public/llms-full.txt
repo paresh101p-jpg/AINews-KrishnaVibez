@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models
+URL: https://ainews.krishnavibez.in/articles/the-dermatologist-standard-a-proposed-framework-for-evaluating-consume
+Published: 2026-11-30T12:00:56.253989+05:30
+Category: REAL-WORLD IMPACT
+
+The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models
+
 ## The Great Compute Partition: How Nations are Building Sovereign AI Clusters
 URL: https://ainews.krishnavibez.in/articles/sovereign-ai-infrastructure-nations-race-for-compute-independence
 Published: 2026-11-30T11:01:48.757009+05:30
