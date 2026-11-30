@@ -663,8 +663,10 @@
       "hardware",
       "microchip"
     ],
-    "used_in_articles": [],
-    "last_used_date": null
+    "used_in_articles": [
+      "next-gen-compute-density-and-the-gigawatt-nuclear-energy-imperative"
+    ],
+    "last_used_date": "2026-11-30T01:30:39.429270"
   },
   {
     "id": "Silicon_neural_processing_core_g\u2026_fd62dcb1",

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beyond the 1GW Wall: Nvidia’s GB200 Clusters Meet the SMR Nuclear Revolution",
+    "category": "SILICON & GPUS",
+    "date": "November 30, 2026",
+    "url": "/articles/next-gen-compute-density-and-the-gigawatt-nuclear-energy-imperative",
+    "excerpt": "Explore how GB200 liquid-cooled superclusters and 2nm fabrication are forcing a transition to SMR nuclear energy to solve the global datacenter power",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors",
     "category": "ROBOTICS",
     "date": "November 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-personalized-tutoring-closes-the-global-learning-gap",
     "excerpt": "Discover how AI-powered Socratic tutoring is providing 1-on-1 personalized learning to millions, bridging the educational divide for students worldwide.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Sovereign Silicon: How Nations Are Rebuilding Their Digital Infrastructure",
