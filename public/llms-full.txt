@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain
+URL: https://ainews.krishnavibez.in/articles/from-pdk-to-ai-design-kit-how-tsmc-is-bringing-agentic-ai-into-the-sem
+Published: 2026-12-01T05:00:53.003411+05:30
+Category: SILICON & GPUS
+
+From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain
+
 ## Would you trust an AI-powered robot to be your coworker?
 URL: https://ainews.krishnavibez.in/articles/would-you-trust-an-ai-powered-robot-to-be-your-coworker
 Published: 2026-12-01T04:56:44.605665+05:30

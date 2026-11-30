@@ -29264,7 +29264,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnRUZEd1eGFiYTlZTDFNV2pkU1hMRjNVQlNOUTcyLXdhb0lwNWRyVkttMG54bVkwdHJPY0dnRHVJaEdyRWhBMzNmNWRMNVNQbGZ0MmtfLXVnVHhZRGpSMVg1UzBWUjctTjJHVy1KWFZFOHpkbU45N3ZRZWxINm1GSA?oc=5",
-    "uploaded_at": "2026-11-30T15:12:26.260395+00:00"
+    "uploaded_at": "2026-11-30T15:12:26.260395+00:00",
+    "used_in_articles": [
+      "from-pdk-to-ai-design-kit-how-tsmc-is-bringing-agentic-ai-into-the-sem"
+    ],
+    "last_used_date": "2026-11-30T23:30:45.692362"
   },
   {
     "id": "ain_7e60a4a144b5_img2",

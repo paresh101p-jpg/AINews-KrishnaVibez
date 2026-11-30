@@ -700,5 +700,11 @@
     "title": "Would you trust an AI-powered robot to be your coworker?",
     "category": "ROBOTICS",
     "created_at": "2026-12-01T04:56:46.247426+05:30"
+  },
+  {
+    "slug": "from-pdk-to-ai-design-kit-how-tsmc-is-bringing-agentic-ai-into-the-sem",
+    "title": "From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-01T05:00:54.706653+05:30"
   }
 ]
