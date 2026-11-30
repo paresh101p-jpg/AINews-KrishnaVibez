@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos",
+    "category": "ETHICS & SECURITY",
+    "date": "December 01, 2026",
+    "url": "/articles/the-adversarial-arms-race-securing-digital-trust-in-the-age-of-synthetic-fraud",
+    "excerpt": "As AI-driven deepfakes and automated phishing hit record highs, we investigate the front lines of autonomous cyber defense and the fight for data",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Why school librarians matter more in age of AI",
     "category": "REAL-WORLD IMPACT",
     "date": "December 01, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie",
     "excerpt": "Market volatility expanding amid AI uncertainties: financial authorities",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",

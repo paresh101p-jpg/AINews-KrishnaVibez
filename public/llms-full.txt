@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos
+URL: https://ainews.krishnavibez.in/articles/the-adversarial-arms-race-securing-digital-trust-in-the-age-of-synthetic-fraud
+Published: 2026-12-01T04:01:23.637493+05:30
+Category: ETHICS & SECURITY
+
+As AI-driven deepfakes and automated phishing hit record highs, we investigate the front lines of autonomous cyber defense and the fight for data
+
 ## Why school librarians matter more in age of AI
 URL: https://ainews.krishnavibez.in/articles/why-school-librarians-matter-more-in-age-of-ai
 Published: 2026-12-01T03:00:59.970044+05:30

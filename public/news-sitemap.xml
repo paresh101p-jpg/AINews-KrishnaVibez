@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T03:00:59.991465+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-12-01T04:01:23.663695+05:30 | rolling 48h window | 53 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-adversarial-arms-race-securing-digital-trust-in-the-age-of-synthetic-fraud</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T04:01:23+05:30</news:publication_date>
+      <news:title>The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/why-school-librarians-matter-more-in-age-of-ai</loc>
     <news:news>
@@ -779,36 +794,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>The Silicon Valley Talent Reset: Why Enterprises Are Hunting AI Architects</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/xai-grok-3-colossus-cluster-compute-scaling-milestone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T04:00:49+05:30</news:publication_date>
-      <news:title>xAI Unveils Grok-3: Scaling Frontier Reasoning on the Colossus Supercluster</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/gpu_silicon_die_architecture.jpg</image:loc>
-      <image:title>xAI Unveils Grok-3: Scaling Frontier Reasoning on the Colossus Supercluster</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-engine-nuclear-smr-datacenter-power</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T03:01:04+05:30</news:publication_date>
-      <news:title>Cerebras CS-3 &amp; SMR Nuclear Grids Power 1GW AI Superclusters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Cerebras CS-3 &amp; SMR Nuclear Grids Power 1GW AI Superclusters</image:title>
     </image:image>
   </url>
 </urlset>
