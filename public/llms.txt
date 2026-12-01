@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Trump Family’s Ties to Nvidia Draw Questions and Criticism](https://ainews.krishnavibez.in/articles/trump-family-s-ties-to-nvidia-draw-questions-and-criticism): Trump Family’s Ties to Nvidia Draw Questions and Criticism
 - [Physical AI: Who will control the intelligence powering the world’s robots?](https://ainews.krishnavibez.in/articles/physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob): Physical AI: Who will control the intelligence powering the world’s robots?
 - [Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul](https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul): Multimillion-dollar CEO impersonations via real-time deepfake video conferencing trigger an urgent security overhaul across global enterprise networks.
 - [Google is facing more pushback over school artificial intelligence controls](https://ainews.krishnavibez.in/articles/google-is-facing-more-pushback-over-school-artificial-intelligence-con): Google is facing more pushback over school artificial intelligence controls
@@ -24,7 +25,6 @@
 - [Singapore Prosus spinout targets US$100 mil debut fund](https://ainews.krishnavibez.in/articles/singapore-prosus-spinout-targets-us-100-mil-debut-fund): Singapore Prosus spinout targets US$100 mil debut fund
 - [Jensen Huang returns, but controversies keep growing around Nvidia](https://ainews.krishnavibez.in/articles/jensen-huang-returns-but-controversies-keep-growing-around-nvidia): Jensen Huang returns, but controversies keep growing around Nvidia
 - [Ripik.ai raises $14 mn to take its factory vision AI into robotics](https://ainews.krishnavibez.in/articles/ripik-ai-raises-14-mn-to-take-its-factory-vision-ai-into-robotics): Ripik.ai raises $14 mn to take its factory vision AI into robotics
-- [The AI Paradox: How Synthetic Fraud Is Forcing a Revolution in Cyber Defense](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-infrastructure-against-hyper-realistic-fraud): Explore the double-edged sword of AI: from sophisticated deepfake financial heists to autonomous defense systems protecting our critical power grid
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Trump Family’s Ties to Nvidia Draw Questions and Criticism
+URL: https://ainews.krishnavibez.in/articles/trump-family-s-ties-to-nvidia-draw-questions-and-criticism
+Published: 2026-12-01T21:39:35.529437+05:30
+Category: SILICON & GPUS
+
+Trump Family’s Ties to Nvidia Draw Questions and Criticism
+
 ## Physical AI: Who will control the intelligence powering the world’s robots?
 URL: https://ainews.krishnavibez.in/articles/physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob
 Published: 2026-12-01T21:00:55.845711+05:30
