@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul](https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul): Multimillion-dollar CEO impersonations via real-time deepfake video conferencing trigger an urgent security overhaul across global enterprise networks.
 - [Google is facing more pushback over school artificial intelligence controls](https://ainews.krishnavibez.in/articles/google-is-facing-more-pushback-over-school-artificial-intelligence-con): Google is facing more pushback over school artificial intelligence controls
 - [UAE National Day: Dubai’s Kite Beach air show postponed](https://ainews.krishnavibez.in/articles/uae-national-day-dubai-s-kite-beach-air-show-postponed): UAE National Day: Dubai’s Kite Beach air show postponed
 - [Financial firms to discuss expanding stock stabilization fund](https://ainews.krishnavibez.in/articles/financial-firms-to-discuss-expanding-stock-stabilization-fund): Financial firms to discuss expanding stock stabilization fund
@@ -24,7 +25,6 @@
 - [Ripik.ai raises $14 mn to take its factory vision AI into robotics](https://ainews.krishnavibez.in/articles/ripik-ai-raises-14-mn-to-take-its-factory-vision-ai-into-robotics): Ripik.ai raises $14 mn to take its factory vision AI into robotics
 - [The AI Paradox: How Synthetic Fraud Is Forcing a Revolution in Cyber Defense](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-infrastructure-against-hyper-realistic-fraud): Explore the double-edged sword of AI: from sophisticated deepfake financial heists to autonomous defense systems protecting our critical power grid
 - [From the expansion of Kraken and Columbia University to taking OpenAI into schools](https://ainews.krishnavibez.in/articles/from-the-expansion-of-kraken-and-columbia-university-to-taking-openai): From the expansion of Kraken and Columbia University to taking OpenAI into schools
-- [Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs](https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove): Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T19:00:59.331292+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-01T20:01:23.430096+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T20:01:23+05:30</news:publication_date>
+      <news:title>Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/google-is-facing-more-pushback-over-school-artificial-intelligence-con</loc>
     <news:news>
@@ -749,36 +764,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Sovereign Silicon: How Nations Are Rewriting the Global Compute Order</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-sovereign-ai-infrastructure-capital-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T20:00:46+05:30</news:publication_date>
-      <news:title>SoftBank Leads $40B Sovereign AI Infrastructure Funding Wave as Capex Soars</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>SoftBank Leads $40B Sovereign AI Infrastructure Funding Wave as Capex Soars</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-500k-context-engineer-boom-how-enterprises-are-restructuring-workforces</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T19:01:39+05:30</news:publication_date>
-      <news:title>The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay</image:title>
     </image:image>
   </url>
 </urlset>

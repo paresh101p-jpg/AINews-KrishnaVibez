@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul
+URL: https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul
+Published: 2026-12-01T20:01:23.395342+05:30
+Category: ETHICS & SECURITY
+
+Multimillion-dollar CEO impersonations via real-time deepfake video conferencing trigger an urgent security overhaul across global enterprise networks.
+
 ## Google is facing more pushback over school artificial intelligence controls
 URL: https://ainews.krishnavibez.in/articles/google-is-facing-more-pushback-over-school-artificial-intelligence-con
 Published: 2026-12-01T19:00:59.293635+05:30
