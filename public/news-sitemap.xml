@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T09:00:54.216006+05:30 | rolling 48h window | 53 articles -->
+  <!-- Generated 2026-12-01T11:12:25.874619+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/from-the-expansion-of-kraken-and-columbia-university-to-taking-openai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T11:12:25+05:30</news:publication_date>
+      <news:title>From the expansion of Kraken and Columbia University to taking OpenAI into schools</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>From the expansion of Kraken and Columbia University to taking OpenAI into schools</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove</loc>
     <news:news>
@@ -764,36 +779,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>IT Giants Pivot: TCS, Infosys &amp; Accenture Retrain 500k Staff for AI Agents</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-shockwave-frontier-llms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T11:01:08+05:30</news:publication_date>
-      <news:title>DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_llm_reasoning_thought_graph.jpg</image:loc>
-      <image:title>DeepSeek-R1 Open Weights Shockwave Redefines Cost and Scaling Economics</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-smr-nuclear-power-datacenter-grid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T10:01:10+05:30</news:publication_date>
-      <news:title>Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions</image:title>
     </image:image>
   </url>
 </urlset>

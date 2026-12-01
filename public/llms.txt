@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [From the expansion of Kraken and Columbia University to taking OpenAI into schools](https://ainews.krishnavibez.in/articles/from-the-expansion-of-kraken-and-columbia-university-to-taking-openai): From the expansion of Kraken and Columbia University to taking OpenAI into schools
 - [Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs](https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove): Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
 - [Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28](https://ainews.krishnavibez.in/articles/scotland-s-start-ups-share-1-5-million-funding-boost-in-scottish-edge): Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28
 - [New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs](https://ainews.krishnavibez.in/articles/new-500-million-investment-partnership-to-scale-british-defence-innova): New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs
@@ -24,7 +25,6 @@
 - [The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos](https://ainews.krishnavibez.in/articles/the-adversarial-arms-race-securing-digital-trust-in-the-age-of-synthetic-fraud): As AI-driven deepfakes and automated phishing hit record highs, we investigate the front lines of autonomous cyber defense and the fight for data
 - [Why school librarians matter more in age of AI](https://ainews.krishnavibez.in/articles/why-school-librarians-matter-more-in-age-of-ai): Why school librarians matter more in age of AI
 - [Africa’s legal sovereignty in the age of AI](https://ainews.krishnavibez.in/articles/africa-s-legal-sovereignty-in-the-age-of-ai): Africa’s legal sovereignty in the age of AI
-- [Market volatility expanding amid AI uncertainties: financial authorities](https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie): Market volatility expanding amid AI uncertainties: financial authorities
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T03:30:44.985860+00:00",
+  "updated_at": "2026-12-01T05:42:17.416391+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -702,7 +702,8 @@
       "image_ids": [
         "ain_4be91fb24244_img1",
         "ain_4be91fb24244_img2"
-      ]
+      ],
+      "last_picked_at": "2026-12-01T05:42:17.395513+00:00"
     },
     "eb74acc9f9f9": {
       "news_key": "eb74acc9f9f9",
@@ -4271,9 +4272,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T07:37:01.466725+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "from-the-expansion-of-kraken-and-columbia-university-to-taking-openai"
+      ],
+      "last_used_date": "2026-12-01T05:42:17.416382+00:00",
       "uploaded_at": "2026-11-30T09:07:28.591242+00:00"
     },
     "ain_4be91fb24244_img2": {
