@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Arms Race: How Autonomous Defense Models Are Battling Deepfake Scams
+URL: https://ainews.krishnavibez.in/articles/the-ai-arms-race-deepfake-fraud-versus-autonomous-cyber-defense
+Published: 2026-12-02T03:00:53.726344+05:30
+Category: ETHICS & SECURITY
+
+Explore the dual reality of AI: from multimillion-dollar deepfake impersonation scams to the frontier models now shielding our critical global
+
 ## What Role, If Any, Should A.I. Have in Schools?
 URL: https://ainews.krishnavibez.in/articles/what-role-if-any-should-a-i-have-in-schools
 Published: 2026-12-02T02:00:53.153384+05:30
