@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Ripik.ai raises $14 mn to take its factory vision AI into robotics
+URL: https://ainews.krishnavibez.in/articles/ripik-ai-raises-14-mn-to-take-its-factory-vision-ai-into-robotics
+Published: 2026-12-01T13:00:51.632587+05:30
+Category: ROBOTICS
+
+Ripik.ai raises $14 mn to take its factory vision AI into robotics
+
 ## The AI Paradox: How Synthetic Fraud Is Forcing a Revolution in Cyber Defense
 URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-infrastructure-against-hyper-realistic-fraud
 Published: 2026-12-01T12:01:02.425221+05:30

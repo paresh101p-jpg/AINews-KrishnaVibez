@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T05:42:17.416391+00:00",
+  "updated_at": "2026-12-01T07:30:42.804983+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -2361,7 +2361,8 @@
       "image_ids": [
         "ain_c12f25fe5bad_img1",
         "ain_c12f25fe5bad_img2"
-      ]
+      ],
+      "last_picked_at": "2026-12-01T07:30:42.782316+00:00"
     },
     "33cd9f1aa377": {
       "news_key": "33cd9f1aa377",
@@ -8686,9 +8687,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T14:22:17.881738+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "ripik-ai-raises-14-mn-to-take-its-factory-vision-ai-into-robotics"
+      ],
+      "last_used_date": "2026-12-01T07:30:42.804973+00:00",
       "uploaded_at": "2026-11-30T15:16:20.698229+00:00"
     },
     "ain_c12f25fe5bad_img2": {
