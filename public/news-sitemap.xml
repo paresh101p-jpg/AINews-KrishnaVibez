@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T18:00:57.151153+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-01T19:00:59.331292+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/google-is-facing-more-pushback-over-school-artificial-intelligence-con</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:00:59+05:30</news:publication_date>
+      <news:title>Google is facing more pushback over school artificial intelligence controls</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>Google is facing more pushback over school artificial intelligence controls</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/uae-national-day-dubai-s-kite-beach-air-show-postponed</loc>
     <news:news>
@@ -764,21 +779,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>The $500k Context Engineer Boom: How Enterprises Are Rewriting Tech Pay</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/google-gemini-flash-thinking-multimodal-reasoning-benchmark-supremacy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T18:01:21+05:30</news:publication_date>
-      <news:title>Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning</image:title>
     </image:image>
   </url>
 </urlset>
