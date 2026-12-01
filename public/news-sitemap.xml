@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T07:00:51.875406+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-12-01T08:00:54.644445+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/scotland-s-start-ups-share-1-5-million-funding-boost-in-scottish-edge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:00:54+05:30</news:publication_date>
+      <news:title>Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/new-500-million-investment-partnership-to-scale-british-defence-innova</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Autonomous Cyber Defense Faces Off Against Multimillion-Dollar AI Deepfakes</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-tackle-superbugs-hospital-trials</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T07:01:04+05:30</news:publication_date>
-      <news:title>AI-Discovered Antibiotics Enter Human Trials to Fight Superbugs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/ai_breakthrough.jpg</image:loc>
-      <image:title>AI-Discovered Antibiotics Enter Human Trials to Fight Superbugs</image:title>
     </image:image>
   </url>
 </urlset>
