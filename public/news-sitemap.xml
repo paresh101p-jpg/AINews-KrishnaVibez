@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T13:00:51.658797+05:30 | rolling 48h window | 53 articles -->
+  <!-- Generated 2026-12-01T14:00:55.265445+05:30 | rolling 48h window | 53 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/jensen-huang-returns-but-controversies-keep-growing-around-nvidia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:00:55+05:30</news:publication_date>
+      <news:title>Jensen Huang returns, but controversies keep growing around Nvidia</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Jensen Huang returns, but controversies keep growing around Nvidia</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ripik-ai-raises-14-mn-to-take-its-factory-vision-ai-into-robotics</loc>
     <news:news>
@@ -779,21 +794,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Nations Bet Billions on Sovereign Compute as Chip Protectionism Hardens</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/openai-secures-multibillion-credit-facility-amid-surging-compute-expenditures</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T13:00:56+05:30</news:publication_date>
-      <news:title>OpenAI Secures Massive Credit Line as Infrastructure Capital Costs Skyrocket</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>OpenAI Secures Massive Credit Line as Infrastructure Capital Costs Skyrocket</image:title>
     </image:image>
   </url>
 </urlset>

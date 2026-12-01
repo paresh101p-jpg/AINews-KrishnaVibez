@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Jensen Huang returns, but controversies keep growing around Nvidia](https://ainews.krishnavibez.in/articles/jensen-huang-returns-but-controversies-keep-growing-around-nvidia): Jensen Huang returns, but controversies keep growing around Nvidia
 - [Ripik.ai raises $14 mn to take its factory vision AI into robotics](https://ainews.krishnavibez.in/articles/ripik-ai-raises-14-mn-to-take-its-factory-vision-ai-into-robotics): Ripik.ai raises $14 mn to take its factory vision AI into robotics
 - [The AI Paradox: How Synthetic Fraud Is Forcing a Revolution in Cyber Defense](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-infrastructure-against-hyper-realistic-fraud): Explore the double-edged sword of AI: from sophisticated deepfake financial heists to autonomous defense systems protecting our critical power grid
 - [From the expansion of Kraken and Columbia University to taking OpenAI into schools](https://ainews.krishnavibez.in/articles/from-the-expansion-of-kraken-and-columbia-university-to-taking-openai): From the expansion of Kraken and Columbia University to taking OpenAI into schools
@@ -24,7 +25,6 @@
 - [Former Finance Partner Sues Anthropic Over Demotion](https://ainews.krishnavibez.in/articles/former-finance-partner-sues-anthropic-over-demotion): Former Finance Partner Sues Anthropic Over Demotion
 - [From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain](https://ainews.krishnavibez.in/articles/from-pdk-to-ai-design-kit-how-tsmc-is-bringing-agentic-ai-into-the-sem): From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain
 - [Would you trust an AI-powered robot to be your coworker?](https://ainews.krishnavibez.in/articles/would-you-trust-an-ai-powered-robot-to-be-your-coworker): Would you trust an AI-powered robot to be your coworker?
-- [The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos](https://ainews.krishnavibez.in/articles/the-adversarial-arms-race-securing-digital-trust-in-the-age-of-synthetic-fraud): As AI-driven deepfakes and automated phishing hit record highs, we investigate the front lines of autonomous cyber defense and the fight for data
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Jensen Huang returns, but controversies keep growing around Nvidia
+URL: https://ainews.krishnavibez.in/articles/jensen-huang-returns-but-controversies-keep-growing-around-nvidia
+Published: 2026-12-01T14:00:55.228927+05:30
+Category: SILICON & GPUS
+
+Jensen Huang returns, but controversies keep growing around Nvidia
+
 ## Ripik.ai raises $14 mn to take its factory vision AI into robotics
 URL: https://ainews.krishnavibez.in/articles/ripik-ai-raises-14-mn-to-take-its-factory-vision-ai-into-robotics
 Published: 2026-12-01T13:00:51.632587+05:30
