@@ -15269,7 +15269,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ?oc=5",
-    "uploaded_at": "2026-11-30T05:33:31.900504+00:00"
+    "uploaded_at": "2026-11-30T05:33:31.900504+00:00",
+    "used_in_articles": [
+      "sap-weighs-10-000-job-cuts-as-artificial-intelligence-reshapes-europe"
+    ],
+    "last_used_date": "2026-12-01T10:30:40.899616"
   },
   {
     "id": "ain_2b48e5646d7a_img2",
