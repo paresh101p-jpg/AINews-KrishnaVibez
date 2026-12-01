@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Paradox: How Synthetic Fraud Is Forcing a Revolution in Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-infrastructure-against-hyper-realistic-fraud
+Published: 2026-12-01T12:01:02.425221+05:30
+Category: ETHICS & SECURITY
+
+Explore the double-edged sword of AI: from sophisticated deepfake financial heists to autonomous defense systems protecting our critical power grid
+
 ## From the expansion of Kraken and Columbia University to taking OpenAI into schools
 URL: https://ainews.krishnavibez.in/articles/from-the-expansion-of-kraken-and-columbia-university-to-taking-openai
 Published: 2026-12-01T11:12:25.850096+05:30
