@@ -24748,7 +24748,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3NYMWlmZWNBVzBpTVdMN2lpVGRMeVAyWjZfUGZ5b093ZlJjOVJIZlVUejZnMEo5TmhDcm5JbGtrQlNQNGl2TFNGbDJuU1VTanhxcHN1NUd2UldHamctQjItRGtWRHVNd0w2NDVzVDFxbzZ3cnVNQ2liRzdRZkdMaHlzZw?oc=5",
-    "uploaded_at": "2026-11-30T11:45:11.353303+00:00"
+    "uploaded_at": "2026-11-30T11:45:11.353303+00:00",
+    "used_in_articles": [
+      "spotting-an-ai-policy-nobody-can-use"
+    ],
+    "last_used_date": "2026-12-01T19:30:42.554635"
   },
   {
     "id": "ain_3841a40fe9f5_img2",
