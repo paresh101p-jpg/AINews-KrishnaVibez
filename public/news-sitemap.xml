@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T01:01:49.853743+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-02T02:00:53.192190+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/what-role-if-any-should-a-i-have-in-schools</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T02:00:53+05:30</news:publication_date>
+      <news:title>What Role, If Any, Should A.I. Have in Schools?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>What Role, If Any, Should A.I. Have in Schools?</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/spotting-an-ai-policy-nobody-can-use</loc>
     <news:news>

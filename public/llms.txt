@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [What Role, If Any, Should A.I. Have in Schools?](https://ainews.krishnavibez.in/articles/what-role-if-any-should-a-i-have-in-schools): What Role, If Any, Should A.I. Have in Schools?
 - [Spotting an AI policy nobody can use](https://ainews.krishnavibez.in/articles/spotting-an-ai-policy-nobody-can-use): Spotting an AI policy nobody can use
 - [Riverlane Raises $140 Million in Series D Funding](https://ainews.krishnavibez.in/articles/riverlane-raises-140-million-in-series-d-funding): Riverlane Raises $140 Million in Series D Funding
 - [Albertsons is sending more U.S. jobs overseas](https://ainews.krishnavibez.in/articles/albertsons-is-sending-more-u-s-jobs-overseas): Albertsons is sending more U.S. jobs overseas
@@ -24,7 +25,6 @@
 - [Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul](https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul): Multimillion-dollar CEO impersonations via real-time deepfake video conferencing trigger an urgent security overhaul across global enterprise networks.
 - [Google is facing more pushback over school artificial intelligence controls](https://ainews.krishnavibez.in/articles/google-is-facing-more-pushback-over-school-artificial-intelligence-con): Google is facing more pushback over school artificial intelligence controls
 - [UAE National Day: Dubai’s Kite Beach air show postponed](https://ainews.krishnavibez.in/articles/uae-national-day-dubai-s-kite-beach-air-show-postponed): UAE National Day: Dubai’s Kite Beach air show postponed
-- [Financial firms to discuss expanding stock stabilization fund](https://ainews.krishnavibez.in/articles/financial-firms-to-discuss-expanding-stock-stabilization-fund): Financial firms to discuss expanding stock stabilization fund
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
