@@ -15837,7 +15837,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU1gwMi1xdlRzQkpkN1dwcDdIUzRJXzBGMWR4V0c1VG5GLVlUZUJtSEFsRGRicEZ6QWpHbUh3Uk9nUXZnak40bWM1X09KWkxJOU1IWDJsTXAtVnlhRmJBSEFwYzV2TXVhSUsyYjZEbk1oWGUwSjcxWC1oWEN2eVg1cjg1c3U?oc=5",
-    "uploaded_at": "2026-11-30T05:35:14.546136+00:00"
+    "uploaded_at": "2026-11-30T05:35:14.546136+00:00",
+    "used_in_articles": [
+      "financial-firms-to-discuss-expanding-stock-stabilization-fund"
+    ],
+    "last_used_date": "2026-12-01T11:30:48.582768"
   },
   {
     "id": "ain_2cbb90430c6f_img2",

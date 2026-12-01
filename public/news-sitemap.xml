@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T16:00:49.031885+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-01T17:00:56.636952+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/financial-firms-to-discuss-expanding-stock-stabilization-fund</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T17:00:56+05:30</news:publication_date>
+      <news:title>Financial firms to discuss expanding stock stabilization fund</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Financial firms to discuss expanding stock stabilization fund</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/sap-weighs-10-000-job-cuts-as-artificial-intelligence-reshapes-europe</loc>
     <news:news>
@@ -749,36 +764,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>Google Unveils Gemini Flash Thinking: A New Benchmark for Multimodal Reasoning</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/wafer-scale-silicon-and-the-gigawatt-nuclear-datacenters</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:00:54+05:30</news:publication_date>
-      <news:title>Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Beyond Moore: Wafer-Scale Engines and the 1GW Nuclear Datacenter Revolution</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/robotic-workforce-evolution-beyond-the-factory-floor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T16:00:55+05:30</news:publication_date>
-      <news:title>Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Beyond the Lab: How Multi-Modal Agents are Reshaping Global Industrial Labor</image:title>
     </image:image>
   </url>
 </urlset>
