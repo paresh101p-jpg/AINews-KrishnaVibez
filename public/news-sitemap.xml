@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T21:39:35.551975+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-01T22:03:10.781115+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/peter-schiff-says-america-made-a-deal-with-the-devil-to-avoid-financia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T22:03:10+05:30</news:publication_date>
+      <news:title>Peter Schiff Says America Made A &#x27;Deal With The Devil&#x27; To Avoid Financial Crisis — Warns US Economy Is &#x27;One Gigantic Bubble&#x27; Waiting To Burst</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>Peter Schiff Says America Made A &#x27;Deal With The Devil&#x27; To Avoid Financial Crisis — Warns US Economy Is &#x27;One Gigantic Bubble&#x27; Waiting To Burst</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/trump-family-s-ties-to-nvidia-draw-questions-and-criticism</loc>
     <news:news>
@@ -764,21 +779,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Synthetic Shadows: The Rising Wave of Deepfake Fraud and Autonomous Cyber Defense</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T22:02:00+05:30</news:publication_date>
-      <news:title>How AI Tutors Are Finally Closing the Global Education Gap for Millions</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>How AI Tutors Are Finally Closing the Global Education Gap for Millions</image:title>
     </image:image>
   </url>
 </urlset>
