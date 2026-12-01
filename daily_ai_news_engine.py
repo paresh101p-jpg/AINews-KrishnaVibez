@@ -1328,7 +1328,7 @@ def update_index_page(topic_meta, hero_img):
             <span>•</span>
             <span style="color:#22c55e;">● Editorial Analysis</span>
           </div>
-          <h1 class="lead-title" data-story-title="{html.escape(title, quote=True)}">
+          <h1 class="lead-title" data-story-title="{__import__("html").escape(title, quote=True)}">
             AI News Today — AI, Robotics &amp; Silicon Intelligence
           </h1>
           <p class="lead-excerpt">
@@ -1427,8 +1427,8 @@ def update_sitemap(topic_meta, hero_img=""):
     if not os.path.exists(SITEMAP_FILE):
         return
     slug = topic_meta["slug"]
-    title = html.escape(topic_meta["title"], quote=True)
-    hero_img_esc = html.escape(hero_img, quote=True)
+    title = __import__("html").escape(topic_meta["title"], quote=True)
+    hero_img_esc = __import__("html").escape(hero_img, quote=True)
     now_ist = datetime.now(_IST)
     iso_date = now_ist.strftime("%Y-%m-%dT%H:%M:%S+05:30")
     # Plain sitemap entry only. Google News tags belong exclusively in
@@ -1459,9 +1459,9 @@ def update_rss(topic_meta, hero_img):
     if not os.path.exists(RSS_FILE):
         return
     slug = topic_meta["slug"]
-    title = html.escape(topic_meta["title"], quote=True)
+    title = __import__("html").escape(topic_meta["title"], quote=True)
     meta_desc = topic_meta["meta_desc"]
-    category = html.escape(topic_meta.get("category", "Artificial Intelligence"), quote=True)
+    category = __import__("html").escape(topic_meta.get("category", "Artificial Intelligence"), quote=True)
     now_rfc = datetime.now(_IST).strftime("%a, %d %b %Y %H:%M:%S +0530")
     article_url = f"https://ainews.krishnavibez.in/articles/{slug}"
 
@@ -1473,8 +1473,8 @@ def update_rss(topic_meta, hero_img):
       <dc:creator>Paresh Padsala (AINews)</dc:creator>
       <category>{category}</category>
       <description><![CDATA[{meta_desc}]]></description>
-      <enclosure url="{html.escape(hero_img, quote=True)}" type="image/jpeg" length="153600" />
-      <media:content url="{html.escape(hero_img, quote=True)}" medium="image" width="1376" height="768" />
+      <enclosure url="{__import__("html").escape(hero_img, quote=True)}" type="image/jpeg" length="153600" />
+      <media:content url="{__import__("html").escape(hero_img, quote=True)}" medium="image" width="1376" height="768" />
     </item>
 """
     with open(RSS_FILE, "r", encoding="utf-8") as f:
