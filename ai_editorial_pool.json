@@ -28509,7 +28509,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYzdiV0pnWXpWQk5qMEhuUDIyZmlXYXBRQk9oam91MHNfOEVTb280ek02d2pwMG43X1JDdno3eVhzLUVvaWExZmR0R2p5T016eFAzR0xSZHdCdzJiTG43NEU1LTF0SFQwb0RKNnVSN3ZSZGdfVkJzTm9GM0pTMG1TMHFyak1TX0xGNlczUHlIUm1HVy1Ibnp2MWVORQ?oc=5",
-    "uploaded_at": "2026-11-30T15:09:45.143840+00:00"
+    "uploaded_at": "2026-11-30T15:09:45.143840+00:00",
+    "used_in_articles": [
+      "former-finance-partner-sues-anthropic-over-demotion"
+    ],
+    "last_used_date": "2026-12-01T00:30:46.593497"
   },
   {
     "id": "ain_1a7f444e62a2_img2",

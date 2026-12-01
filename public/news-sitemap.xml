@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T05:00:53.037968+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-01T06:00:54.244612+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/former-finance-partner-sues-anthropic-over-demotion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T06:00:54+05:30</news:publication_date>
+      <news:title>Former Finance Partner Sues Anthropic Over Demotion</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>Former Finance Partner Sues Anthropic Over Demotion</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/from-pdk-to-ai-design-kit-how-tsmc-is-bringing-agentic-ai-into-the-sem</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Big Tech&#x27;s $250B AI Capex Triggers Wall Street ROI Showdown</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-silicon-valley-talent-reset-enterprise-hiring-shifts-to-ai-architects</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T05:00:56+05:30</news:publication_date>
-      <news:title>The Silicon Valley Talent Reset: Why Enterprises Are Hunting AI Architects</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>The Silicon Valley Talent Reset: Why Enterprises Are Hunting AI Architects</image:title>
     </image:image>
   </url>
 </urlset>
