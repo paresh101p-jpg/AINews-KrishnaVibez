@@ -1,12 +1,12 @@
-# AINews Image Inventory (2026-11-30)
+# AINews Image Inventory (2026-12-01)
 
 - Total images tracked: **400**
 - New URLs added (last upload): **99**
 - Verified catbox URLs: **400**
 - Pending / invalid: **0**
-- Still unused (ready to pick): **392**
-- Used 1 time: **8** | 2 times: **0** | 3 times: **0** | 4+ times: **0**
-- Usage in last 24h: **8** (assumed daily rate 24)
-- Approx days of unused images left: **16.3 days**
+- Still unused (ready to pick): **371**
+- Used 1 time: **29** | 2 times: **0** | 3 times: **0** | 4+ times: **0**
+- Usage in last 24h: **21** (assumed daily rate 24)
+- Approx days of unused images left: **15.5 days**
 
 Categories with verified URLs: AGENTS & CODING: 26, AGRICULTURE & AGRITECH AI: 2, AI DATACENTERS: 22, AI ETHICS & SAFETY: 8, BIOTECH & AI HEALTH: 18, BUSINESS & FINANCE: 44, CYBERSECURITY & AI: 10, DEFENSE & AI: 4, EDUCATION & EDTECH AI: 10, FINTECH & TRADING AI: 12, FRONTIER LLMS: 52, GAMING & SIMULATION AI: 2, INSURANCE & RISK AI: 2, JOBS & CAREERS: 48, JOURNALISM & PUBLISHING: 2, LEGAL & COMPLIANCE AI: 6, MANUFACTURING & INDUSTRY 4.0: 4, OCEAN & MARINE AI: 8, OPEN SOURCE: 2, QUANTUM COMPUTING: 4, REAL ESTATE & PROPTECH: 2, REAL-WORLD IMPACT: 14, RETAIL & ECOMMERCE AI: 2, ROBOTICS: 12, SCIENTIFIC DISCOVERY: 4, SILICON & GPUS: 16, SMART CITIES & IOT: 2, SPACE & SATELLITE AI: 2, SUPPLY CHAIN & LOGISTICS: 8, SYNTHETIC DATA: 2, VOICE & SPEECH AI: 2, WEARABLES & BCI: 10, WORLD & GEOPOLITICS: 38
