@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Physical AI: Who will control the intelligence powering the world’s robots?
+URL: https://ainews.krishnavibez.in/articles/physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob
+Published: 2026-12-01T21:00:55.845711+05:30
+Category: ROBOTICS
+
+Physical AI: Who will control the intelligence powering the world’s robots?
+
 ## Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul
 URL: https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul
 Published: 2026-12-01T20:01:23.395342+05:30

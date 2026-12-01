@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T20:01:23.430096+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-01T21:00:55.864786+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:00:55+05:30</news:publication_date>
+      <news:title>Physical AI: Who will control the intelligence powering the world’s robots?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Physical AI: Who will control the intelligence powering the world’s robots?</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul</loc>
     <news:news>

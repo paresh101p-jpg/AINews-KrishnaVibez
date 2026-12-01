@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T13:30:46.686712+00:00",
+  "updated_at": "2026-12-01T15:30:44.117181+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -2246,7 +2246,8 @@
       "image_ids": [
         "ain_d31c4b82a3ad_img1",
         "ain_d31c4b82a3ad_img2"
-      ]
+      ],
+      "last_picked_at": "2026-12-01T15:30:44.097698+00:00"
     },
     "3b3d480367c8": {
       "news_key": "3b3d480367c8",
@@ -8383,9 +8384,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T14:22:17.881738+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob"
+      ],
+      "last_used_date": "2026-12-01T15:30:44.117169+00:00",
       "uploaded_at": "2026-11-30T15:14:24.135338+00:00"
     },
     "ain_d31c4b82a3ad_img2": {
