@@ -9,13 +9,13 @@
 | मेट्रिक | संख्या |
 |---|---:|
 | आख़िरी fresh रन में बनीं images / आख़िरी upload रन में नए URLs | 100 / 99 |
-| अभी unused — पूरा verify pool | 767 |
-| पूरा verify pool, 1 image/1 न्यूज़ (24/दिन) | 32.0 दिन |
-| 1 बार इस्तेमाल | 75 |
+| अभी unused — पूरा verify pool | 755 |
+| पूरा verify pool, 1 image/1 न्यूज़ (24/दिन) | 31.5 दिन |
+| 1 बार इस्तेमाल | 87 |
 | 2 बार इस्तेमाल | 4 |
 | 3 बार इस्तेमाल | 1 |
 | 4+ बार इस्तेमाल | 0 |
-| कुल इस्तेमाल हुईं | 80 |
+| कुल इस्तेमाल हुईं | 92 |
 | कुल images (verify) | 847 |
 
 ## अन्य verify विवरण
@@ -24,10 +24,10 @@
 |---|---:|
 | कुल verify pool images | 847 |
 | इसमें fresh-news manifest images | 400 |
-| अभी unused — fresh-news rotation | 392 |
-| पूरा verify pool, 2 images/न्यूज़ (48/दिन) | 16.0 दिन |
-| सिर्फ़ fresh-news rotation, 1 image/न्यूज़ (24/दिन) | 16.3 दिन |
-| सिर्फ़ fresh-news rotation, 2 images/न्यूज़ (48/दिन) | 8.2 दिन |
+| अभी unused — fresh-news rotation | 380 |
+| पूरा verify pool, 2 images/न्यूज़ (48/दिन) | 15.7 दिन |
+| सिर्फ़ fresh-news rotation, 1 image/न्यूज़ (24/दिन) | 15.8 दिन |
+| सिर्फ़ fresh-news rotation, 2 images/न्यूज़ (48/दिन) | 7.9 दिन |
 | ताज़ा खबरें (manifest) | 200 |
 | prompts/images (manifest) | 400 |
 | verify Catbox URLs (manifest) | 400 |
@@ -38,7 +38,7 @@
 | खराब/placeholder Catbox URLs | 128 |
 | बिना http URL वाली entries | 18 |
 | editorial_catbox_urls.txt लाइनें | 445 |
-| GitHub में track image फ़ाइलें | 192 |
+| GitHub में track image फ़ाइलें | 204 |
 | world_ai_images_uploaded tracker | 400 |
 
 नोट: पिछले 24 घंटे में वास्तविक usage (summary) 8 है; मुख्य सारांश परेश के तय किए 24 न्यूज़/दिन पर आधारित है।
