@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs](https://ainews.krishnavibez.in/articles/new-500-million-investment-partnership-to-scale-british-defence-innova): New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs
 - [Former Finance Partner Sues Anthropic Over Demotion](https://ainews.krishnavibez.in/articles/former-finance-partner-sues-anthropic-over-demotion): Former Finance Partner Sues Anthropic Over Demotion
 - [From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain](https://ainews.krishnavibez.in/articles/from-pdk-to-ai-design-kit-how-tsmc-is-bringing-agentic-ai-into-the-sem): From PDK to AI Design Kit: How TSMC Is Bringing Agentic AI into the Semiconductor Design Supply Chain
 - [Would you trust an AI-powered robot to be your coworker?](https://ainews.krishnavibez.in/articles/would-you-trust-an-ai-powered-robot-to-be-your-coworker): Would you trust an AI-powered robot to be your coworker?
@@ -24,7 +25,6 @@
 - [Market volatility expanding amid AI uncertainties: financial authorities](https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie): Market volatility expanding amid AI uncertainties: financial authorities
 - [Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path](https://ainews.krishnavibez.in/articles/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path): Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path
 - [Opinion | You May Not Know It, but You Are Financing the A.I. Boom](https://ainews.krishnavibez.in/articles/opinion-you-may-not-know-it-but-you-are-financing-the-a-i-boom): Opinion | You May Not Know It, but You Are Financing the A.I. Boom
-- [Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets](https://ainews.krishnavibez.in/articles/nvidia-backed-sakana-ai-ceo-says-foundation-models-are-among-history-s): Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
