@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T22:03:10.781115+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-01T23:00:55.535420+05:30 | rolling 48h window | 53 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/albertsons-is-sending-more-u-s-jobs-overseas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T23:00:55+05:30</news:publication_date>
+      <news:title>Albertsons is sending more U.S. jobs overseas</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Albertsons is sending more U.S. jobs overseas</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/peter-schiff-says-america-made-a-deal-with-the-devil-to-avoid-financia</loc>
     <news:news>

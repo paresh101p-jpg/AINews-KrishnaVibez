@@ -23442,7 +23442,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFQtamM4eVdzWjhQaUZ0MGNlallzekdRdWh6amxQbFlVR2h2SktCOC1ndzZPZDB4THR2VXcxV0FzRWV4QVBZbmp2NldvVnlieXhXN1k0YmY1STliOXM3M1dpeldsajVweVRhRjRKbWhKelRxRUVRTnZydzFmUklKeURadXE5Z2xJOGZqeGp0UTVhRUROWHdkVUtyQ3V1MnNtUXBV?oc=5",
-    "uploaded_at": "2026-11-30T11:41:11.658156+00:00"
+    "uploaded_at": "2026-11-30T11:41:11.658156+00:00",
+    "used_in_articles": [
+      "albertsons-is-sending-more-u-s-jobs-overseas"
+    ],
+    "last_used_date": "2026-12-01T17:30:47.790128"
   },
   {
     "id": "ain_2d671080a7e2_img2",
