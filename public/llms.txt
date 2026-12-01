@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs](https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove): Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
 - [Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28](https://ainews.krishnavibez.in/articles/scotland-s-start-ups-share-1-5-million-funding-boost-in-scottish-edge): Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28
 - [New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs](https://ainews.krishnavibez.in/articles/new-500-million-investment-partnership-to-scale-british-defence-innova): New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs
 - [Former Finance Partner Sues Anthropic Over Demotion](https://ainews.krishnavibez.in/articles/former-finance-partner-sues-anthropic-over-demotion): Former Finance Partner Sues Anthropic Over Demotion
@@ -24,7 +25,6 @@
 - [Why school librarians matter more in age of AI](https://ainews.krishnavibez.in/articles/why-school-librarians-matter-more-in-age-of-ai): Why school librarians matter more in age of AI
 - [Africa’s legal sovereignty in the age of AI](https://ainews.krishnavibez.in/articles/africa-s-legal-sovereignty-in-the-age-of-ai): Africa’s legal sovereignty in the age of AI
 - [Market volatility expanding amid AI uncertainties: financial authorities](https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie): Market volatility expanding amid AI uncertainties: financial authorities
-- [Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path](https://ainews.krishnavibez.in/articles/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path): Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

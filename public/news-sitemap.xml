@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T08:00:54.644445+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-12-01T09:00:54.216006+05:30 | rolling 48h window | 53 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T09:00:54+05:30</news:publication_date>
+      <news:title>Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/scotland-s-start-ups-share-1-5-million-funding-boost-in-scottish-edge</loc>
     <news:news>
@@ -779,36 +794,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>Nvidia GB200 NVL72 Superclusters Demand Nuclear SMR Power Solutions</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/humanoid-industrial-scale-up-atlas-figure-tesla-deployment</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T09:00:51+05:30</news:publication_date>
-      <news:title>Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Industrial Humanoid Surge: Tesla, Figure, and Atlas Hit Global Factory Floors</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/autonomous-ai-cyber-defense-grid-vs-deepfake-ceos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T08:00:59+05:30</news:publication_date>
-      <news:title>Autonomous Cyber Defense Faces Off Against Multimillion-Dollar AI Deepfakes</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Autonomous Cyber Defense Faces Off Against Multimillion-Dollar AI Deepfakes</image:title>
     </image:image>
   </url>
 </urlset>
