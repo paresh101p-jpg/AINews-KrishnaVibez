@@ -65,72 +65,141 @@
 
   <!-- Schema.org Comprehensive News Media & WebSite Graph (Google SERP SearchBox & Discover) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://ainews.krishnavibez.in/#website",
-        "url": "https://ainews.krishnavibez.in/",
-        "name": "AINews",
-        "description": "Global Frontier Artificial Intelligence, Computing, and Autonomous Systems Journal.",
-        "publisher": {
-          "@id": "https://ainews.krishnavibez.in/#organization"
-        },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://ainews.krishnavibez.in/?s={search_term_string}"
-          },
-          "query-input": "required name=search_term_string"
-        },
-        "inLanguage": "en-US"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ainews.krishnavibez.in/#website",
+      "url": "https://ainews.krishnavibez.in/",
+      "name": "AINews",
+      "description": "Global Frontier Artificial Intelligence, Computing, and Autonomous Systems Journal.",
+      "publisher": {
+        "@id": "https://ainews.krishnavibez.in/#organization"
       },
-      {
-        "@type": "NewsMediaOrganization",
-        "@id": "https://ainews.krishnavibez.in/#organization",
-        "name": "AINews",
-        "url": "https://ainews.krishnavibez.in/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://ainews.krishnavibez.in/assets/logo.png",
-          "width": 640,
-          "height": 160
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://ainews.krishnavibez.in/?s={search_term_string}"
         },
-        "sameAs": [
-          "https://krishnavibez.in/"
-        ],
-        "description": "Independent daily news organization covering frontier machine intelligence, compute, and autonomous systems.",
-        "foundingDate": "2026-01-01",
-        "diversityPolicy": "https://ainews.krishnavibez.in/ethics",
-        "ethicsPolicy": "https://ainews.krishnavibez.in/ethics",
-        "correctionsPolicy": "https://ainews.krishnavibez.in/ethics",
-        "publishingPrinciples": "https://ainews.krishnavibez.in/ethics",
-        "masthead": "https://ainews.krishnavibez.in/about"
+        "query-input": "required name=search_term_string"
       },
-      {
-        "@type": "SiteNavigationElement",
-        "name": [
-          "Top Stories",
-          "Frontier LLMs",
-          "Agents & Coding",
-          "Silicon & GPUs",
-          "Robotics",
-          "RSS Feed"
-        ],
-        "url": [
-          "https://ainews.krishnavibez.in/",
-          "https://ainews.krishnavibez.in/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough",
-          "https://ainews.krishnavibez.in/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents",
-          "https://ainews.krishnavibez.in/articles/nvidia-blackwell-b300-superchip-architecture-unveiled",
-          "https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly",
-          "https://ainews.krishnavibez.in/rss.xml"
-        ]
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "NewsMediaOrganization",
+      "@id": "https://ainews.krishnavibez.in/#organization",
+      "name": "AINews",
+      "url": "https://ainews.krishnavibez.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ainews.krishnavibez.in/assets/logo.png",
+        "width": 640,
+        "height": 160
+      },
+      "sameAs": [
+        "https://krishnavibez.in/"
+      ],
+      "description": "Independent daily news organization covering frontier machine intelligence, compute, and autonomous systems.",
+      "foundingDate": "2026-01-01",
+      "diversityPolicy": "https://ainews.krishnavibez.in/ethics",
+      "ethicsPolicy": "https://ainews.krishnavibez.in/ethics",
+      "correctionsPolicy": "https://ainews.krishnavibez.in/ethics",
+      "publishingPrinciples": "https://ainews.krishnavibez.in/ethics",
+      "masthead": "https://ainews.krishnavibez.in/about"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "name": [
+        "Top Stories",
+        "Frontier LLMs",
+        "Agents & Coding",
+        "Silicon & GPUs",
+        "Robotics",
+        "RSS Feed"
+      ],
+      "url": [
+        "https://ainews.krishnavibez.in/",
+        "https://ainews.krishnavibez.in/articles/anthropic-claude-4-haiku-instant-reasoning-api-breakthrough",
+        "https://ainews.krishnavibez.in/articles/cursor-vs-windsurf-vs-devin-autonomous-coding-agents",
+        "https://ainews.krishnavibez.in/articles/nvidia-blackwell-b300-superchip-architecture-unveiled",
+        "https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly",
+        "https://ainews.krishnavibez.in/rss.xml"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://ainews.krishnavibez.in/#collectionpage",
+      "url": "https://ainews.krishnavibez.in/",
+      "name": "AINews Archive",
+      "isPartOf": {
+        "@id": "https://ainews.krishnavibez.in/#website"
+      },
+      "mainEntity": {
+        "@id": "https://ainews.krishnavibez.in/#newslist"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://ainews.krishnavibez.in/#newslist",
+      "numberOfItems": 10,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://ainews.krishnavibez.in/articles/scotland-s-start-ups-share-1-5-million-funding-boost-in-scottish-edge"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://ainews.krishnavibez.in/articles/new-500-million-investment-partnership-to-scale-british-defence-innova"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://ainews.krishnavibez.in/articles/former-finance-partner-sues-anthropic-over-demotion"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://ainews.krishnavibez.in/articles/from-pdk-to-ai-design-kit-how-tsmc-is-bringing-agentic-ai-into-the-sem"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://ainews.krishnavibez.in/articles/would-you-trust-an-ai-powered-robot-to-be-your-coworker"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://ainews.krishnavibez.in/articles/the-adversarial-arms-race-securing-digital-trust-in-the-age-of-synthetic-fraud"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://ainews.krishnavibez.in/articles/why-school-librarians-matter-more-in-age-of-ai"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://ainews.krishnavibez.in/articles/africa-s-legal-sovereignty-in-the-age-of-ai"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie"
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <link rel="stylesheet" href="css/style.css?v=3.8">
   <!-- Google Reader Revenue Manager (Subscribe with Google) -->
@@ -281,11 +350,7 @@
             <span>•</span>
             <span style="color:#22c55e;">● Editorial Analysis</span>
           </div>
-          <h1 class="lead-title">
-            <a href="/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove">
-              Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
-            </a>
-          </h1>
+          <h1 class="lead-title" data-story-title="Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs">AI News Today — AI, Robotics & Silicon Intelligence</h1>
           <p class="lead-excerpt">
             Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
           </p>

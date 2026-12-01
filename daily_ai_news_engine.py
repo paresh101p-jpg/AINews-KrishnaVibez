@@ -1263,15 +1263,16 @@ def update_index_page(topic_meta, hero_img):
     old_article_card = ""
     if old_lead_match:
         old_lead_content = old_lead_match.group(1)
-        t_match = re.search(r'<h1 class="lead-title">\s*<a href="([^"]+)">\s*([\s\S]*?)\s*</a>', old_lead_content)
+        t_match = re.search(r'<h1 class="lead-title"[^>]*data-story-title="([^"]+)"[^>]*>', old_lead_content, re.IGNORECASE)
+        u_match = re.search(r'href="(/articles/[^"]+)"', old_lead_content)
         img_match = re.search(r'<img src="([^"]+)" alt="([^"]*)"', old_lead_content)
         cat_match = re.search(r'<span class="category-tag">([^<]+)</span>', old_lead_content)
         desc_match = re.search(r'<p class="lead-excerpt">\s*([\s\S]*?)\s*</p>', old_lead_content)
         date_match = re.search(r'<span>([A-Za-z]+ \d{1,2}, \d{4})</span>', old_lead_content)
 
-        if t_match:
-            old_url = t_match.group(1).strip()
-            old_title = t_match.group(2).strip()
+        if t_match and u_match:
+            old_url = u_match.group(1).strip()
+            old_title = html.unescape(t_match.group(1)).strip()
             old_img = img_match.group(1) if img_match else ""
             raw_cat = cat_match.group(1) if cat_match else "FRONTIER LLMS"
             old_cat = raw_cat.replace("SPECIAL INVESTIGATION //", "").replace("//", "").strip()
@@ -1327,13 +1328,11 @@ def update_index_page(topic_meta, hero_img):
             <span>•</span>
             <span style="color:#22c55e;">● Editorial Analysis</span>
           </div>
-          <h1 class="lead-title">
-            <a href="/articles/{slug}">
-              {title}
-            </a>
+          <h1 class="lead-title" data-story-title="{html.escape(title, quote=True)}">
+            AI News Today — AI, Robotics &amp; Silicon Intelligence
           </h1>
           <p class="lead-excerpt">
-            {meta_desc}
+            <strong>{title}</strong> — {meta_desc}
           </p>
           <div class="lead-footer">
             <span>Read full benchmark breakdown &amp; enterprise implications</span>
