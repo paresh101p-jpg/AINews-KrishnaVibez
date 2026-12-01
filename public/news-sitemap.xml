@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-01T17:00:56.636952+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-01T18:00:57.151153+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/uae-national-day-dubai-s-kite-beach-air-show-postponed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T18:00:57+05:30</news:publication_date>
+      <news:title>UAE National Day: Dubai’s Kite Beach air show postponed</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>UAE National Day: Dubai’s Kite Beach air show postponed</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/financial-firms-to-discuss-expanding-stock-stabilization-fund</loc>
     <news:news>

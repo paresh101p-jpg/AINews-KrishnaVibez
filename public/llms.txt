@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [UAE National Day: Dubai’s Kite Beach air show postponed](https://ainews.krishnavibez.in/articles/uae-national-day-dubai-s-kite-beach-air-show-postponed): UAE National Day: Dubai’s Kite Beach air show postponed
 - [Financial firms to discuss expanding stock stabilization fund](https://ainews.krishnavibez.in/articles/financial-firms-to-discuss-expanding-stock-stabilization-fund): Financial firms to discuss expanding stock stabilization fund
 - [SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry](https://ainews.krishnavibez.in/articles/sap-weighs-10-000-job-cuts-as-artificial-intelligence-reshapes-europe): SAP Weighs 10,000 Job Cuts as Artificial Intelligence Reshapes Europe’s Software Industry
 - [Singapore Prosus spinout targets US$100 mil debut fund](https://ainews.krishnavibez.in/articles/singapore-prosus-spinout-targets-us-100-mil-debut-fund): Singapore Prosus spinout targets US$100 mil debut fund
@@ -24,7 +25,6 @@
 - [From the expansion of Kraken and Columbia University to taking OpenAI into schools](https://ainews.krishnavibez.in/articles/from-the-expansion-of-kraken-and-columbia-university-to-taking-openai): From the expansion of Kraken and Columbia University to taking OpenAI into schools
 - [Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs](https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove): Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs
 - [Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28](https://ainews.krishnavibez.in/articles/scotland-s-start-ups-share-1-5-million-funding-boost-in-scottish-edge): Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28
-- [New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs](https://ainews.krishnavibez.in/articles/new-500-million-investment-partnership-to-scale-british-defence-innova): New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
