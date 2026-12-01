@@ -1272,7 +1272,7 @@ def update_index_page(topic_meta, hero_img):
 
         if t_match and u_match:
             old_url = u_match.group(1).strip()
-            old_title = html.unescape(t_match.group(1)).strip()
+            old_title = __import__("html").unescape(t_match.group(1)).strip()
             old_img = img_match.group(1) if img_match else ""
             raw_cat = cat_match.group(1) if cat_match else "FRONTIER LLMS"
             old_cat = raw_cat.replace("SPECIAL INVESTIGATION //", "").replace("//", "").strip()
