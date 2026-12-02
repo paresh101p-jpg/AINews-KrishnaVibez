@@ -23721,7 +23721,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zX05RYWFXOGlCQnFUcVpXRXUwYkZYdWJtSWlhUzRHU01xcUIzdGw2LU9iUS1JSjF3bTg4ZGM4dTRqdjd6T0lYM0p4RHVTRDFwNFRVX18yb0dKTmZ0X0VrQUtucVg1Z3NFdTROc1hLTHBqVjlRZVBn?oc=5",
-    "uploaded_at": "2026-11-30T11:42:04.538025+00:00"
+    "uploaded_at": "2026-11-30T11:42:04.538025+00:00",
+    "used_in_articles": [
+      "u-s-stock-market-outlook-november-s-unfinished-recovery"
+    ],
+    "last_used_date": "2026-12-02T02:30:43.824201"
   },
   {
     "id": "ain_4076bd076003_img2",
