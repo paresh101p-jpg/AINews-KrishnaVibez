@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T04:30:44.617572+00:00",
+  "updated_at": "2026-12-02T06:30:49.726979+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -8419,11 +8419,12 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T14:22:17.881738+00:00",
-      "use_count": 1,
+      "use_count": 2,
       "used_in_articles": [
-        "physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob"
+        "physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob",
+        "factory-floor-takeover-humanoids-reach-mass-production-milestones"
       ],
-      "last_used_date": "2026-12-01T15:30:44.117169+00:00",
+      "last_used_date": "2026-12-02T06:30:49.726962+00:00",
       "uploaded_at": "2026-11-30T15:14:24.135338+00:00"
     },
     "ain_d31c4b82a3ad_img2": {

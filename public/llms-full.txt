@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production
+URL: https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoids-reach-mass-production-milestones
+Published: 2026-12-02T12:02:27.538032+05:30
+Category: ROBOTICS
+
+Humanoids like Optimus Gen 3 and Figure 02 are moving from labs to assembly lines. Discover how VLA models are revolutionizing autonomous manufacturing.
+
 ## The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields
 URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes
 Published: 2026-12-02T11:00:50.893700+05:30

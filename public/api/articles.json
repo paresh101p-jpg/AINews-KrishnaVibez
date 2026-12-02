@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production",
+    "category": "ROBOTICS",
+    "date": "December 02, 2026",
+    "url": "/articles/factory-floor-takeover-humanoids-reach-mass-production-milestones",
+    "excerpt": "Humanoids like Optimus Gen 3 and Figure 02 are moving from labs to assembly lines. Discover how VLA models are revolutionizing autonomous manufacturing.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields",
     "category": "ETHICS & SECURITY",
     "date": "December 02, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy",
     "excerpt": "AI confusion: Bay Area schools juggle demands when setting tech policy",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "U.S. Stock Market Outlook: November’s Unfinished Recovery",
