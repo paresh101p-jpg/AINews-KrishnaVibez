@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T09:00:56.816321+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-02T10:00:51.381146+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:00:51+05:30</news:publication_date>
+      <news:title>Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy</loc>
     <news:news>
@@ -749,21 +764,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-rise-of-ai-architects-and-the-new-half-million-dollar-salary-bracket</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T09:01:03+05:30</news:publication_date>
-      <news:title>Beyond Coding: Why AI Architects Are Commanding $550K Salaries in 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Beyond Coding: Why AI Architects Are Commanding $550K Salaries in 2027</image:title>
     </image:image>
   </url>
 </urlset>
