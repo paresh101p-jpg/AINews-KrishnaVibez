@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes): Explore the clash between hyper-targeted deepfake scams and the rise of autonomous AI security systems protecting our critical infrastructure today.
 - [Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals](https://ainews.krishnavibez.in/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai): Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals
 - [AI confusion: Bay Area schools juggle demands when setting tech policy](https://ainews.krishnavibez.in/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy): AI confusion: Bay Area schools juggle demands when setting tech policy
 - [U.S. Stock Market Outlook: November’s Unfinished Recovery](https://ainews.krishnavibez.in/articles/u-s-stock-market-outlook-november-s-unfinished-recovery): U.S. Stock Market Outlook: November’s Unfinished Recovery
@@ -24,7 +25,6 @@
 - [From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence](https://ainews.krishnavibez.in/articles/from-interaction-to-empathy-ld-tech-debuts-at-the-28th-chtf-opening-a): From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence
 - [The AI Arms Race: How Autonomous Defense Models Are Battling Deepfake Scams](https://ainews.krishnavibez.in/articles/the-ai-arms-race-deepfake-fraud-versus-autonomous-cyber-defense): Explore the dual reality of AI: from multimillion-dollar deepfake impersonation scams to the frontier models now shielding our critical global
 - [What Role, If Any, Should A.I. Have in Schools?](https://ainews.krishnavibez.in/articles/what-role-if-any-should-a-i-have-in-schools): What Role, If Any, Should A.I. Have in Schools?
-- [Spotting an AI policy nobody can use](https://ainews.krishnavibez.in/articles/spotting-an-ai-policy-nobody-can-use): Spotting an AI policy nobody can use
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

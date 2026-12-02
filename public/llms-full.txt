@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields
+URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes
+Published: 2026-12-02T11:00:50.893700+05:30
+Category: ETHICS & SECURITY
+
+Explore the clash between hyper-targeted deepfake scams and the rise of autonomous AI security systems protecting our critical infrastructure today.
+
 ## Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals
 URL: https://ainews.krishnavibez.in/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai
 Published: 2026-12-02T10:00:51.340273+05:30
