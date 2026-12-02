@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T05:00:54.858215+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-02T06:00:52.454184+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/hassett-says-ai-firms-differ-from-dot-com-bubble</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:00:52+05:30</news:publication_date>
+      <news:title>Hassett Says AI Firms Differ From Dot-Com Bubble</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>Hassett Says AI Firms Differ From Dot-Com Bubble</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/how-far-along-is-xpeng-really-with-its-commercial-robots-and-proprieta</loc>
     <news:news>
@@ -749,21 +764,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-digital-doppelganger-crisis-navigating-ai-voice-cloning-and-defense</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T05:50:34+05:30</news:publication_date>
-      <news:title>The Digital Doppelganger Crisis: How AI Voice Cloning is Overhauling Cyber Defense</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Digital Doppelganger Crisis: How AI Voice Cloning is Overhauling Cyber Defense</image:title>
     </image:image>
   </url>
 </urlset>

@@ -28623,7 +28623,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzhwc0I2d3JYLW5ueUR5ZzFkMTNfUUNXZjJxTE5BMVZfbGNNdXFpN3FzRmQ2RkJvNElaVHBjdV9TRFlQYkNQTllIdmE4ZUpRd0VsSW9HcmxEdGNtNEx2VEhxQUpTVEdIbFZldTFoMFpWd1VOdVRDSms4cndWT3hDOWV2MlU3S1dB?oc=5",
-    "uploaded_at": "2026-11-30T15:09:58.072862+00:00"
+    "uploaded_at": "2026-11-30T15:09:58.072862+00:00",
+    "used_in_articles": [
+      "hassett-says-ai-firms-differ-from-dot-com-bubble"
+    ],
+    "last_used_date": "2026-12-02T00:30:45.829767"
   },
   {
     "id": "ain_5c7180029495_img2",
