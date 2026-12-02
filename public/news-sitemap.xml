@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T14:00:59.005716+05:30 | rolling 48h window | 50 articles -->
+  <!-- Generated 2026-12-02T15:00:49.102062+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/five-market-events-to-watch-this-week-nvidia-ceo-hearings-us-jobs-repo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:00:49+05:30</news:publication_date>
+      <news:title>Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-and-the-new-economy-why-matters</loc>
     <news:news>
