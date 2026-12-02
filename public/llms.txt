@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed](https://ainews.krishnavibez.in/articles/premium-comment-dhl-k-n-et-al-your-warehouse-ai-runs-on-chips-washingt): Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed
 - [The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production](https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoids-reach-mass-production-milestones): Humanoids like Optimus Gen 3 and Figure 02 are moving from labs to assembly lines. Discover how VLA models are revolutionizing autonomous manufacturing.
 - [The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes): Explore the clash between hyper-targeted deepfake scams and the rise of autonomous AI security systems protecting our critical infrastructure today.
 - [Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals](https://ainews.krishnavibez.in/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai): Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals
@@ -24,7 +25,6 @@
 - [Hassett Says AI Firms Differ From Dot-Com Bubble](https://ainews.krishnavibez.in/articles/hassett-says-ai-firms-differ-from-dot-com-bubble): Hassett Says AI Firms Differ From Dot-Com Bubble
 - [How far along is XPENG really with its commercial robots and proprietary AI chips?](https://ainews.krishnavibez.in/articles/how-far-along-is-xpeng-really-with-its-commercial-robots-and-proprieta): How far along is XPENG really with its commercial robots and proprietary AI chips?
 - [From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence](https://ainews.krishnavibez.in/articles/from-interaction-to-empathy-ld-tech-debuts-at-the-28th-chtf-opening-a): From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence
-- [The AI Arms Race: How Autonomous Defense Models Are Battling Deepfake Scams](https://ainews.krishnavibez.in/articles/the-ai-arms-race-deepfake-fraud-versus-autonomous-cyber-defense): Explore the dual reality of AI: from multimillion-dollar deepfake impersonation scams to the frontier models now shielding our critical global
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
