@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Amazon is preparing to take on Nvidia. What challenges might it face?
+URL: https://ainews.krishnavibez.in/articles/amazon-is-preparing-to-take-on-nvidia-what-challenges-might-it-face
+Published: 2026-12-03T02:01:16.874366+05:30
+Category: SILICON & GPUS
+
+Amazon is preparing to take on Nvidia. What challenges might it face?
+
 ## Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push
 URL: https://ainews.krishnavibez.in/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration
 Published: 2026-12-02T19:25:51.641938+05:30

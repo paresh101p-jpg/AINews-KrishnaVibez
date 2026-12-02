@@ -24302,7 +24302,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRS1zeEgxSGF6NGh1VGJuODZ6S0w3am5oMFJabDZad0ZLdERBWF9oTTVsQ2pXaXNqQ2hRLVlTQ2tNSUotMWFFNThUYlZodXRTUXQ3R0VGa1RHVWNielhZSldOSUtJSElIeWYtT2Z6eGRIUWJsZ3NwQlRPZWpIYkg0UVA5VTBIMWlZNkQtMnJWZ0k0VG85Y09KUW45V1JnN2dN?oc=5",
-    "uploaded_at": "2026-11-30T15:13:48.614928+00:00"
+    "uploaded_at": "2026-11-30T15:13:48.614928+00:00",
+    "used_in_articles": [
+      "amazon-is-preparing-to-take-on-nvidia-what-challenges-might-it-face"
+    ],
+    "last_used_date": "2026-12-02T20:31:07.140871"
   },
   {
     "id": "ain_ff01a5d950b2_img2",

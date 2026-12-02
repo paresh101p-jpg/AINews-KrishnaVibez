@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T19:25:51.669575+05:30 | rolling 48h window | 50 articles -->
+  <!-- Generated 2026-12-03T02:01:16.908366+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/amazon-is-preparing-to-take-on-nvidia-what-challenges-might-it-face</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T02:01:16+05:30</news:publication_date>
+      <news:title>Amazon is preparing to take on Nvidia. What challenges might it face?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Amazon is preparing to take on Nvidia. What challenges might it face?</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration</loc>
     <news:news>
@@ -644,111 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>Why school librarians matter more in age of AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/africa-s-legal-sovereignty-in-the-age-of-ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T02:00:56+05:30</news:publication_date>
-      <news:title>Africa’s legal sovereignty in the age of AI</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Africa’s legal sovereignty in the age of AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/market-volatility-expanding-amid-ai-uncertainties-financial-authoritie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T01:00:53+05:30</news:publication_date>
-      <news:title>Market volatility expanding amid AI uncertainties: financial authorities</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Market volatility expanding amid AI uncertainties: financial authorities</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:00:53+05:30</news:publication_date>
-      <news:title>Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/opinion-you-may-not-know-it-but-you-are-financing-the-a-i-boom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T23:00:50+05:30</news:publication_date>
-      <news:title>Opinion | You May Not Know It, but You Are Financing the A.I. Boom</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Opinion | You May Not Know It, but You Are Financing the A.I. Boom</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/nvidia-backed-sakana-ai-ceo-says-foundation-models-are-among-history-s</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T22:03:02+05:30</news:publication_date>
-      <news:title>Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/from-a-responding-robot-to-an-executing-agent-why-are-gulf-companies-b</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T21:00:58+05:30</news:publication_date>
-      <news:title>From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>From a Responding Robot to an Executing Agent.. Why Are Gulf Companies Betting on the Agentic AI Economy?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-phantom-threat-rise-of-ai-driven-executive-impersonation-and-cyber-warfare</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:01:25+05:30</news:publication_date>
-      <news:title>The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense</image:title>
     </image:image>
   </url>
 </urlset>
