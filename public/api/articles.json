@@ -1,12 +1,111 @@
 [
   {
+    "title": "Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push",
+    "category": "ROBOTICS",
+    "date": "December 02, 2026",
+    "url": "/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration",
+    "excerpt": "Humanoid robots move from R&D to mass production. We analyze the technical specs of Tesla Optimus Gen 3 and Figure 02 in real-world industrial",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
+    "title": "The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams",
+    "category": "ETHICS & SECURITY",
+    "date": "December 02, 2026",
+    "url": "/articles/the-adversarial-frontier-when-ai-defense-meets-synthetic-deception",
+    "excerpt": "Explore how AI fuels sophisticated deepfake fraud while simultaneously guarding critical infrastructure against autonomous, self-evolving cyber threats.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
+    "title": "AI Brain Interfaces Restore Fluent Speech and Real-Time Facial Expression",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 02, 2026",
+    "url": "/articles/ai-restores-fluent-speech-and-facial-expressions-for-paralyzed-patients",
+    "excerpt": "Discover how advanced neural decoding AI is restoring natural speech and real-time facial expressions for paralyzed individuals, transforming medical care.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
+    "title": "Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 02, 2026",
+    "url": "/articles/reading-drive-housing-ai-models-what-india-inc-youth-reps-seek-from-bu",
+    "excerpt": "Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "WORLD & GEOPOLITICS"
+  },
+  {
+    "title": "AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 02, 2026",
+    "url": "/articles/ai-can-generate-usd-600-700-billion-in-economic-value-for-india-s-msme",
+    "excerpt": "AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "BUSINESS & FINANCE"
+  },
+  {
+    "title": "Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings",
+    "category": "JOBS & CAREERS",
+    "date": "December 02, 2026",
+    "url": "/articles/five-market-events-to-watch-this-week-nvidia-ceo-hearings-us-jobs-repo",
+    "excerpt": "Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "JOBS & CAREERS"
+  },
+  {
+    "title": "AI and the New Economy: Why 2027 Matters",
+    "category": "FRONTIER LLMS",
+    "date": "December 02, 2026",
+    "url": "/articles/ai-and-the-new-economy-why-matters",
+    "excerpt": "AI and the New Economy: Why 2027 Matters",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "FRONTIER LLMS"
+  },
+  {
+    "title": "Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
+    "category": "SILICON & GPUS",
+    "date": "December 02, 2026",
+    "url": "/articles/premium-comment-dhl-k-n-et-al-your-warehouse-ai-runs-on-chips-washingt",
+    "excerpt": "Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "SILICON & GPUS"
+  },
+  {
+    "title": "The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production",
+    "category": "ROBOTICS",
+    "date": "December 02, 2026",
+    "url": "/articles/factory-floor-takeover-humanoids-reach-mass-production-milestones",
+    "excerpt": "Humanoids like Optimus Gen 3 and Figure 02 are moving from labs to assembly lines. Discover how VLA models are revolutionizing autonomous manufacturing.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "ROBOTICS"
+  },
+  {
+    "title": "The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields",
+    "category": "ETHICS & SECURITY",
+    "date": "December 02, 2026",
+    "url": "/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes",
+    "excerpt": "Explore the clash between hyper-targeted deepfake scams and the rise of autonomous AI security systems protecting our critical infrastructure today.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "ETHICS & SECURITY"
+  },
+  {
+    "title": "Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 02, 2026",
+    "url": "/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai",
+    "excerpt": "Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "REAL-WORLD IMPACT"
+  },
+  {
     "title": "AI confusion: Bay Area schools juggle demands when setting tech policy",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 02, 2026",
     "url": "/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy",
     "excerpt": "AI confusion: Bay Area schools juggle demands when setting tech policy",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "U.S. Stock Market Outlook: November’s Unfinished Recovery",
@@ -15,7 +114,7 @@
     "url": "/articles/u-s-stock-market-outlook-november-s-unfinished-recovery",
     "excerpt": "U.S. Stock Market Outlook: November’s Unfinished Recovery",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave",
@@ -24,7 +123,7 @@
     "url": "/articles/gold-climbs-as-risk-appetite-returns-ahead-of-us-jobs-wave",
     "excerpt": "Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "Hassett Says AI Firms Differ From Dot-Com Bubble",

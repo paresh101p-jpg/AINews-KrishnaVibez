@@ -1,6 +1,171 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T09:00:56.816321+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-02T19:25:51.669575+05:30 | rolling 48h window | 50 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:25:51+05:30</news:publication_date>
+      <news:title>Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-adversarial-frontier-when-ai-defense-meets-synthetic-deception</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:00:56+05:30</news:publication_date>
+      <news:title>The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-restores-fluent-speech-and-facial-expressions-for-paralyzed-patients</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T18:01:20+05:30</news:publication_date>
+      <news:title>AI Brain Interfaces Restore Fluent Speech and Real-Time Facial Expression</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AI Brain Interfaces Restore Fluent Speech and Real-Time Facial Expression</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/reading-drive-housing-ai-models-what-india-inc-youth-reps-seek-from-bu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:57+05:30</news:publication_date>
+      <news:title>Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-can-generate-usd-600-700-billion-in-economic-value-for-india-s-msme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:02:34+05:30</news:publication_date>
+      <news:title>AI can generate USD 600-700 billion in economic value for India&#x27;s MSMEs: RBI Governor</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>AI can generate USD 600-700 billion in economic value for India&#x27;s MSMEs: RBI Governor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/five-market-events-to-watch-this-week-nvidia-ceo-hearings-us-jobs-repo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:00:49+05:30</news:publication_date>
+      <news:title>Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-and-the-new-economy-why-matters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:00:58+05:30</news:publication_date>
+      <news:title>AI and the New Economy: Why 2027 Matters</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>AI and the New Economy: Why 2027 Matters</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/premium-comment-dhl-k-n-et-al-your-warehouse-ai-runs-on-chips-washingt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T13:01:33+05:30</news:publication_date>
+      <news:title>Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoids-reach-mass-production-milestones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:02:27+05:30</news:publication_date>
+      <news:title>The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T11:00:50+05:30</news:publication_date>
+      <news:title>The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T10:00:51+05:30</news:publication_date>
+      <news:title>Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy</loc>
     <news:news>
@@ -584,186 +749,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T19:00:48+05:30</news:publication_date>
-      <news:title>State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/baidu-weighs-first-cash-dividend-as-china-s-tech-giants-face-ai-return</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:01:11+05:30</news:publication_date>
-      <news:title>Baidu weighs first cash dividend as China’s tech giants face AI returns pressure</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Baidu weighs first cash dividend as China’s tech giants face AI returns pressure</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/britain-s-national-supercomputer-shut-down-after-funding-cut</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:00:49+05:30</news:publication_date>
-      <news:title>Britain’s national supercomputer shut down after funding cut</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Britain’s national supercomputer shut down after funding cut</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ramaphosa-heads-to-silicon-valley-to-secure-ai-investment-and-protect</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T16:00:49+05:30</news:publication_date>
-      <news:title>Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Ramaphosa heads to Silicon Valley to secure AI investment and protect South African jobs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/justin-yifu-lin-on-how-the-global-south-can-catch-up</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:24:26+05:30</news:publication_date>
-      <news:title>Justin Yifu Lin on How the Global South Can Catch Up</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Justin Yifu Lin on How the Global South Can Catch Up</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/u-s-should-tighten-access-to-ai-chips-if-they-re-in-bad-hands-trump-ad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:00:51+05:30</news:publication_date>
-      <news:title>U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/samsung-prepares-to-unveil-humanoid-robot-model</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:00:49+05:30</news:publication_date>
-      <news:title>Samsung Prepares to Unveil Humanoid Robot Model</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Samsung Prepares to Unveil Humanoid Robot Model</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-against-synthetic-deception-in-the-enterprise</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T13:04:35+05:30</news:publication_date>
-      <news:title>The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The AI Paradox: When Autonomous Defense Battles AI-Powered Identity Theft</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-dermatologist-standard-a-proposed-framework-for-evaluating-consume</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T12:00:56+05:30</news:publication_date>
-      <news:title>The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/sovereign-ai-infrastructure-nations-race-for-compute-independence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T11:01:48+05:30</news:publication_date>
-      <news:title>The Great Compute Partition: How Nations are Building Sovereign AI Clusters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Great Compute Partition: How Nations are Building Sovereign AI Clusters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/venture-capital-pivot-the-150b-valuation-bottleneck-in-agentic-startups</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T10:01:38+05:30</news:publication_date>
-      <news:title>VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>VCs Rethink AI Valuations as Agentic Startups Face Intense ROI Scrutiny</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-rise-of-ai-architects-and-the-new-half-million-dollar-salary-bracket</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T09:01:03+05:30</news:publication_date>
-      <news:title>Beyond Coding: Why AI Architects Are Commanding $550K Salaries in 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Beyond Coding: Why AI Architects Are Commanding $550K Salaries in 2027</image:title>
     </image:image>
   </url>
 </urlset>

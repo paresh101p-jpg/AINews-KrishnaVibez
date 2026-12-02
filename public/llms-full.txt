@@ -1,5 +1,82 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push
+URL: https://ainews.krishnavibez.in/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration
+Published: 2026-12-02T19:25:51.641938+05:30
+Category: ROBOTICS
+
+Humanoid robots move from R&D to mass production. We analyze the technical specs of Tesla Optimus Gen 3 and Figure 02 in real-world industrial
+
+## The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams
+URL: https://ainews.krishnavibez.in/articles/the-adversarial-frontier-when-ai-defense-meets-synthetic-deception
+Published: 2026-12-02T19:00:56.934051+05:30
+Category: ETHICS & SECURITY
+
+Explore how AI fuels sophisticated deepfake fraud while simultaneously guarding critical infrastructure against autonomous, self-evolving cyber threats.
+
+## AI Brain Interfaces Restore Fluent Speech and Real-Time Facial Expression
+URL: https://ainews.krishnavibez.in/articles/ai-restores-fluent-speech-and-facial-expressions-for-paralyzed-patients
+Published: 2026-12-02T18:01:20.944251+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced neural decoding AI is restoring natural speech and real-time facial expressions for paralyzed individuals, transforming medical care.
+
+## Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28
+URL: https://ainews.krishnavibez.in/articles/reading-drive-housing-ai-models-what-india-inc-youth-reps-seek-from-bu
+Published: 2026-12-02T17:00:57.996438+05:30
+Category: WORLD & GEOPOLITICS
+
+Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28
+
+## AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor
+URL: https://ainews.krishnavibez.in/articles/ai-can-generate-usd-600-700-billion-in-economic-value-for-india-s-msme
+Published: 2026-12-02T16:02:34.197722+05:30
+Category: BUSINESS & FINANCE
+
+AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor
+
+## Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings
+URL: https://ainews.krishnavibez.in/articles/five-market-events-to-watch-this-week-nvidia-ceo-hearings-us-jobs-repo
+Published: 2026-12-02T15:00:49.068891+05:30
+Category: JOBS & CAREERS
+
+Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings
+
+## AI and the New Economy: Why 2027 Matters
+URL: https://ainews.krishnavibez.in/articles/ai-and-the-new-economy-why-matters
+Published: 2026-12-02T14:00:58.969479+05:30
+Category: FRONTIER LLMS
+
+AI and the New Economy: Why 2027 Matters
+
+## Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed
+URL: https://ainews.krishnavibez.in/articles/premium-comment-dhl-k-n-et-al-your-warehouse-ai-runs-on-chips-washingt
+Published: 2026-12-02T13:01:33.468417+05:30
+Category: SILICON & GPUS
+
+Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed
+
+## The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production
+URL: https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoids-reach-mass-production-milestones
+Published: 2026-12-02T12:02:27.538032+05:30
+Category: ROBOTICS
+
+Humanoids like Optimus Gen 3 and Figure 02 are moving from labs to assembly lines. Discover how VLA models are revolutionizing autonomous manufacturing.
+
+## The AI Paradox: When Deepfake Scams Meet Autonomous Cyber Defense Shields
+URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes
+Published: 2026-12-02T11:00:50.893700+05:30
+Category: ETHICS & SECURITY
+
+Explore the clash between hyper-targeted deepfake scams and the rise of autonomous AI security systems protecting our critical infrastructure today.
+
+## Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals
+URL: https://ainews.krishnavibez.in/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai
+Published: 2026-12-02T10:00:51.340273+05:30
+Category: REAL-WORLD IMPACT
+
+Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals
+
 ## AI confusion: Bay Area schools juggle demands when setting tech policy
 URL: https://ainews.krishnavibez.in/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy
 Published: 2026-12-02T09:00:56.779293+05:30
