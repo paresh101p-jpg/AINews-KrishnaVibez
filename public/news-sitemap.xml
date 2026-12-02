@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T19:00:56.966945+05:30 | rolling 48h window | 49 articles -->
+  <!-- Generated 2026-12-02T19:25:51.669575+05:30 | rolling 48h window | 50 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:25:51+05:30</news:publication_date>
+      <news:title>Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-adversarial-frontier-when-ai-defense-meets-synthetic-deception</loc>
     <news:news>

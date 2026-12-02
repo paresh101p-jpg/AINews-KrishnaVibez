@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push
+URL: https://ainews.krishnavibez.in/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration
+Published: 2026-12-02T19:25:51.641938+05:30
+Category: ROBOTICS
+
+Humanoid robots move from R&D to mass production. We analyze the technical specs of Tesla Optimus Gen 3 and Figure 02 in real-world industrial
+
 ## The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams
 URL: https://ainews.krishnavibez.in/articles/the-adversarial-frontier-when-ai-defense-meets-synthetic-deception
 Published: 2026-12-02T19:00:56.934051+05:30
