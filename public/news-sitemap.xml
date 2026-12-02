@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T06:00:52.454184+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-02T07:00:52.155712+05:30 | rolling 48h window | 50 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/gold-climbs-as-risk-appetite-returns-ahead-of-us-jobs-wave</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T07:00:52+05:30</news:publication_date>
+      <news:title>Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/hassett-says-ai-firms-differ-from-dot-com-bubble</loc>
     <news:news>
@@ -734,36 +749,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>Google Gemini 2.0 Flash Thinking Shatters Reasoning Benchmarks in Live Tests</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/next-gen-compute-density-and-the-gigawatt-nuclear-energy-imperative</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T07:00:50+05:30</news:publication_date>
-      <news:title>Beyond the 1GW Wall: Nvidia’s GB200 Clusters Meet the SMR Nuclear Revolution</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Beyond the 1GW Wall: Nvidia’s GB200 Clusters Meet the SMR Nuclear Revolution</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-industrial-humanoid-standard-tesla-figure-and-atlas-redefine-factory-floor</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T06:00:53+05:30</news:publication_date>
-      <news:title>Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Industrial Humanoids Go Live: Optimus, Figure, and Atlas Hit Factory Floors</image:title>
     </image:image>
   </url>
 </urlset>

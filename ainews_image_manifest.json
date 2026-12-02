@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T00:30:45.822255+00:00",
+  "updated_at": "2026-12-02T01:30:44.879780+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -1901,7 +1901,8 @@
       "image_ids": [
         "ain_35fffb54e0e3_img1",
         "ain_35fffb54e0e3_img2"
-      ]
+      ],
+      "last_picked_at": "2026-12-02T01:30:44.856378+00:00"
     },
     "7cd806c98d79": {
       "news_key": "7cd806c98d79",
@@ -7471,9 +7472,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T14:22:17.880739+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "gold-climbs-as-risk-appetite-returns-ahead-of-us-jobs-wave"
+      ],
+      "last_used_date": "2026-12-02T01:30:44.879770+00:00",
       "uploaded_at": "2026-11-30T15:08:41.519155+00:00"
     },
     "ain_35fffb54e0e3_img2": {

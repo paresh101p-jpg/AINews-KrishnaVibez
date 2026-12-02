@@ -28284,7 +28284,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOak9sV2hMWTBiLW9YN2Y4MjlYcTYyZll6MW93N25FM2FfZnhwb3ZCUUNNdEZWVXliS3hPR29VeHhQTU1JQl8zYlNibWFOOS11U2hXZHM4SS1IdnBGMjhSTVZIbWt6WGhGUFRkNmZFRVRBbTd5ZGJubXo3ZXVOaTRpaTFzSUZUZndBdENrcnZPNA?oc=5",
-    "uploaded_at": "2026-11-30T15:08:41.558845+00:00"
+    "uploaded_at": "2026-11-30T15:08:41.558845+00:00",
+    "used_in_articles": [
+      "gold-climbs-as-risk-appetite-returns-ahead-of-us-jobs-wave"
+    ],
+    "last_used_date": "2026-12-02T01:30:44.888429"
   },
   {
     "id": "ain_35fffb54e0e3_img2",

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave](https://ainews.krishnavibez.in/articles/gold-climbs-as-risk-appetite-returns-ahead-of-us-jobs-wave): Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave
 - [Hassett Says AI Firms Differ From Dot-Com Bubble](https://ainews.krishnavibez.in/articles/hassett-says-ai-firms-differ-from-dot-com-bubble): Hassett Says AI Firms Differ From Dot-Com Bubble
 - [How far along is XPENG really with its commercial robots and proprietary AI chips?](https://ainews.krishnavibez.in/articles/how-far-along-is-xpeng-really-with-its-commercial-robots-and-proprieta): How far along is XPENG really with its commercial robots and proprietary AI chips?
 - [From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence](https://ainews.krishnavibez.in/articles/from-interaction-to-empathy-ld-tech-debuts-at-the-28th-chtf-opening-a): From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence
@@ -24,7 +25,6 @@
 - [Riverlane Raises $140 Million in Series D Funding](https://ainews.krishnavibez.in/articles/riverlane-raises-140-million-in-series-d-funding): Riverlane Raises $140 Million in Series D Funding
 - [Albertsons is sending more U.S. jobs overseas](https://ainews.krishnavibez.in/articles/albertsons-is-sending-more-u-s-jobs-overseas): Albertsons is sending more U.S. jobs overseas
 - [Peter Schiff Says America Made A 'Deal With The Devil' To Avoid Financial Crisis — Warns US Economy Is 'One Gigantic Bubble' Waiting To Burst](https://ainews.krishnavibez.in/articles/peter-schiff-says-america-made-a-deal-with-the-devil-to-avoid-financia): Peter Schiff Says America Made A 'Deal With The Devil' To Avoid Financial Crisis — Warns US Economy Is 'One Gigantic Bubble' Waiting To Burst
-- [Trump Family’s Ties to Nvidia Draw Questions and Criticism](https://ainews.krishnavibez.in/articles/trump-family-s-ties-to-nvidia-draw-questions-and-criticism): Trump Family’s Ties to Nvidia Draw Questions and Criticism
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
