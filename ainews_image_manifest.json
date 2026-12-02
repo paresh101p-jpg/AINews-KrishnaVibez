@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T21:30:47.450854+00:00",
+  "updated_at": "2026-12-02T22:30:49.891008+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -759,7 +759,8 @@
       "image_ids": [
         "ain_426df8f60100_img1",
         "ain_426df8f60100_img2"
-      ]
+      ],
+      "last_picked_at": "2026-12-02T22:30:49.865580+00:00"
     },
     "94ee2361df1e": {
       "news_key": "94ee2361df1e",
@@ -4446,9 +4447,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T07:37:01.466725+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "swiggy-s-instamart-cuts-340-jobs-amid-ai-adoption-and-business-restruc"
+      ],
+      "last_used_date": "2026-12-02T22:30:49.890999+00:00",
       "uploaded_at": "2026-11-30T09:08:05.141599+00:00"
     },
     "ain_426df8f60100_img2": {

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring](https://ainews.krishnavibez.in/articles/swiggy-s-instamart-cuts-340-jobs-amid-ai-adoption-and-business-restruc): Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring
 - [Public Growth Fund approves 4.3 trillion won for 5 projects](https://ainews.krishnavibez.in/articles/public-growth-fund-approves-4-3-trillion-won-for-5-projects): Public Growth Fund approves 4.3 trillion won for 5 projects
 - [Amazon is preparing to take on Nvidia. What challenges might it face?](https://ainews.krishnavibez.in/articles/amazon-is-preparing-to-take-on-nvidia-what-challenges-might-it-face): Amazon is preparing to take on Nvidia. What challenges might it face?
 - [Tesla Optimus and Figure 02 Take Over Factory Floors in Massive Scaling Push](https://ainews.krishnavibez.in/articles/humanoid-robot-industrial-manufacturing-shift-factory-floor-integration): Humanoid robots move from R&D to mass production. We analyze the technical specs of Tesla Optimus Gen 3 and Figure 02 in real-world industrial
@@ -24,7 +25,6 @@
 - [AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor](https://ainews.krishnavibez.in/articles/ai-can-generate-usd-600-700-billion-in-economic-value-for-india-s-msme): AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor
 - [Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings](https://ainews.krishnavibez.in/articles/five-market-events-to-watch-this-week-nvidia-ceo-hearings-us-jobs-repo): Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings
 - [AI and the New Economy: Why 2027 Matters](https://ainews.krishnavibez.in/articles/ai-and-the-new-economy-why-matters): AI and the New Economy: Why 2027 Matters
-- [Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed](https://ainews.krishnavibez.in/articles/premium-comment-dhl-k-n-et-al-your-warehouse-ai-runs-on-chips-washingt): Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

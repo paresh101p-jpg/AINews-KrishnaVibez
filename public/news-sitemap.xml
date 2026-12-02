@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T03:00:56.383400+05:30 | rolling 48h window | 45 articles -->
+  <!-- Generated 2026-12-03T04:00:58.074839+05:30 | rolling 48h window | 45 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/swiggy-s-instamart-cuts-340-jobs-amid-ai-adoption-and-business-restruc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T04:00:58+05:30</news:publication_date>
+      <news:title>Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/public-growth-fund-approves-4-3-trillion-won-for-5-projects</loc>
     <news:news>
@@ -659,21 +674,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Adversarial Arms Race: Securing Digital Trust Amidst Deepfake Chaos</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/why-school-librarians-matter-more-in-age-of-ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:00:59+05:30</news:publication_date>
-      <news:title>Why school librarians matter more in age of AI</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>Why school librarians matter more in age of AI</image:title>
     </image:image>
   </url>
 </urlset>
