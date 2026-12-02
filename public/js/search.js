@@ -73,6 +73,7 @@
         loadIndex();
       } else if (e.key === 'Escape') {
         dropdown.style.display = 'none';
+        dropdown.textContent = '';
         input.blur();
       }
     });
@@ -81,7 +82,7 @@
       const q = input.value.trim().toLowerCase();
       if (!q) {
         dropdown.style.display = 'none';
-        dropdown.innerHTML = '';
+        dropdown.textContent = '';
         return;
       }
 
@@ -101,19 +102,27 @@
         );
       }).slice(0, 7);
 
+      dropdown.textContent = ''; // Clear existing
       if (results.length === 0) {
-        dropdown.innerHTML = `<div class="search-no-results">No technical dispatches matching "<strong>${escapeHtml(query)}</strong>"</div>`;
+        const noRes = document.createElement('div');
+        noRes.className = 'search-no-results';
+        noRes.innerHTML = `No technical dispatches matching "<strong>${escapeHtml(query)}</strong>"`;
+        dropdown.appendChild(noRes);
         dropdown.style.display = 'block';
         return;
       }
 
-      dropdown.innerHTML = results.map(res => `
-        <a href="${escapeHtml(res.url)}" class="search-item">
+      results.forEach(res => {
+        const a = document.createElement('a');
+        a.href = res.url;
+        a.className = 'search-item';
+        a.innerHTML = `
           <div class="search-item-cat">${escapeHtml(res.category || 'ANALYSIS')}</div>
           <div class="search-item-title">${escapeHtml(res.title)}</div>
           <div class="search-item-snip">${escapeHtml(res.snippet)}</div>
-        </a>
-      `).join('');
+        `;
+        dropdown.appendChild(a);
+      });
       dropdown.style.display = 'block';
     }
 
@@ -220,7 +229,14 @@
           span = document.createElement('span');
           span.className = 'article-real-views';
           span.style.cssText = 'color:#a78bfa; font-weight:700;';
-          span.innerHTML = '👁️ <strong class="real-view-count">...</strong> views';
+          
+          span.appendChild(document.createTextNode('👁️ '));
+          const strong = document.createElement('strong');
+          strong.className = 'real-view-count';
+          strong.textContent = '...';
+          span.appendChild(strong);
+          span.appendChild(document.createTextNode(' views'));
+          
           metaBar.appendChild(span);
         }
         fetchViews(key, true).then(count => {
@@ -277,7 +293,14 @@
       dot.textContent = '•';
       const vSpan = document.createElement('span');
       vSpan.style.cssText = 'color:#a78bfa; font-weight:600;';
-      vSpan.innerHTML = `👁️ <span class="real-view-count" data-view-key="${key}">...</span> views`;
+      vSpan.appendChild(document.createTextNode('👁️ '));
+      const counter = document.createElement('span');
+      counter.className = 'real-view-count';
+      counter.setAttribute('data-view-key', key);
+      counter.textContent = '...';
+      vSpan.appendChild(counter);
+      vSpan.appendChild(document.createTextNode(' views'));
+      
       leadByline.appendChild(dot);
       leadByline.appendChild(vSpan);
     }
@@ -289,7 +312,13 @@
       if (a && meta && !meta.querySelector('.real-view-count')) {
         const key = toKey(a.getAttribute('href'));
         const vSpan = document.createElement('span');
-        vSpan.innerHTML = ` • 👁️ <span class="real-view-count" data-view-key="${key}">...</span> views`;
+        vSpan.appendChild(document.createTextNode(' • 👁️ '));
+        const counter = document.createElement('span');
+        counter.className = 'real-view-count';
+        counter.setAttribute('data-view-key', key);
+        counter.textContent = '...';
+        vSpan.appendChild(counter);
+        vSpan.appendChild(document.createTextNode(' views'));
         meta.appendChild(vSpan);
       }
     });
@@ -306,7 +335,14 @@
         const vSpan = document.createElement('span');
         vSpan.className = 'card-views';
         vSpan.style.cssText = 'color:#a78bfa; font-weight:600;';
-        vSpan.innerHTML = `👁️ <span class="real-view-count" data-view-key="${key}">...</span> views`;
+        vSpan.appendChild(document.createTextNode('👁️ '));
+        const counter = document.createElement('span');
+        counter.className = 'real-view-count';
+        counter.setAttribute('data-view-key', key);
+        counter.textContent = '...';
+        vSpan.appendChild(counter);
+        vSpan.appendChild(document.createTextNode(' views'));
+        
         meta.appendChild(dot);
         meta.appendChild(vSpan);
       }
@@ -345,25 +381,40 @@
       color: #94a3b8;
       backdrop-filter: blur(10px);
     `;
-    banner.innerHTML = `
-      <div>
-        🍪 <strong>Privacy &amp; Cookie Notice:</strong> We use cookies to ensure site functionality, analyze readership, and support independent tech journalism via Google AdSense. See our <a href="/privacy" style="color:#06b6d4; text-decoration:underline;">Privacy Policy</a>.
-      </div>
-      <button id="acceptCookiesBtn" style="
-        background: #06b6d4;
-        color: #030712;
-        border: none;
-        padding: 8px 16px;
-        font-weight: 700;
-        border-radius: 6px;
-        cursor: pointer;
-        white-space: nowrap;
-        font-size: 0.82rem;
-      ">Accept</button>
+
+    const textDiv = document.createElement('div');
+    textDiv.appendChild(document.createTextNode('🍪 '));
+    const strong = document.createElement('strong');
+    strong.textContent = 'Privacy & Cookie Notice:';
+    textDiv.appendChild(strong);
+    textDiv.appendChild(document.createTextNode(' We use cookies to ensure site functionality, analyze readership, and support independent tech journalism via Google AdSense. See our '));
+    const link = document.createElement('a');
+    link.href = '/privacy';
+    link.style.cssText = 'color:#06b6d4; text-decoration:underline;';
+    link.textContent = 'Privacy Policy';
+    textDiv.appendChild(link);
+    textDiv.appendChild(document.createTextNode('.'));
+    banner.appendChild(textDiv);
+
+    const btn = document.createElement('button');
+    btn.id = 'acceptCookiesBtn';
+    btn.style.cssText = `
+      background: #06b6d4;
+      color: #030712;
+      border: none;
+      padding: 8px 16px;
+      font-weight: 700;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      font-size: 0.82rem;
     `;
+    btn.textContent = 'Accept';
+    banner.appendChild(btn);
+
     document.body.appendChild(banner);
 
-    document.getElementById('acceptCookiesBtn').addEventListener('click', () => {
+    btn.addEventListener('click', () => {
       localStorage.setItem('ainews_cookie_consent', 'true');
       banner.style.opacity = '0';
       banner.style.transition = 'opacity 0.3s ease';
