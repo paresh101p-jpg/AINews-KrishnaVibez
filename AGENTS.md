@@ -74,6 +74,25 @@ For complex tasks, invoke 3+ specialist agents in parallel:
 - `@devops-fast` (Groq 20B) — shell scripts, crons, pipelines
 - `@multilingual-writer` (Qwen 27B) — Gujarati and Hindi content
 
+## 🖼️ GOOGLE FLOW IMAGE GENERATION — PERMANENT RULES (2026-11-28)
+1. **1 prompt per click = 2 images MAX.** NEVER batch multiple prompts — Flow ignores duplicates (confirmed: 10/20/30 prompts → only 6 images).
+2. Flow: inject prompt into `div.ProseMirror` → click `button[aria-label="Start generation"]` → wait → repeat for next prompt. 50 stories = 100 inject+click cycles.
+3. **NEVER use `flow_generate_image` MCP tool** — always direct ProseMirror + Start generation click.
+4. **Bulk download**: After ALL images generated → 3-dot `button[aria-label="More options for the project"]` → "Download project" menuitem → confirm "Download" → ZIP of all images. Do this ONCE at the end, not per-image.
+5. **Fallback** (only if ZIP fails): canvas 640×360 `toDataURL('image/jpeg', 0.85)` → `save_b64.py` one image at a time.
+6. Pipeline after generation: save jpgs → `upload_to_catbox.py` → git commit+push → `audit_inventory.py`.
+
+7. BATCH PROCESSING FOR 100 IMAGES (50 stories × 2 images):
+   - Exactly 50 prompt+click cycles needed (1 prompt per story = 2 images).
+   - Group into 5 batches of 10 cycles each:
+     - Batch 1: cycles 1-10 (stories 1-10) → 10 clicks = 20 images.
+     - Batch 2: cycles 11-20 (stories 11-20) → 10 clicks = 20 images.
+     - Batch 3: cycles 21-30 (stories 21-30) → 10 clicks = 20 images.
+     - Batch 4: cycles 31-40 (stories 31-40) → 10 clicks = 20 images.
+     - Batch 5: cycles 41-50 (stories 41-50) → 10 clicks = 20 images.
+   - Each cycle: inject 1 prompt into ProseMirror → click "Start generation" → wait for 2 images → next cycle.
+   - Total: 50 clicks = 100 images across 5 batches.
+
 ## IMAGE DISPLAY IN ANTIGEM CHAT RULE
 - NEVER output raw `data:image/png;base64,...` in markdown. AntiGem chat does not render base64 data URIs.
 - ALWAYS save generated images or screenshots to disk as a `.png` or `.jpg` file (e.g. `/data/user/0/ai.antigem/files/home/projects/generated_images/...`).
