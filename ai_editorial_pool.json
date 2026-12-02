@@ -29972,7 +29972,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85VkY3bS1YVGxFakVubWtxdGhNWjZFVmI2M0kyakRxUmpSeEhDTGZqc2Y3N0c1WER5MEtUazBqUG5fU3dzeUZzbVlCTWxOSGM4bVRvTTVBMnM0Vk1TeFdxbWoyV2FNem9aOTcxeE1Id1dEV3JYWlNF?oc=5",
-    "uploaded_at": "2026-11-30T15:14:35.789755+00:00"
+    "uploaded_at": "2026-11-30T15:14:35.789755+00:00",
+    "used_in_articles": [
+      "ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy"
+    ],
+    "last_used_date": "2026-12-02T03:30:46.999951"
   },
   {
     "id": "ain_3b3d480367c8_img2",
