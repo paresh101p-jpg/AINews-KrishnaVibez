@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28](https://ainews.krishnavibez.in/articles/reading-drive-housing-ai-models-what-india-inc-youth-reps-seek-from-bu): Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28
 - [AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor](https://ainews.krishnavibez.in/articles/ai-can-generate-usd-600-700-billion-in-economic-value-for-india-s-msme): AI can generate USD 600-700 billion in economic value for India's MSMEs: RBI Governor
 - [Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings](https://ainews.krishnavibez.in/articles/five-market-events-to-watch-this-week-nvidia-ceo-hearings-us-jobs-repo): Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings
 - [AI and the New Economy: Why 2027 Matters](https://ainews.krishnavibez.in/articles/ai-and-the-new-economy-why-matters): AI and the New Economy: Why 2027 Matters
@@ -24,7 +25,6 @@
 - [Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals](https://ainews.krishnavibez.in/articles/nurses-face-training-gaps-and-verification-hurdles-using-generative-ai): Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals
 - [AI confusion: Bay Area schools juggle demands when setting tech policy](https://ainews.krishnavibez.in/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy): AI confusion: Bay Area schools juggle demands when setting tech policy
 - [U.S. Stock Market Outlook: November’s Unfinished Recovery](https://ainews.krishnavibez.in/articles/u-s-stock-market-outlook-november-s-unfinished-recovery): U.S. Stock Market Outlook: November’s Unfinished Recovery
-- [Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave](https://ainews.krishnavibez.in/articles/gold-climbs-as-risk-appetite-returns-ahead-of-us-jobs-wave): Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

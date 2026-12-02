@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T10:30:43.375922+00:00",
+  "updated_at": "2026-12-02T11:30:47.695072+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -308,7 +308,8 @@
       "image_ids": [
         "ain_43ecf79b1b2c_img1",
         "ain_43ecf79b1b2c_img2"
-      ]
+      ],
+      "last_picked_at": "2026-12-02T11:30:47.673516+00:00"
     },
     "ea45db8fe3bb": {
       "news_key": "ea45db8fe3bb",
@@ -3245,9 +3246,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T03:10:02.153196+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "reading-drive-housing-ai-models-what-india-inc-youth-reps-seek-from-bu"
+      ],
+      "last_used_date": "2026-12-02T11:30:47.695041+00:00",
       "uploaded_at": "2026-11-30T05:36:22.379783+00:00"
     },
     "ain_43ecf79b1b2c_img2": {

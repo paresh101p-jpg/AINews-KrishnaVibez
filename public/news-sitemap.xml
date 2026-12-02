@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T16:02:34.240378+05:30 | rolling 48h window | 49 articles -->
+  <!-- Generated 2026-12-02T17:00:58.030493+05:30 | rolling 48h window | 49 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/reading-drive-housing-ai-models-what-india-inc-youth-reps-seek-from-bu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:00:57+05:30</news:publication_date>
+      <news:title>Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Reading drive, housing, AI models: What India Inc, youth reps seek from Budget 2027-28</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-can-generate-usd-600-700-billion-in-economic-value-for-india-s-msme</loc>
     <news:news>
@@ -719,21 +734,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Baidu weighs first cash dividend as China’s tech giants face AI returns pressure</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/britain-s-national-supercomputer-shut-down-after-funding-cut</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:00:49+05:30</news:publication_date>
-      <news:title>Britain’s national supercomputer shut down after funding cut</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Britain’s national supercomputer shut down after funding cut</image:title>
     </image:image>
   </url>
 </urlset>
