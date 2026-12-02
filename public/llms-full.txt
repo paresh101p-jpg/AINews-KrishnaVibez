@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams
+URL: https://ainews.krishnavibez.in/articles/the-adversarial-frontier-when-ai-defense-meets-synthetic-deception
+Published: 2026-12-02T19:00:56.934051+05:30
+Category: ETHICS & SECURITY
+
+Explore how AI fuels sophisticated deepfake fraud while simultaneously guarding critical infrastructure against autonomous, self-evolving cyber threats.
+
 ## AI Brain Interfaces Restore Fluent Speech and Real-Time Facial Expression
 URL: https://ainews.krishnavibez.in/articles/ai-restores-fluent-speech-and-facial-expressions-for-paralyzed-patients
 Published: 2026-12-02T18:01:20.944251+05:30

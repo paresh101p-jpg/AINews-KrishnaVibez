@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-02T18:01:20.983598+05:30 | rolling 48h window | 49 articles -->
+  <!-- Generated 2026-12-02T19:00:56.966945+05:30 | rolling 48h window | 49 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-adversarial-frontier-when-ai-defense-meets-synthetic-deception</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:00:56+05:30</news:publication_date>
+      <news:title>The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Adversarial Frontier: AI’s Dual Role in Cyber Defense and Global Scams</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-restores-fluent-speech-and-facial-expressions-for-paralyzed-patients</loc>
     <news:news>
@@ -719,21 +734,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Phantom Threat: Why Executive Impersonation Is Breaking Corporate Defense</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/state-ag-news-artificial-intelligence-consumer-finance-data-privacy-no</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T19:00:48+05:30</news:publication_date>
-      <news:title>State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>State AG News: Artificial Intelligence, Consumer Finance, Data Privacy (November 12-18, 2026)</image:title>
     </image:image>
   </url>
 </urlset>
