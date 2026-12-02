@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI and the New Economy: Why 2027 Matters",
+    "category": "FRONTIER LLMS",
+    "date": "December 02, 2026",
+    "url": "/articles/ai-and-the-new-economy-why-matters",
+    "excerpt": "AI and the New Economy: Why 2027 Matters",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
     "category": "SILICON & GPUS",
     "date": "December 02, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/the-ai-paradox-defending-critical-infrastructure-against-hyper-fakes",
     "excerpt": "Explore the clash between hyper-targeted deepfake scams and the rise of autonomous AI security systems protecting our critical infrastructure today.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals",

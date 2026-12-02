@@ -11815,7 +11815,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzZ3JlVjUyc3FtLTFWY00tZW5sRTZxMVZpZEsyODdBS1JOQ09uaEYzSUJ1bG5GX2E2OVg4Vnl3VGp6c0RWc0ptd2kzM2VYZG9jbzNTdEVkN0VKTVFWRDZFLTNDR2xZaUN0VmU1ZHhnYkNzNVlzUVpyZlpR?oc=5",
-    "uploaded_at": "2026-11-30T05:32:44.211172+00:00"
+    "uploaded_at": "2026-11-30T05:32:44.211172+00:00",
+    "used_in_articles": [
+      "ai-and-the-new-economy-why-matters"
+    ],
+    "last_used_date": "2026-12-02T08:30:46.597535"
   },
   {
     "id": "ain_65ab69aeb384_img2",
