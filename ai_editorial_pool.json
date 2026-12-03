@@ -21093,7 +21093,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSVpSZWxvd1FIa2Nrb3c4TU15UkM3ZzFLUTRKaEVJRUdYZ1VTZWpWM1RLRXBJSUJGS25fcDZmX1BfWGtJSExvRTV2OGk5eUtWVmJ3Rm1YM2RPM1ktSUNrbFFJNWpEcGJxWWZETERDTVN4a3FnMFVuUWZTTV9XRUJzVmhmRG5SdTRlSmlubmtLM1hCaXhHVU9JckpGc3Etd2Uzbnd6aGFFNzhIay1QTk5pVXRkV1JaWlVYcHhfbEZaM1E?oc=5",
-    "uploaded_at": "2026-11-30T11:43:17.204514+00:00"
+    "uploaded_at": "2026-11-30T11:43:17.204514+00:00",
+    "used_in_articles": [
+      "study-models-responsible-artificial-intelligence-pathways-to-market-ac"
+    ],
+    "last_used_date": "2026-12-03T22:30:49.228139"
   },
   {
     "id": "ain_689b6d65d482_img2",

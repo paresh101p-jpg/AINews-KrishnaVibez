@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T03:00:57.903389+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-04T04:00:58.572405+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/study-models-responsible-artificial-intelligence-pathways-to-market-ac</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T04:00:58+05:30</news:publication_date>
+      <news:title>Study Models Responsible Artificial Intelligence Pathways to Market Access for African Enterprises</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Study Models Responsible Artificial Intelligence Pathways to Market Access for African Enterprises</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/insight-bill-gates-warns-ai-will-eliminate-jobs-as-north-america-faces</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>How far along is XPENG really with its commercial robots and proprietary AI chips?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/from-interaction-to-empathy-ld-tech-debuts-at-the-28th-chtf-opening-a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T04:00:50+05:30</news:publication_date>
-      <news:title>From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence</image:title>
     </image:image>
   </url>
 </urlset>

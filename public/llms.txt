@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Study Models Responsible Artificial Intelligence Pathways to Market Access for African Enterprises](https://ainews.krishnavibez.in/articles/study-models-responsible-artificial-intelligence-pathways-to-market-ac): Study Models Responsible Artificial Intelligence Pathways to Market Access for African Enterprises
 - [INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation](https://ainews.krishnavibez.in/articles/insight-bill-gates-warns-ai-will-eliminate-jobs-as-north-america-faces): INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation
 - [The High Political Cost of Trump’s Loyalty to Jensen Huang](https://ainews.krishnavibez.in/articles/the-high-political-cost-of-trump-s-loyalty-to-jensen-huang): The High Political Cost of Trump’s Loyalty to Jensen Huang
 - [AMD MI325X & TSMC 2nm N2 Node Set to Redefine High-Performance AI Silicon](https://ainews.krishnavibez.in/articles/amd-mi325x-and-tsmc-2nm-n2-node-revolutionize-datacenter-silicon): Explore AMD's MI325X and TSMC's 2nm N2 node breakthrough, driving unprecedented transistor density and thermal efficiency for next-gen AI datacenters.
@@ -24,7 +25,6 @@
 - [Saudi Arabia intercepts missiles as Houthi attacks escalate](https://ainews.krishnavibez.in/articles/saudi-arabia-intercepts-missiles-as-houthi-attacks-escalate): Saudi Arabia intercepts missiles as Houthi attacks escalate
 - [UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan](https://ainews.krishnavibez.in/articles/uvtab-faces-shs56-96-billion-funding-gap-in-five-year-strategic-plan): UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan
 - [Canadian Economy Faces GDP, Bank Earnings and Jobs Tests](https://ainews.krishnavibez.in/articles/canadian-economy-faces-gdp-bank-earnings-and-jobs-tests): Canadian Economy Faces GDP, Bank Earnings and Jobs Tests
-- [Advisory Board recommends $42 million for 10 Gulf Coast Restoration Fund projects](https://ainews.krishnavibez.in/articles/advisory-board-recommends-42-million-for-10-gulf-coast-restoration-fun): Advisory Board recommends $42 million for 10 Gulf Coast Restoration Fund projects
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
