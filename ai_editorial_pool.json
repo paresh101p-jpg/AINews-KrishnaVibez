@@ -14462,7 +14462,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLVNwSWJFaUFLSndEbnk0QVlNUHlZeXc5MXdtZmdxRmxnb21OY2ZQUTY0SjRWa2h3aHJDbzBLWGRNTU0xc3JTcUFrOXpWN3lRSGpKT2dqZEcwRmpNSUJZRUZ4d1BOUF9JbkpDcjhaM2hmbEV0cXFkTldiaXRMOWNJTHduYW1jT0FVMS1yM25PX2kwYXVxZXBydFBzR3hvQ2dkdTdjSEpNMjVXcWhGTlZIYUtiSnc4SkhJajRFR3hETDNJdEJPVUJZYVUyQVNxYkFlVHYxdWpQNzRXdElFbVdzQjNfenh2Ui0xYWJB?oc=5",
-    "uploaded_at": "2026-11-30T05:39:09.993857+00:00"
+    "uploaded_at": "2026-11-30T05:39:09.993857+00:00",
+    "used_in_articles": [
+      "ai-driven-protein-design-revolutionizing-modern-antibiotic-discovery"
+    ],
+    "last_used_date": "2026-12-03T01:30:51.819030"
   },
   {
     "id": "ain_a57ae6167a8c_img1",

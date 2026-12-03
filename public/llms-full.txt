@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## How AI Protein Folding Is Accelerating the Discovery of Novel Antibiotics
+URL: https://ainews.krishnavibez.in/articles/ai-driven-protein-design-revolutionizing-modern-antibiotic-discovery
+Published: 2026-12-03T07:00:59.675982+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how AI-driven structural biology models are shrinking drug discovery timelines and uncovering new life-saving antibiotics for resilient pathogens.
+
 ## India's AI, startup boom still in early stages, says Peak XV's Anandan
 URL: https://ainews.krishnavibez.in/articles/india-s-ai-startup-boom-still-in-early-stages-says-peak-xv-s-anandan
 Published: 2026-12-03T06:00:53.351804+05:30

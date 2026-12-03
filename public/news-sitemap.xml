@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T06:00:53.387089+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-03T07:00:59.705665+05:30 | rolling 48h window | 43 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-protein-design-revolutionizing-modern-antibiotic-discovery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:00:59+05:30</news:publication_date>
+      <news:title>How AI Protein Folding Is Accelerating the Discovery of Novel Antibiotics</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>How AI Protein Folding Is Accelerating the Discovery of Novel Antibiotics</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-s-ai-startup-boom-still-in-early-stages-says-peak-xv-s-anandan</loc>
     <news:news>
@@ -629,36 +644,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Scotland’s Start-ups Share £1.5 Million Funding Boost in Scottish EDGE Round 28</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/new-500-million-investment-partnership-to-scale-british-defence-innova</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T07:00:51+05:30</news:publication_date>
-      <news:title>New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/former-finance-partner-sues-anthropic-over-demotion</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:00:54+05:30</news:publication_date>
-      <news:title>Former Finance Partner Sues Anthropic Over Demotion</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Former Finance Partner Sues Anthropic Over Demotion</image:title>
     </image:image>
   </url>
 </urlset>
