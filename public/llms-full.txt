@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Double-Edged Sword: AI Deepfake Fraud and Autonomous Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/the-double-edged-sword-navigating-ai-deepfake-fraud-and-cyber-defense
+Published: 2026-12-03T23:01:30.038498+05:30
+Category: ETHICS & SECURITY
+
+Explore the critical balance of AI security: combating multimillion-dollar deepfake scams while deploying autonomous models to defend enterprise
+
 ## How AI Protein Folding Models Are Accelerating Global Drug Discovery
 URL: https://ainews.krishnavibez.in/articles/how-ai-protein-folding-models-are-accelerating-global-drug-discovery
 Published: 2026-12-03T22:17:56.742634+05:30

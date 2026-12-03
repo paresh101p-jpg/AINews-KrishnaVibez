@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T22:17:56.792043+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-03T23:01:30.069682+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-double-edged-sword-navigating-ai-deepfake-fraud-and-cyber-defense</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T23:01:30+05:30</news:publication_date>
+      <news:title>The Double-Edged Sword: AI Deepfake Fraud and Autonomous Cyber Defense</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Double-Edged Sword: AI Deepfake Fraud and Autonomous Cyber Defense</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/how-ai-protein-folding-models-are-accelerating-global-drug-discovery</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Riverlane Raises $140 Million in Series D Funding</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/albertsons-is-sending-more-u-s-jobs-overseas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T23:00:55+05:30</news:publication_date>
-      <news:title>Albertsons is sending more U.S. jobs overseas</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Albertsons is sending more U.S. jobs overseas</image:title>
     </image:image>
   </url>
 </urlset>
