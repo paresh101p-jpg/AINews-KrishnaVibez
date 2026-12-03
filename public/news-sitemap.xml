@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T11:00:53.216685+05:30 | rolling 48h window | 45 articles -->
+  <!-- Generated 2026-12-03T12:00:55.206339+05:30 | rolling 48h window | 45 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-puts-one-million-israeli-jobs-at-risk-led-by-high-tech-ministry-rep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T12:00:55+05:30</news:publication_date>
+      <news:title>AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/mdec-appoints-former-mydigital-chief-adrian-marcellus-as-ceo</loc>
     <news:news>
@@ -659,21 +674,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The AI Paradox: How Synthetic Fraud Is Forcing a Revolution in Cyber Defense</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/from-the-expansion-of-kraken-and-columbia-university-to-taking-openai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:12:25+05:30</news:publication_date>
-      <news:title>From the expansion of Kraken and Columbia University to taking OpenAI into schools</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>From the expansion of Kraken and Columbia University to taking OpenAI into schools</image:title>
     </image:image>
   </url>
 </urlset>
