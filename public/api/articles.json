@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout",
+    "category": "ROBOTICS",
+    "date": "December 03, 2026",
+    "url": "/articles/unitree-g1-and-boston-dynamics-atlas-industrial-deployment-surge",
+    "excerpt": "Boston Dynamics' Electric Atlas and Unitree G1 redefine factory efficiency with advanced multimodal VLA models for complex warehouse and assembly tasks.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The AI Paradox: When Autonomous Defense Shields Us From Deepfake Fraud",
     "category": "ETHICS & SECURITY",
     "date": "December 03, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/india-s-ai-startup-boom-still-in-early-stages-says-peak-xv-s-anandan",
     "excerpt": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "“Domestic Demand Freezes, Export Opportunities Narrow”: China Faces a Structural Economic Crisis as Consumption Recovery Remains Elusive Despite Massive Stimulus and High-Tech Investment",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout
+URL: https://ainews.krishnavibez.in/articles/unitree-g1-and-boston-dynamics-atlas-industrial-deployment-surge
+Published: 2026-12-03T09:00:56.830296+05:30
+Category: ROBOTICS
+
+Boston Dynamics' Electric Atlas and Unitree G1 redefine factory efficiency with advanced multimodal VLA models for complex warehouse and assembly tasks.
+
 ## The AI Paradox: When Autonomous Defense Shields Us From Deepfake Fraud
 URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-deepfake-fraud
 Published: 2026-12-03T08:00:59.986321+05:30

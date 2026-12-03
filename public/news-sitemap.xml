@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T08:01:00.030960+05:30 | rolling 48h window | 43 articles -->
+  <!-- Generated 2026-12-03T09:00:56.879382+05:30 | rolling 48h window | 43 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/unitree-g1-and-boston-dynamics-atlas-industrial-deployment-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:00:56+05:30</news:publication_date>
+      <news:title>Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-deepfake-fraud</loc>
     <news:news>
@@ -629,21 +644,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>From the expansion of Kraken and Columbia University to taking OpenAI into schools</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/labour-government-prepares-once-in-a-generation-england-curriculum-ove</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:00:54+05:30</news:publication_date>
-      <news:title>Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Labour Government Prepares Once-in-a-Generation England Curriculum Overhaul With AI and Healthcare GCSEs</image:title>
     </image:image>
   </url>
 </urlset>
