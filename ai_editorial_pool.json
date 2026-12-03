@@ -23368,7 +23368,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5T1VhYXU2bzE1T3BDN19jYmF3ZnR0Z005MllwM0twWFQtYjdJVk9oRVBuTXowNFlfcGNVQVktMHotSWNsYlRGN2F1WTdKcGxxOE53ZzdnMXdqalBsZzVHZWdsdG1HNC1P?oc=5",
-    "uploaded_at": "2026-11-30T15:10:21.183158+00:00"
+    "uploaded_at": "2026-11-30T15:10:21.183158+00:00",
+    "used_in_articles": [
+      "the-future-of-china-s-ai-driven-internal-security"
+    ],
+    "last_used_date": "2026-12-03T23:30:43.240028"
   },
   {
     "id": "ain_6adc909589a4_img2",
