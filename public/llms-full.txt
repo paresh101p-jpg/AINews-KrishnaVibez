@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Advisory Board recommends $42 million for 10 Gulf Coast Restoration Fund projects
+URL: https://ainews.krishnavibez.in/articles/advisory-board-recommends-42-million-for-10-gulf-coast-restoration-fun
+Published: 2026-12-03T19:00:59.925825+05:30
+Category: FRONTIER LLMS
+
+Advisory Board recommends $42 million for 10 Gulf Coast Restoration Fund projects
+
 ## Nvidia’s Blackwell NVL72 Superclusters Trigger 1GW Nuclear Datacenter Rush
 URL: https://ainews.krishnavibez.in/articles/blackwell-scale-and-the-gigawatt-nuclear-power-arms-race
 Published: 2026-12-03T18:01:23.937574+05:30

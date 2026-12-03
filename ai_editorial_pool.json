@@ -22942,7 +22942,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTVFmQVBOYTJIdVAtWVozZ1RpTWJCTnkzUk9MX01Fc25SM0dvWTFWNDMwSWdRSXVqc1hQZVp0R2xRRklIeHRpVnRpcGpRbXI5ckdkclgyMjQ5Zl9DT2dIRjFwaW9lQnF5cTZMTFBxZFg0U094dXZDbGVERWVkTWg1Z2JLcFE0MllRQlR3aW1ZTGtiZl9pN1lQX21JTUVMb01fUW9Fd2xPUlpUQjB2ZzBwcHhqNVktUGlIUXJIZg?oc=5",
-    "uploaded_at": "2026-11-30T15:08:54.199193+00:00"
+    "uploaded_at": "2026-11-30T15:08:54.199193+00:00",
+    "used_in_articles": [
+      "advisory-board-recommends-42-million-for-10-gulf-coast-restoration-fun"
+    ],
+    "last_used_date": "2026-12-03T13:30:45.922200"
   },
   {
     "id": "ain_7cd806c98d79_img2",
