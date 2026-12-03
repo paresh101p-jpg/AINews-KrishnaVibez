@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T13:30:45.912679+00:00",
+  "updated_at": "2026-12-03T14:30:48.937981+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -564,7 +564,8 @@
       "image_ids": [
         "ain_50075089db31_img1",
         "ain_50075089db31_img2"
-      ]
+      ],
+      "last_picked_at": "2026-12-03T14:30:48.915465+00:00"
     },
     "b5134a87a919": {
       "news_key": "b5134a87a919",
@@ -3940,9 +3941,11 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T03:10:02.154186+00:00",
-      "use_count": 0,
-      "used_in_articles": [],
-      "last_used_date": null,
+      "use_count": 1,
+      "used_in_articles": [
+        "canadian-economy-faces-gdp-bank-earnings-and-jobs-tests"
+      ],
+      "last_used_date": "2026-12-03T14:30:48.937969+00:00",
       "uploaded_at": "2026-11-30T05:39:54.576451+00:00"
     },
     "ain_50075089db31_img2": {

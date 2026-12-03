@@ -14733,7 +14733,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JcU9LZi1maDRlSVFZNVBQVzE3ZDdDb0VSTDk5ZW1jeWh6eUpheTZ2MVd1ZFE2WlZ1b0NqYUJXb0pqVWp4ZjdSeXJlUW5BeE4wUHpMWGNETXZGVUpQZENTN3FodzhlQWM?oc=5",
-    "uploaded_at": "2026-11-30T05:39:54.605047+00:00"
+    "uploaded_at": "2026-11-30T05:39:54.605047+00:00",
+    "used_in_articles": [
+      "canadian-economy-faces-gdp-bank-earnings-and-jobs-tests"
+    ],
+    "last_used_date": "2026-12-03T14:30:48.947656"
   },
   {
     "id": "ain_50075089db31_img2",
