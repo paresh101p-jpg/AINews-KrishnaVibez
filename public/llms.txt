@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge](https://ainews.krishnavibez.in/articles/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ag-s-last-mile): Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge
 - [AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds](https://ainews.krishnavibez.in/articles/ai-puts-one-million-israeli-jobs-at-risk-led-by-high-tech-ministry-rep): AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds
 - [MDEC appoints former MyDigital chief Adrian Marcellus as CEO](https://ainews.krishnavibez.in/articles/mdec-appoints-former-mydigital-chief-adrian-marcellus-as-ceo): MDEC appoints former MyDigital chief Adrian Marcellus as CEO
 - [Beyond the Rack: Cerebras CS-3 and the Race to Power 1-Gigawatt Superclusters](https://ainews.krishnavibez.in/articles/wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-power-renaissance): As Cerebras CS-3 pushes wafer-scale limits, the energy crisis forces a shift to nuclear SMRs. Discover how 1-GW datacenters are redefining compute
@@ -24,7 +25,6 @@
 - [India's AI, startup boom still in early stages, says Peak XV's Anandan](https://ainews.krishnavibez.in/articles/india-s-ai-startup-boom-still-in-early-stages-says-peak-xv-s-anandan): India's AI, startup boom still in early stages, says Peak XV's Anandan
 - [“Domestic Demand Freezes, Export Opportunities Narrow”: China Faces a Structural Economic Crisis as Consumption Recovery Remains Elusive Despite Massive Stimulus and High-Tech Investment](https://ainews.krishnavibez.in/articles/domestic-demand-freezes-export-opportunities-narrow-china-faces-a-stru): “Domestic Demand Freezes, Export Opportunities Narrow”: China Faces a Structural Economic Crisis as Consumption Recovery Remains Elusive Despite Massive
 - [Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring](https://ainews.krishnavibez.in/articles/swiggy-s-instamart-cuts-340-jobs-amid-ai-adoption-and-business-restruc): Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring
-- [Public Growth Fund approves 4.3 trillion won for 5 projects](https://ainews.krishnavibez.in/articles/public-growth-fund-approves-4-3-trillion-won-for-5-projects): Public Growth Fund approves 4.3 trillion won for 5 projects
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

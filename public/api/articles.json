@@ -1,5 +1,14 @@
 [
   {
+    "title": "Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 03, 2026",
+    "url": "/articles/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ag-s-last-mile",
+    "excerpt": "Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds",
     "category": "JOBS & CAREERS",
     "date": "December 03, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-power-renaissance",
     "excerpt": "As Cerebras CS-3 pushes wafer-scale limits, the energy crisis forces a shift to nuclear SMRs. Discover how 1-GW datacenters are redefining compute",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout",

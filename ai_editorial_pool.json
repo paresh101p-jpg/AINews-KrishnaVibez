@@ -23811,7 +23811,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemgzWXJJNHBMaTJ0Nk1GZDNvakhOOGNlVl96bmttOWNGVTZFZ2wwZ1pZZFRZcFMxZkdWSUM5WDdmcTVLM0didzVKOGFNT2NVcDQ4cnUta1N3dnJ0VGhUR19mcC16dU16cFlGVDhvbjRHV2oxNTJIRHNCdVlxbTFIVjR5aTM0RUpMZ1V3THFSX29mQllUb0NIY1FZRjVuMTBCdGZVTnJvRUNwbHc?oc=5",
-    "uploaded_at": "2026-11-30T15:12:03.316253+00:00"
+    "uploaded_at": "2026-11-30T15:12:03.316253+00:00",
+    "used_in_articles": [
+      "ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ag-s-last-mile"
+    ],
+    "last_used_date": "2026-12-03T07:30:41.026428"
   },
   {
     "id": "ain_53eb5435220d_img2",
