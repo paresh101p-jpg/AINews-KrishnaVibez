@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Paradox: When Autonomous Defense Shields Us From Deepfake Fraud
+URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-critical-infrastructure-against-deepfake-fraud
+Published: 2026-12-03T08:00:59.986321+05:30
+Category: ETHICS & SECURITY
+
+Explore the dual reality of AI: from sophisticated voice-clone bank heists to the frontier models now shielding national power grids from autonomous
+
 ## How AI Protein Folding Is Accelerating the Discovery of Novel Antibiotics
 URL: https://ainews.krishnavibez.in/articles/ai-driven-protein-design-revolutionizing-modern-antibiotic-discovery
 Published: 2026-12-03T07:00:59.675982+05:30
