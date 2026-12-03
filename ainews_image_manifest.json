@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T03:30:47.202359+00:00",
+  "updated_at": "2026-12-03T04:30:48.180538+00:00",
   "news": {
     "834e99bd1574": {
       "news_key": "834e99bd1574",
@@ -6339,11 +6339,12 @@
       "status": "active",
       "local_path": "",
       "created_at": "2026-11-30T11:03:00.433018+00:00",
-      "use_count": 1,
+      "use_count": 2,
       "used_in_articles": [
-        "trump-family-s-ties-to-nvidia-draw-questions-and-criticism"
+        "trump-family-s-ties-to-nvidia-draw-questions-and-criticism",
+        "wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-power-renaissance"
       ],
-      "last_used_date": "2026-12-01T16:09:21.463941+00:00",
+      "last_used_date": "2026-12-03T04:30:48.180526+00:00",
       "uploaded_at": "2026-11-30T11:42:58.220713+00:00"
     },
     "ain_941a9c9da0e4_img2": {

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Beyond the Rack: Cerebras CS-3 and the Race to Power 1-Gigawatt Superclusters",
+    "category": "SILICON & GPUS",
+    "date": "December 03, 2026",
+    "url": "/articles/wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-power-renaissance",
+    "excerpt": "As Cerebras CS-3 pushes wafer-scale limits, the energy crisis forces a shift to nuclear SMRs. Discover how 1-GW datacenters are redefining compute",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout",
     "category": "ROBOTICS",
     "date": "December 03, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-protein-design-revolutionizing-modern-antibiotic-discovery",
     "excerpt": "Discover how AI-driven structural biology models are shrinking drug discovery timelines and uncovering new life-saving antibiotics for resilient pathogens.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",

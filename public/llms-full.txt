@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Beyond the Rack: Cerebras CS-3 and the Race to Power 1-Gigawatt Superclusters
+URL: https://ainews.krishnavibez.in/articles/wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-power-renaissance
+Published: 2026-12-03T10:00:56.746423+05:30
+Category: SILICON & GPUS
+
+As Cerebras CS-3 pushes wafer-scale limits, the energy crisis forces a shift to nuclear SMRs. Discover how 1-GW datacenters are redefining compute
+
 ## Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout
 URL: https://ainews.krishnavibez.in/articles/unitree-g1-and-boston-dynamics-atlas-industrial-deployment-surge
 Published: 2026-12-03T09:00:56.830296+05:30

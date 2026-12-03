@@ -988,5 +988,11 @@
     "title": "Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout",
     "category": "ROBOTICS",
     "created_at": "2026-12-03T09:00:58.573429+05:30"
+  },
+  {
+    "slug": "wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-power-renaissance",
+    "title": "Beyond the Rack: Cerebras CS-3 and the Race to Power 1-Gigawatt Superclusters",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-03T10:00:58.675039+05:30"
   }
 ]
