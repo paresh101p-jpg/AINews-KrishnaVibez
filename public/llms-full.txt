@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## MDEC appoints former MyDigital chief Adrian Marcellus as CEO
+URL: https://ainews.krishnavibez.in/articles/mdec-appoints-former-mydigital-chief-adrian-marcellus-as-ceo
+Published: 2026-12-03T11:00:53.169473+05:30
+Category: FRONTIER LLMS
+
+MDEC appoints former MyDigital chief Adrian Marcellus as CEO
+
 ## Beyond the Rack: Cerebras CS-3 and the Race to Power 1-Gigawatt Superclusters
 URL: https://ainews.krishnavibez.in/articles/wafer-scale-ascendancy-cs-3-and-the-gigawatt-nuclear-power-renaissance
 Published: 2026-12-03T10:00:56.746423+05:30
