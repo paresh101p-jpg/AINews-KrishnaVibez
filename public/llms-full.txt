@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Beyond Concept: Figure and Unitree Accelerate Humanoid Factory Deployment
+URL: https://ainews.krishnavibez.in/articles/the-humanoid-industrial-revolution-figure-and-unitree-scale-output
+Published: 2026-12-03T17:01:01.961775+05:30
+Category: ROBOTICS
+
+Figure 02 and Unitree G1 push into mass manufacturing. Discover the battery shifts, degrees of freedom, and deployment metrics fueling the robotic surge.
+
 ## The AI Arms Race: How Autonomous Defense is Battling the Deepfake Epidemic
 URL: https://ainews.krishnavibez.in/articles/the-great-ai-arms-race-securing-digital-trust-amid-the-deepfake-deluge
 Published: 2026-12-03T16:02:15.633465+05:30
