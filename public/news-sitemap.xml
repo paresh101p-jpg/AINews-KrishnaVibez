@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T13:00:54.359819+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-03T14:00:58.382946+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/free-parking-for-two-days-across-three-uae-emirates-as-parkonic-marks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:58+05:30</news:publication_date>
+      <news:title>Free parking for two days across three UAE emirates as Parkonic marks National Day</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Free parking for two days across three UAE emirates as Parkonic marks National Day</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ag-s-last-mile</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>Singapore Prosus spinout targets US$100 mil debut fund</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/jensen-huang-returns-but-controversies-keep-growing-around-nvidia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T14:00:55+05:30</news:publication_date>
-      <news:title>Jensen Huang returns, but controversies keep growing around Nvidia</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Jensen Huang returns, but controversies keep growing around Nvidia</image:title>
     </image:image>
   </url>
 </urlset>
