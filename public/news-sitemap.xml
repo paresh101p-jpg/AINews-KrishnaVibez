@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T02:01:03.964579+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-04T03:00:57.903389+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/insight-bill-gates-warns-ai-will-eliminate-jobs-as-north-america-faces</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T03:00:57+05:30</news:publication_date>
+      <news:title>INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>INSIGHT: Bill Gates Warns AI Will Eliminate Jobs as North America Faces a Race With China – and an Urgent Need for Regulation</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-high-political-cost-of-trump-s-loyalty-to-jensen-huang</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>From Interaction to Empathy: LD Tech Debuts at the 28th CHTF, Opening a New Paradigm for Human–Machine Interaction with Bionic Intelligence</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-ai-arms-race-deepfake-fraud-versus-autonomous-cyber-defense</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T03:00:53+05:30</news:publication_date>
-      <news:title>The AI Arms Race: How Autonomous Defense Models Are Battling Deepfake Scams</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The AI Arms Race: How Autonomous Defense Models Are Battling Deepfake Scams</image:title>
     </image:image>
   </url>
 </urlset>

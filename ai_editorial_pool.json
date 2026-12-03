@@ -12926,7 +12926,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMUNiWUktY2dITXIxQkpjTi1UUFBzckVvcjh3OEtJX1kwZFVHeWpoTnU1bGFEa0pnNTVmZU5fVHJialRQMDFGWTkxUGRWTEpqWmk3bEJwbV9faDY0aEVQTTA0UXFza2lYcUYxVlZsZEJhUTB0RnhDX2VXRndVTzl5X0luUmNRNHpWRDVoUTVFODQ0eXlld0F2SjVOa1JZbV9EUnhqSDNQNWxxZjdDVjI4NFh6T2xaVGpVYzUxYmVrRHF1VTV5bGZ4UmJvdTVzcTMtQm05ZUY5SkNYZDhZSDJlN19DZmlDdU8y?oc=5",
-    "uploaded_at": "2026-11-30T05:34:32.899540+00:00"
+    "uploaded_at": "2026-11-30T05:34:32.899540+00:00",
+    "used_in_articles": [
+      "insight-bill-gates-warns-ai-will-eliminate-jobs-as-north-america-faces"
+    ],
+    "last_used_date": "2026-12-03T21:30:46.357471"
   },
   {
     "id": "ain_5f012a8b2fff_img2",
