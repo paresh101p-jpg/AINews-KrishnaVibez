@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Mass Production with Advanced Actuators
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift
+Published: 2026-12-04T00:01:26.525941+05:30
+Category: ROBOTICS
+
+Tesla accelerates humanoid robotics as Optimus Gen 3 hits automated factory lines, boasting upgraded degrees of freedom and extended battery shifts.
+
 ## The Double-Edged Sword: AI Deepfake Fraud and Autonomous Cyber Defense
 URL: https://ainews.krishnavibez.in/articles/the-double-edged-sword-navigating-ai-deepfake-fraud-and-cyber-defense
 Published: 2026-12-03T23:01:30.038498+05:30

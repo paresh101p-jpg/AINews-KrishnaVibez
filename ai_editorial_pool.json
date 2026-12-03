@@ -14300,7 +14300,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
-    "uploaded_at": "2026-11-30T05:38:38.919071+00:00"
+    "uploaded_at": "2026-11-30T05:38:38.919071+00:00",
+    "used_in_articles": [
+      "tesla-optimus-gen-3-humanoid-mass-production-factory-shift"
+    ],
+    "last_used_date": "2026-12-03T18:31:06.213461"
   },
   {
     "id": "ain_7acea470f391_img1",
