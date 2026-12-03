@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T17:01:02.005848+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-03T18:01:23.986671+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/blackwell-scale-and-the-gigawatt-nuclear-power-arms-race</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:01:23+05:30</news:publication_date>
+      <news:title>Nvidia’s Blackwell NVL72 Superclusters Trigger 1GW Nuclear Datacenter Rush</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Nvidia’s Blackwell NVL72 Superclusters Trigger 1GW Nuclear Datacenter Rush</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-humanoid-industrial-revolution-figure-and-unitree-scale-output</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>Google is facing more pushback over school artificial intelligence controls</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/uae-national-day-dubai-s-kite-beach-air-show-postponed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T18:00:57+05:30</news:publication_date>
-      <news:title>UAE National Day: Dubai’s Kite Beach air show postponed</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>UAE National Day: Dubai’s Kite Beach air show postponed</image:title>
     </image:image>
   </url>
 </urlset>

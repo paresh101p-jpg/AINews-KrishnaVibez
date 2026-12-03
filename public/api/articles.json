@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nvidia’s Blackwell NVL72 Superclusters Trigger 1GW Nuclear Datacenter Rush",
+    "category": "SILICON & GPUS",
+    "date": "December 03, 2026",
+    "url": "/articles/blackwell-scale-and-the-gigawatt-nuclear-power-arms-race",
+    "excerpt": "Nvidia's liquid-cooled Blackwell racks demand unprecedented power, forcing Big Tech to secure Small Modular Nuclear Reactors to sustain 1-gigawatt",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond Concept: Figure and Unitree Accelerate Humanoid Factory Deployment",
     "category": "ROBOTICS",
     "date": "December 03, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-personalized-education-bridge-global-literacy-gap-8a0f94",
     "excerpt": "Discover how AI-powered Socratic tutors are providing personalized, 1-on-1 education to millions, effectively bridging the global literacy and skills gap.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Free parking for two days across three UAE emirates as Parkonic marks National Day",

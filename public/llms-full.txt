@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nvidia’s Blackwell NVL72 Superclusters Trigger 1GW Nuclear Datacenter Rush
+URL: https://ainews.krishnavibez.in/articles/blackwell-scale-and-the-gigawatt-nuclear-power-arms-race
+Published: 2026-12-03T18:01:23.937574+05:30
+Category: SILICON & GPUS
+
+Nvidia's liquid-cooled Blackwell racks demand unprecedented power, forcing Big Tech to secure Small Modular Nuclear Reactors to sustain 1-gigawatt
+
 ## Beyond Concept: Figure and Unitree Accelerate Humanoid Factory Deployment
 URL: https://ainews.krishnavibez.in/articles/the-humanoid-industrial-revolution-figure-and-unitree-scale-output
 Published: 2026-12-03T17:01:01.961775+05:30
