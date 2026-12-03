@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Arms Race: How Autonomous Defense is Battling the Deepfake Epidemic
+URL: https://ainews.krishnavibez.in/articles/the-great-ai-arms-race-securing-digital-trust-amid-the-deepfake-deluge
+Published: 2026-12-03T16:02:15.633465+05:30
+Category: ETHICS & SECURITY
+
+As deepfake scams and voice cloning hit record highs, we investigate the surge in autonomous AI defense systems protecting global power grids and finance.
+
 ## Beyond the Classroom: How AI Tutors are Democratizing Ivy-League Education
 URL: https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap-8a0f94
 Published: 2026-12-03T15:00:54.905834+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "The AI Arms Race: How Autonomous Defense is Battling the Deepfake Epidemic",
+    "category": "ETHICS & SECURITY",
+    "date": "December 03, 2026",
+    "url": "/articles/the-great-ai-arms-race-securing-digital-trust-amid-the-deepfake-deluge",
+    "excerpt": "As deepfake scams and voice cloning hit record highs, we investigate the surge in autonomous AI defense systems protecting global power grids and finance.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Beyond the Classroom: How AI Tutors are Democratizing Ivy-League Education",
     "category": "REAL-WORLD IMPACT",
     "date": "December 03, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ag-s-last-mile",
     "excerpt": "Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI puts one million Israeli jobs at risk, led by high-tech, ministry report finds",
