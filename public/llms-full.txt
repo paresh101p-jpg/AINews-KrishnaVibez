@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The High Political Cost of Trump’s Loyalty to Jensen Huang
+URL: https://ainews.krishnavibez.in/articles/the-high-political-cost-of-trump-s-loyalty-to-jensen-huang
+Published: 2026-12-04T02:01:03.853240+05:30
+Category: FRONTIER LLMS
+
+The High Political Cost of Trump’s Loyalty to Jensen Huang
+
 ## AMD MI325X & TSMC 2nm N2 Node Set to Redefine High-Performance AI Silicon
 URL: https://ainews.krishnavibez.in/articles/amd-mi325x-and-tsmc-2nm-n2-node-revolutionize-datacenter-silicon
 Published: 2026-12-04T01:06:09.118172+05:30

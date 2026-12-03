@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T01:06:09.150938+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-04T02:01:03.964579+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-high-political-cost-of-trump-s-loyalty-to-jensen-huang</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T02:01:03+05:30</news:publication_date>
+      <news:title>The High Political Cost of Trump’s Loyalty to Jensen Huang</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>The High Political Cost of Trump’s Loyalty to Jensen Huang</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/amd-mi325x-and-tsmc-2nm-n2-node-revolutionize-datacenter-silicon</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The AI Arms Race: How Autonomous Defense Models Are Battling Deepfake Scams</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/what-role-if-any-should-a-i-have-in-schools</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T02:00:53+05:30</news:publication_date>
-      <news:title>What Role, If Any, Should A.I. Have in Schools?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>What Role, If Any, Should A.I. Have in Schools?</image:title>
     </image:image>
   </url>
 </urlset>
