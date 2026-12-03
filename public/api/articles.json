@@ -1,5 +1,14 @@
 [
   {
+    "title": "AMD MI325X & TSMC 2nm N2 Node Set to Redefine High-Performance AI Silicon",
+    "category": "SILICON & GPUS",
+    "date": "December 04, 2026",
+    "url": "/articles/amd-mi325x-and-tsmc-2nm-n2-node-revolutionize-datacenter-silicon",
+    "excerpt": "Explore AMD's MI325X and TSMC's 2nm N2 node breakthrough, driving unprecedented transistor density and thermal efficiency for next-gen AI datacenters.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Mass Production with Advanced Actuators",
     "category": "ROBOTICS",
     "date": "December 04, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/how-ai-protein-folding-models-are-accelerating-global-drug-discovery",
     "excerpt": "Discover how advanced AI protein folding models are revolutionizing modern medicine by predicting structures and accelerating novel drug discovery",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Saudi Arabia intercepts missiles as Houthi attacks escalate",

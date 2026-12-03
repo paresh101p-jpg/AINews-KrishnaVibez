@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AMD MI325X & TSMC 2nm N2 Node Set to Redefine High-Performance AI Silicon
+URL: https://ainews.krishnavibez.in/articles/amd-mi325x-and-tsmc-2nm-n2-node-revolutionize-datacenter-silicon
+Published: 2026-12-04T01:06:09.118172+05:30
+Category: SILICON & GPUS
+
+Explore AMD's MI325X and TSMC's 2nm N2 node breakthrough, driving unprecedented transistor density and thermal efficiency for next-gen AI datacenters.
+
 ## Tesla Optimus Gen 3 Enters Mass Production with Advanced Actuators
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift
 Published: 2026-12-04T00:01:26.525941+05:30

@@ -1084,5 +1084,11 @@
     "title": "Tesla Optimus Gen 3 Enters Mass Production with Advanced Actuators",
     "category": "ROBOTICS",
     "created_at": "2026-12-04T00:01:28.142790+05:30"
+  },
+  {
+    "slug": "amd-mi325x-and-tsmc-2nm-n2-node-revolutionize-datacenter-silicon",
+    "title": "AMD MI325X & TSMC 2nm N2 Node Set to Redefine High-Performance AI Silicon",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-04T01:06:11.121291+05:30"
   }
 ]
