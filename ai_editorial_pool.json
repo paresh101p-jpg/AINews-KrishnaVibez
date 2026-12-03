@@ -23814,7 +23814,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeFZqVDlsVGJxVFNIQ2syZzRCQjEtcXRXRE1QbWtOd2ZPMmpxVmVPUHFsTWJRdURWUVVkbDZLRjZiWFdIQXJwVXlobUpwRWoxWW55b2hPdU92N3VGWjdzeWdrV0MwOEl6NmRrOGtRc1ZGWGlGcHBOMDVsMy1iMXRfWFNHd1AwMHBPeWpuR1pKVVJ6RUo0bFhBaGc2WlZQZ3M3bF9kazFLY3ZsMEZ0VDF2cTRNY3JIYlk?oc=5",
-    "uploaded_at": "2026-11-30T15:11:57.171000+00:00"
+    "uploaded_at": "2026-11-30T15:11:57.171000+00:00",
+    "used_in_articles": [
+      "how-ai-protein-folding-models-are-accelerating-global-drug-discovery"
+    ],
+    "last_used_date": "2026-12-03T16:39:27.955199"
   },
   {
     "id": "ain_53eb5435220d_img1",

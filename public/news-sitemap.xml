@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T22:02:19.506727+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-03T22:17:56.792043+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/how-ai-protein-folding-models-are-accelerating-global-drug-discovery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T22:17:56+05:30</news:publication_date>
+      <news:title>How AI Protein Folding Models Are Accelerating Global Drug Discovery</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>How AI Protein Folding Models Are Accelerating Global Drug Discovery</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/saudi-arabia-intercepts-missiles-as-houthi-attacks-escalate</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Albertsons is sending more U.S. jobs overseas</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/peter-schiff-says-america-made-a-deal-with-the-devil-to-avoid-financia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:03:10+05:30</news:publication_date>
-      <news:title>Peter Schiff Says America Made A &#x27;Deal With The Devil&#x27; To Avoid Financial Crisis — Warns US Economy Is &#x27;One Gigantic Bubble&#x27; Waiting To Burst</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Peter Schiff Says America Made A &#x27;Deal With The Devil&#x27; To Avoid Financial Crisis — Warns US Economy Is &#x27;One Gigantic Bubble&#x27; Waiting To Burst</image:title>
     </image:image>
   </url>
 </urlset>

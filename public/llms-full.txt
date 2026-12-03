@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## How AI Protein Folding Models Are Accelerating Global Drug Discovery
+URL: https://ainews.krishnavibez.in/articles/how-ai-protein-folding-models-are-accelerating-global-drug-discovery
+Published: 2026-12-03T22:17:56.742634+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced AI protein folding models are revolutionizing modern medicine by predicting structures and accelerating novel drug discovery
+
 ## Saudi Arabia intercepts missiles as Houthi attacks escalate
 URL: https://ainews.krishnavibez.in/articles/saudi-arabia-intercepts-missiles-as-houthi-attacks-escalate
 Published: 2026-12-03T22:02:19.475696+05:30
