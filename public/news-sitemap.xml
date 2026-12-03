@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-03T20:01:20.376478+05:30 | rolling 48h window | 45 articles -->
+  <!-- Generated 2026-12-03T21:18:35.030339+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/uvtab-faces-shs56-96-billion-funding-gap-in-five-year-strategic-plan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:18:34+05:30</news:publication_date>
+      <news:title>UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>UVTAB Faces Shs56.96 Billion Funding Gap in Five-Year Strategic Plan</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/canadian-economy-faces-gdp-bank-earnings-and-jobs-tests</loc>
     <news:news>
@@ -644,36 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>Trump Family’s Ties to Nvidia Draw Questions and Criticism</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/physical-ai-who-will-control-the-intelligence-powering-the-world-s-rob</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:00:55+05:30</news:publication_date>
-      <news:title>Physical AI: Who will control the intelligence powering the world’s robots?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Physical AI: Who will control the intelligence powering the world’s robots?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/synthetic-heist-deepfake-video-conferencing-fraud-forces-enterprise-security-overhaul</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T20:01:23+05:30</news:publication_date>
-      <news:title>Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Synthetic Heists: Deepfake Video Conference Frauds Force Enterprise Security Overhaul</image:title>
     </image:image>
   </url>
 </urlset>
