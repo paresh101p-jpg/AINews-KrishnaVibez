@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T05:00:52.406031+05:30 | rolling 48h window | 45 articles -->
+  <!-- Generated 2026-12-04T06:00:58.172986+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap-447713</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T06:00:58+05:30</news:publication_date>
+      <news:title>How AI-Tutors are Giving Millions of Students Elite Socratic Learning Daily</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>How AI-Tutors are Giving Millions of Students Elite Socratic Learning Daily</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/the-future-of-china-s-ai-driven-internal-security</loc>
     <news:news>
@@ -644,36 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/hassett-says-ai-firms-differ-from-dot-com-bubble</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:00:52+05:30</news:publication_date>
-      <news:title>Hassett Says AI Firms Differ From Dot-Com Bubble</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Hassett Says AI Firms Differ From Dot-Com Bubble</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/how-far-along-is-xpeng-really-with-its-commercial-robots-and-proprieta</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T05:00:54+05:30</news:publication_date>
-      <news:title>How far along is XPENG really with its commercial robots and proprietary AI chips?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>How far along is XPENG really with its commercial robots and proprietary AI chips?</image:title>
     </image:image>
   </url>
 </urlset>
