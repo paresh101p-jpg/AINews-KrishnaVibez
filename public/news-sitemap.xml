@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-05T02:01:21.363491+05:30 | rolling 48h window | 47 articles -->
+  <!-- Generated 2026-12-05T03:01:14.441057+05:30 | rolling 48h window | 47 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-5291ab1a</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T03:01:14+05:30</news:publication_date>
+      <news:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-fc79ca11</loc>
     <news:news>
@@ -689,21 +704,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Swiggy’s Instamart Cuts 340 Jobs Amid AI Adoption and Business Restructuring</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/public-growth-fund-approves-4-3-trillion-won-for-5-projects</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T03:00:56+05:30</news:publication_date>
-      <news:title>Public Growth Fund approves 4.3 trillion won for 5 projects</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Public Growth Fund approves 4.3 trillion won for 5 projects</image:title>
     </image:image>
   </url>
 </urlset>

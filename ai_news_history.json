@@ -1228,5 +1228,11 @@
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
     "category": "SILICON & GPUS",
     "created_at": "2026-12-05T02:01:22.952132+05:30"
+  },
+  {
+    "slug": "deepseek-r1-open-weights-reasoning-moe-breakthrough-5291ab1a",
+    "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-05T03:01:15.961943+05:30"
   }
 ]

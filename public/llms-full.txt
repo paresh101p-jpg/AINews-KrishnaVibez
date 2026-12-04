@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-5291ab1a
+Published: 2026-12-05T03:01:14.409980+05:30
+Category: FRONTIER LLMS
+
+DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
+
 ## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-fc79ca11
 Published: 2026-12-05T02:01:21.328224+05:30
