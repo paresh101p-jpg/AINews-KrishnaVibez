@@ -28,7 +28,7 @@ jobs:
       - name: Install Python Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests google-genai pillow
+          pip install requests google-genai pillow google-api-python-client
 
       - name: Generate Trending AI News Article
         env:
@@ -39,7 +39,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "AINews Autonomous Reporter"
-          git add public/articles/*.html public/index.html public/sitemap.xml public/news-sitemap.xml public/rss.xml public/api/articles.json public/llms.txt public/llms-full.txt public/robots.txt public/images/generated/*.jpg ai_news_history.json ai_editorial_pool.json ainews_image_manifest.json world_ai_images_uploaded.json
+          git add public/articles/*.html public/index.html public/sitemap.xml public/news-sitemap.xml public/rss.xml public/api/articles.json public/llms.txt public/llms-full.txt public/robots.txt public/images/generated/*.jpg ai_news_history.json ai_editorial_pool.json ainews_image_manifest.json world_ai_images_uploaded.json scripts/submitted-urls.json
           git commit -m "feat(ai-news): publish breaking AI news report & update sitemaps" || true
           git pull --rebase origin main || true
           git push origin HEAD || true
@@ -59,3 +59,8 @@ jobs:
           else
             echo "FIREBASE_TOKEN not set, deploy handled by deploy-hosting workflow."
           fi
+
+      - name: Submit new URLs to Google Indexing API
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python -u scripts/submit_google_indexing.py
