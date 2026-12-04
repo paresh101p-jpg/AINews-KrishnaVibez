@@ -41,7 +41,7 @@ UPLOADED = ROOT / "world_ai_images_uploaded.json"
 STATE = ROOT / ".ainews_image_state.json"
 SUMMARY_MD = ROOT / "ainews_image_summary.md"
 SUMMARY_JSON = ROOT / "ainews_image_summary.json"
-SCRATCH = Path(r"E:\OpenCode")
+SCRATCH = Path(os.environ.get("AINEWS_SCRATCH") or r"E:\OpenCode")
 TEMP_IMAGES = SCRATCH / "ainews-images"
 DOWNLOADS = SCRATCH / "ainews-downloads"
 ZIP_FILE = SCRATCH / "ainews_images_batch.zip"
@@ -141,9 +141,6 @@ def fetch_fresh_news(limit=50):
     import ainews_image_scheduler as sched
 
     seen = seen_title_keys()
-    picked = []
-    cat_counts = Counter()
-    category_cap = 5
     rss_urls = [
         "https://news.google.com/rss/search?q=Artificial+Intelligence+jobs+economy+funding+when:3d&hl=en-US&gl=US&ceid=US:en",
         "https://news.google.com/rss/search?q=Nvidia+AI+chips+robotics+quantum+biotech+when:3d&hl=en-US&gl=US&ceid=US:en",
@@ -151,10 +148,11 @@ def fetch_fresh_news(limit=50):
         "https://news.google.com/rss/search?q=artificial+intelligence+when:2d&hl=en-US&gl=US&ceid=US:en",
         "https://news.google.com/rss/search?q=AI+model+launch+startup+funding+when:3d&hl=en-US&gl=US&ceid=US:en",
         "https://news.google.com/rss/search?q=AI+robot+datacenter+chip+when:3d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=generative+AI+enterprise+research+when:3d&hl=en-US&gl=US&ceid=US:en",
     ]
+
+    candidates = []
     for url in rss_urls:
-        if len(picked) >= limit:
-            break
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
             with urllib.request.urlopen(req, timeout=12) as resp:
@@ -165,27 +163,47 @@ def fetch_fresh_news(limit=50):
                     continue
                 title = title_el.text.split(" - ")[0].strip()
                 key = news_key(title)
-                category = sched.categorize_topic(title)
-                if not title or key in seen or cat_counts[category] >= category_cap:
+                if not title or key in seen:
                     continue
                 seen.add(key)
-                cat_counts[category] += 1
                 link_el = item.find("link")
                 date_el = item.find("pubDate")
-                picked.append({
+                candidates.append({
                     "title": title,
-                    "category": category,
+                    "category": sched.categorize_topic(title),
                     "link": (link_el.text or "").strip() if link_el is not None else "",
                     "published": (date_el.text or "").strip() if date_el is not None else "",
                     "source": "google_news_rss",
                     "news_key": key,
                 })
-                if len(picked) >= limit:
-                    break
         except Exception as exc:
             print(f"[fresh] RSS warning: {exc}", file=sys.stderr)
 
-    # No static/curated fill: only genuinely fresh RSS stories are used.
+    # Pass 1: one story per category (strict unique coverage).
+    picked = []
+    used_categories = set()
+    for cand in candidates:
+        if cand["category"] in used_categories:
+            continue
+        used_categories.add(cand["category"])
+        picked.append(cand)
+        if len(picked) >= limit:
+            break
+
+    # Pass 2: fill the rest, max 5 per category.
+    if len(picked) < limit:
+        cat_counts = Counter(x["category"] for x in picked)
+        picked_keys = {x["news_key"] for x in picked}
+        for cand in candidates:
+            if len(picked) >= limit:
+                break
+            if cand["news_key"] in picked_keys:
+                continue
+            if cat_counts[cand["category"]] >= 5:
+                continue
+            cat_counts[cand["category"]] += 1
+            picked_keys.add(cand["news_key"])
+            picked.append(cand)
 
     for i, item in enumerate(picked, 1):
         item["index"] = i

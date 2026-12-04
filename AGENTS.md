@@ -141,10 +141,10 @@ For complex tasks, invoke 3+ specialist agents in parallel:
 ---
 
 ## 💥 HIGH-CTR VIRAL THUMBNAIL TYPOGRAPHY DIRECTIVE
-- Every spiritual article thumbnail MUST have a curiosity-inducing, psychological hook text overlay rendered using `create_viral_thumbnail.py`:
-  - **Top Pill Badge**: Red/Gold pill with topic hook (e.g. `🔥 भगवद्गीता का गुप्त रहस्य`).
-  - **Hook Question/Line 1**: Bold 3D White text with black drop shadow.
-  - **Hook Solution/Line 2**: Bold Radiant Golden-Amber text with heavy stroke.
+- Every spiritual article thumbnail MUST have a curiosity-inducing, psychological hook text written **DIRECTLY IN THE GOOGLE FLOW IMAGE** (no post-processing overlay).
+  - **Hook text**: Extracted from article (2-4 words, Hindi Devanagari) and included in the Google Flow prompt itself.
+  - **Style**: Bold massive 3D Hindi text with thick black outline + glow, vibrant high-contrast YouTube thumbnail colors, YouTube video jesi best text likhi hui image.
+- No `create_viral_thumbnail.py` or alag HTML/script se text overlay nahi hoga — saara text Flow prompt mein hi bataya jayega.
 - This creates maximum CTR on Google Discover, WhatsApp sharing, and mobile feeds, compelling the user to click immediately.
 - This is 100% automated in `/krishna` without needing user reminders.
 

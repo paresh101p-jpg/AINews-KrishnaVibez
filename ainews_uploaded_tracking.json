@@ -1,0 +1,806 @@
+{
+  "timestamp": "2026-12-04T04:39:23.848994+00:00",
+  "total_uploaded": 100,
+  "items": [
+    {
+      "id": "ain_0ec3ae8ab06a_img1",
+      "catbox_url": "https://files.catbox.moe/2amcu0.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_0ec3ae8ab06a_img2",
+      "catbox_url": "https://files.catbox.moe/5ostfd.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_3d4fd1541636_img1",
+      "catbox_url": "https://files.catbox.moe/b7wqvp.jpg",
+      "category": "CLIMATE & ENERGY AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_3d4fd1541636_img2",
+      "catbox_url": "https://files.catbox.moe/bo7h3i.jpg",
+      "category": "CLIMATE & ENERGY AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_a5ec236f89a0_img1",
+      "catbox_url": "https://files.catbox.moe/ocimhq.jpg",
+      "category": "WORLD & GEOPOLITICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_a5ec236f89a0_img2",
+      "catbox_url": "https://files.catbox.moe/33t49w.jpg",
+      "category": "WORLD & GEOPOLITICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_b156d758d3e7_img1",
+      "catbox_url": "https://files.catbox.moe/et78uj.jpg",
+      "category": "LEGAL & COMPLIANCE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_b156d758d3e7_img2",
+      "catbox_url": "https://files.catbox.moe/ts9mtc.jpg",
+      "category": "LEGAL & COMPLIANCE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_cf7ed595496d_img1",
+      "catbox_url": "https://files.catbox.moe/cecvmo.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_cf7ed595496d_img2",
+      "catbox_url": "https://files.catbox.moe/67g5hk.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_7c745ab2d234_img1",
+      "catbox_url": "https://files.catbox.moe/ns38ax.jpg",
+      "category": "FINTECH & TRADING AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_7c745ab2d234_img2",
+      "catbox_url": "https://files.catbox.moe/7kggdj.jpg",
+      "category": "FINTECH & TRADING AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_369fa77aed46_img1",
+      "catbox_url": "https://files.catbox.moe/dbcsu4.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_369fa77aed46_img2",
+      "catbox_url": "https://files.catbox.moe/45pw2c.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_cc947c6cdf25_img1",
+      "catbox_url": "https://files.catbox.moe/g9lpjj.jpg",
+      "category": "SUPPLY CHAIN & LOGISTICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_cc947c6cdf25_img2",
+      "catbox_url": "https://files.catbox.moe/t5oy3v.jpg",
+      "category": "SUPPLY CHAIN & LOGISTICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_dd2fc9c0bee0_img1",
+      "catbox_url": "https://files.catbox.moe/fw8jo0.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_dd2fc9c0bee0_img2",
+      "catbox_url": "https://files.catbox.moe/p4pwai.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_d4cfe02cd365_img1",
+      "catbox_url": "https://files.catbox.moe/bzrwfq.jpg",
+      "category": "SCIENTIFIC DISCOVERY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_d4cfe02cd365_img2",
+      "catbox_url": "https://files.catbox.moe/gzo94n.jpg",
+      "category": "SCIENTIFIC DISCOVERY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_ba949a6326df_img1",
+      "catbox_url": "https://files.catbox.moe/gl9elh.jpg",
+      "category": "SILICON & GPUS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_ba949a6326df_img2",
+      "catbox_url": "https://files.catbox.moe/x59dd7.jpg",
+      "category": "SILICON & GPUS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_247befbdb411_img1",
+      "catbox_url": "https://files.catbox.moe/boc4s9.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_247befbdb411_img2",
+      "catbox_url": "https://files.catbox.moe/0cc84z.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_ab7e056660a4_img1",
+      "catbox_url": "https://files.catbox.moe/1wyihn.jpg",
+      "category": "BIOTECH & AI HEALTH",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_ab7e056660a4_img2",
+      "catbox_url": "https://files.catbox.moe/g4llvv.jpg",
+      "category": "BIOTECH & AI HEALTH",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_c07d08a291e7_img1",
+      "catbox_url": "https://files.catbox.moe/v3kc1n.jpg",
+      "category": "MANUFACTURING & INDUSTRY 4.0",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_c07d08a291e7_img2",
+      "catbox_url": "https://files.catbox.moe/khr35r.jpg",
+      "category": "MANUFACTURING & INDUSTRY 4.0",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_b0ec5a866490_img1",
+      "catbox_url": "https://files.catbox.moe/bne5w5.jpg",
+      "category": "JOURNALISM & PUBLISHING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_b0ec5a866490_img2",
+      "catbox_url": "https://files.catbox.moe/1subt2.jpg",
+      "category": "JOURNALISM & PUBLISHING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_691c077b643c_img1",
+      "catbox_url": "https://files.catbox.moe/kttc59.jpg",
+      "category": "LEGAL & COMPLIANCE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_691c077b643c_img2",
+      "catbox_url": "https://files.catbox.moe/9kwmls.jpg",
+      "category": "LEGAL & COMPLIANCE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_0798f5cfc4a5_img1",
+      "catbox_url": "https://files.catbox.moe/8d7zm8.jpg",
+      "category": "AGRICULTURE & AGRITECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_0798f5cfc4a5_img2",
+      "catbox_url": "https://files.catbox.moe/s5r5rc.jpg",
+      "category": "AGRICULTURE & AGRITECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_1a82f2f66395_img1",
+      "catbox_url": "https://files.catbox.moe/fyy5da.jpg",
+      "category": "AI ETHICS & SAFETY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_1a82f2f66395_img2",
+      "catbox_url": "https://files.catbox.moe/vro864.jpg",
+      "category": "AI ETHICS & SAFETY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_2558ff728fa3_img1",
+      "catbox_url": "https://files.catbox.moe/c47jh7.jpg",
+      "category": "AI ETHICS & SAFETY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_2558ff728fa3_img2",
+      "catbox_url": "https://files.catbox.moe/anmxn7.jpg",
+      "category": "AI ETHICS & SAFETY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_43325cdbc147_img1",
+      "catbox_url": "https://files.catbox.moe/sghzbx.jpg",
+      "category": "CYBERSECURITY & AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_43325cdbc147_img2",
+      "catbox_url": "https://files.catbox.moe/ucfxmt.jpg",
+      "category": "CYBERSECURITY & AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_8e8a815f290d_img1",
+      "catbox_url": "https://files.catbox.moe/3irh7x.jpg",
+      "category": "BIOTECH & AI HEALTH",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_8e8a815f290d_img2",
+      "catbox_url": "https://files.catbox.moe/uwtqgn.jpg",
+      "category": "BIOTECH & AI HEALTH",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_f5e9c050bfb3_img1",
+      "catbox_url": "https://files.catbox.moe/cutjl2.jpg",
+      "category": "CYBERSECURITY & AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_f5e9c050bfb3_img2",
+      "catbox_url": "https://files.catbox.moe/hspa6r.jpg",
+      "category": "CYBERSECURITY & AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_84ad4bbcd1fe_img1",
+      "catbox_url": "https://files.catbox.moe/mgu06n.jpg",
+      "category": "ROBOTICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_84ad4bbcd1fe_img2",
+      "catbox_url": "https://files.catbox.moe/7ftj1n.jpg",
+      "category": "ROBOTICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_fce43862e195_img1",
+      "catbox_url": "https://files.catbox.moe/ygcydy.jpg",
+      "category": "QUANTUM COMPUTING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_fce43862e195_img2",
+      "catbox_url": "https://files.catbox.moe/coztyl.jpg",
+      "category": "QUANTUM COMPUTING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_f8ff086b2799_img1",
+      "catbox_url": "https://files.catbox.moe/4uwlbo.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_f8ff086b2799_img2",
+      "catbox_url": "https://files.catbox.moe/8fffb2.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_e062f446d62f_img1",
+      "catbox_url": "https://files.catbox.moe/usg38b.jpg",
+      "category": "SPACE & SATELLITE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_e062f446d62f_img2",
+      "catbox_url": "https://files.catbox.moe/z65ab1.jpg",
+      "category": "SPACE & SATELLITE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_abb56f43f56d_img1",
+      "catbox_url": "https://files.catbox.moe/6eplj0.jpg",
+      "category": "SILICON & GPUS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_abb56f43f56d_img2",
+      "catbox_url": "https://files.catbox.moe/tuhyfq.jpg",
+      "category": "SILICON & GPUS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_2d7c355265e3_img1",
+      "catbox_url": "https://files.catbox.moe/28bau6.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_2d7c355265e3_img2",
+      "catbox_url": "https://files.catbox.moe/b91col.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_5e64ddd22723_img1",
+      "catbox_url": "https://files.catbox.moe/f8czgq.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_5e64ddd22723_img2",
+      "catbox_url": "https://files.catbox.moe/kj3vs1.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_40a0ff9b46ce_img1",
+      "catbox_url": "https://files.catbox.moe/yk90ct.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_40a0ff9b46ce_img2",
+      "catbox_url": "https://files.catbox.moe/um5e9p.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_07b882bd8693_img1",
+      "catbox_url": "https://files.catbox.moe/q2onmy.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_07b882bd8693_img2",
+      "catbox_url": "https://files.catbox.moe/yxbar5.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_a3bb0c131218_img1",
+      "catbox_url": "https://files.catbox.moe/vasq3y.jpg",
+      "category": "WORLD & GEOPOLITICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_a3bb0c131218_img2",
+      "catbox_url": "https://files.catbox.moe/uwet9i.jpg",
+      "category": "WORLD & GEOPOLITICS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_9dd0ffa03b29_img1",
+      "catbox_url": "https://files.catbox.moe/myzc4m.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_9dd0ffa03b29_img2",
+      "catbox_url": "https://files.catbox.moe/aiz4li.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_fd656610ce48_img1",
+      "catbox_url": "https://files.catbox.moe/c4fwuu.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_fd656610ce48_img2",
+      "catbox_url": "https://files.catbox.moe/v44gzp.jpg",
+      "category": "JOBS & CAREERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_98c1ffb4a407_img1",
+      "catbox_url": "https://files.catbox.moe/b332rp.jpg",
+      "category": "AI DATACENTERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_98c1ffb4a407_img2",
+      "catbox_url": "https://files.catbox.moe/6s9yi4.jpg",
+      "category": "AI DATACENTERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_22bf403c41c7_img1",
+      "catbox_url": "https://files.catbox.moe/ft49os.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_22bf403c41c7_img2",
+      "catbox_url": "https://files.catbox.moe/pyr956.jpg",
+      "category": "BUSINESS & FINANCE",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_85fc3ca7f7fa_img1",
+      "catbox_url": "https://files.catbox.moe/okuszu.jpg",
+      "category": "INSURANCE & RISK AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_85fc3ca7f7fa_img2",
+      "catbox_url": "https://files.catbox.moe/f4n3t6.jpg",
+      "category": "INSURANCE & RISK AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_657240e5b835_img1",
+      "catbox_url": "https://files.catbox.moe/hij8n0.jpg",
+      "category": "FINTECH & TRADING AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_657240e5b835_img2",
+      "catbox_url": "https://files.catbox.moe/34ndio.jpg",
+      "category": "FINTECH & TRADING AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_7d88508efe72_img1",
+      "catbox_url": "https://files.catbox.moe/sxb6qr.jpg",
+      "category": "REAL-WORLD IMPACT",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_7d88508efe72_img2",
+      "catbox_url": "https://files.catbox.moe/knfrrf.jpg",
+      "category": "REAL-WORLD IMPACT",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_8402b2f08216_img1",
+      "catbox_url": "https://files.catbox.moe/top5wd.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_8402b2f08216_img2",
+      "catbox_url": "https://files.catbox.moe/u7cdlk.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_67cb1549743e_img1",
+      "catbox_url": "https://files.catbox.moe/wq2hhm.jpg",
+      "category": "INSURANCE & RISK AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_67cb1549743e_img2",
+      "catbox_url": "https://files.catbox.moe/d4b2in.jpg",
+      "category": "INSURANCE & RISK AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_d23450efcb50_img1",
+      "catbox_url": "https://files.catbox.moe/4l84mq.jpg",
+      "category": "AGENTS & CODING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_d23450efcb50_img2",
+      "catbox_url": "https://files.catbox.moe/6pb5zb.jpg",
+      "category": "AGENTS & CODING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_1b1f41119a90_img1",
+      "catbox_url": "https://files.catbox.moe/7kx7yq.jpg",
+      "category": "AGENTS & CODING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_1b1f41119a90_img2",
+      "catbox_url": "https://files.catbox.moe/2lel71.jpg",
+      "category": "AGENTS & CODING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_970c1de161e5_img1",
+      "catbox_url": "https://files.catbox.moe/2zy6n0.jpg",
+      "category": "CYBERSECURITY & AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_970c1de161e5_img2",
+      "catbox_url": "https://files.catbox.moe/2plv79.jpg",
+      "category": "CYBERSECURITY & AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_f7fdae0fd6df_img1",
+      "catbox_url": "https://files.catbox.moe/dm61me.jpg",
+      "category": "BIOTECH & AI HEALTH",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_f7fdae0fd6df_img2",
+      "catbox_url": "https://files.catbox.moe/fzuyga.jpg",
+      "category": "BIOTECH & AI HEALTH",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_3625070ffa51_img1",
+      "catbox_url": "https://files.catbox.moe/4t3csx.jpg",
+      "category": "SCIENTIFIC DISCOVERY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_3625070ffa51_img2",
+      "catbox_url": "https://files.catbox.moe/f009oh.jpg",
+      "category": "SCIENTIFIC DISCOVERY",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_b42c8fef51fd_img1",
+      "catbox_url": "https://files.catbox.moe/uuffz5.jpg",
+      "category": "SPACE & SATELLITE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_b42c8fef51fd_img2",
+      "catbox_url": "https://files.catbox.moe/05wjdw.jpg",
+      "category": "SPACE & SATELLITE AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_3fcd2b5e32fd_img1",
+      "catbox_url": "https://files.catbox.moe/w27ydg.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_3fcd2b5e32fd_img2",
+      "catbox_url": "https://files.catbox.moe/tw25x4.jpg",
+      "category": "EDUCATION & EDTECH AI",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_22b31a490fd0_img1",
+      "catbox_url": "https://files.catbox.moe/js5w91.jpg",
+      "category": "JOURNALISM & PUBLISHING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_22b31a490fd0_img2",
+      "catbox_url": "https://files.catbox.moe/l99zjm.jpg",
+      "category": "JOURNALISM & PUBLISHING",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_cd5a00e2621f_img1",
+      "catbox_url": "https://files.catbox.moe/89idmm.jpg",
+      "category": "AI DATACENTERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    },
+    {
+      "id": "ain_cd5a00e2621f_img2",
+      "catbox_url": "https://files.catbox.moe/z1p1ff.jpg",
+      "category": "AI DATACENTERS",
+      "news_index": 0,
+      "image_number": 0,
+      "url_verified": true
+    }
+  ]
+}
