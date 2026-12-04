@@ -154,3 +154,8 @@ For complex tasks, invoke 3+ specialist agents in parallel:
 - The approved website UI layout, styles, navigation, mobile view, and desktop grid for `krishnavibez.in` are PERMANENTLY LOCKED.
 - Under NO circumstance should the UI design, CSS architecture, card layouts, header, footer, or responsive styles be modified, altered, or refactored unless the user EXPLICITLY commands to change the UI.
 - All future article additions MUST strictly insert within the existing `.article-card` structure without modifying global stylesheets or grid structures.
+
+
+## Catbox Image Pool Auto-Recycle Rule (500-URL Pool)
+- Always pick an **unused** Catbox URL matching the article's **category** from `ainews_image_manifest.json` / `world_ai_images_uploaded.json`.
+- If all URLs for that category are marked as **used** (or the 500-URL pool runs out for that category), **automatically recycle/restore** the used URLs of that same category back into the available pool and pick from them so no article ever has a missing image.
