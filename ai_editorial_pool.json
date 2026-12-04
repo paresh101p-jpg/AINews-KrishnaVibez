@@ -20918,7 +20918,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnVYdE9CLXRpSy1pQ0N5SjJVbXdZNDk4V1hoQUZscXk2RVV1bzd4ekVpcUtWcEhnRnNLdFlLN1BORGh6eFh5VUt2Q2xTUEQzUVc5czVzQkFqaS15MHZTeWZtTzVkNFdvczBQQW4zcndULW9jZmZzOGJHM3FqVWVQYkRUbHBlQklELXgyNDNwRVJLREFENnZNV2dCdVZxaXFsQzN5S0N1X0pKa3NIVXg1YkQ3RVBrdzdLbjdWS3RVZW9obXdtdlRYWWlCd2RSeE5LU240LS1sYU1EUWVIRTczMV8zcDB0YTF0c25uVVpQOHZaWUdMS3Vz?oc=5",
-    "uploaded_at": "2026-11-30T11:42:42.884619+00:00"
+    "uploaded_at": "2026-11-30T11:42:42.884619+00:00",
+    "used_in_articles": [
+      "alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics"
+    ],
+    "last_used_date": "2026-12-04T14:31:02.406903"
   },
   {
     "id": "ain_80b137ae9d86_img1",

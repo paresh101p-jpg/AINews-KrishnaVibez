@@ -1,5 +1,14 @@
 [
   {
+    "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 04, 2026",
+    "url": "/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics",
+    "excerpt": "Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 04, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-personalized-education-bridge-global-learning-gaps",
     "excerpt": "Discover how AI-driven 1-on-1 Socratic tutoring platforms are democratizing elite-level education for millions of students, improving test scores by 40%.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Sovereign Silicon: Inside the Geopolitical Race for AI Infrastructure",
