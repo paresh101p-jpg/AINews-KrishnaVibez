@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Dual-Front War: How AI Is Simultaneously Fueling Scams and Securing Nations
+URL: https://ainews.krishnavibez.in/articles/the-dual-front-war-ai-as-both-the-architect-of-fraud-and-shield-of-truth
+Published: 2026-12-04T15:00:50.735209+05:30
+Category: ETHICS & SECURITY
+
+As deepfake fraud hits record highs, discover how autonomous AI defense systems are hardening global infrastructure against the next generation of cyber
+
 ## How AI-Powered Socratic Tutoring is Closing the Global Education Achievement Gap
 URL: https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-learning-gaps
 Published: 2026-12-04T14:41:17.802930+05:30
