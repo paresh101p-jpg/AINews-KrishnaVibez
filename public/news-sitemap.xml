@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T12:00:49.193167+05:30 | rolling 48h window | 45 articles -->
+  <!-- Generated 2026-12-04T14:01:06.056698+05:30 | rolling 48h window | 43 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/sovereign-silicon-the-global-race-for-ai-infrastructure-dominance</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:01:06+05:30</news:publication_date>
+      <news:title>Sovereign Silicon: Inside the Geopolitical Race for AI Infrastructure</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Sovereign Silicon: Inside the Geopolitical Race for AI Infrastructure</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/hungary-will-reject-eu-budget-deal-that-cuts-its-funding-magyar-says</loc>
     <news:news>
@@ -629,51 +644,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-and-the-new-economy-why-matters</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T14:00:58+05:30</news:publication_date>
-      <news:title>AI and the New Economy: Why 2027 Matters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>AI and the New Economy: Why 2027 Matters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/premium-comment-dhl-k-n-et-al-your-warehouse-ai-runs-on-chips-washingt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T13:01:33+05:30</news:publication_date>
-      <news:title>Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Premium Comment DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/factory-floor-takeover-humanoids-reach-mass-production-milestones</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T12:02:27+05:30</news:publication_date>
-      <news:title>The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>The Factory Floor Takeover: Humanoid Robots Reach Industrial Mass Production</image:title>
     </image:image>
   </url>
 </urlset>

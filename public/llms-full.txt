@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Sovereign Silicon: Inside the Geopolitical Race for AI Infrastructure
+URL: https://ainews.krishnavibez.in/articles/sovereign-silicon-the-global-race-for-ai-infrastructure-dominance
+Published: 2026-12-04T14:01:06.015748+05:30
+Category: WORLD & GEOPOLITICS
+
+As nations prioritize AI sovereignty, explore the multi-billion dollar shift in chip manufacturing, national GPU clusters, and global regulatory
+
 ## Hungary will reject EU budget deal that cuts its funding, Magyar says
 URL: https://ainews.krishnavibez.in/articles/hungary-will-reject-eu-budget-deal-that-cuts-its-funding-magyar-says
 Published: 2026-12-04T12:00:49.151191+05:30
