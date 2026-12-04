@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Paradox: When Synthetic Deception Meets Autonomous Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-digital-fortresses-against-synthetic-deception
+Published: 2026-12-04T07:01:00.820987+05:30
+Category: ETHICS & SECURITY
+
+As AI-driven deepfakes and voice scams surge, discover how autonomous defense systems are racing to secure global networks against the next wave of cyber
+
 ## How AI-Tutors are Giving Millions of Students Elite Socratic Learning Daily
 URL: https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap-447713
 Published: 2026-12-04T06:00:58.144899+05:30

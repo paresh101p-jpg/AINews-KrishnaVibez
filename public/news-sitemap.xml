@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T06:00:58.172986+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-04T07:01:00.873539+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-digital-fortresses-against-synthetic-deception</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:01:00+05:30</news:publication_date>
+      <news:title>The AI Paradox: When Synthetic Deception Meets Autonomous Cyber Defense</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The AI Paradox: When Synthetic Deception Meets Autonomous Cyber Defense</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap-447713</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>U.S. Stock Market Outlook: November’s Unfinished Recovery</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/gold-climbs-as-risk-appetite-returns-ahead-of-us-jobs-wave</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:00:52+05:30</news:publication_date>
-      <news:title>Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Gold Climbs as Risk Appetite Returns Ahead of US Jobs Wave</image:title>
     </image:image>
   </url>
 </urlset>
