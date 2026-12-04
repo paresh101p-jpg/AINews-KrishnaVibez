@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
+URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-fc79ca11
+Published: 2026-12-05T02:01:21.328224+05:30
+Category: SILICON & GPUS
+
+Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
+
 ## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-1ca6173e
 Published: 2026-12-05T01:01:18.773134+05:30

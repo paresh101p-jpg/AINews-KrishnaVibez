@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-05T01:01:18.830146+05:30 | rolling 48h window | 47 articles -->
+  <!-- Generated 2026-12-05T02:01:21.363491+05:30 | rolling 48h window | 47 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-fc79ca11</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T02:01:21+05:30</news:publication_date>
+      <news:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-1ca6173e</loc>
     <news:news>
@@ -689,21 +704,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>Public Growth Fund approves 4.3 trillion won for 5 projects</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/amazon-is-preparing-to-take-on-nvidia-what-challenges-might-it-face</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T02:01:16+05:30</news:publication_date>
-      <news:title>Amazon is preparing to take on Nvidia. What challenges might it face?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Amazon is preparing to take on Nvidia. What challenges might it face?</image:title>
     </image:image>
   </url>
 </urlset>
