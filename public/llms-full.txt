@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Spending Money in This Economy Means Constantly Doing the Math
+URL: https://ainews.krishnavibez.in/articles/spending-money-in-this-economy-means-constantly-doing-the-math
+Published: 2026-12-04T10:00:51.403752+05:30
+Category: FRONTIER LLMS
+
+Spending Money in This Economy Means Constantly Doing the Math
+
 ## Inside the Gigawatt Datacenter: How Liquid Cooling and SMRs Solve the Power Gap
 URL: https://ainews.krishnavibez.in/articles/the-gigawatt-frontier-liquid-cooled-racks-and-nuclear-grid-integration
 Published: 2026-12-04T09:01:09.534912+05:30
