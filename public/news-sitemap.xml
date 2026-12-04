@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T11:00:51.049432+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-04T12:00:49.193167+05:30 | rolling 48h window | 45 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/hungary-will-reject-eu-budget-deal-that-cuts-its-funding-magyar-says</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T12:00:49+05:30</news:publication_date>
+      <news:title>Hungary will reject EU budget deal that cuts its funding, Magyar says</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Hungary will reject EU budget deal that cuts its funding, Magyar says</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/we-opened-doors-to-finance-jobs-now-we-must-change-who-gets-to-the-top</loc>
     <news:news>
@@ -87,7 +102,7 @@
       <news:title>How AI-Tutors are Giving Millions of Students Elite Socratic Learning Daily</news:title>
     </news:news>
     <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:loc>https://files.catbox.moe/p4c0ei.jpg</image:loc>
       <image:title>How AI-Tutors are Giving Millions of Students Elite Socratic Learning Daily</image:title>
     </image:image>
   </url>
