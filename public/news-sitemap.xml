@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-04T08:00:59.176393+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-04T09:01:09.587073+05:30 | rolling 48h window | 44 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/the-gigawatt-frontier-liquid-cooled-racks-and-nuclear-grid-integration</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T09:01:09+05:30</news:publication_date>
+      <news:title>Inside the Gigawatt Datacenter: How Liquid Cooling and SMRs Solve the Power Gap</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Inside the Gigawatt Datacenter: How Liquid Cooling and SMRs Solve the Power Gap</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/china-robotics-acceleration-unitree-g1-scale-deployment</loc>
     <news:news>
@@ -644,21 +659,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-confusion-bay-area-schools-juggle-demands-when-setting-tech-policy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:00:56+05:30</news:publication_date>
-      <news:title>AI confusion: Bay Area schools juggle demands when setting tech policy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>AI confusion: Bay Area schools juggle demands when setting tech policy</image:title>
     </image:image>
   </url>
 </urlset>

@@ -25286,7 +25286,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLW5Ma19nTWhkYnBjZFRwTEJ1Nkt2VVNUTmNRLUJEd3FfV2dMa3U4VzQ2dlZEV3FVdnA1eUVTLXlpTUlMMlpXeEdyWGR5cC1ZX0RtYmt6OHRXLV9iWjZTNEl5YlFhellNT0VKQVFzQ2t4dlZUdHJvdlJTSWppendhU3NxYW9TckxtLXgzUVEyNjNQSUJmX1NyZDh2RlVrWk1OZUtYS1cyc1NVMHhjX0h5czUxb2tNWWVVaDJYZUF0RFR4SkNubFc1NzFaZWl5b3M?oc=5",
-    "uploaded_at": "2026-11-30T15:16:56.288872+00:00"
+    "uploaded_at": "2026-11-30T15:16:56.288872+00:00",
+    "used_in_articles": [
+      "the-gigawatt-frontier-liquid-cooled-racks-and-nuclear-grid-integration"
+    ],
+    "last_used_date": "2026-12-04T03:31:01.208290"
   },
   {
     "id": "ain_b58efc6faff2_img2",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Inside the Gigawatt Datacenter: How Liquid Cooling and SMRs Solve the Power Gap
+URL: https://ainews.krishnavibez.in/articles/the-gigawatt-frontier-liquid-cooled-racks-and-nuclear-grid-integration
+Published: 2026-12-04T09:01:09.534912+05:30
+Category: SILICON & GPUS
+
+Discover how 132kW liquid-cooled racks and SMR nuclear energy are fueling the next wave of AI compute density as fabrication hits the 2nm N2 node
+
 ## Unitree G1 Hits Mass Production: The Global Race for Humanoid Labor Intensifies
 URL: https://ainews.krishnavibez.in/articles/china-robotics-acceleration-unitree-g1-scale-deployment
 Published: 2026-12-04T08:00:59.123209+05:30
