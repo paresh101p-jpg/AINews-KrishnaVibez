@@ -72,7 +72,7 @@ def submit_to_google_indexing(urls, sa_json):
         )
         service = build("indexing", "v3", credentials=credentials)
 
-        submitted = 0
+        submitted_list = []
         failed = 0
         for url in urls:
             try:
@@ -84,14 +84,14 @@ def submit_to_google_indexing(urls, sa_json):
                 )
                 request.execute()
                 print(f"Google: submitted {url}")
-                submitted += 1
+                submitted_list.append(url)
             except Exception as e:
                 print(f"Google: failed for {url}: {e}")
                 failed += 1
-        return submitted, failed
+        return submitted_list, failed
     except ImportError:
         print("google-api-python-client not installed, skipping Google Indexing API")
-        return 0, len(urls)
+        return [], len(urls)
     finally:
         os.unlink(tmp_path)
 
@@ -113,13 +113,13 @@ def main():
         print("No new URLs to submit.")
         sys.exit(0)
 
-    submitted, failed = submit_to_google_indexing(new_urls, sa_json)
+    submitted_list, failed = submit_to_google_indexing(new_urls, sa_json)
 
-    # Update tracking file
-    all_submitted = submitted_urls | set(new_urls)
+    # Update tracking file only with URLs that actually succeeded
+    all_submitted = submitted_urls | set(submitted_list)
     save_submitted_urls(all_submitted)
 
-    print(f"Done: {submitted} submitted, {failed} failed. Total tracked: {len(all_submitted)}.")
+    print(f"Done: {len(submitted_list)} submitted, {failed} failed. Total tracked: {len(all_submitted)}.")
 
 
 if __name__ == "__main__":
