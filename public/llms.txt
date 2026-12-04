@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Unitree G1 Hits Mass Production: The Global Race for Humanoid Labor Intensifies](https://ainews.krishnavibez.in/articles/china-robotics-acceleration-unitree-g1-scale-deployment): Unitree G1 enters mass production, signaling a shift in embodied AI. We analyze the hardware, VLA model integration, and impact on global industrial labor.
 - [The AI Paradox: When Synthetic Deception Meets Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-digital-fortresses-against-synthetic-deception): As AI-driven deepfakes and voice scams surge, discover how autonomous defense systems are racing to secure global networks against the next wave of cyber
 - [How AI-Tutors are Giving Millions of Students Elite Socratic Learning Daily](https://ainews.krishnavibez.in/articles/ai-driven-personalized-education-bridge-global-literacy-gap-447713): Discover how AI-powered 1-on-1 Socratic tutoring is democratizing quality education and closing global literacy gaps for millions of students worldwide.
 - [The Future of China's AI-Driven Internal Security](https://ainews.krishnavibez.in/articles/the-future-of-china-s-ai-driven-internal-security): The Future of China's AI-Driven Internal Security
@@ -24,7 +25,6 @@
 - [AMD MI325X & TSMC 2nm N2 Node Set to Redefine High-Performance AI Silicon](https://ainews.krishnavibez.in/articles/amd-mi325x-and-tsmc-2nm-n2-node-revolutionize-datacenter-silicon): Explore AMD's MI325X and TSMC's 2nm N2 node breakthrough, driving unprecedented transistor density and thermal efficiency for next-gen AI datacenters.
 - [Tesla Optimus Gen 3 Enters Mass Production with Advanced Actuators](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift): Tesla accelerates humanoid robotics as Optimus Gen 3 hits automated factory lines, boasting upgraded degrees of freedom and extended battery shifts.
 - [The Double-Edged Sword: AI Deepfake Fraud and Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/the-double-edged-sword-navigating-ai-deepfake-fraud-and-cyber-defense): Explore the critical balance of AI security: combating multimillion-dollar deepfake scams while deploying autonomous models to defend enterprise
-- [How AI Protein Folding Models Are Accelerating Global Drug Discovery](https://ainews.krishnavibez.in/articles/how-ai-protein-folding-models-are-accelerating-global-drug-discovery): Discover how advanced AI protein folding models are revolutionizing modern medicine by predicting structures and accelerating novel drug discovery
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

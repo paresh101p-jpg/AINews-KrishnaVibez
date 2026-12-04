@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Unitree G1 Hits Mass Production: The Global Race for Humanoid Labor Intensifies
+URL: https://ainews.krishnavibez.in/articles/china-robotics-acceleration-unitree-g1-scale-deployment
+Published: 2026-12-04T08:00:59.123209+05:30
+Category: ROBOTICS
+
+Unitree G1 enters mass production, signaling a shift in embodied AI. We analyze the hardware, VLA model integration, and impact on global industrial labor.
+
 ## The AI Paradox: When Synthetic Deception Meets Autonomous Cyber Defense
 URL: https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-digital-fortresses-against-synthetic-deception
 Published: 2026-12-04T07:01:00.820987+05:30
