@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-05T00:01:27.248024+05:30 | rolling 48h window | 46 articles -->
+  <!-- Generated 2026-12-05T01:01:18.830146+05:30 | rolling 48h window | 47 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-1ca6173e</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T01:01:18+05:30</news:publication_date>
+      <news:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-35ec7dfc</loc>
     <news:news>
