@@ -1,5 +1,14 @@
 [
   {
+    "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 05, 2026",
+    "url": "/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-1d4c50cf",
+    "excerpt": "Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
     "category": "FRONTIER LLMS",
     "date": "December 05, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-1ca6173e",
     "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
