@@ -27649,7 +27649,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uNUdSZXFNc3ZJc0R3ZnpkMEpXb20zR3E3dVJqVXRnSEVlUjJxVngxMEplQnhpRllRMFd4b00wLVN4Z0J4anV3MWR3SWVyNHZWSkliUQ?oc=5",
-    "uploaded_at": "2026-12-04T04:39:23.848994+00:00"
+    "uploaded_at": "2026-12-04T04:39:23.848994+00:00",
+    "used_in_articles": [
+      "alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-8d0f8176"
+    ],
+    "last_used_date": "2026-12-05T10:30:59.135840"
   },
   {
     "id": "ain_8402b2f08216_img1",
