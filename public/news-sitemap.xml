@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-05T08:01:19.789732+05:30 | rolling 48h window | 48 articles -->
+  <!-- Generated 2026-12-05T09:01:16.704049+05:30 | rolling 48h window | 48 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-e3b79f23</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:01:16+05:30</news:publication_date>
+      <news:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-98bee1cc</loc>
     <news:news>
@@ -704,21 +719,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>Beyond the Rack: Cerebras CS-3 and the Race to Power 1-Gigawatt Superclusters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/unitree-g1-and-boston-dynamics-atlas-industrial-deployment-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T09:00:56+05:30</news:publication_date>
-      <news:title>Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Beyond the Lab: Unitree and Boston Dynamics Lead Industrial Robot Rollout</image:title>
     </image:image>
   </url>
 </urlset>
