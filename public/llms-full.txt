@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue
+URL: https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-98bee1cc
+Published: 2026-12-05T08:01:19.732695+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
+
 ## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-8e1e97d7
 Published: 2026-12-05T07:01:14.804518+05:30

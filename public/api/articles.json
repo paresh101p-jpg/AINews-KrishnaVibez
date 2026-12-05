@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 05, 2026",
+    "url": "/articles/big-tech-200-billion-datacenter-capex-roi-analysis-98bee1cc",
+    "excerpt": "Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
     "category": "SILICON & GPUS",
     "date": "December 05, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-7c5e7979",
     "excerpt": "Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
