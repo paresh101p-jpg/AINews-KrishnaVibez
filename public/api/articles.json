@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
+    "category": "ROBOTICS",
+    "date": "December 06, 2026",
+    "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-e80b0f1b",
+    "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 06, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-job-market-transformation-salaries-displacement-090b4730",
     "excerpt": "An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
