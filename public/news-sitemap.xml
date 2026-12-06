@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-06T13:01:16.267354+05:30 | rolling 48h window | 51 articles -->
+  <!-- Generated 2026-12-06T13:09:03.133675+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-dbb6dd00</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:09:02+05:30</news:publication_date>
+      <news:title>The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-20808b51</loc>
     <news:news>
