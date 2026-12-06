@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-06T06:01:17.947285+05:30 | rolling 48h window | 50 articles -->
+  <!-- Generated 2026-12-06T07:01:15.618070+05:30 | rolling 48h window | 50 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-6f0a3904</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T07:01:15+05:30</news:publication_date>
+      <news:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-2192fbb0</loc>
     <news:news>
@@ -734,21 +749,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>Unitree G1 Hits Mass Production: The Global Race for Humanoid Labor Intensifies</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/the-ai-paradox-defending-digital-fortresses-against-synthetic-deception</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:01:00+05:30</news:publication_date>
-      <news:title>The AI Paradox: When Synthetic Deception Meets Autonomous Cyber Defense</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The AI Paradox: When Synthetic Deception Meets Autonomous Cyber Defense</image:title>
     </image:image>
   </url>
 </urlset>
