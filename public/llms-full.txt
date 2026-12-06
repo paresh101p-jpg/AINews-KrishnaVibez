@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts
+URL: https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-6d41553c
+Published: 2026-12-07T05:01:17.496990+05:30
+Category: JOBS & CAREERS
+
+An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
+
 ## The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue
 URL: https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-37b00d08
 Published: 2026-12-07T04:55:48.287524+05:30
