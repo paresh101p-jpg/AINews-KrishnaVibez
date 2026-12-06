@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-06T19:01:12.664593+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-06T20:01:20.924237+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-d32e7c56</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:01:20+05:30</news:publication_date>
+      <news:title>India&#x27;s $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>India&#x27;s $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-8af73f94</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:01:19+05:30</news:publication_date>
-      <news:title>AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T19:01:17+05:30</news:publication_date>
-      <news:title>India&#x27;s $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>India&#x27;s $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute</image:title>
     </image:image>
   </url>
 </urlset>
