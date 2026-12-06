@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
+    "category": "ETHICS & SECURITY",
+    "date": "December 07, 2026",
+    "url": "/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-3f8fcee1",
+    "excerpt": "Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
     "category": "BUSINESS & FINANCE",
     "date": "December 07, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-cb801a38",
     "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
