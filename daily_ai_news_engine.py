@@ -892,12 +892,12 @@ def assemble_full_article_page(topic_meta, body_html):
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4064462736581300" crossorigin="anonymous"></script>
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M7W6128K1Z"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P90FT6R4HQ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){{dataLayer.push(arguments);}}
     gtag('js', new Date());
-    gtag('config', 'G-M7W6128K1Z');
+    gtag('config', 'G-P90FT6R4HQ');
   </script>
 
   <!-- Schema.org JSON-LD -->
