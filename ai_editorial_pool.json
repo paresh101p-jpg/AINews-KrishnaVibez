@@ -27114,7 +27114,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX05RbExVLUdZX0VOOGdNU0RObFdvUW05WTJRSUtpWm1DVkpHc1hCMDN1VmozQlpUanhkcm1fVWFENWw4LW54Szd4YkZMVV9XeVV6V3YxM1hybzV6dWxORURUTEpTNDItUVY1RnUycmJqQkYxSlNvSUdOLXpma0dpVDVPMkJWOE1ZR25NbkZ0NkdTdw?oc=5",
-    "uploaded_at": "2026-12-04T04:39:23.848994+00:00"
+    "uploaded_at": "2026-12-04T04:39:23.848994+00:00",
+    "used_in_articles": [
+      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-1ca9dcaa"
+    ],
+    "last_used_date": "2026-12-06T20:30:58.947076"
   },
   {
     "id": "ain_2d7c355265e3_img1",
