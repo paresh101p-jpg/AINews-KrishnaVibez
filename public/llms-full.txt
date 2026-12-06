@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-8af73f94
+Published: 2026-12-06T19:01:12.570067+05:30
+Category: FRONTIER LLMS
+
+DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
+
 ## The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts
 URL: https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-090b4730
 Published: 2026-12-06T18:01:14.852403+05:30
