@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-06T09:01:15.286976+05:30 | rolling 48h window | 50 articles -->
+  <!-- Generated 2026-12-06T10:01:22.021676+05:30 | rolling 48h window | 50 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-6a3fd5df</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:01:21+05:30</news:publication_date>
+      <news:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-c246a3a3</loc>
     <news:news>
@@ -734,21 +749,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>We opened doors to finance jobs. Now we must change who gets to the top</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/spending-money-in-this-economy-means-constantly-doing-the-math</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T10:00:51+05:30</news:publication_date>
-      <news:title>Spending Money in This Economy Means Constantly Doing the Math</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Spending Money in This Economy Means Constantly Doing the Math</image:title>
     </image:image>
   </url>
 </urlset>

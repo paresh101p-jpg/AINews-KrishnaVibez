@@ -26206,7 +26206,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMmIwOUxwS0hGTXJQVlZOT1V1RDh0VzJZX3hLOEQ5elNGVmdHYndYZWdwcU80dXRVdThWX09wRjZNckdyOFBrekZlTkszaXZ2QlF4bkZWUURGVWF6ZW5GNUVKX2J3ZTFFejdBYmJ3aWZ5SEl5emZZcTJ1ZmpzYmR3N1BGOG1MdGh0b2dFSGVuVVAtd0lPRkJ0bGV6MGJmOHZPeDdFcW52S0syRVFvM0Z2SWJBTG95WVhLSEN4bTJ2eDB2VnBIWk5ub0ZwcmJvM1VEendiZGR3R0h5N3ByeG44Ynd1cy1iYXVNdWU1X0VUQ1JkUHNWQ3ZPcjRKc0xOOEVWdF83dXpVWVQ3ZEE?oc=5",
-    "uploaded_at": "2026-12-04T04:39:23.848994+00:00"
+    "uploaded_at": "2026-12-04T04:39:23.848994+00:00",
+    "used_in_articles": [
+      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-6a3fd5df"
+    ],
+    "last_used_date": "2026-12-06T04:31:04.923739"
   },
   {
     "id": "ain_247befbdb411_img1",
