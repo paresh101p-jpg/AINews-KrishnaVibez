@@ -1220,7 +1220,7 @@ def assemble_full_article_page(topic_meta, body_html):
         </div>
       </div>
       <div class="footer-bottom">
-        <div>© 2026 <strong>AINews</strong>. All rights reserved. Published by Krishna Vibez Network.</div>
+        <div>© 2026 <strong>AINews</strong>. All rights reserved. Published by Krishna Vibez Network. <a href="https://kilotools.krishnavibez.in" style="color:var(--accent-cyan);">KiloTools — free browser tools</a></div>
         <div>Engineered for Google Discover &amp; Real-Time Frontier Intelligence.</div>
       </div>
     </div>
