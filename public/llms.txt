@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-20808b51): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 - [The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security](https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-b6032583): Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-9821db32): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-6a3fd5df): Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
@@ -24,7 +25,6 @@
 - [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-2192fbb0): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 - [DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-3869ee9c): DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
 - [The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security](https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-513f42e1): Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time
-- [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-372e4158): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
