@@ -13416,7 +13416,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmlibkFoRkxXX1hsR3dibHlXZVZzdndYUEFBYThjRmVHeXJmdzJOcWduTnh6UEZhbThKVjh3ZTNYSVFsMkNBTU45Y2tMMU0xVE9GYThDc1dMamNfU3M5cUVzdnBQdWwtdkVBMWVpaDQwRnhDaV9lcDRHQkxHVzA2SUE5QmpTWE4xa3ZELWtSQ05idktUXzI0QUltdVV3aGZDU0xsNUFpTGVzME1tSEpNZXY3dkNxV0VzN3JudmVqT0daZkJwSXN1UlhEX29PeG5hYjI3aFEwa2JieU5qUnhJbTNn0gHiAUFVX3lxTE8yaWJuQWhGTFdfWGxHd2JseVdlVnN2d1hQQUFhOGNGZUd5cmZ3Mk5xZ25OeHpQRmFtOEpWOHdlM1hJUWwyQ0FNTjlja0wxTTFUT0ZhOENzV0xqY19TczlxRXN2cFB1bC12RUExZWloNDBGeENpX2VwNEdCTEdXMDZJQTlCalNYTjFrdkQta1JDTmJ2S1RfMjRBSW11VXdoZkNTTGw1QWlMZXMwTW1ISk1ldjd2Q3FXRXM3cm52ZWpPR1pmQnBJc3VSWERfb094bmFiMjdoUTBrYmJ5TmpSeEltM2c?oc=5",
-    "uploaded_at": "2026-11-30T05:35:48.844495+00:00"
+    "uploaded_at": "2026-11-30T05:35:48.844495+00:00",
+    "used_in_articles": [
+      "big-tech-200-billion-datacenter-capex-roi-analysis-37b00d08"
+    ],
+    "last_used_date": "2026-12-06T23:25:29.786004"
   },
   {
     "id": "ain_0f25abaa1d5c_img1",
