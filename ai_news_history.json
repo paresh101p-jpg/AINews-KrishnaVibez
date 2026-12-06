@@ -1528,5 +1528,11 @@
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
     "category": "SILICON & GPUS",
     "created_at": "2026-12-06T22:42:30.708067+05:30"
+  },
+  {
+    "slug": "alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-f3b1ca15",
+    "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
+    "category": "REAL-WORLD IMPACT",
+    "created_at": "2026-12-06T23:01:16.686889+05:30"
   }
 ]
