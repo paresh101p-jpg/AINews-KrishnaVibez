@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 06, 2026",
+    "url": "/articles/big-tech-200-billion-datacenter-capex-roi-analysis-9821db32",
+    "excerpt": "Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
     "category": "SILICON & GPUS",
     "date": "December 06, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/big-tech-200-billion-datacenter-capex-roi-analysis-a813151c",
     "excerpt": "Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",

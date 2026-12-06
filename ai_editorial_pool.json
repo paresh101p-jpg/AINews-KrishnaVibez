@@ -13310,7 +13310,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaW5mT3hvUDhkR0lDelZQRGJ3ZzMwVlFFZmF0cGVIZTdNbERLcHN5WVZzYzhZV0U2N2JXekJ3TWVnN2dVb2tBTThrcG00VGNzYzZ3MHc1NVptNHlib1g1UlA4Y2xPd2dnM3lVaWREWURiejVrWkpSenRrUkNQQWNTWVEtNXVGYlhLc1JhNUxhWjNXZDFnQmdhUEtKMjVkWi1LNC0yNmhuUHAxTFZ5dUx5ZXA5cmZCQXhzM1pWT180elJuTVlvemx0OA?oc=5",
-    "uploaded_at": "2026-11-30T05:35:34.597493+00:00"
+    "uploaded_at": "2026-11-30T05:35:34.597493+00:00",
+    "used_in_articles": [
+      "big-tech-200-billion-datacenter-capex-roi-analysis-9821db32"
+    ],
+    "last_used_date": "2026-12-06T05:30:59.078251"
   },
   {
     "id": "ain_cf651c26ee20_img2",

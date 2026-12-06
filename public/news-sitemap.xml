@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-06T10:01:22.021676+05:30 | rolling 48h window | 50 articles -->
+  <!-- Generated 2026-12-06T11:01:16.080650+05:30 | rolling 48h window | 50 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-9821db32</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:01:16+05:30</news:publication_date>
+      <news:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-6a3fd5df</loc>
     <news:news>
@@ -734,21 +749,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Hungary will reject EU budget deal that cuts its funding, Magyar says</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/we-opened-doors-to-finance-jobs-now-we-must-change-who-gets-to-the-top</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:00:51+05:30</news:publication_date>
-      <news:title>We opened doors to finance jobs. Now we must change who gets to the top</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>We opened doors to finance jobs. Now we must change who gets to the top</image:title>
     </image:image>
   </url>
 </urlset>
