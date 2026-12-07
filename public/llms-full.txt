@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-a48e3d25
+Published: 2026-12-08T04:01:15.328553+05:30
+Category: FRONTIER LLMS
+
+DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
+
 ## India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute
 URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-5a781815
 Published: 2026-12-08T03:01:17.555632+05:30
