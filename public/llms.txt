@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-3d17883c): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 - [AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs](https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-96e4f009): Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-5565c683): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-beebd5d3): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
@@ -24,7 +25,6 @@
 - [The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts](https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-de13d338): An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
 - [The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security](https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-5342d2ae): Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time
 - [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-b995cced): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
-- [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-d41b8811): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
