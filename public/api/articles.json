@@ -1,5 +1,14 @@
 [
   {
+    "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
+    "category": "FRONTIER LLMS",
+    "date": "December 07, 2026",
+    "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-8ef5b94e",
+    "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts",
     "category": "JOBS & CAREERS",
     "date": "December 07, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-9546bbb1",
     "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-8ef5b94e): DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
 - [The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts](https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-6d41553c): An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-37b00d08): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-9546bbb1): Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous
@@ -24,7 +25,6 @@
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-b4bfcde4): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs](https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-f3b1ca15): Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously
 - [Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-cb801a38): Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
-- [AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs](https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-0af0594f): Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
