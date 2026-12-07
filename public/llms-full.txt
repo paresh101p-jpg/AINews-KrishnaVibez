@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts
+URL: https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-4349ac1b
+Published: 2026-12-08T02:01:19.734895+05:30
+Category: JOBS & CAREERS
+
+An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
+
 ## AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs
 URL: https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-b067e08c
 Published: 2026-12-08T01:05:34.308099+05:30
