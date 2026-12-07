@@ -11802,7 +11802,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYR1RZZ3FCUjBXbm1RaTVwWXlkOERRblJjdlk3NjkxLXF3ancxdTdUNEV3YUJZeGtNUENvVllCS29Ld0xRTXNLak1uYXhFQkpTbU5DaFllcGM5OXZhS0V2SHhZWFF5QTg?oc=5",
-    "uploaded_at": "2026-11-30T05:32:38.316715+00:00"
+    "uploaded_at": "2026-11-30T05:32:38.316715+00:00",
+    "used_in_articles": [
+      "ai-job-market-transformation-salaries-displacement-d3947230"
+    ],
+    "last_used_date": "2026-12-07T02:31:08.348622"
   },
   {
     "id": "ain_65ab69aeb384_img1",
