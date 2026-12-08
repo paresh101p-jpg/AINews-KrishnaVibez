@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
+    "category": "ETHICS & SECURITY",
+    "date": "December 08, 2026",
+    "url": "/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-9f16c93a",
+    "excerpt": "Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
     "category": "ROBOTICS",
     "date": "December 08, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-ded4e9c0",
     "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
