@@ -1,5 +1,14 @@
 [
   {
+    "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 08, 2026",
+    "url": "/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-1bba38c8",
+    "excerpt": "Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
     "category": "ETHICS & SECURITY",
     "date": "December 08, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-fc5f387d",
     "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
