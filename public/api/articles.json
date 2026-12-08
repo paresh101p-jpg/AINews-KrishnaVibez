@@ -1,5 +1,14 @@
 [
   {
+    "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
+    "category": "SILICON & GPUS",
+    "date": "December 08, 2026",
+    "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-3d5aca4c",
+    "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
     "category": "ROBOTICS",
     "date": "December 08, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-839b9f36",
     "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
