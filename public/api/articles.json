@@ -1,5 +1,14 @@
 [
   {
+    "title": "The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts",
+    "category": "JOBS & CAREERS",
+    "date": "December 08, 2026",
+    "url": "/articles/ai-job-market-transformation-salaries-displacement-2e0d4277",
+    "excerpt": "An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
     "category": "ROBOTICS",
     "date": "December 08, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-e7da80b0",
     "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
