@@ -27422,7 +27422,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Xd0lnT1B2QWZIZVBYeXhPVFNCOXFXc0l4N2NYWWdEdm9CalRTeG1VckxLNnJSZmZ0R3dQdC1HWHdNaEptcFdmTm8zdnV1bGl3NHUyOEh5LUw3SkpBN2t6VHNXZ1JDRmZvamNtdUsyWHNBR21mQ1E?oc=5",
-    "uploaded_at": "2026-12-04T04:39:23.848994+00:00"
+    "uploaded_at": "2026-12-04T04:39:23.848994+00:00",
+    "used_in_articles": [
+      "ai-job-market-transformation-salaries-displacement-516ab67b"
+    ],
+    "last_used_date": "2026-12-08T21:31:03.586942"
   },
   {
     "id": "ain_07b882bd8693_img2",
