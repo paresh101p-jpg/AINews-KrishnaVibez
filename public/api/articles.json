@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 08, 2026",
+    "url": "/articles/big-tech-200-billion-datacenter-capex-roi-analysis-f3df0998",
+    "excerpt": "Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
     "category": "SILICON & GPUS",
     "date": "December 08, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-8125bf89",
     "excerpt": "Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
