@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
+    "category": "ROBOTICS",
+    "date": "December 09, 2026",
+    "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-c828d0f5",
+    "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
     "category": "SILICON & GPUS",
     "date": "December 09, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-f47730d2",
     "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
