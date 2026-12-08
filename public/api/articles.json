@@ -3,6 +3,15 @@
     "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
     "category": "ROBOTICS",
     "date": "December 08, 2026",
+    "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-c426c526",
+    "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
+    "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
+    "category": "ROBOTICS",
+    "date": "December 08, 2026",
     "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-839b9f36",
     "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-d1bd3ec1",
     "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
