@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-09T12:01:16.720153+05:30 | rolling 48h window | 53 articles -->
+  <!-- Generated 2026-12-09T13:01:20.547876+05:30 | rolling 48h window | 53 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-7951d12b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:01:20+05:30</news:publication_date>
+      <news:title>The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-bc11e05e</loc>
     <news:news>
@@ -779,21 +794,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-5342d2ae</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:01:17+05:30</news:publication_date>
-      <news:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</image:title>
     </image:image>
   </url>
 </urlset>
