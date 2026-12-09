@@ -2002,5 +2002,11 @@
     "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
     "category": "REAL-WORLD IMPACT",
     "created_at": "2026-12-09T23:01:21.674051+05:30"
+  },
+  {
+    "slug": "deepseek-r1-open-weights-reasoning-moe-breakthrough-800c6900",
+    "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-10T00:01:21.856982+05:30"
   }
 ]
