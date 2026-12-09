@@ -1,6 +1,13 @@
 # AINews — Complete Machine-Readable Article Archive
 
 ## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
+URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-9d048d65
+Published: 2026-12-09T09:01:25.100647+05:30
+Category: SILICON & GPUS
+
+Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
+
+## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-31b44fe5
 Published: 2026-12-09T08:01:22.433073+05:30
 Category: SILICON & GPUS
