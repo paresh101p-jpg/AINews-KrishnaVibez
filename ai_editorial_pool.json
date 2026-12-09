@@ -15280,7 +15280,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGVfWVBjSTU0Y3RkSm93MG1EMTRsMGs2MXhENjY1NWNBM0gzVi1UUXJPODRvRFIwVjNBTERReVhDLS1ZR1ZYaDhPdkxBSnVJUFVUeS1nZHhuQU1sVWRaUW1IUTQyMllMOS1HOXpldTFnU0tJWkZiVncyZThDeGhQR3U3dnBza0VYVFg2ZGZieHFEekh3NTcwaXM5WGpES2xH?oc=5",
-    "uploaded_at": "2026-11-30T09:06:24.377486+00:00"
+    "uploaded_at": "2026-11-30T09:06:24.377486+00:00",
+    "used_in_articles": [
+      "india-sovereign-ai-mission-10k-gpu-supercluster-bc11e05e"
+    ],
+    "last_used_date": "2026-12-09T06:30:59.583056"
   },
   {
     "id": "ain_b2a3cf578d8d_img1",
