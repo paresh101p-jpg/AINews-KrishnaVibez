@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security
+URL: https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-0cc23726
+Published: 2026-12-10T14:01:17.794879+05:30
+Category: ETHICS & SECURITY
+
+Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time
+
 ## AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs
 URL: https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-10ddd1a1
 Published: 2026-12-10T13:01:22.784127+05:30

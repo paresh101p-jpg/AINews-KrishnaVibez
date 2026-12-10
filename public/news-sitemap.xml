@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-10T13:01:22.875531+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-10T14:01:17.865503+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-0cc23726</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T14:01:17+05:30</news:publication_date>
+      <news:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-10ddd1a1</loc>
     <news:news>
@@ -749,36 +764,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-42b7584e</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:01:16+05:30</news:publication_date>
-      <news:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-9f16c93a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:45:30+05:30</news:publication_date>
-      <news:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security</image:title>
     </image:image>
   </url>
 </urlset>
