@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts
+URL: https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-80bbda0e
+Published: 2026-12-11T02:01:19.197063+05:30
+Category: JOBS & CAREERS
+
+An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
+
 ## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-8004d805
 Published: 2026-12-11T01:01:20.692320+05:30
