@@ -1,5 +1,14 @@
 [
   {
+    "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
+    "category": "SILICON & GPUS",
+    "date": "December 10, 2026",
+    "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-2040f5fb",
+    "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
     "category": "FRONTIER LLMS",
     "date": "December 10, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-dc9b4cdd",
     "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
