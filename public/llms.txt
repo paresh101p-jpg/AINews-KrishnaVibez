@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-d0e7b82b): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-1af40253): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-f7da4975): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 - [DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-7ef48e7a): DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
@@ -24,7 +25,6 @@
 - [Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-0ddd851e): Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous
 - [Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-05292db6): Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
 - [Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-35a45159): Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
-- [DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-800c6900): DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
