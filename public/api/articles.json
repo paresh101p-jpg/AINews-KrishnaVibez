@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 10, 2026",
+    "url": "/articles/big-tech-200-billion-datacenter-capex-roi-analysis-1af40253",
+    "excerpt": "Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 10, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-15141b4d",
     "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts",
