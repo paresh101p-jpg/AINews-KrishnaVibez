@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
+    "category": "ETHICS & SECURITY",
+    "date": "December 10, 2026",
+    "url": "/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-75eb0801",
+    "excerpt": "Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
     "category": "FRONTIER LLMS",
     "date": "December 10, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-92bce0d4",
     "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
