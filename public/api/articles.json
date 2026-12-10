@@ -1,5 +1,14 @@
 [
   {
+    "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
+    "category": "FRONTIER LLMS",
+    "date": "December 11, 2026",
+    "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-8004d805",
+    "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
     "category": "BUSINESS & FINANCE",
     "date": "December 11, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-583e1873",
     "excerpt": "DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
