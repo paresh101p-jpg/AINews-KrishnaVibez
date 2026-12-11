@@ -1,5 +1,14 @@
 [
   {
+    "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 11, 2026",
+    "url": "/articles/india-sovereign-ai-mission-10k-gpu-supercluster-5dc1e5e5",
+    "excerpt": "India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
     "category": "ETHICS & SECURITY",
     "date": "December 11, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-d9709ae9",
     "excerpt": "Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
