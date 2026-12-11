@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs](https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-d055f96d): Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously
 - [Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-492d79f3): Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-c4704173): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-4e6880a2): Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
@@ -24,7 +25,6 @@
 - [Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-73e695a6): Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous
 - [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-5dc1e5e5): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 - [The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security](https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-82329958): Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time
-- [India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-8ff76709): India accelerates its national sovereignty push with a $1.2 billion public-private compute grid, deploying 10,000+ frontier GPUs to build indigenous Indic
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
