@@ -2314,5 +2314,11 @@
     "title": "DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures",
     "category": "FRONTIER LLMS",
     "created_at": "2026-12-11T23:01:21.830478+05:30"
+  },
+  {
+    "slug": "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-9f228d2e",
+    "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-12T00:01:22.859147+05:30"
   }
 ]
