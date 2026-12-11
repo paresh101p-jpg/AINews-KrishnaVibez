@@ -2230,5 +2230,11 @@
     "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
     "category": "BUSINESS & FINANCE",
     "created_at": "2026-12-11T10:01:21.271956+05:30"
+  },
+  {
+    "slug": "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-4e6880a2",
+    "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-11T10:21:54.560533+05:30"
   }
 ]
