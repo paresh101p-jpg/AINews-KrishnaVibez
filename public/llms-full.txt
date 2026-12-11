@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
+URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-352919e5
+Published: 2026-12-11T20:01:23.704776+05:30
+Category: SILICON & GPUS
+
+Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
+
 ## Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-e35606ed
 Published: 2026-12-11T19:01:19.854375+05:30
