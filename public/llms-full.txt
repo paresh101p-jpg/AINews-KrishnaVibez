@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-73e695a6
+Published: 2026-12-11T08:01:24.809743+05:30
+Category: ROBOTICS
+
+Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous
+
 ## India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute
 URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-5dc1e5e5
 Published: 2026-12-11T07:01:20.808858+05:30
