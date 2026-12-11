@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-0f3befef): Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-4ed9b901): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts](https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-889af2c4): An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
 - [The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts](https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-5bc2986d): An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
@@ -24,7 +25,6 @@
 - [DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-b9230fff): DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
 - [The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue](https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-e96108cf): Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
 - [DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-193e5805): DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
-- [Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-352919e5): Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
