@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts
+URL: https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-5bc2986d
+Published: 2026-12-12T02:28:12.147812+05:30
+Category: JOBS & CAREERS
+
+An in-depth analysis of global tech employment: how enterprise AI orchestration is automating entry-level software roles while sparking record demand for
+
 ## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-b887df9d
 Published: 2026-12-12T02:01:15.574040+05:30
