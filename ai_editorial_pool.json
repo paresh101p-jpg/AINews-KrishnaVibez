@@ -15014,7 +15014,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWUNQZzZpamdjUlNfV200c2RFY0Z3bDE1R2x0d2g5QXMySll4Tk5MMFZTXzNueGhHMFFFT2t3cTU5c3ZCWFgyajRCUEdkc21XOUlHbzd6eVpNTk40d2ZLNXFCVXdsX1RwZ1RqcHg1WDRqTnpkTXZJWHlnSmw1LXBlTnNWQWx2bm9Vb2h0TnlBOGFCby1BYlI0U1NYMlhsbS1qQ1Jfb3B6TTJTeVgwTC1UUmRQSEQxQnF0QjRad2dISmVzYWRScWMwY1lfLXd3YWN10gHQAUFVX3lxTE1ZQ1BnNmlqZ2NSU19XbTRzZEVjRndsMTVHbHR3aDlBczJKWXhOTkwwVlNfM254aEcwUUVPa3dxNTlzdkJYWDJqNEJQR2RzbVc5SUdvN3p5Wk1OTjR3Zks1cUJVd2xfVHBnVGpweDVYNGpOemRNdklYeWdKbDUtcGVOc1ZBbHZub1VvaHROeUE4YUJvLUFiUjRTU1gyWGxtLWpDUl9vcHpNMlN5WDBMLVRSZFBIRDFCcXRCNFp3Z0hKZXNhZFJxYzBjWV8td3dhY3U?oc=5",
-    "uploaded_at": "2026-11-30T05:40:14.499880+00:00"
+    "uploaded_at": "2026-11-30T05:40:14.499880+00:00",
+    "used_in_articles": [
+      "deepseek-r1-open-weights-reasoning-moe-breakthrough-b9230fff"
+    ],
+    "last_used_date": "2026-12-11T17:31:03.393165"
   },
   {
     "id": "ain_9a011d7df633_img2",
