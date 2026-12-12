@@ -15099,7 +15099,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXZjMGlSdkZ5ME95bUtZd1NkU2JmZWN5SGtJS0pxVkRVaGRUWWhRaTBpNEpTcF94eHpvNHZmc0U4bE1yRHg5RU1fbkZvRzlJU3V5N2dJNUpySUY5YndsUmFZYXpsdXoxQXR2NnhCRjV3cWVTdHJXVU9pOGNodE9EMVhOb1BuRmUzU3NvOHhGSkdCWERmRXg4U0gtR2NyYlkzVVNzWnpGY1JMYjE2?oc=5",
-    "uploaded_at": "2026-11-30T05:40:23.594919+00:00"
+    "uploaded_at": "2026-11-30T05:40:23.594919+00:00",
+    "used_in_articles": [
+      "deepseek-r1-open-weights-reasoning-moe-breakthrough-bbe37574"
+    ],
+    "last_used_date": "2026-12-12T11:11:30.271227"
   },
   {
     "id": "ain_f9aea0bef1d5_img2",
