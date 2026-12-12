@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-12T18:01:20.870597+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-12T19:01:16.599782+05:30 | rolling 48h window | 53 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-9b2b2e12</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:01:16+05:30</news:publication_date>
+      <news:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-10k-gpu-supercluster-8516eded</loc>
     <news:news>
