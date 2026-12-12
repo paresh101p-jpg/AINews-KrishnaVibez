@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-31ac4af4
+Published: 2026-12-12T06:01:21.225781+05:30
+Category: REAL-WORLD IMPACT
+
+Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously
+
 ## Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-0f3befef
 Published: 2026-12-12T05:01:20.877364+05:30
