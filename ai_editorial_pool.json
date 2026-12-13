@@ -15829,7 +15829,11 @@
     "cdn_uploaded": true,
     "url_verified": true,
     "news_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTU5iR2cwRHhBa0VwYnQ5VnlQbFJHV2Jwel9JZGdoaGZXZWFYVWFkUVRkOUtETGpQd0FseFQxa3FTaXNfNFRiZWNFWXFwTl9rUUpUWllxbFpvNFBCbGFoWUY4bUUzVFlCWFZBeGZTOTBqbTBMVEpvQ1V5UGpFOVJOeXFUaUJ1SU83c0xvbHA0NGZrNHZUcEt0MnRBei1TUUFOU0VYYjM1cUlwT3VxRGFfQzJyQWFOakRsb3B1SUZn0gHDAUFVX3lxTE0yMF9OSXdBNmhkRTUyVU03TDA2RzNlVkp3UTZza3JFd1VNbXE1TnNadzZGSDg3Zk45NERFRjRLU1UwVnpJbU5OT3o5TFhDY21jU0ZvNGdHaUZNM0lKcFRzNEpyYUx0TTFUZUR3aG5ZWkdRcFJQTXVjTFFsWmxacFkwaXdHZ1JHOVdNTjNCeUlWLU1WVHVDb3lFSnJlcjVGUENfMFpGLW9PTzNKcG9oSzRBVEx3U0lPc3hoVXZkR042MlNHTQ?oc=5",
-    "uploaded_at": "2026-11-30T09:07:38.432317+00:00"
+    "uploaded_at": "2026-11-30T09:07:38.432317+00:00",
+    "used_in_articles": [
+      "deepseek-r1-open-weights-reasoning-moe-breakthrough-d2ae7687"
+    ],
+    "last_used_date": "2026-12-13T04:31:01.318820"
   },
   {
     "id": "ain_eb74acc9f9f9_img2",
