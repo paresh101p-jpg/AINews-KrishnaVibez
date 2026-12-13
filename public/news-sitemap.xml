@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-13T20:01:16.181419+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-13T21:01:12.041389+05:30 | rolling 48h window | 52 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-fb072fa1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:01:11+05:30</news:publication_date>
+      <news:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-2b3c5241</loc>
     <news:news>
@@ -764,21 +779,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-352919e5</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:01:23+05:30</news:publication_date>
-      <news:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters</image:title>
     </image:image>
   </url>
 </urlset>
