@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security
+URL: https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-e2f06198
+Published: 2026-12-13T19:01:17.549475+05:30
+Category: ETHICS & SECURITY
+
+Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time
+
 ## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-e2bc24f7
 Published: 2026-12-13T18:01:12.549823+05:30
