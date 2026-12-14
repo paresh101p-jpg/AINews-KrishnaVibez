@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue
+URL: https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-b620fc7f
+Published: 2026-12-15T02:01:16.283637+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise
+
 ## Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-82e35265
 Published: 2026-12-15T01:01:22.651391+05:30
