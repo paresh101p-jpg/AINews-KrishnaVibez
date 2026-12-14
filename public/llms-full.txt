@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-82e35265
+Published: 2026-12-15T01:01:22.651391+05:30
+Category: ROBOTICS
+
+Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous
+
 ## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-6f915a8e
 Published: 2026-12-15T00:01:21.763804+05:30
