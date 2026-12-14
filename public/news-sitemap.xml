@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-14T05:01:18.835431+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-14T06:01:22.648581+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-89d93303</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:01:22+05:30</news:publication_date>
+      <news:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-462d8e5f</loc>
     <news:news>
@@ -749,36 +764,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-31ac4af4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:01:21+05:30</news:publication_date>
-      <news:title>AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-0f3befef</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:01:20+05:30</news:publication_date>
-      <news:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough</image:title>
     </image:image>
   </url>
 </urlset>
