@@ -26757,9 +26757,10 @@
     "uploaded_at": "2026-12-04T04:39:23.848994+00:00",
     "used_in_articles": [
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-6a3fd5df",
-      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-4e6880a2"
+      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-4e6880a2",
+      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-cf33b4c6"
     ],
-    "last_used_date": "2026-12-11T04:51:36.158872"
+    "last_used_date": "2026-12-16T05:30:52.280332"
   },
   {
     "id": "ain_247befbdb411_img1",
