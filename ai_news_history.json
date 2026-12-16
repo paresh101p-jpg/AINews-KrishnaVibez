@@ -3058,5 +3058,11 @@
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
     "category": "ETHICS & SECURITY",
     "created_at": "2026-12-16T20:01:14.233484+05:30"
+  },
+  {
+    "slug": "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-41c227db",
+    "title": "Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-16T21:01:13.817448+05:30"
   }
 ]
