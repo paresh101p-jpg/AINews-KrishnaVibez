@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security
+URL: https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-966e3d29
+Published: 2026-12-17T08:02:47.498374+05:30
+Category: ETHICS & SECURITY
+
+Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time
+
 ## The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue
 URL: https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-e53c7168
 Published: 2026-12-17T08:01:13.035386+05:30

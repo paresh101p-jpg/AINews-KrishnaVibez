@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
+    "category": "ETHICS & SECURITY",
+    "date": "December 17, 2026",
+    "url": "/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-966e3d29",
+    "excerpt": "Cybersecurity agencies issue urgent warnings as multinational corporations lose tens of millions to autonomous multi-speaker voice cloning and real-time",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue",
     "category": "BUSINESS & FINANCE",
     "date": "December 17, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-b3a80d59",
     "excerpt": "Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "India's $1.2B Sovereign AI Initiative: Deploying 10,000+ GPUs for National Compute",
