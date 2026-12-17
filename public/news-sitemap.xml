@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-17T10:01:11.871100+05:30 | rolling 48h window | 53 articles -->
+  <!-- Generated 2026-12-17T11:01:16.360031+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-dba806b0</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:01:16+05:30</news:publication_date>
+      <news:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-ae9d2c5e</loc>
     <news:news>
@@ -749,51 +764,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-ded058ae</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:01:12+05:30</news:publication_date>
-      <news:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-1375c429</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:44:33+05:30</news:publication_date>
-      <news:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-63c57d6e</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:01:20+05:30</news:publication_date>
-      <news:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</image:title>
     </image:image>
   </url>
 </urlset>
