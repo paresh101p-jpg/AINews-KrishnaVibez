@@ -1,6 +1,13 @@
 # AINews — Complete Machine-Readable Article Archive
 
 ## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-3ddf2e29
+Published: 2026-12-18T22:01:11.733521+05:30
+Category: FRONTIER LLMS
+
+DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
+
+## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-27ff373c
 Published: 2026-12-18T21:18:33.620160+05:30
 Category: FRONTIER LLMS
