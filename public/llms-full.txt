@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-b35da162
+Published: 2026-12-18T20:01:18.944053+05:30
+Category: FRONTIER LLMS
+
+DeepSeek R1 proves pure reinforcement learning can unlock frontier-grade reasoning without supervised fine-tuning, shaking the closed-source AI monopoly.
+
 ## The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security
 URL: https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-1e9d9798
 Published: 2026-12-18T19:01:15.186889+05:30
