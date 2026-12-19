@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Industrial Trials: Factory Robotics Breakthrough",
+    "category": "ROBOTICS",
+    "date": "December 19, 2026",
+    "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-f1011f4d",
+    "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
     "category": "REAL-WORLD IMPACT",
     "date": "December 19, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-trials-automotive-assembly-8f8ce595",
     "excerpt": "Tesla deploys Optimus Gen 3 humanoids into live Fremont assembly lines, demonstrating autonomous end-to-end neural battery cell sorting and dexterous",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
