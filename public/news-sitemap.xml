@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-20T17:01:22.285725+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-20T18:01:14.570663+05:30 | rolling 48h window | 58 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-e7ec515b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:01:14+05:30</news:publication_date>
+      <news:title>AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures-acbe94fb</loc>
     <news:news>
@@ -849,21 +864,6 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-18T18:01:18+05:30</news:publication_date>
-      <news:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/big-tech-200-billion-datacenter-capex-roi-analysis-c129d453</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T17:01:27+05:30</news:publication_date>
       <news:title>The $200 Billion Datacenter Capex Dilemma: Wall Street Demands Enterprise AI Revenue</news:title>
     </news:news>
     <image:image>
