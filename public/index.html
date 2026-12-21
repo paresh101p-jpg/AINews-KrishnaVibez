@@ -13,7 +13,6 @@
   <!-- Preconnect & Resource Hints for Ultra-Fast Core Web Vitals -->
   <link rel="preconnect" href="https://files.catbox.moe" crossorigin>
   <link rel="dns-prefetch" href="https://files.catbox.moe">
-  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
   <link rel="preload" as="image" href="https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.webp" fetchpriority="high">
 
@@ -50,9 +49,6 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/favicon.png">
 
-  <!-- Google AdSense -->
-  <meta name="google-adsense-account" content="ca-pub-4064462736581300">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4064462736581300" crossorigin="anonymous"></script>
 
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P90FT6R4HQ"></script>
@@ -17172,5 +17168,53 @@
   </footer>
 
   <script src="js/search.js?v=5.0"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("img").forEach((img) => {
+    const fix = () => { if (!img.dataset.fb) { img.dataset.fb = "1"; img.src = "/assets/images/og-default.jpg"; } };
+    if (img.complete && img.naturalWidth === 0) fix();
+    img.addEventListener("error", fix);
+  });
+  const seen = new Set();
+  document.querySelectorAll("article, .news-card, .article-card, .card").forEach((card) => {
+    const link = card.querySelector("a[href*='articles/'], a[href]");
+    const title = (card.querySelector("h2, h3, .title")?.textContent || "").trim().toLowerCase();
+    const key = link ? link.getAttribute("href") : title;
+    if (key && seen.has(key)) card.style.display = "none";
+    else if (key) seen.add(key);
+  });
+  setTimeout(() => {
+    const cards = Array.from(document.querySelectorAll("article, .news-card, .article-card, .card")).filter((c) => c.style.display !== "none").slice(5);
+    const perPage = 12;
+    const totalPages = Math.ceil(cards.length / perPage);
+    if (totalPages > 1) {
+      const nav = document.createElement("div");
+      nav.style.cssText = "display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px auto;max-width:900px;";
+      const footer = document.querySelector("footer");
+      if (footer && footer.parentNode) footer.parentNode.insertBefore(nav, footer);
+      else cards[0].parentElement.parentElement.appendChild(nav);
+      const showPage = (p) => {
+        cards.forEach((c, i) => { c.style.display = (i >= (p - 1) * perPage && i < p * perPage) ? "" : "none"; });
+        nav.querySelectorAll("button").forEach((b, idx) => {
+          const active = idx + 1 === p;
+          b.style.background = active ? "#38bdf8" : "#1e293b";
+          b.style.color = active ? "#0f172a" : "#f8fafc";
+        });
+      };
+      for (let i = 1; i <= totalPages; i++) {
+        const b = document.createElement("button");
+        b.textContent = i;
+        b.style.cssText = "padding:8px 14px;border-radius:8px;border:1px solid #334155;font-weight:700;cursor:pointer;";
+        b.onclick = () => { showPage(i); window.scrollTo({ top: 300, behavior: "smooth" }); };
+        nav.appendChild(b);
+      }
+      showPage(1);
+    }
+  }, 1200);
+});
+</script>
+<div style="text-align:center;padding:12px 0;font-size:0.82rem;color:#94a3b8;">
+  ⚡ Free AI &amp; Dev Tools: <a href="https://toolsmaya.com/" target="_blank" rel="noopener" style="color:#38bdf8;font-weight:600;text-decoration:none;">ToolsMaya.com</a>
+</div>
 </body>
 </html>
