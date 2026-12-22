@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-20b83382
+Published: 2026-12-22T13:01:17.829023+05:30
+Category: REAL-WORLD IMPACT
+
+Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously
+
 ## DeepSeek R1 and the Rise of Open-Weights Reasoning Architectures
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-reasoning-moe-breakthrough-681cf77d
 Published: 2026-12-22T12:01:11.603438+05:30
