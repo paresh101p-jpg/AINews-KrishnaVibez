@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-biomedical-breakthrough-novel-cancer-therapeutics-13866362
+Published: 2026-12-24T04:30:13.297086+05:30
+Category: REAL-WORLD IMPACT
+
+Biopharmaceutical researchers achieve landmark breakthrough using Google DeepMind's AlphaFold 3 to synthesize target-specific antibodies for previously
+
 ## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-6b27c430
 Published: 2026-12-24T04:01:12.870777+05:30
