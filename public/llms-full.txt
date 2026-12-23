@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Cerebras CS-3 Clusters: Wafer-Scale Engines Challenge Traditional GPU Clusters
+URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-6b27c430
+Published: 2026-12-24T04:01:12.870777+05:30
+Category: SILICON & GPUS
+
+Cerebras Systems scales its CS-3 Wafer-Scale Engine clusters, achieving unprecedented 2,000+ tokens-per-second inference and unified 4-Trillion transistor
+
 ## The 2026 AI Job Market Reality: $500K Roles Surge as Junior Tech Hiring Contracts
 URL: https://ainews.krishnavibez.in/articles/ai-job-market-transformation-salaries-displacement-602a5885
 Published: 2026-12-24T03:01:13.358984+05:30
