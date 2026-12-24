@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-24T13:00:58.247640+05:30 | rolling 48h window | 2 articles -->
+  <!-- Generated 2026-12-24T14:01:02.511098+05:30 | rolling 48h window | 3 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-alphafold-protein-structures-antibiotic-discovery-revolution</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:01:02+05:30</news:publication_date>
+      <news:title>How AI Structural Biology Is Unlocking Novel Antibiotics and Curing Disease</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>How AI Structural Biology Is Unlocking Novel Antibiotics and Curing Disease</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/uae-mgx-saudi-humain-gigawatt-datacenter-ai-sovereignty</loc>
     <news:news>

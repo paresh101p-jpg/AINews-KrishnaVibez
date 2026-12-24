@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## How AI Structural Biology Is Unlocking Novel Antibiotics and Curing Disease
+URL: https://ainews.krishnavibez.in/articles/ai-driven-alphafold-protein-structures-antibiotic-discovery-revolution
+Published: 2026-12-24T14:01:02.468900+05:30
+Category: REAL-WORLD IMPACT
+
+Explore how advanced AI structural models like AlphaFold are revolutionizing medicine, discovering novel antibiotics, and transforming human healthcare.
+
 ## Middle East Superclusters: Inside the Gulf's Gigawatt AI Infrastructure Rush
 URL: https://ainews.krishnavibez.in/articles/uae-mgx-saudi-humain-gigawatt-datacenter-ai-sovereignty
 Published: 2026-12-24T13:00:58.204800+05:30
