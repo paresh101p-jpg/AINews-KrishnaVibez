@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Robotics Accelerates",
+    "category": "ROBOTICS",
+    "date": "December 25, 2026",
+    "url": "/articles/tesla-optimus-gen-3-factory-deployment-humanoid-robotics-surge",
+    "excerpt": "Tesla deploys Optimus Gen 3 on active factory lines, marking a major milestone for industrial humanoid robots and physical embodied AI automation.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Deepfake Heist Wave: How AI Scams and Autonomous Shields Fight for Control",
     "category": "ETHICS & SECURITY",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/india-ai-mission-gpu-clusters-sovereign-computing",
     "excerpt": "India accelerates its $1.2B Sovereign AI Mission, deploying massive public-private 10,000+ GPU clusters to power domestic Indic LLM ecosystems and",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In",
