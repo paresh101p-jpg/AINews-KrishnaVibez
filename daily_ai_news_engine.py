@@ -204,20 +204,30 @@ def generate_and_upload_catbox_banner(title, category, slug, content="", image_i
     return CATEGORY_IMAGES_MAP.get(category.upper(), DEFAULT_TECH_HERO_IMAGE)
 
 def call_gemini(prompt):
-    client = genai.Client(api_key=GEMINI_API_KEY)
     models = [
-        "gemini-3.1-flash-lite",
         "gemini-3.5-flash-lite",
         "gemini-3.5-flash",
-        "gemini-3.8-flash"
+        "gemini-3.1-flash-lite",
+        "gemini-2.5-flash"
     ]
     last_err = None
     for m in models:
         for attempt in range(2):
             try:
-                res = client.models.generate_content(model=m, contents=prompt)
-                if res and res.text:
-                    return res.text.strip()
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+                payload = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
+                req = urllib.request.Request(
+                    url,
+                    data=payload,
+                    headers={"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY},
+                    method="POST"
+                )
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                text = "".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
+                if text:
+                    return text
             except Exception as e:
                 last_err = e
                 err_str = str(e)[:100].replace('\n', ' ')
