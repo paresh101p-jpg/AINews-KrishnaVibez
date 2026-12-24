@@ -1,5 +1,14 @@
 [
   {
+    "title": "DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks",
+    "category": "FRONTIER LLMS",
+    "date": "December 25, 2026",
+    "url": "/articles/deepseek-r1-open-weights-shockwave-redefines-reasoning-benchmarks",
+    "excerpt": "Explore how the DeepSeek-R1 open-weights release shatters traditional reasoning benchmarks and challenges closed-source market dominance.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 & TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions",
     "category": "SILICON & GPUS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/xai-grok-3-colossus-cluster-frontier-reasoning-breakthrough",
     "excerpt": "Elon Musk's xAI launches Grok 3, trained on the massive 100k H100 Colossus cluster, delivering state-of-the-art frontier reasoning and benchmark scores.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Robotics Accelerates",

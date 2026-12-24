@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-reasoning-benchmarks): Explore how the DeepSeek-R1 open-weights release shatters traditional reasoning benchmarks and challenges closed-source market dominance.
 - [Cerebras CS-3 & TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions](https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-power-crisis): Explore the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node ramp, and SMR nuclear power integrations solving the massive datacenter energy crisis.
 - [Context Engineers Command $550k Salaries As LLM Integration Rewrites Tech Labor](https://ainews.krishnavibez.in/articles/context-engineers-command-half-million-salaries-as-llm-architecture-shifts): Discover how emerging Context Engineer and AI Safety roles command $550k salaries while junior developers face an unprecedented enterprise job market
 - [xAI Unveils Grok 3 Trained on Massive Colossus Cluster to Rival Elite Labs](https://ainews.krishnavibez.in/articles/xai-grok-3-colossus-cluster-frontier-reasoning-breakthrough): Elon Musk's xAI launches Grok 3, trained on the massive 100k H100 Colossus cluster, delivering state-of-the-art frontier reasoning and benchmark scores.
@@ -24,7 +25,6 @@
 - [IndiaAI Deploys Sovereign 10,000+ GPU Supercomputing Clusters for Indic Models](https://ainews.krishnavibez.in/articles/india-ai-mission-gpu-clusters-sovereign-computing): India accelerates its $1.2B Sovereign AI Mission, deploying massive public-private 10,000+ GPU clusters to power domestic Indic LLM ecosystems and
 - [SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In](https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-capital-surge-into-nextgen-frontier-ai): SoftBank spearheads a $40 billion capital injection into next-gen frontier AI developers, driving unprecedented valuation metrics across global markets.
 - [Context Engineers Command $550k Salaries as Enterprises Ditch Basic Prompts](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-supersede-prompt-writers-in-job-market): Discover how enterprise demand for specialized context engineers is surging past $550,000 salaries as traditional junior software roles undergo rapid
-- [TSMC 2nm N2 Node Ramp and High-NA EUV Power Next-Gen Silicon](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv): Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV integration, and advanced CoWoS 3D packaging powering the next wave of high-performance
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

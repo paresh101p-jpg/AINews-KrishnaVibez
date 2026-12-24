@@ -4438,5 +4438,11 @@
     "title": "Cerebras CS-3 & TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions",
     "category": "SILICON & GPUS",
     "created_at": "2026-12-25T03:00:52.473530+05:30"
+  },
+  {
+    "slug": "deepseek-r1-open-weights-shockwave-redefines-reasoning-benchmarks",
+    "title": "DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-25T04:01:07.600474+05:30"
   }
 ]
