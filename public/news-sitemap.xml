@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-24T17:01:01.346079+05:30 | rolling 48h window | 6 articles -->
+  <!-- Generated 2026-12-24T18:01:13.859158+05:30 | rolling 48h window | 7 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/figure-02-humanoid-fleet-bmw-manufacturing-deployment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:01:13+05:30</news:publication_date>
+      <news:title>Figure 02 Humanoids Deploy for Full-Scale BMW Factory Assembly Lines</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Figure 02 Humanoids Deploy for Full-Scale BMW Factory Assembly Lines</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt5-preview-frontier-llm-breakthrough</loc>
     <news:news>

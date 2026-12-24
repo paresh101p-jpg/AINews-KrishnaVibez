@@ -1,5 +1,14 @@
 [
   {
+    "title": "Figure 02 Humanoids Deploy for Full-Scale BMW Factory Assembly Lines",
+    "category": "ROBOTICS",
+    "date": "December 24, 2026",
+    "url": "/articles/figure-02-humanoid-fleet-bmw-manufacturing-deployment",
+    "excerpt": "Figure 02 humanoid robots hit BMW manufacturing floors, running autonomous assembly tasks with advanced vision-language-action models and electric",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "OpenAI Unveils o3 Reasoning and GPT-5 Preview in Massive Frontier AI Shift",
     "category": "FRONTIER LLMS",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline",
     "excerpt": "Investigating the surge in hyper-targeted voice clone fraud alongside breakthrough autonomous AI defenses securing critical enterprise networks.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "How AI Structural Biology Is Unlocking Novel Antibiotics and Curing Disease",

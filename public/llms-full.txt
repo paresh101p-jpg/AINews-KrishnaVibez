@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Figure 02 Humanoids Deploy for Full-Scale BMW Factory Assembly Lines
+URL: https://ainews.krishnavibez.in/articles/figure-02-humanoid-fleet-bmw-manufacturing-deployment
+Published: 2026-12-24T18:01:13.815345+05:30
+Category: ROBOTICS
+
+Figure 02 humanoid robots hit BMW manufacturing floors, running autonomous assembly tasks with advanced vision-language-action models and electric
+
 ## OpenAI Unveils o3 Reasoning and GPT-5 Preview in Massive Frontier AI Shift
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt5-preview-frontier-llm-breakthrough
 Published: 2026-12-24T17:01:01.292151+05:30
