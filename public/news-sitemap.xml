@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-25T00:17:18.211769+05:30 | rolling 48h window | 14 articles -->
+  <!-- Generated 2026-12-25T01:00:53.065595+05:30 | rolling 48h window | 15 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/xai-grok-3-colossus-cluster-frontier-reasoning-breakthrough</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:00:53+05:30</news:publication_date>
+      <news:title>xAI Unveils Grok 3 Trained on Massive Colossus Cluster to Rival Elite Labs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>xAI Unveils Grok 3 Trained on Massive Colossus Cluster to Rival Elite Labs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-factory-deployment-humanoid-robotics-surge</loc>
     <news:news>

@@ -1,5 +1,14 @@
 [
   {
+    "title": "xAI Unveils Grok 3 Trained on Massive Colossus Cluster to Rival Elite Labs",
+    "category": "FRONTIER LLMS",
+    "date": "December 25, 2026",
+    "url": "/articles/xai-grok-3-colossus-cluster-frontier-reasoning-breakthrough",
+    "excerpt": "Elon Musk's xAI launches Grok 3, trained on the massive 100k H100 Colossus cluster, delivering state-of-the-art frontier reasoning and benchmark scores.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Robotics Accelerates",
     "category": "ROBOTICS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-3-structural-biology-revolutionizing-antibiotic-discovery",
     "excerpt": "Discover how advanced structural biology models are predicting protein interactions, discovering novel antibiotics, and transforming modern healthcare.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "IndiaAI Deploys Sovereign 10,000+ GPU Supercomputing Clusters for Indic Models",
