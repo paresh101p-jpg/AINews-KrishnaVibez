@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads $40B Capital Surge to Fund Next-Gen AI Datacenter Infrastructure
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-capital-surge-in-frontier-ai-infra
+Published: 2026-12-25T04:58:46.387314+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank spearheads a monumental $40 billion financing round targeting global datacenter compute capacity, challenging cloud capex paradigms.
+
 ## DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-reasoning-benchmarks
 Published: 2026-12-25T04:01:06.130646+05:30

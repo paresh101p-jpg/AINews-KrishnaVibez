@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads $40B Capital Surge to Fund Next-Gen AI Datacenter Infrastructure",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 25, 2026",
+    "url": "/articles/softbank-vision-fund-leads-massive-capital-surge-in-frontier-ai-infra",
+    "excerpt": "SoftBank spearheads a monumental $40 billion financing round targeting global datacenter compute capacity, challenging cloud capex paradigms.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks",
     "category": "FRONTIER LLMS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/context-engineers-command-half-million-salaries-as-llm-architecture-shifts",
     "excerpt": "Discover how emerging Context Engineer and AI Safety roles command $550k salaries while junior developers face an unprecedented enterprise job market",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "xAI Unveils Grok 3 Trained on Massive Colossus Cluster to Rival Elite Labs",
