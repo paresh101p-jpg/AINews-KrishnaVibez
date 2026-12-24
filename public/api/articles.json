@@ -1,5 +1,14 @@
 [
   {
+    "title": "Cerebras CS-3 & TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions",
+    "category": "SILICON & GPUS",
+    "date": "December 25, 2026",
+    "url": "/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-power-crisis",
+    "excerpt": "Explore the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node ramp, and SMR nuclear power integrations solving the massive datacenter energy crisis.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Context Engineers Command $550k Salaries As LLM Integration Rewrites Tech Labor",
     "category": "JOBS & CAREERS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-factory-deployment-humanoid-robotics-surge",
     "excerpt": "Tesla deploys Optimus Gen 3 on active factory lines, marking a major milestone for industrial humanoid robots and physical embodied AI automation.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Deepfake Heist Wave: How AI Scams and Autonomous Shields Fight for Control",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Cerebras CS-3 & TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions
+URL: https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-power-crisis
+Published: 2026-12-25T03:00:51.087197+05:30
+Category: SILICON & GPUS
+
+Explore the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node ramp, and SMR nuclear power integrations solving the massive datacenter energy crisis.
+
 ## Context Engineers Command $550k Salaries As LLM Integration Rewrites Tech Labor
 URL: https://ainews.krishnavibez.in/articles/context-engineers-command-half-million-salaries-as-llm-architecture-shifts
 Published: 2026-12-25T02:01:07.372127+05:30
