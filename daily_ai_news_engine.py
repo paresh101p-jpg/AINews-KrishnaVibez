@@ -469,11 +469,8 @@ Output ONLY a valid JSON object with this exact structure:
             print(f"   [Fallback Selected] Generic emergency topic: {chosen['title']}")
             return chosen
 
-        least_recent = random.choice(EMERGENCY_AI_NEWS_TOPIC_POOL)
-        chosen = dict(least_recent)
-        chosen["slug"] = f"{chosen['slug']}-{uuid.uuid4().hex[:8]}"
-        print(f"   [Fallback Selected] Fresh rotating topic: {chosen['title']}")
-        return chosen
+        print("   [Skip] All emergency topics already published — zero-duplicate policy active.")
+        sys.exit(0)
 
 def generate_fallback_article_body(topic_meta):
     """
