@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Deepfake Heist Wave: How AI Scams and Autonomous Shields Fight for Control
+URL: https://ainews.krishnavibez.in/articles/ai-deepfake-video-conferencing-fraud-autonomous-cyber-defense
+Published: 2026-12-25T00:00:59.820118+05:30
+Category: ETHICS & SECURITY
+
+Explore the surging threat of multimillion-dollar CEO deepfake scams, voice clone banking fraud, and how autonomous AI cyber defense shields power grids.
+
 ## AlphaFold 3 Breakthrough: AI Accelerates Novel Antibiotic Discovery Worldwide
 URL: https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizing-antibiotic-discovery
 Published: 2026-12-24T23:01:44.998636+05:30

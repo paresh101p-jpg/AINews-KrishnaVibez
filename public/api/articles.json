@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Deepfake Heist Wave: How AI Scams and Autonomous Shields Fight for Control",
+    "category": "ETHICS & SECURITY",
+    "date": "December 25, 2026",
+    "url": "/articles/ai-deepfake-video-conferencing-fraud-autonomous-cyber-defense",
+    "excerpt": "Explore the surging threat of multimillion-dollar CEO deepfake scams, voice clone banking fraud, and how autonomous AI cyber defense shields power grids.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AlphaFold 3 Breakthrough: AI Accelerates Novel Antibiotic Discovery Worldwide",
     "category": "REAL-WORLD IMPACT",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-leads-massive-capital-surge-into-nextgen-frontier-ai",
     "excerpt": "SoftBank spearheads a $40 billion capital injection into next-gen frontier AI developers, driving unprecedented valuation metrics across global markets.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Context Engineers Command $550k Salaries as Enterprises Ditch Basic Prompts",
