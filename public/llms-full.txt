@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning and GPT-5 Preview in Massive Frontier AI Shift
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt5-preview-frontier-llm-breakthrough
+Published: 2026-12-24T17:01:01.292151+05:30
+Category: FRONTIER LLMS
+
+OpenAI shatters benchmarks with the o3 reasoning model and GPT-5 preview, redefining test-time compute scaling, coding, and complex math capabilities.
+
 ## Inside Nvidia's Blackwell GB200 NVL72 Superclusters and the 2nm Power Wall
 URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-and-tsmc-2nm-n2-node-power-crisis
 Published: 2026-12-24T16:03:31.067923+05:30
