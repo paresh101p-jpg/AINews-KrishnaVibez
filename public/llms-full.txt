@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Big Tech's $220B AI Capex Faces Wall Street ROI Scrutiny Amid Margin Squeezes
+URL: https://ainews.krishnavibez.in/articles/big-tech-220-billion-capex-surge-wall-street-roi-scrutiny
+Published: 2026-12-24T12:05:03.420866+05:30
+Category: BUSINESS & FINANCE
+
+Institutional investors demand clear enterprise ROI as hyperscalers pour over $220B into datacenters, cloud infrastructure, and next-gen silicon compute.
+
 ## The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security
 URL: https://ainews.krishnavibez.in/articles/deepfake-ceo-voice-cloning-financial-fraud-countermeasures
 Published: 2026-12-04T23:01:16.776465+05:30

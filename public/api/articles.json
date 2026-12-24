@@ -1,5 +1,14 @@
 [
   {
+    "title": "Big Tech's $220B AI Capex Faces Wall Street ROI Scrutiny Amid Margin Squeezes",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 24, 2026",
+    "url": "/articles/big-tech-220-billion-capex-surge-wall-street-roi-scrutiny",
+    "excerpt": "Institutional investors demand clear enterprise ROI as hyperscalers pour over $220B into datacenters, cloud infrastructure, and next-gen silicon compute.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
     "category": "ETHICS & SECURITY",
     "date": "December 04, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/big-tech-200-billion-datacenter-capex-roi-analysis",
     "excerpt": "Wall Street analysts scrutinize Microsoft, Alphabet, Meta, and Amazon as datacenter capital expenditures top $200 billion without proportional enterprise",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AlphaFold 3 in the Clinic: How AI-Designed Proteins Are Fast-Tracking Oncology Drugs",
