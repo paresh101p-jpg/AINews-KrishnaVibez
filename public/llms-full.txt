@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-capital-surge-into-nextgen-frontier-ai
+Published: 2026-12-24T21:00:57.428001+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank spearheads a $40 billion capital injection into next-gen frontier AI developers, driving unprecedented valuation metrics across global markets.
+
 ## Context Engineers Command $550k Salaries as Enterprises Ditch Basic Prompts
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-supersede-prompt-writers-in-job-market
 Published: 2026-12-24T20:01:04.851038+05:30

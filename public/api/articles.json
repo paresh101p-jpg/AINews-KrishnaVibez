@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 24, 2026",
+    "url": "/articles/softbank-vision-fund-leads-massive-capital-surge-into-nextgen-frontier-ai",
+    "excerpt": "SoftBank spearheads a $40 billion capital injection into next-gen frontier AI developers, driving unprecedented valuation metrics across global markets.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Context Engineers Command $550k Salaries as Enterprises Ditch Basic Prompts",
     "category": "JOBS & CAREERS",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/figure-02-humanoid-fleet-bmw-manufacturing-deployment",
     "excerpt": "Figure 02 humanoid robots hit BMW manufacturing floors, running autonomous assembly tasks with advanced vision-language-action models and electric",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning and GPT-5 Preview in Massive Frontier AI Shift",

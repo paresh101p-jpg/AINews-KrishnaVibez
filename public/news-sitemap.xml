@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-24T20:01:04.905453+05:30 | rolling 48h window | 9 articles -->
+  <!-- Generated 2026-12-24T21:00:57.472772+05:30 | rolling 48h window | 10 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-capital-surge-into-nextgen-frontier-ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:00:57+05:30</news:publication_date>
+      <news:title>SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-supersede-prompt-writers-in-job-market</loc>
     <news:news>
