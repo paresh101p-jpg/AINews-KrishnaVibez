@@ -1,5 +1,14 @@
 [
   {
+    "title": "Context Engineers Command $550k Salaries as Enterprises Ditch Basic Prompts",
+    "category": "JOBS & CAREERS",
+    "date": "December 24, 2026",
+    "url": "/articles/six-figure-context-engineers-supersede-prompt-writers-in-job-market",
+    "excerpt": "Discover how enterprise demand for specialized context engineers is surging past $550,000 salaries as traditional junior software roles undergo rapid",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node Ramp and High-NA EUV Power Next-Gen Silicon",
     "category": "SILICON & GPUS",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-and-gpt5-preview-frontier-llm-breakthrough",
     "excerpt": "OpenAI shatters benchmarks with the o3 reasoning model and GPT-5 preview, redefining test-time compute scaling, coding, and complex math capabilities.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Inside Nvidia's Blackwell GB200 NVL72 Superclusters and the 2nm Power Wall",

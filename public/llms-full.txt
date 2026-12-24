@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Context Engineers Command $550k Salaries as Enterprises Ditch Basic Prompts
+URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-supersede-prompt-writers-in-job-market
+Published: 2026-12-24T20:01:04.851038+05:30
+Category: JOBS & CAREERS
+
+Discover how enterprise demand for specialized context engineers is surging past $550,000 salaries as traditional junior software roles undergo rapid
+
 ## TSMC 2nm N2 Node Ramp and High-NA EUV Power Next-Gen Silicon
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv
 Published: 2026-12-24T19:00:55.765854+05:30
