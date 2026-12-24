@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-24T15:01:58.853942+05:30 | rolling 48h window | 4 articles -->
+  <!-- Generated 2026-12-24T16:03:31.101889+05:30 | rolling 48h window | 5 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-and-tsmc-2nm-n2-node-power-crisis</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T16:03:31+05:30</news:publication_date>
+      <news:title>Inside Nvidia&#x27;s Blackwell GB200 NVL72 Superclusters and the 2nm Power Wall</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>Inside Nvidia&#x27;s Blackwell GB200 NVL72 Superclusters and the 2nm Power Wall</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline</loc>
     <news:news>

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Inside Nvidia's Blackwell GB200 NVL72 Superclusters and the 2nm Power Wall
+URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-and-tsmc-2nm-n2-node-power-crisis
+Published: 2026-12-24T16:03:31.067923+05:30
+Category: SILICON & GPUS
+
+Explore Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters, TSMC's 2nm N2 node ramp, and the multi-gigawatt nuclear SMR datacenter power crunch.
+
 ## The AI Security Paradox: Voice Cloning Scams Meet Autonomous Cyber Shields
 URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline
 Published: 2026-12-24T15:01:58.826676+05:30
