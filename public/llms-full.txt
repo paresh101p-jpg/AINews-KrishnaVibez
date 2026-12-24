@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Middle East Superclusters: Inside the Gulf's Gigawatt AI Infrastructure Rush
+URL: https://ainews.krishnavibez.in/articles/uae-mgx-saudi-humain-gigawatt-datacenter-ai-sovereignty
+Published: 2026-12-24T13:00:58.204800+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore how sovereign wealth funds in the UAE and Saudi Arabia are investing tens of billions to build massive gigawatt-scale AI datacenters and chips.
+
 ## Big Tech's $220B AI Capex Faces Wall Street ROI Scrutiny Amid Margin Squeezes
 URL: https://ainews.krishnavibez.in/articles/big-tech-220-billion-capex-surge-wall-street-roi-scrutiny
 Published: 2026-12-24T12:05:03.420866+05:30

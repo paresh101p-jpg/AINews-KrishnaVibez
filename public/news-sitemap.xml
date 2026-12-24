@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-24T12:05:03.460909+05:30 | rolling 48h window | 1 articles -->
+  <!-- Generated 2026-12-24T13:00:58.247640+05:30 | rolling 48h window | 2 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/uae-mgx-saudi-humain-gigawatt-datacenter-ai-sovereignty</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:00:58+05:30</news:publication_date>
+      <news:title>Middle East Superclusters: Inside the Gulf&#x27;s Gigawatt AI Infrastructure Rush</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Middle East Superclusters: Inside the Gulf&#x27;s Gigawatt AI Infrastructure Rush</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/big-tech-220-billion-capex-surge-wall-street-roi-scrutiny</loc>
     <news:news>
