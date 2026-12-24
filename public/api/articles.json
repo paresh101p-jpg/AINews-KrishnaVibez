@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node Ramp and High-NA EUV Power Next-Gen Silicon",
+    "category": "SILICON & GPUS",
+    "date": "December 24, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv",
+    "excerpt": "Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV integration, and advanced CoWoS 3D packaging powering the next wave of high-performance",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Figure 02 Humanoids Deploy for Full-Scale BMW Factory Assembly Lines",
     "category": "ROBOTICS",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/nvidia-blackwell-gb200-nvl72-and-tsmc-2nm-n2-node-power-crisis",
     "excerpt": "Explore Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters, TSMC's 2nm N2 node ramp, and the multi-gigawatt nuclear SMR datacenter power crunch.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "The AI Security Paradox: Voice Cloning Scams Meet Autonomous Cyber Shields",
