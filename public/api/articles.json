@@ -1,5 +1,14 @@
 [
   {
+    "title": "IndiaAI Deploys Sovereign 10,000+ GPU Supercomputing Clusters for Indic Models",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 24, 2026",
+    "url": "/articles/india-ai-mission-gpu-clusters-sovereign-computing",
+    "excerpt": "India accelerates its $1.2B Sovereign AI Mission, deploying massive public-private 10,000+ GPU clusters to power domestic Indic LLM ecosystems and",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In",
     "category": "BUSINESS & FINANCE",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv",
     "excerpt": "Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV integration, and advanced CoWoS 3D packaging powering the next wave of high-performance",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Figure 02 Humanoids Deploy for Full-Scale BMW Factory Assembly Lines",

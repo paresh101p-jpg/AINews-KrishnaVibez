@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## IndiaAI Deploys Sovereign 10,000+ GPU Supercomputing Clusters for Indic Models
+URL: https://ainews.krishnavibez.in/articles/india-ai-mission-gpu-clusters-sovereign-computing
+Published: 2026-12-24T22:00:55.795814+05:30
+Category: WORLD & GEOPOLITICS
+
+India accelerates its $1.2B Sovereign AI Mission, deploying massive public-private 10,000+ GPU clusters to power domestic Indic LLM ecosystems and
+
 ## SoftBank Leads $40B Frontier AI Funding Surge as Sovereign Capital Pours In
 URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-capital-surge-into-nextgen-frontier-ai
 Published: 2026-12-24T21:00:57.428001+05:30
