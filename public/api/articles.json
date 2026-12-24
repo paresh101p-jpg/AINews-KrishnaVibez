@@ -1,5 +1,14 @@
 [
   {
+    "title": "IndiaAI Deploying 10,000 GPU Clusters to Drive Sovereign LLMs",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 25, 2026",
+    "url": "/articles/india-sovereign-ai-mission-gpu-clusters-indic-llms",
+    "excerpt": "India accelerates its $1.2B sovereign AI mission by rolling out public-private 10,000+ GPU supercomputing clusters to power localized Indic LLMs.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "SoftBank Leads $40B Capital Surge to Fund Next-Gen AI Datacenter Infrastructure",
     "category": "BUSINESS & FINANCE",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-power-crisis",
     "excerpt": "Explore the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node ramp, and SMR nuclear power integrations solving the massive datacenter energy crisis.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Context Engineers Command $550k Salaries As LLM Integration Rewrites Tech Labor",
