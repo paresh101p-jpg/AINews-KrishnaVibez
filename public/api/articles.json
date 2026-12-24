@@ -1,5 +1,14 @@
 [
   {
+    "title": "The AI Security Paradox: Voice Cloning Scams Meet Autonomous Cyber Shields",
+    "category": "ETHICS & SECURITY",
+    "date": "December 24, 2026",
+    "url": "/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline",
+    "excerpt": "Investigating the surge in hyper-targeted voice clone fraud alongside breakthrough autonomous AI defenses securing critical enterprise networks.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "How AI Structural Biology Is Unlocking Novel Antibiotics and Curing Disease",
     "category": "REAL-WORLD IMPACT",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/big-tech-220-billion-capex-surge-wall-street-roi-scrutiny",
     "excerpt": "Institutional investors demand clear enterprise ROI as hyperscalers pour over $220B into datacenters, cloud infrastructure, and next-gen silicon compute.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "The Multi-Million Dollar AI Heist: How Deepfake Voice Clones Bypass Bank Security",
