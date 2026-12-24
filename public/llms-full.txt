@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AlphaFold 3 Breakthrough: AI Accelerates Novel Antibiotic Discovery Worldwide
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizing-antibiotic-discovery
+Published: 2026-12-24T23:01:44.998636+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced structural biology models are predicting protein interactions, discovering novel antibiotics, and transforming modern healthcare.
+
 ## IndiaAI Deploys Sovereign 10,000+ GPU Supercomputing Clusters for Indic Models
 URL: https://ainews.krishnavibez.in/articles/india-ai-mission-gpu-clusters-sovereign-computing
 Published: 2026-12-24T22:00:55.795814+05:30

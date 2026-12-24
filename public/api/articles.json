@@ -1,5 +1,14 @@
 [
   {
+    "title": "AlphaFold 3 Breakthrough: AI Accelerates Novel Antibiotic Discovery Worldwide",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 24, 2026",
+    "url": "/articles/alphafold-3-structural-biology-revolutionizing-antibiotic-discovery",
+    "excerpt": "Discover how advanced structural biology models are predicting protein interactions, discovering novel antibiotics, and transforming modern healthcare.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "IndiaAI Deploys Sovereign 10,000+ GPU Supercomputing Clusters for Indic Models",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 24, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-context-engineers-supersede-prompt-writers-in-job-market",
     "excerpt": "Discover how enterprise demand for specialized context engineers is surging past $550,000 salaries as traditional junior software roles undergo rapid",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "TSMC 2nm N2 Node Ramp and High-NA EUV Power Next-Gen Silicon",

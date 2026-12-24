@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-24T22:00:55.826244+05:30 | rolling 48h window | 11 articles -->
+  <!-- Generated 2026-12-24T23:01:45.043149+05:30 | rolling 48h window | 12 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizing-antibiotic-discovery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T23:01:44+05:30</news:publication_date>
+      <news:title>AlphaFold 3 Breakthrough: AI Accelerates Novel Antibiotic Discovery Worldwide</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AlphaFold 3 Breakthrough: AI Accelerates Novel Antibiotic Discovery Worldwide</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-ai-mission-gpu-clusters-sovereign-computing</loc>
     <news:news>
