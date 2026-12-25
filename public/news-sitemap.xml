@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-25T23:01:16.212196+05:30 | rolling 48h window | 40 articles -->
+  <!-- Generated 2026-12-26T00:00:58.857366+05:30 | rolling 48h window | 41 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-robotics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T00:00:58+05:30</news:publication_date>
+      <news:title>Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9477a4</loc>
     <news:news>

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains",
+    "category": "ROBOTICS",
+    "date": "December 26, 2026",
+    "url": "/articles/unitree-g1-humanoid-mass-production-vla-models-robotics",
+    "excerpt": "Unitree scales G1 humanoid robot mass production, integrating multi-modal Vision-Language-Action models for advanced physical factory operations.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids",
     "category": "ETHICS & SECURITY",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds",
     "excerpt": "SoftBank unleashes a massive $40 billion capital injection into global AI infrastructure and next-gen compute clusters, reshaping venture funding markets.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI Safety Evaluators and Context Engineers Command $500K Salaries",
