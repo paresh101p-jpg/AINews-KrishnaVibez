@@ -1,5 +1,14 @@
 [
   {
+    "title": "Synthetic Scams & Autonomous Shields: The 2027 AI Security War",
+    "category": "ETHICS & SECURITY",
+    "date": "December 25, 2026",
+    "url": "/articles/synthetic-identity-fraud-wave-and-autonomous-cyber-defense-frontiers",
+    "excerpt": "Explore the escalating battle between hyper-targeted deepfake corporate scams and autonomous AI-driven cyber defense systems safeguarding critical",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Revolutionizes Medicine: Novel Antibiotics and Cancer Detection Breakthroughs",
     "category": "REAL-WORLD IMPACT",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-context-engineers-surge-as-enterprises-replace-legacy-dev-teams",
     "excerpt": "Discover how enterprise shifts toward autonomous software agents are creating $550k context engineer roles while junior software engineering jobs decline.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores",

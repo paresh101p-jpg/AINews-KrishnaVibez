@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Synthetic Scams & Autonomous Shields: The 2027 AI Security War
+URL: https://ainews.krishnavibez.in/articles/synthetic-identity-fraud-wave-and-autonomous-cyber-defense-frontiers
+Published: 2026-12-25T15:01:09.680158+05:30
+Category: ETHICS & SECURITY
+
+Explore the escalating battle between hyper-targeted deepfake corporate scams and autonomous AI-driven cyber defense systems safeguarding critical
+
 ## AI Revolutionizes Medicine: Novel Antibiotics and Cancer Detection Breakthroughs
 URL: https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs
 Published: 2026-12-25T14:00:53.686313+05:30

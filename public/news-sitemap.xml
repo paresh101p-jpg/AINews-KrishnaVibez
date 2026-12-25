@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-25T14:00:53.717656+05:30 | rolling 48h window | 30 articles -->
+  <!-- Generated 2026-12-25T15:01:09.732622+05:30 | rolling 48h window | 31 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/synthetic-identity-fraud-wave-and-autonomous-cyber-defense-frontiers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T15:01:09+05:30</news:publication_date>
+      <news:title>Synthetic Scams &amp; Autonomous Shields: The 2027 AI Security War</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Synthetic Scams &amp; Autonomous Shields: The 2027 AI Security War</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs</loc>
     <news:news>
