@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node and High-NA EUV Prep Massive 3D CoWoS Fab Scale",
+    "category": "SILICON & GPUS",
+    "date": "December 26, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab",
+    "excerpt": "Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV integration, and advanced CoWoS packaging powering the next wave of exascale clusters.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains",
     "category": "ROBOTICS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-restores-speech-cancer-detection-breakthroughs",
     "excerpt": "Discover how cutting-edge artificial intelligence models are accelerating antibiotic discovery, restoring speech to paralyzed patients, and detecting",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges",
