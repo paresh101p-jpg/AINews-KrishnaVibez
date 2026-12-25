@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nvidia's Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Racks
+URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis
+Published: 2026-12-25T09:01:03.587640+05:30
+Category: SILICON & GPUS
+
+Explore how Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC's 2nm ramp are reshaping hardware scaling amid the datacenter power crisis.
+
 ## Unitree G1 Humanoid Mass Production Surges with Advanced VLA AI Models
 URL: https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-physical-world
 Published: 2026-12-25T08:00:57.644178+05:30

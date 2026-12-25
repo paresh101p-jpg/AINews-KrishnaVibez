@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nvidia's Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Racks",
+    "category": "SILICON & GPUS",
+    "date": "December 25, 2026",
+    "url": "/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis",
+    "excerpt": "Explore how Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC's 2nm ramp are reshaping hardware scaling amid the datacenter power crisis.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Unitree G1 Humanoid Mass Production Surges with Advanced VLA AI Models",
     "category": "ROBOTICS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-antibiotic-discovery-healthcare-revolution",
     "excerpt": "Discover how advanced structural biology models are accelerating drug discovery, unlocking novel antibiotics to combat drug-resistant superbugs globally.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "IndiaAI Deploying 10,000 GPU Clusters to Drive Sovereign LLMs",
