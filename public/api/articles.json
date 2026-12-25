@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Structural Biology Breakthrough Discovers Novel Class of Antibiotics",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 25, 2026",
+    "url": "/articles/alphafold-antibiotic-discovery-healthcare-revolution",
+    "excerpt": "Discover how advanced structural biology models are accelerating drug discovery, unlocking novel antibiotics to combat drug-resistant superbugs globally.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "IndiaAI Deploying 10,000 GPU Clusters to Drive Sovereign LLMs",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-shockwave-redefines-reasoning-benchmarks",
     "excerpt": "Explore how the DeepSeek-R1 open-weights release shatters traditional reasoning benchmarks and challenges closed-source market dominance.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Cerebras CS-3 & TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions",

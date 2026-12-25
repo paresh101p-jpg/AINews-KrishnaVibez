@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [AI Structural Biology Breakthrough Discovers Novel Class of Antibiotics](https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-healthcare-revolution): Discover how advanced structural biology models are accelerating drug discovery, unlocking novel antibiotics to combat drug-resistant superbugs globally.
 - [IndiaAI Deploying 10,000 GPU Clusters to Drive Sovereign LLMs](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llms): India accelerates its $1.2B sovereign AI mission by rolling out public-private 10,000+ GPU supercomputing clusters to power localized Indic LLMs.
 - [SoftBank Leads $40B Capital Surge to Fund Next-Gen AI Datacenter Infrastructure](https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-capital-surge-in-frontier-ai-infra): SoftBank spearheads a monumental $40 billion financing round targeting global datacenter compute capacity, challenging cloud capex paradigms.
 - [DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-reasoning-benchmarks): Explore how the DeepSeek-R1 open-weights release shatters traditional reasoning benchmarks and challenges closed-source market dominance.
@@ -24,7 +25,6 @@
 - [Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Robotics Accelerates](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-factory-deployment-humanoid-robotics-surge): Tesla deploys Optimus Gen 3 on active factory lines, marking a major milestone for industrial humanoid robots and physical embodied AI automation.
 - [The Deepfake Heist Wave: How AI Scams and Autonomous Shields Fight for Control](https://ainews.krishnavibez.in/articles/ai-deepfake-video-conferencing-fraud-autonomous-cyber-defense): Explore the surging threat of multimillion-dollar CEO deepfake scams, voice clone banking fraud, and how autonomous AI cyber defense shields power grids.
 - [AlphaFold 3 Breakthrough: AI Accelerates Novel Antibiotic Discovery Worldwide](https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizing-antibiotic-discovery): Discover how advanced structural biology models are predicting protein interactions, discovering novel antibiotics, and transforming modern healthcare.
-- [IndiaAI Deploys Sovereign 10,000+ GPU Supercomputing Clusters for Indic Models](https://ainews.krishnavibez.in/articles/india-ai-mission-gpu-clusters-sovereign-computing): India accelerates its $1.2B Sovereign AI Mission, deploying massive public-private 10,000+ GPU clusters to power domestic Indic LLM ecosystems and
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
