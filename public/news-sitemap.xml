@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-26T01:00:58.137640+05:30 | rolling 48h window | 42 articles -->
+  <!-- Generated 2026-12-26T01:22:27.964746+05:30 | rolling 48h window | 43 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt-5-preview-frontier-llm-showdown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T01:22:27+05:30</news:publication_date>
+      <news:title>OpenAI Unveils o3 Reasoning &amp; GPT-5 Preview in Massive Frontier LLM Leap</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>OpenAI Unveils o3 Reasoning &amp; GPT-5 Preview in Massive Frontier LLM Leap</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab</loc>
     <news:news>

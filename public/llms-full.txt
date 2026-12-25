@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning & GPT-5 Preview in Massive Frontier LLM Leap
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt-5-preview-frontier-llm-showdown
+Published: 2026-12-26T01:22:27.900624+05:30
+Category: FRONTIER LLMS
+
+OpenAI pushes test-time compute limits with o3 reasoning models and GPT-5 previews, redefining benchmarks across MATH, SWE-bench, and MMLU-Pro.
+
 ## TSMC 2nm N2 Node and High-NA EUV Prep Massive 3D CoWoS Fab Scale
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab
 Published: 2026-12-26T01:00:58.074994+05:30

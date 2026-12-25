@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [OpenAI Unveils o3 Reasoning & GPT-5 Preview in Massive Frontier LLM Leap](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt-5-preview-frontier-llm-showdown): OpenAI pushes test-time compute limits with o3 reasoning models and GPT-5 previews, redefining benchmarks across MATH, SWE-bench, and MMLU-Pro.
 - [TSMC 2nm N2 Node and High-NA EUV Prep Massive 3D CoWoS Fab Scale](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab): Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV integration, and advanced CoWoS packaging powering the next wave of exascale clusters.
 - [Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains](https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-robotics): Unitree scales G1 humanoid robot mass production, integrating multi-modal Vision-Language-Action models for advanced physical factory operations.
 - [AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids](https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9477a4): Explore the double-edged sword of AI security: skyrocketing voice clone bank fraud and deepfake scams countered by autonomous cyber defense systems.
@@ -24,7 +25,6 @@
 - [India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Supercomputing Clusters](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-cluster-expansion): India accelerates its $1.2B IndiaAI mission, launching massive public-private 10,000+ GPU clusters and expanding indigenous Indic LLM infrastructure.
 - [SoftBank Leads $40B Capital Surge Into Next-Gen AI Compute Infrastructure](https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge): SoftBank spearheads a $40 billion financing round targeting global AI datacenter expansion, intensifying the race for enterprise compute dominance.
 - [Meta Llama 4 MoE Unveiled: Inside the Mixture-of-Experts Architecture](https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-architecture-frontier-llms): Discover Meta's Llama 4 Mixture-of-Experts architecture, pushing frontier LLM boundaries with unmatched efficiency and open-weights reasoning performance.
-- [TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution): Explore TSMC's 2nm N2 node commercial ramp and ASML High-NA EUV lithography driving the next era of advanced semiconductor fabrication and wafer-scale
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
