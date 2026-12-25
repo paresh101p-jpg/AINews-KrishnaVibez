@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-26T02:01:12.867166+05:30 | rolling 48h window | 44 articles -->
+  <!-- Generated 2026-12-26T03:01:06.429626+05:30 | rolling 48h window | 45 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-wave-compliance-mandates-foundational-models</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T03:01:06+05:30</news:publication_date>
+      <news:title>EU AI Act Enforcement Wave Hits Global Tech With Strict Compliance Mandates</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>EU AI Act Enforcement Wave Hits Global Tech With Strict Compliance Mandates</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-rebuild-workforces</loc>
     <news:news>

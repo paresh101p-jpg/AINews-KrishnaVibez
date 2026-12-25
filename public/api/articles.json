@@ -1,5 +1,14 @@
 [
   {
+    "title": "EU AI Act Enforcement Wave Hits Global Tech With Strict Compliance Mandates",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 26, 2026",
+    "url": "/articles/eu-ai-act-enforcement-wave-compliance-mandates-foundational-models",
+    "excerpt": "The European Union unleashes stringent AI Act enforcement, targeting foundational models with mandatory copyright disclosures and multi-million euro fines.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The $550k AI Role Replacing Traditional Software Engineering Jobs",
     "category": "JOBS & CAREERS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab",
     "excerpt": "Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV integration, and advanced CoWoS packaging powering the next wave of exascale clusters.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains",
