@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure
+URL: https://ainews.krishnavibez.in/articles/microsoft-aws-google-cloud-220b-capex-roi-scrutiny-wall-street
+Published: 2026-12-25T11:01:02.216904+05:30
+Category: BUSINESS & FINANCE
+
+Institutional investors scrutinize massive $220B cloud infrastructure spending by Microsoft, AWS, and Google Cloud, demanding clear enterprise AI ROI.
+
 ## AI Safety Evaluators & Context Engineers Command $500k Salaries in Tech Reorg
 URL: https://ainews.krishnavibez.in/articles/ai-safety-evaluators-and-context-engineers-command-500k-salaries-amid-tech-reorg
 Published: 2026-12-25T10:00:52.938494+05:30

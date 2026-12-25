@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure](https://ainews.krishnavibez.in/articles/microsoft-aws-google-cloud-220b-capex-roi-scrutiny-wall-street): Institutional investors scrutinize massive $220B cloud infrastructure spending by Microsoft, AWS, and Google Cloud, demanding clear enterprise AI ROI.
 - [AI Safety Evaluators & Context Engineers Command $500k Salaries in Tech Reorg](https://ainews.krishnavibez.in/articles/ai-safety-evaluators-and-context-engineers-command-500k-salaries-amid-tech-reorg): Discover how major tech firms are cutting junior roles while paying up to $600,000 for elite AI safety evaluators, context engineers, and agent
 - [Nvidia's Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Racks](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis): Explore how Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC's 2nm ramp are reshaping hardware scaling amid the datacenter power crisis.
 - [Unitree G1 Humanoid Mass Production Surges with Advanced VLA AI Models](https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-physical-world): Unitree G1 humanoid robots enter full-scale mass production powered by multimodal Vision-Language-Action models, transforming industrial automation.
@@ -24,7 +25,6 @@
 - [SoftBank Leads $40B Capital Surge to Fund Next-Gen AI Datacenter Infrastructure](https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-capital-surge-in-frontier-ai-infra): SoftBank spearheads a monumental $40 billion financing round targeting global datacenter compute capacity, challenging cloud capex paradigms.
 - [DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-reasoning-benchmarks): Explore how the DeepSeek-R1 open-weights release shatters traditional reasoning benchmarks and challenges closed-source market dominance.
 - [Cerebras CS-3 & TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions](https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-power-crisis): Explore the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node ramp, and SMR nuclear power integrations solving the massive datacenter energy crisis.
-- [Context Engineers Command $550k Salaries As LLM Integration Rewrites Tech Labor](https://ainews.krishnavibez.in/articles/context-engineers-command-half-million-salaries-as-llm-architecture-shifts): Discover how emerging Context Engineer and AI Safety roles command $550k salaries while junior developers face an unprecedented enterprise job market
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

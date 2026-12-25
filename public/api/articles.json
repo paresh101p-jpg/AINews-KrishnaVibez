@@ -1,5 +1,14 @@
 [
   {
+    "title": "Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 25, 2026",
+    "url": "/articles/microsoft-aws-google-cloud-220b-capex-roi-scrutiny-wall-street",
+    "excerpt": "Institutional investors scrutinize massive $220B cloud infrastructure spending by Microsoft, AWS, and Google Cloud, demanding clear enterprise AI ROI.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Safety Evaluators & Context Engineers Command $500k Salaries in Tech Reorg",
     "category": "JOBS & CAREERS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/unitree-g1-humanoid-mass-production-vla-models-physical-world",
     "excerpt": "Unitree G1 humanoid robots enter full-scale mass production powered by multimodal Vision-Language-Action models, transforming industrial automation.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The AI Double-Edged Sword: Deepfake Heists, Copyright Wars & Cyber Shields",
