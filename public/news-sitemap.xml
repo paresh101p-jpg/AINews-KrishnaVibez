@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-25T12:00:55.927894+05:30 | rolling 48h window | 28 articles -->
+  <!-- Generated 2026-12-25T13:01:07.030573+05:30 | rolling 48h window | 29 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-compliance-foundational-models</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:01:06+05:30</news:publication_date>
+      <news:title>EU Enforcement Begins: Compliance Mandates Hit Foundational Models</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>EU Enforcement Begins: Compliance Mandates Hit Foundational Models</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-replace-legacy-dev-teams</loc>
     <news:news>

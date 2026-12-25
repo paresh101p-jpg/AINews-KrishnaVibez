@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## EU Enforcement Begins: Compliance Mandates Hit Foundational Models
+URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-compliance-foundational-models
+Published: 2026-12-25T13:01:06.992978+05:30
+Category: WORLD & GEOPOLITICS
+
+The European Union initiates strict compliance enforcement for foundational AI models, introducing multi-million euro fines and copyright transparency.
+
 ## $550K Context Engineers Emerge as Top Tech Roles Replacing Junior Coders
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-replace-legacy-dev-teams
 Published: 2026-12-25T12:00:55.872248+05:30

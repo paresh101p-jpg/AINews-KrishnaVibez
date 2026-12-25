@@ -1,5 +1,14 @@
 [
   {
+    "title": "EU Enforcement Begins: Compliance Mandates Hit Foundational Models",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 25, 2026",
+    "url": "/articles/eu-ai-act-enforcement-compliance-foundational-models",
+    "excerpt": "The European Union initiates strict compliance enforcement for foundational AI models, introducing multi-million euro fines and copyright transparency.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "$550K Context Engineers Emerge as Top Tech Roles Replacing Junior Coders",
     "category": "JOBS & CAREERS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/microsoft-aws-google-cloud-220b-capex-roi-scrutiny-wall-street",
     "excerpt": "Institutional investors scrutinize massive $220B cloud infrastructure spending by Microsoft, AWS, and Google Cloud, demanding clear enterprise AI ROI.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI Safety Evaluators & Context Engineers Command $500k Salaries in Tech Reorg",
