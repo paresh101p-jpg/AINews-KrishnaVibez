@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $550k AI Role Replacing Traditional Software Engineering Jobs",
+    "category": "JOBS & CAREERS",
+    "date": "December 26, 2026",
+    "url": "/articles/six-figure-context-engineers-surge-as-tech-giants-rebuild-workforces",
+    "excerpt": "Discover how Context Engineers and AI Safety Evaluators are commanding $550,000 salaries as major tech corporations aggressively restructure workforces.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "OpenAI Unveils o3 Reasoning & GPT-5 Preview in Massive Frontier LLM Leap",
     "category": "FRONTIER LLMS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/unitree-g1-humanoid-mass-production-vla-models-robotics",
     "excerpt": "Unitree scales G1 humanoid robot mass production, integrating multi-modal Vision-Language-Action models for advanced physical factory operations.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids",
