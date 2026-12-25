@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 25, 2026",
+    "url": "/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds",
+    "excerpt": "SoftBank unleashes a massive $40 billion capital injection into global AI infrastructure and next-gen compute clusters, reshaping venture funding markets.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Safety Evaluators and Context Engineers Command $500K Salaries",
     "category": "JOBS & CAREERS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge",
     "excerpt": "SoftBank spearheads a $40 billion financing round targeting global AI datacenter expansion, intensifying the race for enterprise compute dominance.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Meta Llama 4 MoE Unveiled: Inside the Mixture-of-Experts Architecture",

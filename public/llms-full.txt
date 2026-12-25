@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds
+Published: 2026-12-25T21:01:24.176395+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank unleashes a massive $40 billion capital injection into global AI infrastructure and next-gen compute clusters, reshaping venture funding markets.
+
 ## AI Safety Evaluators and Context Engineers Command $500K Salaries
 URL: https://ainews.krishnavibez.in/articles/ai-safety-evaluators-context-engineers-command-500k-salaries
 Published: 2026-12-25T20:01:04.637624+05:30
