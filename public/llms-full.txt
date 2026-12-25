@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Safety Evaluators & Context Engineers Command $500k Salaries in Tech Reorg
+URL: https://ainews.krishnavibez.in/articles/ai-safety-evaluators-and-context-engineers-command-500k-salaries-amid-tech-reorg
+Published: 2026-12-25T10:00:52.938494+05:30
+Category: JOBS & CAREERS
+
+Discover how major tech firms are cutting junior roles while paying up to $600,000 for elite AI safety evaluators, context engineers, and agent
+
 ## Nvidia's Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Racks
 URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis
 Published: 2026-12-25T09:01:03.587640+05:30

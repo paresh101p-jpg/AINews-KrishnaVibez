@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-25T09:01:03.624424+05:30 | rolling 48h window | 24 articles -->
+  <!-- Generated 2026-12-25T10:00:53.040819+05:30 | rolling 48h window | 25 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-safety-evaluators-and-context-engineers-command-500k-salaries-amid-tech-reorg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T10:00:52+05:30</news:publication_date>
+      <news:title>AI Safety Evaluators &amp; Context Engineers Command $500k Salaries in Tech Reorg</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>AI Safety Evaluators &amp; Context Engineers Command $500k Salaries in Tech Reorg</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis</loc>
     <news:news>
