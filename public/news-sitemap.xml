@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-26T04:01:00.342577+05:30 | rolling 48h window | 46 articles -->
+  <!-- Generated 2026-12-26T05:00:59.796939+05:30 | rolling 48h window | 47 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge-fa8529</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T05:00:59+05:30</news:publication_date>
+      <news:title>SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-alphafold-3-accelerates-antibiotic-discovery-and-cancer-therapeutics</loc>
     <news:news>

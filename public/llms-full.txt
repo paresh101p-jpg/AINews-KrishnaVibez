@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge-fa8529
+Published: 2026-12-26T05:00:59.732939+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank spearheads a massive $40 billion capital injection into next-generation AI infrastructure, targeting hyperscale datacenters and sovereign compute.
+
 ## AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics
 URL: https://ainews.krishnavibez.in/articles/ai-driven-alphafold-3-accelerates-antibiotic-discovery-and-cancer-therapeutics
 Published: 2026-12-26T04:01:00.302683+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 26, 2026",
+    "url": "/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge-fa8529",
+    "excerpt": "SoftBank spearheads a massive $40 billion capital injection into next-generation AI infrastructure, targeting hyperscale datacenters and sovereign compute.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics",
     "category": "REAL-WORLD IMPACT",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-context-engineers-surge-as-tech-giants-rebuild-workforces",
     "excerpt": "Discover how Context Engineers and AI Safety Evaluators are commanding $550,000 salaries as major tech corporations aggressively restructure workforces.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning & GPT-5 Preview in Massive Frontier LLM Leap",
