@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads $40B Capital Surge Into Next-Gen AI Compute Infrastructure",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 25, 2026",
+    "url": "/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge",
+    "excerpt": "SoftBank spearheads a $40 billion financing round targeting global AI datacenter expansion, intensifying the race for enterprise compute dominance.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Meta Llama 4 MoE Unveiled: Inside the Mixture-of-Experts Architecture",
     "category": "FRONTIER LLMS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-mass-production-factory-lines",
     "excerpt": "Tesla deploys Optimus Gen 3 humanoids to factory floors with advanced degrees of freedom, transforming industrial labor and automated warehouse assembly.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "Synthetic Scams & Autonomous Shields: The 2027 AI Security War",

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-25T18:00:52.609667+05:30 | rolling 48h window | 34 articles -->
+  <!-- Generated 2026-12-25T19:01:01.977492+05:30 | rolling 48h window | 35 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T19:01:01+05:30</news:publication_date>
+      <news:title>SoftBank Leads $40B Capital Surge Into Next-Gen AI Compute Infrastructure</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank Leads $40B Capital Surge Into Next-Gen AI Compute Infrastructure</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-architecture-frontier-llms</loc>
     <news:news>
