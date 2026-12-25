@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Safety Evaluators and Context Engineers Command $500K Salaries
+URL: https://ainews.krishnavibez.in/articles/ai-safety-evaluators-context-engineers-command-500k-salaries
+Published: 2026-12-25T20:01:04.637624+05:30
+Category: JOBS & CAREERS
+
+Discover how emerging roles like AI Safety Evaluators and Context Engineers command $500k salaries amid massive enterprise workforce shifts.
+
 ## India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Supercomputing Clusters
 URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-cluster-expansion
 Published: 2026-12-25T19:22:24.296115+05:30
