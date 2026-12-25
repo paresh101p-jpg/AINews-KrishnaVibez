@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection
+URL: https://ainews.krishnavibez.in/articles/alphafold-restores-speech-cancer-detection-breakthroughs
+Published: 2026-12-25T22:00:59.841120+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how cutting-edge artificial intelligence models are accelerating antibiotic discovery, restoring speech to paralyzed patients, and detecting
+
 ## SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges
 URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds
 Published: 2026-12-25T21:01:24.176395+05:30

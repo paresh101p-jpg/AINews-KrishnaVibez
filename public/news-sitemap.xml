@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-25T21:01:24.238920+05:30 | rolling 48h window | 38 articles -->
+  <!-- Generated 2026-12-25T22:00:59.902648+05:30 | rolling 48h window | 39 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/alphafold-restores-speech-cancer-detection-breakthroughs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T22:00:59+05:30</news:publication_date>
+      <news:title>How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds</loc>
     <news:news>
