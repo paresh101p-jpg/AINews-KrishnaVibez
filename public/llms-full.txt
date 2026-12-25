@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Mass Production on Automated Factory Lines
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-factory-lines
+Published: 2026-12-25T16:00:57.522551+05:30
+Category: ROBOTICS
+
+Tesla deploys Optimus Gen 3 humanoids to factory floors with advanced degrees of freedom, transforming industrial labor and automated warehouse assembly.
+
 ## Synthetic Scams & Autonomous Shields: The 2027 AI Security War
 URL: https://ainews.krishnavibez.in/articles/synthetic-identity-fraud-wave-and-autonomous-cyber-defense-frontiers
 Published: 2026-12-25T15:01:09.680158+05:30
