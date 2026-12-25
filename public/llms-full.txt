@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Meta Llama 4 MoE Unveiled: Inside the Mixture-of-Experts Architecture
+URL: https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-architecture-frontier-llms
+Published: 2026-12-25T18:00:52.576206+05:30
+Category: FRONTIER LLMS
+
+Discover Meta's Llama 4 Mixture-of-Experts architecture, pushing frontier LLM boundaries with unmatched efficiency and open-weights reasoning performance.
+
 ## TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution
 Published: 2026-12-25T17:00:57.902293+05:30

@@ -4534,5 +4534,11 @@
     "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling",
     "category": "SILICON & GPUS",
     "created_at": "2026-12-25T17:00:59.726402+05:30"
+  },
+  {
+    "slug": "meta-llama-4-moe-mixture-of-experts-architecture-frontier-llms",
+    "title": "Meta Llama 4 MoE Unveiled: Inside the Mixture-of-Experts Architecture",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-25T18:00:53.881813+05:30"
   }
 ]

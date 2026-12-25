@@ -1,5 +1,14 @@
 [
   {
+    "title": "Meta Llama 4 MoE Unveiled: Inside the Mixture-of-Experts Architecture",
+    "category": "FRONTIER LLMS",
+    "date": "December 25, 2026",
+    "url": "/articles/meta-llama-4-moe-mixture-of-experts-architecture-frontier-llms",
+    "excerpt": "Discover Meta's Llama 4 Mixture-of-Experts architecture, pushing frontier LLM boundaries with unmatched efficiency and open-weights reasoning performance.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling",
     "category": "SILICON & GPUS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-identity-fraud-wave-and-autonomous-cyber-defense-frontiers",
     "excerpt": "Explore the escalating battle between hyper-targeted deepfake corporate scams and autonomous AI-driven cyber defense systems safeguarding critical",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Revolutionizes Medicine: Novel Antibiotics and Cancer Detection Breakthroughs",
