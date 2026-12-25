@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Revolutionizes Medicine: Novel Antibiotics and Cancer Detection Breakthroughs",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 25, 2026",
+    "url": "/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs",
+    "excerpt": "Discover how advanced AI models are accelerating novel antibiotic discovery, predicting complex structural biology, and transforming early-stage cancer",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "EU Enforcement Begins: Compliance Mandates Hit Foundational Models",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough",
     "excerpt": "OpenAI launches its next-generation o3 reasoning system, shattering developer benchmarks with unprecedented test-time compute scaling and precision math.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure",

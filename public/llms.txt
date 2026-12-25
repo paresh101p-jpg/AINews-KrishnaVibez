@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [AI Revolutionizes Medicine: Novel Antibiotics and Cancer Detection Breakthroughs](https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs): Discover how advanced AI models are accelerating novel antibiotic discovery, predicting complex structural biology, and transforming early-stage cancer
 - [EU Enforcement Begins: Compliance Mandates Hit Foundational Models](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-compliance-foundational-models): The European Union initiates strict compliance enforcement for foundational AI models, introducing multi-million euro fines and copyright transparency.
 - [$550K Context Engineers Emerge as Top Tech Roles Replacing Junior Coders](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-replace-legacy-dev-teams): Discover how enterprise shifts toward autonomous software agents are creating $550k context engineer roles while junior software engineering jobs decline.
 - [OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough): OpenAI launches its next-generation o3 reasoning system, shattering developer benchmarks with unprecedented test-time compute scaling and precision math.
@@ -24,7 +25,6 @@
 - [Unitree G1 Humanoid Mass Production Surges with Advanced VLA AI Models](https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-physical-world): Unitree G1 humanoid robots enter full-scale mass production powered by multimodal Vision-Language-Action models, transforming industrial automation.
 - [The AI Double-Edged Sword: Deepfake Heists, Copyright Wars & Cyber Shields](https://ainews.krishnavibez.in/articles/ai-double-edged-sword-deepfakes-copyright-battles-cyber-defense): Investigating the 2026 AI paradox: multi-million deepfake CEO scams and landmark copyright lawsuits versus autonomous cyber defense shields.
 - [AI Structural Biology Breakthrough Discovers Novel Class of Antibiotics](https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-healthcare-revolution): Discover how advanced structural biology models are accelerating drug discovery, unlocking novel antibiotics to combat drug-resistant superbugs globally.
-- [IndiaAI Deploying 10,000 GPU Clusters to Drive Sovereign LLMs](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llms): India accelerates its $1.2B sovereign AI mission by rolling out public-private 10,000+ GPU supercomputing clusters to power localized Indic LLMs.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
