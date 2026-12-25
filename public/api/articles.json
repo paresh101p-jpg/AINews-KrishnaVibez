@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 26, 2026",
+    "url": "/articles/ai-driven-alphafold-3-accelerates-antibiotic-discovery-and-cancer-therapeutics",
+    "excerpt": "Explore how advanced AI structural models are accelerating novel antibiotic discovery, predicting complex molecular structures, and advancing early cancer",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "EU AI Act Enforcement Wave Hits Global Tech With Strict Compliance Mandates",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-and-gpt-5-preview-frontier-llm-showdown",
     "excerpt": "OpenAI pushes test-time compute limits with o3 reasoning models and GPT-5 previews, redefining benchmarks across MATH, SWE-bench, and MMLU-Pro.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Node and High-NA EUV Prep Massive 3D CoWoS Fab Scale",

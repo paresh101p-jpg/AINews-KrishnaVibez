@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics](https://ainews.krishnavibez.in/articles/ai-driven-alphafold-3-accelerates-antibiotic-discovery-and-cancer-therapeutics): Explore how advanced AI structural models are accelerating novel antibiotic discovery, predicting complex molecular structures, and advancing early cancer
 - [EU AI Act Enforcement Wave Hits Global Tech With Strict Compliance Mandates](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-wave-compliance-mandates-foundational-models): The European Union unleashes stringent AI Act enforcement, targeting foundational models with mandatory copyright disclosures and multi-million euro fines.
 - [The $550k AI Role Replacing Traditional Software Engineering Jobs](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-rebuild-workforces): Discover how Context Engineers and AI Safety Evaluators are commanding $550,000 salaries as major tech corporations aggressively restructure workforces.
 - [OpenAI Unveils o3 Reasoning & GPT-5 Preview in Massive Frontier LLM Leap](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt-5-preview-frontier-llm-showdown): OpenAI pushes test-time compute limits with o3 reasoning models and GPT-5 previews, redefining benchmarks across MATH, SWE-bench, and MMLU-Pro.
@@ -24,7 +25,6 @@
 - [How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection](https://ainews.krishnavibez.in/articles/alphafold-restores-speech-cancer-detection-breakthroughs): Discover how cutting-edge artificial intelligence models are accelerating antibiotic discovery, restoring speech to paralyzed patients, and detecting
 - [SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges](https://ainews.krishnavibez.in/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds): SoftBank unleashes a massive $40 billion capital injection into global AI infrastructure and next-gen compute clusters, reshaping venture funding markets.
 - [AI Safety Evaluators and Context Engineers Command $500K Salaries](https://ainews.krishnavibez.in/articles/ai-safety-evaluators-context-engineers-command-500k-salaries): Discover how emerging roles like AI Safety Evaluators and Context Engineers command $500k salaries amid massive enterprise workforce shifts.
-- [India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Supercomputing Clusters](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-cluster-expansion): India accelerates its $1.2B IndiaAI mission, launching massive public-private 10,000+ GPU clusters and expanding indigenous Indic LLM infrastructure.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
