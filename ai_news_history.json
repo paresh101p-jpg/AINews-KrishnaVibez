@@ -4492,5 +4492,11 @@
     "title": "Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure",
     "category": "BUSINESS & FINANCE",
     "created_at": "2026-12-25T11:01:03.440413+05:30"
+  },
+  {
+    "slug": "openai-o3-reasoning-model-swe-bench-math-breakthrough",
+    "title": "OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-25T11:36:05.000355+05:30"
   }
 ]

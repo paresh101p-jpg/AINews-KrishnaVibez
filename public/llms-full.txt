@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough
+Published: 2026-12-25T11:36:03.485790+05:30
+Category: FRONTIER LLMS
+
+OpenAI launches its next-generation o3 reasoning system, shattering developer benchmarks with unprecedented test-time compute scaling and precision math.
+
 ## Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure
 URL: https://ainews.krishnavibez.in/articles/microsoft-aws-google-cloud-220b-capex-roi-scrutiny-wall-street
 Published: 2026-12-25T11:01:02.216904+05:30
