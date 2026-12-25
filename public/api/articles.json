@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling",
+    "category": "SILICON & GPUS",
+    "date": "December 25, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution",
+    "excerpt": "Explore TSMC's 2nm N2 node commercial ramp and ASML High-NA EUV lithography driving the next era of advanced semiconductor fabrication and wafer-scale",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Mass Production on Automated Factory Lines",
     "category": "ROBOTICS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs",
     "excerpt": "Discover how advanced AI models are accelerating novel antibiotic discovery, predicting complex structural biology, and transforming early-stage cancer",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "EU Enforcement Begins: Compliance Mandates Hit Foundational Models",
