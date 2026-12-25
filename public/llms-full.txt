@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids
+URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9477a4
+Published: 2026-12-25T23:01:16.148806+05:30
+Category: ETHICS & SECURITY
+
+Explore the double-edged sword of AI security: skyrocketing voice clone bank fraud and deepfake scams countered by autonomous cyber defense systems.
+
 ## How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection
 URL: https://ainews.krishnavibez.in/articles/alphafold-restores-speech-cancer-detection-breakthroughs
 Published: 2026-12-25T22:00:59.841120+05:30
