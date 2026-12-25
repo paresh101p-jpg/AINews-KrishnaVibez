@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Double-Edged Sword: Deepfake Heists, Copyright Wars & Cyber Shields
+URL: https://ainews.krishnavibez.in/articles/ai-double-edged-sword-deepfakes-copyright-battles-cyber-defense
+Published: 2026-12-25T07:00:56.509997+05:30
+Category: ETHICS & SECURITY
+
+Investigating the 2026 AI paradox: multi-million deepfake CEO scams and landmark copyright lawsuits versus autonomous cyber defense shields.
+
 ## AI Structural Biology Breakthrough Discovers Novel Class of Antibiotics
 URL: https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-healthcare-revolution
 Published: 2026-12-25T06:01:06.066876+05:30

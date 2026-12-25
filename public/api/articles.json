@@ -1,5 +1,14 @@
 [
   {
+    "title": "The AI Double-Edged Sword: Deepfake Heists, Copyright Wars & Cyber Shields",
+    "category": "ETHICS & SECURITY",
+    "date": "December 25, 2026",
+    "url": "/articles/ai-double-edged-sword-deepfakes-copyright-battles-cyber-defense",
+    "excerpt": "Investigating the 2026 AI paradox: multi-million deepfake CEO scams and landmark copyright lawsuits versus autonomous cyber defense shields.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Structural Biology Breakthrough Discovers Novel Class of Antibiotics",
     "category": "REAL-WORLD IMPACT",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-leads-massive-capital-surge-in-frontier-ai-infra",
     "excerpt": "SoftBank spearheads a monumental $40 billion financing round targeting global datacenter compute capacity, challenging cloud capex paradigms.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks",
