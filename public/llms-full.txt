@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## $550K Context Engineers Emerge as Top Tech Roles Replacing Junior Coders
+URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-replace-legacy-dev-teams
+Published: 2026-12-25T12:00:55.872248+05:30
+Category: JOBS & CAREERS
+
+Discover how enterprise shifts toward autonomous software agents are creating $550k context engineer roles while junior software engineering jobs decline.
+
 ## OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough
 Published: 2026-12-25T11:36:03.485790+05:30

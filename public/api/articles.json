@@ -1,5 +1,14 @@
 [
   {
+    "title": "$550K Context Engineers Emerge as Top Tech Roles Replacing Junior Coders",
+    "category": "JOBS & CAREERS",
+    "date": "December 25, 2026",
+    "url": "/articles/six-figure-context-engineers-surge-as-enterprises-replace-legacy-dev-teams",
+    "excerpt": "Discover how enterprise shifts toward autonomous software agents are creating $550k context engineer roles while junior software engineering jobs decline.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores",
     "category": "FRONTIER LLMS",
     "date": "December 25, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-safety-evaluators-and-context-engineers-command-500k-salaries-amid-tech-reorg",
     "excerpt": "Discover how major tech firms are cutting junior roles while paying up to $600,000 for elite AI safety evaluators, context engineers, and agent",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "Nvidia's Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Racks",
