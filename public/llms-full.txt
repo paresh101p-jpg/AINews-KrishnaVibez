@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## xAI Secures Record Funding Round Amid Surging Enterprise Compute Demand
+URL: https://ainews.krishnavibez.in/articles/xai-closes-massive-capital-raise-valuation-hits-sky-high-territory
+Published: 2026-12-27T02:01:11.167989+05:30
+Category: BUSINESS & FINANCE
+
+xAI secures a massive capital injection as institutional investors pour billions into next-gen compute infrastructure and enterprise AI market dominance.
+
 ## Meta & Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot
 URL: https://ainews.krishnavibez.in/articles/meta-microsoft-surge-in-context-engineer-salaries-amid-workforce-shift
 Published: 2026-12-27T01:00:52.067954+05:30
