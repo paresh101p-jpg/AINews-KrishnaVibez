@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-26T07:00:58.235005+05:30 | rolling 48h window | 50 articles -->
+  <!-- Generated 2026-12-26T08:00:55.154143+05:30 | rolling 48h window | 51 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-f0fff1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:00:55+05:30</news:publication_date>
+      <news:title>TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-21fb0a</loc>
     <news:news>

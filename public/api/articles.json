@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon",
+    "category": "SILICON & GPUS",
+    "date": "December 26, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-f0fff1",
+    "excerpt": "Explore TSMC's commercial 2nm N2 node ramp and ASML High-NA EUV lithography deployment powering advanced 3D CoWoS packaging and extreme silicon scaling.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Mass Production to Remake Factory Floors",
     "category": "ROBOTICS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/gcc-sovereign-ai-infrastructure-mgx-saudi-gigawatt-datacenters",
     "excerpt": "UAE and Saudi sovereign wealth funds deploy tens of billions into gigawatt-scale datacenter infrastructure to secure independent AI sovereignty.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars",
