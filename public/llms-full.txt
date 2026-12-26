@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Middle East Powers Invest Billions in Sovereign Gigawatt Datacenters
+URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-mgx-saudi-gigawatt-datacenters
+Published: 2026-12-26T05:32:38.309720+05:30
+Category: WORLD & GEOPOLITICS
+
+UAE and Saudi sovereign wealth funds deploy tens of billions into gigawatt-scale datacenter infrastructure to secure independent AI sovereignty.
+
 ## SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars
 URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge-fa8529
 Published: 2026-12-26T05:00:59.732939+05:30

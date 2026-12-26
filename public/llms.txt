@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Middle East Powers Invest Billions in Sovereign Gigawatt Datacenters](https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-mgx-saudi-gigawatt-datacenters): UAE and Saudi sovereign wealth funds deploy tens of billions into gigawatt-scale datacenter infrastructure to secure independent AI sovereignty.
 - [SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars](https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge-fa8529): SoftBank spearheads a massive $40 billion capital injection into next-generation AI infrastructure, targeting hyperscale datacenters and sovereign compute.
 - [AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics](https://ainews.krishnavibez.in/articles/ai-driven-alphafold-3-accelerates-antibiotic-discovery-and-cancer-therapeutics): Explore how advanced AI structural models are accelerating novel antibiotic discovery, predicting complex molecular structures, and advancing early cancer
 - [EU AI Act Enforcement Wave Hits Global Tech With Strict Compliance Mandates](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-wave-compliance-mandates-foundational-models): The European Union unleashes stringent AI Act enforcement, targeting foundational models with mandatory copyright disclosures and multi-million euro fines.
@@ -24,7 +25,6 @@
 - [Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains](https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-robotics): Unitree scales G1 humanoid robot mass production, integrating multi-modal Vision-Language-Action models for advanced physical factory operations.
 - [AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids](https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9477a4): Explore the double-edged sword of AI security: skyrocketing voice clone bank fraud and deepfake scams countered by autonomous cyber defense systems.
 - [How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection](https://ainews.krishnavibez.in/articles/alphafold-restores-speech-cancer-detection-breakthroughs): Discover how cutting-edge artificial intelligence models are accelerating antibiotic discovery, restoring speech to paralyzed patients, and detecting
-- [SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges](https://ainews.krishnavibez.in/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds): SoftBank unleashes a massive $40 billion capital injection into global AI infrastructure and next-gen compute clusters, reshaping venture funding markets.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
