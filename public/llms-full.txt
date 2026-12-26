@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Synthetic Shadows: Navigating AI Deepfake Fraud & Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense-448106
+Published: 2026-12-26T23:00:59.385908+05:30
+Category: ETHICS & SECURITY
+
+Explore the dual-use nature of frontier AI as enterprises combat multimillion-dollar voice clone scams while deploying autonomous cyber defense networks.
+
 ## AI Neural Decoding Restores Natural Conversational Voice to Paralyzed Patients
 URL: https://ainews.krishnavibez.in/articles/ai-restores-natural-speech-to-paralyzed-patients-neural-decoding-breakthrough
 Published: 2026-12-26T22:00:56.450669+05:30
