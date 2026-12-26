@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Solves Nuclear Fusion Stability to Unlock Clean Energy Future",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 26, 2026",
+    "url": "/articles/ai-driven-fusion-plasma-stability-energy-breakthrough",
+    "excerpt": "Discover how advanced machine learning algorithms are stabilizing nuclear fusion plasma in real time, bringing limitless clean energy closer to reality.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "SoftBank Leads Massive Capital Surge Into xAI As Wall Street Demands AI ROI",
     "category": "BUSINESS & FINANCE",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/google-gemini-2-flash-thinking-multimodal-reasoning-breakthrough",
     "excerpt": "Google unveils Gemini 2.0 Flash Thinking, introducing breakthrough native multimodal reasoning capabilities and hyper-fast token processing for developers.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon",
