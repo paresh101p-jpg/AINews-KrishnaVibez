@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Models
+URL: https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-robotics-d96924
+Published: 2026-12-26T21:00:56.895295+05:30
+Category: ROBOTICS
+
+Unitree G1 humanoid robots enter mass production featuring 43 degrees of freedom and multimodal VLA models for complex industrial automation tasks.
+
 ## The Cyber Arms Race: Deepfake Scams Meet Autonomous AI Defense Systems
 URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9eb880
 Published: 2026-12-26T20:00:53.040485+05:30

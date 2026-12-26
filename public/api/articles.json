@@ -1,5 +1,14 @@
 [
   {
+    "title": "Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Models",
+    "category": "ROBOTICS",
+    "date": "December 26, 2026",
+    "url": "/articles/unitree-g1-humanoid-mass-production-vla-models-robotics-d96924",
+    "excerpt": "Unitree G1 humanoid robots enter mass production featuring 43 degrees of freedom and multimodal VLA models for complex industrial automation tasks.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Cyber Arms Race: Deepfake Scams Meet Autonomous AI Defense Systems",
     "category": "ETHICS & SECURITY",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/anthropic-secures-massive-funding-valuation-surge-wall-street-capex",
     "excerpt": "Anthropic clinches a massive new funding round amid soaring enterprise cloud spending, as Wall Street scrutinizes mega-cap AI infrastructure capex and ROI.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Context Engineers Command $520K Salaries as Enterprises Pivot Past Basic LLMs",
