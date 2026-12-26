@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Mass Production on Automotive Assembly Lines",
+    "category": "ROBOTICS",
+    "date": "December 27, 2026",
+    "url": "/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-190706",
+    "excerpt": "Tesla scales Optimus Gen 3 humanoid robots for heavy industrial duty on active factory lines, featuring advanced custom actuators and high degrees of",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Neural AI Implants Instantly Restore Natural Voice to Paralyzed Patients",
     "category": "REAL-WORLD IMPACT",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/xai-closes-massive-capital-raise-valuation-hits-sky-high-territory",
     "excerpt": "xAI secures a massive capital injection as institutional investors pour billions into next-gen compute infrastructure and enterprise AI market dominance.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Meta & Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Mass Production on Automotive Assembly Lines
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-190706
+Published: 2026-12-27T04:00:54.548240+05:30
+Category: ROBOTICS
+
+Tesla scales Optimus Gen 3 humanoid robots for heavy industrial duty on active factory lines, featuring advanced custom actuators and high degrees of
+
 ## Neural AI Implants Instantly Restore Natural Voice to Paralyzed Patients
 URL: https://ainews.krishnavibez.in/articles/ai-restores-natural-voice-to-paralyzed-patients-neural-implants
 Published: 2026-12-27T03:23:26.776072+05:30
