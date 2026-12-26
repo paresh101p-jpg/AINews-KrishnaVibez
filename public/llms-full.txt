@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen AI Superclusters
+URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-datacenters
+Published: 2026-12-26T23:45:19.701942+05:30
+Category: SILICON & GPUS
+
+Discover how TSMC's 2nm N2 node and ASML High-NA EUV lithography are driving the next wave of ultra-dense liquid-cooled AI datacenter superclusters.
+
 ## Synthetic Shadows: Navigating AI Deepfake Fraud & Cyber Defense
 URL: https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense-448106
 Published: 2026-12-26T23:00:59.385908+05:30

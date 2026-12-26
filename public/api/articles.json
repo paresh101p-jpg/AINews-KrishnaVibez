@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen AI Superclusters",
+    "category": "SILICON & GPUS",
+    "date": "December 26, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-datacenters",
+    "excerpt": "Discover how TSMC's 2nm N2 node and ASML High-NA EUV lithography are driving the next wave of ultra-dense liquid-cooled AI datacenter superclusters.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Synthetic Shadows: Navigating AI Deepfake Fraud & Cyber Defense",
     "category": "ETHICS & SECURITY",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/unitree-g1-humanoid-mass-production-vla-models-robotics-d96924",
     "excerpt": "Unitree G1 humanoid robots enter mass production featuring 43 degrees of freedom and multimodal VLA models for complex industrial automation tasks.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Cyber Arms Race: Deepfake Scams Meet Autonomous AI Defense Systems",
