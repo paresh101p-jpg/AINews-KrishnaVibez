@@ -1,5 +1,14 @@
 [
   {
+    "title": "India's $1.2B Sovereign AI Mission Deploys 10000+ GPU Clusters for Indic LLMs",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 27, 2026",
+    "url": "/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-surge",
+    "excerpt": "India deploys massive public-private 10,000+ GPU supercomputing clusters under the $1.2B IndiaAI mission to scale homegrown Indic LLMs and secure compute",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "xAI Secures Record Funding Round Amid Surging Enterprise Compute Demand",
     "category": "BUSINESS & FINANCE",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/google-gemini-2-0-flash-thinking-native-multimodal-reasoning",
     "excerpt": "Google DeepMind launches Gemini 2.0 Flash Thinking, introducing breakthrough native multimodal reasoning and advanced test-time compute scaling",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen AI Superclusters",

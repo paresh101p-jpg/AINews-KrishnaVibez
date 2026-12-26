@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## India's $1.2B Sovereign AI Mission Deploys 10000+ GPU Clusters for Indic LLMs
+URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-surge
+Published: 2026-12-27T03:01:01.132903+05:30
+Category: WORLD & GEOPOLITICS
+
+India deploys massive public-private 10,000+ GPU supercomputing clusters under the $1.2B IndiaAI mission to scale homegrown Indic LLMs and secure compute
+
 ## xAI Secures Record Funding Round Amid Surging Enterprise Compute Demand
 URL: https://ainews.krishnavibez.in/articles/xai-closes-massive-capital-raise-valuation-hits-sky-high-territory
 Published: 2026-12-27T02:01:11.167989+05:30

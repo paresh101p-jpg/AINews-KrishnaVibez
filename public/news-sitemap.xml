@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T02:01:11.212251+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-27T03:01:01.187604+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T03:01:01+05:30</news:publication_date>
+      <news:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10000+ GPU Clusters for Indic LLMs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10000+ GPU Clusters for Indic LLMs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/xai-closes-massive-capital-raise-valuation-hits-sky-high-territory</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>DeepSeek-R1 Open-Weights Shockwave Redefines Reasoning Benchmarks</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-power-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T03:00:51+05:30</news:publication_date>
-      <news:title>Cerebras CS-3 &amp; TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Cerebras CS-3 &amp; TSMC 2nm N2 Drive Next-Gen AI Compute and Power Solutions</image:title>
     </image:image>
   </url>
 </urlset>
