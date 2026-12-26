@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-benchmark-dominance
+Published: 2026-12-26T17:00:50.025564+05:30
+Category: FRONTIER LLMS
+
+OpenAI drops its o3 reasoning model, setting new industry standards on SWE-bench and MATH benchmarks with advanced test-time compute scaling techniques.
+
 ## TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-2fd0ca
 Published: 2026-12-26T16:00:54.246091+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH",
+    "category": "FRONTIER LLMS",
+    "date": "December 26, 2026",
+    "url": "/articles/openai-o3-reasoning-model-swe-bench-math-benchmark-dominance",
+    "excerpt": "OpenAI drops its o3 reasoning model, setting new industry standards on SWE-bench and MATH benchmarks with advanced test-time compute scaling techniques.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication",
     "category": "SILICON & GPUS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-fusion-plasma-stability-breakthrough-clean-energy",
     "excerpt": "Discover how advanced machine learning algorithms are stabilizing nuclear fusion plasma in real-time, unlocking limitless clean energy for the future.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "IndiaAI Mission Deploys 10000 GPU Clusters to Secure Compute Independence",
