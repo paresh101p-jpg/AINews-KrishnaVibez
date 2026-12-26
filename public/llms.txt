@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Meta & Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot](https://ainews.krishnavibez.in/articles/meta-microsoft-surge-in-context-engineer-salaries-amid-workforce-shift): Discover how Meta and Microsoft are scaling up $550k context engineer roles while reorganizing traditional tech teams and reshaping the global workforce.
 - [Google Unveils Gemini 2.0 Flash Thinking with Native Multimodal Reasoning](https://ainews.krishnavibez.in/articles/google-gemini-2-0-flash-thinking-native-multimodal-reasoning): Google DeepMind launches Gemini 2.0 Flash Thinking, introducing breakthrough native multimodal reasoning and advanced test-time compute scaling
 - [TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen AI Superclusters](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-datacenters): Discover how TSMC's 2nm N2 node and ASML High-NA EUV lithography are driving the next wave of ultra-dense liquid-cooled AI datacenter superclusters.
 - [Synthetic Shadows: Navigating AI Deepfake Fraud & Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-shadows-navigating-deepfake-fraud-and-autonomous-cyber-defense-448106): Explore the dual-use nature of frontier AI as enterprises combat multimillion-dollar voice clone scams while deploying autonomous cyber defense networks.
@@ -24,7 +25,6 @@
 - [GCC Nations Pour Billions Into Gigawatt AI Datacenters for Compute Sovereignty](https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-chip-wars): Explore how UAE and Saudi Arabia are investing tens of billions in sovereign gigawatt datacenters and advanced chip infrastructure to secure AI
 - [Anthropic Closes Record Funding Round as Enterprise Cloud Spending Soars](https://ainews.krishnavibez.in/articles/anthropic-secures-massive-funding-valuation-surge-wall-street-capex): Anthropic clinches a massive new funding round amid soaring enterprise cloud spending, as Wall Street scrutinizes mega-cap AI infrastructure capex and ROI.
 - [Context Engineers Command $520K Salaries as Enterprises Pivot Past Basic LLMs](https://ainews.krishnavibez.in/articles/six-figure-salaries-surge-for-context-engineers-amid-enterprise-ai-overhaul): Discover why context engineers and AI safety evaluators are pulling in $350k to $600k salaries as major corporations overhaul enterprise workforces.
-- [OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-benchmark-dominance): OpenAI drops its o3 reasoning model, setting new industry standards on SWE-bench and MATH benchmarks with advanced test-time compute scaling techniques.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Meta & Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot
+URL: https://ainews.krishnavibez.in/articles/meta-microsoft-surge-in-context-engineer-salaries-amid-workforce-shift
+Published: 2026-12-27T01:00:52.067954+05:30
+Category: JOBS & CAREERS
+
+Discover how Meta and Microsoft are scaling up $550k context engineer roles while reorganizing traditional tech teams and reshaping the global workforce.
+
 ## Google Unveils Gemini 2.0 Flash Thinking with Native Multimodal Reasoning
 URL: https://ainews.krishnavibez.in/articles/google-gemini-2-0-flash-thinking-native-multimodal-reasoning
 Published: 2026-12-27T00:00:57.356037+05:30

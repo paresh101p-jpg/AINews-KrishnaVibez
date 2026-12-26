@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T00:00:57.506929+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-27T01:00:52.151454+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/meta-microsoft-surge-in-context-engineer-salaries-amid-workforce-shift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T01:00:52+05:30</news:publication_date>
+      <news:title>Meta &amp; Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Meta &amp; Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/google-gemini-2-0-flash-thinking-native-multimodal-reasoning</loc>
     <news:news>
@@ -839,36 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>xAI Unveils Grok 3 Trained on Massive Colossus Cluster to Rival Elite Labs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-factory-deployment-humanoid-robotics-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:17:18+05:30</news:publication_date>
-      <news:title>Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Robotics Accelerates</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Robotics Accelerates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-deepfake-video-conferencing-fraud-autonomous-cyber-defense</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T00:00:59+05:30</news:publication_date>
-      <news:title>The Deepfake Heist Wave: How AI Scams and Autonomous Shields Fight for Control</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Deepfake Heist Wave: How AI Scams and Autonomous Shields Fight for Control</image:title>
     </image:image>
   </url>
 </urlset>
