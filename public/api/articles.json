@@ -1,5 +1,14 @@
 [
   {
+    "title": "Anthropic Closes Record Funding Round as Enterprise Cloud Spending Soars",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 26, 2026",
+    "url": "/articles/anthropic-secures-massive-funding-valuation-surge-wall-street-capex",
+    "excerpt": "Anthropic clinches a massive new funding round amid soaring enterprise cloud spending, as Wall Street scrutinizes mega-cap AI infrastructure capex and ROI.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Context Engineers Command $520K Salaries as Enterprises Pivot Past Basic LLMs",
     "category": "JOBS & CAREERS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-2fd0ca",
     "excerpt": "Explore TSMC's 2-nanometer N2 commercial fabrication ramp, ASML High-NA EUV lithography deployment, and advanced 3D packaging transforming high-performance",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting",

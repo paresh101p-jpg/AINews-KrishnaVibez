@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Anthropic Closes Record Funding Round as Enterprise Cloud Spending Soars
+URL: https://ainews.krishnavibez.in/articles/anthropic-secures-massive-funding-valuation-surge-wall-street-capex
+Published: 2026-12-26T18:40:24.834793+05:30
+Category: BUSINESS & FINANCE
+
+Anthropic clinches a massive new funding round amid soaring enterprise cloud spending, as Wall Street scrutinizes mega-cap AI infrastructure capex and ROI.
+
 ## Context Engineers Command $520K Salaries as Enterprises Pivot Past Basic LLMs
 URL: https://ainews.krishnavibez.in/articles/six-figure-salaries-surge-for-context-engineers-amid-enterprise-ai-overhaul
 Published: 2026-12-26T18:00:56.793741+05:30
