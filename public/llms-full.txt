@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads Massive Capital Surge Into xAI As Wall Street Demands AI ROI
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-xai-massive-funding-round-wall-street-capex-scrutiny
+Published: 2026-12-26T11:01:00.864530+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank anchors a massive funding round for xAI as Wall Street scrutinizes Big Tech trillion-dollar infrastructure capex and enterprise compute returns.
+
 ## Context Engineers Emerge as $550k Tech Roles Replace Legacy Coding Jobs
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-supersede-traditional-software-dev-roles
 Published: 2026-12-26T10:01:11.414376+05:30

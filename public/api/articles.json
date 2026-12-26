@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads Massive Capital Surge Into xAI As Wall Street Demands AI ROI",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 26, 2026",
+    "url": "/articles/softbank-vision-fund-xai-massive-funding-round-wall-street-capex-scrutiny",
+    "excerpt": "SoftBank anchors a massive funding round for xAI as Wall Street scrutinizes Big Tech trillion-dollar infrastructure capex and enterprise compute returns.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Context Engineers Emerge as $550k Tech Roles Replace Legacy Coding Jobs",
     "category": "JOBS & CAREERS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-f0fff1",
     "excerpt": "Explore TSMC's commercial 2nm N2 node ramp and ASML High-NA EUV lithography deployment powering advanced 3D CoWoS packaging and extreme silicon scaling.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Mass Production to Remake Factory Floors",
