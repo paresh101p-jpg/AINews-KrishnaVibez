@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node Enters Commercial Ramp with High-NA EUV Precision",
+    "category": "SILICON & GPUS",
+    "date": "December 27, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-high-na-euv-fab-revolution",
+    "excerpt": "TSMC accelerates its 2-nanometer N2 node commercial manufacturing ramp using advanced High-NA EUV tools to power next-generation AI silicon architectures.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Mass Production on Automotive Assembly Lines",
     "category": "ROBOTICS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-surge",
     "excerpt": "India deploys massive public-private 10,000+ GPU supercomputing clusters under the $1.2B IndiaAI mission to scale homegrown Indic LLMs and secure compute",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "xAI Secures Record Funding Round Amid Surging Enterprise Compute Demand",
