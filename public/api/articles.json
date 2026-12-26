@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Mass Production to Remake Factory Floors",
+    "category": "ROBOTICS",
+    "date": "December 26, 2026",
+    "url": "/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-21fb0a",
+    "excerpt": "Tesla deploys Optimus Gen 3 humanoid robots on commercial manufacturing lines, boasting advanced degrees of freedom and robust battery shifts.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Voice Cloning Scams Surge As Autonomous Defense Shields Critical Grids",
     "category": "ETHICS & SECURITY",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-leads-massive-ai-infrastructure-capital-surge-fa8529",
     "excerpt": "SoftBank spearheads a massive $40 billion capital injection into next-generation AI infrastructure, targeting hyperscale datacenters and sovereign compute.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics",

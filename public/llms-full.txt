@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Mass Production to Remake Factory Floors
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-21fb0a
+Published: 2026-12-26T07:00:58.177893+05:30
+Category: ROBOTICS
+
+Tesla deploys Optimus Gen 3 humanoid robots on commercial manufacturing lines, boasting advanced degrees of freedom and robust battery shifts.
+
 ## AI Voice Cloning Scams Surge As Autonomous Defense Shields Critical Grids
 URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-94af2d
 Published: 2026-12-26T06:00:56.506392+05:30
