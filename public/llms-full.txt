@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting
+URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge
+Published: 2026-12-26T15:01:04.462481+05:30
+Category: ROBOTICS
+
+Electric Atlas humanoid robots hit commercial logistics facilities, featuring 360-degree rotational joints and advanced vision-language-action control.
+
 ## AI Solves Nuclear Fusion Plasma Instability in Real-World Tests
 URL: https://ainews.krishnavibez.in/articles/ai-driven-fusion-plasma-stability-breakthrough-clean-energy
 Published: 2026-12-26T14:00:56.475778+05:30

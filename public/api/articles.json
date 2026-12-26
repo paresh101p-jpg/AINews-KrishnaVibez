@@ -1,5 +1,14 @@
 [
   {
+    "title": "Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting",
+    "category": "ROBOTICS",
+    "date": "December 26, 2026",
+    "url": "/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge",
+    "excerpt": "Electric Atlas humanoid robots hit commercial logistics facilities, featuring 360-degree rotational joints and advanced vision-language-action control.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Solves Nuclear Fusion Plasma Instability in Real-World Tests",
     "category": "REAL-WORLD IMPACT",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-shadows-navigating-the-next-wave-of-deepfake-corporate-extortion",
     "excerpt": "Examine how enterprises are fighting back against real-time video deepfake fraud and autonomous cyber threats using next-gen defense protocols.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Solves Nuclear Fusion Stability to Unlock Clean Energy Future",
