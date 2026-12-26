@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-26T05:32:38.349444+05:30 | rolling 48h window | 48 articles -->
+  <!-- Generated 2026-12-26T06:00:56.556109+05:30 | rolling 48h window | 49 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-94af2d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T06:00:56+05:30</news:publication_date>
+      <news:title>AI Voice Cloning Scams Surge As Autonomous Defense Shields Critical Grids</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>AI Voice Cloning Scams Surge As Autonomous Defense Shields Critical Grids</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-mgx-saudi-gigawatt-datacenters</loc>
     <news:news>

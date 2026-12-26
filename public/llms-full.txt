@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Voice Cloning Scams Surge As Autonomous Defense Shields Critical Grids
+URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-94af2d
+Published: 2026-12-26T06:00:56.506392+05:30
+Category: ETHICS & SECURITY
+
+Explore the dual nature of modern artificial intelligence: combating sophisticated deepfake fraud while deploying autonomous systems to protect critical
+
 ## Middle East Powers Invest Billions in Sovereign Gigawatt Datacenters
 URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-mgx-saudi-gigawatt-datacenters
 Published: 2026-12-26T05:32:38.309720+05:30
