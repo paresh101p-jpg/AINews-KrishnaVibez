@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication
+URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-2fd0ca
+Published: 2026-12-26T16:00:54.246091+05:30
+Category: SILICON & GPUS
+
+Explore TSMC's 2-nanometer N2 commercial fabrication ramp, ASML High-NA EUV lithography deployment, and advanced 3D packaging transforming high-performance
+
 ## Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting
 URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge
 Published: 2026-12-26T15:01:04.462481+05:30
