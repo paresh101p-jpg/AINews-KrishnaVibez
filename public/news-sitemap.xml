@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-26T09:00:54.959768+05:30 | rolling 48h window | 52 articles -->
+  <!-- Generated 2026-12-26T10:01:11.455573+05:30 | rolling 48h window | 53 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-supersede-traditional-software-dev-roles</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:01:11+05:30</news:publication_date>
+      <news:title>Context Engineers Emerge as $550k Tech Roles Replace Legacy Coding Jobs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Context Engineers Emerge as $550k Tech Roles Replace Legacy Coding Jobs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/google-gemini-2-flash-thinking-multimodal-reasoning-breakthrough</loc>
     <news:news>
