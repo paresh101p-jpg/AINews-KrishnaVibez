@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-26T19:01:02.772845+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-26T20:00:53.107314+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9eb880</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T20:00:53+05:30</news:publication_date>
+      <news:title>The Cyber Arms Race: Deepfake Scams Meet Autonomous AI Defense Systems</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Cyber Arms Race: Deepfake Scams Meet Autonomous AI Defense Systems</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-chip-wars</loc>
     <news:news>

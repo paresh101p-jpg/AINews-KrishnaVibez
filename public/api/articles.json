@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Cyber Arms Race: Deepfake Scams Meet Autonomous AI Defense Systems",
+    "category": "ETHICS & SECURITY",
+    "date": "December 26, 2026",
+    "url": "/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9eb880",
+    "excerpt": "Explore how surging enterprise deepfake scams and voice-clone fraud are met by state-of-the-art autonomous AI cyber defense tools protecting critical",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "GCC Nations Pour Billions Into Gigawatt AI Datacenters for Compute Sovereignty",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-salaries-surge-for-context-engineers-amid-enterprise-ai-overhaul",
     "excerpt": "Discover why context engineers and AI safety evaluators are pulling in $350k to $600k salaries as major corporations overhaul enterprise workforces.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Cyber Arms Race: Deepfake Scams Meet Autonomous AI Defense Systems
+URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9eb880
+Published: 2026-12-26T20:00:53.040485+05:30
+Category: ETHICS & SECURITY
+
+Explore how surging enterprise deepfake scams and voice-clone fraud are met by state-of-the-art autonomous AI cyber defense tools protecting critical
+
 ## GCC Nations Pour Billions Into Gigawatt AI Datacenters for Compute Sovereignty
 URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-chip-wars
 Published: 2026-12-26T19:01:02.719489+05:30
