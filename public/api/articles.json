@@ -1,5 +1,14 @@
 [
   {
+    "title": "GCC Nations Pour Billions Into Gigawatt AI Datacenters for Compute Sovereignty",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 26, 2026",
+    "url": "/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-chip-wars",
+    "excerpt": "Explore how UAE and Saudi Arabia are investing tens of billions in sovereign gigawatt datacenters and advanced chip infrastructure to secure AI",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Anthropic Closes Record Funding Round as Enterprise Cloud Spending Soars",
     "category": "BUSINESS & FINANCE",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-model-swe-bench-math-benchmark-dominance",
     "excerpt": "OpenAI drops its o3 reasoning model, setting new industry standards on SWE-bench and MATH benchmarks with advanced test-time compute scaling techniques.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication",

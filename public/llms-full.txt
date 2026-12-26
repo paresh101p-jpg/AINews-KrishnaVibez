@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## GCC Nations Pour Billions Into Gigawatt AI Datacenters for Compute Sovereignty
+URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-chip-wars
+Published: 2026-12-26T19:01:02.719489+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore how UAE and Saudi Arabia are investing tens of billions in sovereign gigawatt datacenters and advanced chip infrastructure to secure AI
+
 ## Anthropic Closes Record Funding Round as Enterprise Cloud Spending Soars
 URL: https://ainews.krishnavibez.in/articles/anthropic-secures-massive-funding-valuation-surge-wall-street-capex
 Published: 2026-12-26T18:40:24.834793+05:30
