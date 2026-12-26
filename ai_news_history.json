@@ -4642,5 +4642,11 @@
     "title": "TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon",
     "category": "SILICON & GPUS",
     "created_at": "2026-12-26T08:00:56.855904+05:30"
+  },
+  {
+    "slug": "google-gemini-2-flash-thinking-multimodal-reasoning-breakthrough",
+    "title": "Google Drops Gemini 2.0 Flash Thinking With Native Multimodal Reasoning",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-26T09:00:56.526090+05:30"
   }
 ]

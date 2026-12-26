@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google Drops Gemini 2.0 Flash Thinking With Native Multimodal Reasoning",
+    "category": "FRONTIER LLMS",
+    "date": "December 26, 2026",
+    "url": "/articles/google-gemini-2-flash-thinking-multimodal-reasoning-breakthrough",
+    "excerpt": "Google unveils Gemini 2.0 Flash Thinking, introducing breakthrough native multimodal reasoning capabilities and hyper-fast token processing for developers.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon",
     "category": "SILICON & GPUS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-94af2d",
     "excerpt": "Explore the dual nature of modern artificial intelligence: combating sophisticated deepfake fraud while deploying autonomous systems to protect critical",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "Middle East Powers Invest Billions in Sovereign Gigawatt Datacenters",
