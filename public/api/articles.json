@@ -1,5 +1,14 @@
 [
   {
+    "title": "Context Engineers Command $520K Salaries as Enterprises Pivot Past Basic LLMs",
+    "category": "JOBS & CAREERS",
+    "date": "December 26, 2026",
+    "url": "/articles/six-figure-salaries-surge-for-context-engineers-amid-enterprise-ai-overhaul",
+    "excerpt": "Discover why context engineers and AI safety evaluators are pulling in $350k to $600k salaries as major corporations overhaul enterprise workforces.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH",
     "category": "FRONTIER LLMS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge",
     "excerpt": "Electric Atlas humanoid robots hit commercial logistics facilities, featuring 360-degree rotational joints and advanced vision-language-action control.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "AI Solves Nuclear Fusion Plasma Instability in Real-World Tests",

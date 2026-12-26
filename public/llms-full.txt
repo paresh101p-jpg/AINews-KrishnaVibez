@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Context Engineers Command $520K Salaries as Enterprises Pivot Past Basic LLMs
+URL: https://ainews.krishnavibez.in/articles/six-figure-salaries-surge-for-context-engineers-amid-enterprise-ai-overhaul
+Published: 2026-12-26T18:00:56.793741+05:30
+Category: JOBS & CAREERS
+
+Discover why context engineers and AI safety evaluators are pulling in $350k to $600k salaries as major corporations overhaul enterprise workforces.
+
 ## OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-benchmark-dominance
 Published: 2026-12-26T17:00:50.025564+05:30
