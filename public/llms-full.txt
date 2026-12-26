@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Google Unveils Gemini 2.0 Flash Thinking with Native Multimodal Reasoning
+URL: https://ainews.krishnavibez.in/articles/google-gemini-2-0-flash-thinking-native-multimodal-reasoning
+Published: 2026-12-27T00:00:57.356037+05:30
+Category: FRONTIER LLMS
+
+Google DeepMind launches Gemini 2.0 Flash Thinking, introducing breakthrough native multimodal reasoning and advanced test-time compute scaling
+
 ## TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen AI Superclusters
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-datacenters
 Published: 2026-12-26T23:45:19.701942+05:30

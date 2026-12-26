@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google Unveils Gemini 2.0 Flash Thinking with Native Multimodal Reasoning",
+    "category": "FRONTIER LLMS",
+    "date": "December 27, 2026",
+    "url": "/articles/google-gemini-2-0-flash-thinking-native-multimodal-reasoning",
+    "excerpt": "Google DeepMind launches Gemini 2.0 Flash Thinking, introducing breakthrough native multimodal reasoning and advanced test-time compute scaling",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen AI Superclusters",
     "category": "SILICON & GPUS",
     "date": "December 26, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-restores-natural-speech-to-paralyzed-patients-neural-decoding-breakthrough",
     "excerpt": "Discover how advanced neural decoding AI models are successfully restoring natural speech and fluid expression to paralyzed individuals in real-time",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Models",
