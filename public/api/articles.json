@@ -1,5 +1,14 @@
 [
   {
+    "title": "EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 28, 2026",
+    "url": "/articles/eu-ai-act-compliance-enforcement-foundational-model-mandates",
+    "excerpt": "The European Union enforces stringent AI Act compliance rules, demanding strict copyright disclosures and facing multi-million euro regulatory fines.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "SoftBank Leads Massive $10B Funding Round for xAI at $50B Valuation",
     "category": "BUSINESS & FINANCE",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-advanced-packaging",
     "excerpt": "Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV lithography deployment, and advanced 3D packaging reshaping global datacenter silicon.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Enterprises Pivot to $500K Context Engineers Amid Global Workforce Shift",

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T01:00:55.488469+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-28T02:01:02.195170+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/eu-ai-act-compliance-enforcement-foundational-model-mandates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:01:02+05:30</news:publication_date>
+      <news:title>EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-xai-10b-funding-round-valuation-surge</loc>
     <news:news>
@@ -839,36 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>The $550k AI Role Replacing Traditional Software Engineering Jobs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt-5-preview-frontier-llm-showdown</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T01:22:27+05:30</news:publication_date>
-      <news:title>OpenAI Unveils o3 Reasoning &amp; GPT-5 Preview in Massive Frontier LLM Leap</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>OpenAI Unveils o3 Reasoning &amp; GPT-5 Preview in Massive Frontier LLM Leap</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T01:00:58+05:30</news:publication_date>
-      <news:title>TSMC 2nm N2 Node and High-NA EUV Prep Massive 3D CoWoS Fab Scale</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>TSMC 2nm N2 Node and High-NA EUV Prep Massive 3D CoWoS Fab Scale</image:title>
     </image:image>
   </url>
 </urlset>

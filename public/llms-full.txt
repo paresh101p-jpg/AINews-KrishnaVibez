@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models
+URL: https://ainews.krishnavibez.in/articles/eu-ai-act-compliance-enforcement-foundational-model-mandates
+Published: 2026-12-28T02:01:02.136148+05:30
+Category: WORLD & GEOPOLITICS
+
+The European Union enforces stringent AI Act compliance rules, demanding strict copyright disclosures and facing multi-million euro regulatory fines.
+
 ## SoftBank Leads Massive $10B Funding Round for xAI at $50B Valuation
 URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-xai-10b-funding-round-valuation-surge
 Published: 2026-12-28T01:00:55.411966+05:30
