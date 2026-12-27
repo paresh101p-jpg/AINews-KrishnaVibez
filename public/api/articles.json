@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nvidia Blackwell GB200 NVL72 Superclusters Face 120kW Rack Power Crisis",
+    "category": "SILICON & GPUS",
+    "date": "December 28, 2026",
+    "url": "/articles/nvidia-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis",
+    "excerpt": "Explore how Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC 2nm nodes are colliding with a massive 120kW/rack datacenter power crisis.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting",
     "category": "ROBOTICS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-plasma-control-nuclear-fusion-breakthrough",
     "excerpt": "Discover how advanced neural network architectures are successfully controlling nuclear fusion plasma, bringing clean limitless energy closer to reality.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models",
