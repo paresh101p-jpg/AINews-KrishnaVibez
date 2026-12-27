@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Google Unveils Gemini 2.0 Flash Thinking and Project Astra's Real-Time Reasoning](https://ainews.krishnavibez.in/articles/gemini-2-flash-thinking-project-astra-native-multimodal-reasoning-leap): Google DeepMind launches Gemini 2.0 Flash Thinking alongside Project Astra, delivering massive breakthroughs in native multimodal reasoning and latency.
 - [Nvidia Blackwell GB200 NVL72 Superclusters Strain Global Grid Power Limits](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-fab-power-crunch): Discover how Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC 2nm nodes are pushing datacenter power limits to the 1-Gigawatt threshold.
 - [The Synthetic War: Combating Billion-Dollar Deepfake Fraud with AI](https://ainews.krishnavibez.in/articles/synthetic-deception-the-frontline-of-deepfake-fraud-and-cyber-defense): Explore how frontier neural defense networks combat real-time video conferencing deepfakes, multi-million dollar voice cloning scams, and synthetic
 - [AlphaFold 3 Revolutionizes Drug Discovery and Structural Biology](https://ainews.krishnavibez.in/articles/alphafold-3-protein-folding-breakthrough-drug-discovery): Explore how AlphaFold 3 is transforming modern medicine by predicting complex protein structures, accelerating novel drug design, and curing diseases.
@@ -24,7 +25,6 @@
 - [OpenAI Unveils o3 Reasoning Engine: Shattering SWE-bench and MATH Limits](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough-dde6c0): OpenAI launches the o3 reasoning model, delivering unprecedented score leaps on SWE-bench and advanced MATH benchmarks through test-time compute scaling.
 - [Figure 02 Humanoid Fleet Expands Heavy Automotive Manufacturing Lines](https://ainews.krishnavibez.in/articles/figure-02-humanoid-robot-fleet-bmw-manufacturing-deployment-metrics): Figure 02 humanoid robots scale up industrial manufacturing operations at BMW facilities, showcasing advanced Vision-Language-Action models and high-DOF
 - [The Deepfake Heist Wave: Inside the Multi-Million Dollar CEO Impersonation Crisis](https://ainews.krishnavibez.in/articles/deepfake-ceo-impersonation-multimillion-dollar-scams-and-cyber-defense-paradox): Discover how synthetic video conferencing scams and autonomous cyber defense mechanisms are reshaping enterprise security and digital trust worldwide.
-- [TSMC 2nm N2 Node Enters Commercial Ramp with High-NA EUV Precision](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-high-na-euv-fab-revolution): TSMC accelerates its 2-nanometer N2 node commercial manufacturing ramp using advanced High-NA EUV tools to power next-generation AI silicon architectures.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

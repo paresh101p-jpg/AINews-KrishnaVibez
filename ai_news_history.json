@@ -4846,5 +4846,11 @@
     "title": "Nvidia Blackwell GB200 NVL72 Superclusters Strain Global Grid Power Limits",
     "category": "SILICON & GPUS",
     "created_at": "2026-12-27T13:00:55.928924+05:30"
+  },
+  {
+    "slug": "gemini-2-flash-thinking-project-astra-native-multimodal-reasoning-leap",
+    "title": "Google Unveils Gemini 2.0 Flash Thinking and Project Astra's Real-Time Reasoning",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-27T14:00:58.656655+05:30"
   }
 ]

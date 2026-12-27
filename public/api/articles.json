@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google Unveils Gemini 2.0 Flash Thinking and Project Astra's Real-Time Reasoning",
+    "category": "FRONTIER LLMS",
+    "date": "December 27, 2026",
+    "url": "/articles/gemini-2-flash-thinking-project-astra-native-multimodal-reasoning-leap",
+    "excerpt": "Google DeepMind launches Gemini 2.0 Flash Thinking alongside Project Astra, delivering massive breakthroughs in native multimodal reasoning and latency.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Nvidia Blackwell GB200 NVL72 Superclusters Strain Global Grid Power Limits",
     "category": "SILICON & GPUS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-3-protein-folding-breakthrough-drug-discovery",
     "excerpt": "Explore how AlphaFold 3 is transforming modern medicine by predicting complex protein structures, accelerating novel drug design, and curing diseases.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Global AI Sovereignty: Chip Wars, National Grids, and the Geopolitical Race",

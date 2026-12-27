@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Google Unveils Gemini 2.0 Flash Thinking and Project Astra's Real-Time Reasoning
+URL: https://ainews.krishnavibez.in/articles/gemini-2-flash-thinking-project-astra-native-multimodal-reasoning-leap
+Published: 2026-12-27T14:00:56.771949+05:30
+Category: FRONTIER LLMS
+
+Google DeepMind launches Gemini 2.0 Flash Thinking alongside Project Astra, delivering massive breakthroughs in native multimodal reasoning and latency.
+
 ## Nvidia Blackwell GB200 NVL72 Superclusters Strain Global Grid Power Limits
 URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-fab-power-crunch
 Published: 2026-12-27T13:00:53.967787+05:30
