@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning Engine: Shattering SWE-bench and MATH Limits
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough-dde6c0
+Published: 2026-12-27T07:02:33.661054+05:30
+Category: FRONTIER LLMS
+
+OpenAI launches the o3 reasoning model, delivering unprecedented score leaps on SWE-bench and advanced MATH benchmarks through test-time compute scaling.
+
 ## Figure 02 Humanoid Fleet Expands Heavy Automotive Manufacturing Lines
 URL: https://ainews.krishnavibez.in/articles/figure-02-humanoid-robot-fleet-bmw-manufacturing-deployment-metrics
 Published: 2026-12-27T07:01:20.506703+05:30

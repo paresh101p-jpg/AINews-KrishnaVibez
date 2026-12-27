@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [OpenAI Unveils o3 Reasoning Engine: Shattering SWE-bench and MATH Limits](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough-dde6c0): OpenAI launches the o3 reasoning model, delivering unprecedented score leaps on SWE-bench and advanced MATH benchmarks through test-time compute scaling.
 - [Figure 02 Humanoid Fleet Expands Heavy Automotive Manufacturing Lines](https://ainews.krishnavibez.in/articles/figure-02-humanoid-robot-fleet-bmw-manufacturing-deployment-metrics): Figure 02 humanoid robots scale up industrial manufacturing operations at BMW facilities, showcasing advanced Vision-Language-Action models and high-DOF
 - [The Deepfake Heist Wave: Inside the Multi-Million Dollar CEO Impersonation Crisis](https://ainews.krishnavibez.in/articles/deepfake-ceo-impersonation-multimillion-dollar-scams-and-cyber-defense-paradox): Discover how synthetic video conferencing scams and autonomous cyber defense mechanisms are reshaping enterprise security and digital trust worldwide.
 - [TSMC 2nm N2 Node Enters Commercial Ramp with High-NA EUV Precision](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-high-na-euv-fab-revolution): TSMC accelerates its 2-nanometer N2 node commercial manufacturing ramp using advanced High-NA EUV tools to power next-generation AI silicon architectures.
@@ -24,7 +25,6 @@
 - [xAI Secures Record Funding Round Amid Surging Enterprise Compute Demand](https://ainews.krishnavibez.in/articles/xai-closes-massive-capital-raise-valuation-hits-sky-high-territory): xAI secures a massive capital injection as institutional investors pour billions into next-gen compute infrastructure and enterprise AI market dominance.
 - [Meta & Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot](https://ainews.krishnavibez.in/articles/meta-microsoft-surge-in-context-engineer-salaries-amid-workforce-shift): Discover how Meta and Microsoft are scaling up $550k context engineer roles while reorganizing traditional tech teams and reshaping the global workforce.
 - [Google Unveils Gemini 2.0 Flash Thinking with Native Multimodal Reasoning](https://ainews.krishnavibez.in/articles/google-gemini-2-0-flash-thinking-native-multimodal-reasoning): Google DeepMind launches Gemini 2.0 Flash Thinking, introducing breakthrough native multimodal reasoning and advanced test-time compute scaling
-- [TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen AI Superclusters](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-datacenters): Discover how TSMC's 2nm N2 node and ASML High-NA EUV lithography are driving the next wave of ultra-dense liquid-cooled AI datacenter superclusters.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
