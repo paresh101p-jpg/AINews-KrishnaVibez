@@ -1,5 +1,14 @@
 [
   {
+    "title": "Anthropic Closes Record Funding Round as Cloud Giants Scale AI Infrastructure",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 27, 2026",
+    "url": "/articles/anthropic-secures-massive-funding-as-enterprise-cloud-capex-surges",
+    "excerpt": "Anthropic secures billions in fresh capital as hyperscalers ramp up enterprise cloud infrastructure expenditure and Wall Street demands proven ROI.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Enterprise IT Cuts Junior Roles While $500k AI Specialist Hiring Surges",
     "category": "JOBS & CAREERS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-fafea1",
     "excerpt": "Boston Dynamics scales its commercial Electric Atlas humanoid robots for heavy industrial warehouse sorting and automated logistics operations.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "Google Unveils Gemini 2.0 Flash Thinking and Project Astra's Real-Time Reasoning",
