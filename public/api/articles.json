@@ -1,5 +1,14 @@
 [
   {
+    "title": "Boston Dynamics Deploys Electric Atlas for Heavy Warehouse Sorting",
+    "category": "ROBOTICS",
+    "date": "December 27, 2026",
+    "url": "/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-fafea1",
+    "excerpt": "Boston Dynamics scales its commercial Electric Atlas humanoid robots for heavy industrial warehouse sorting and automated logistics operations.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Google Unveils Gemini 2.0 Flash Thinking and Project Astra's Real-Time Reasoning",
     "category": "FRONTIER LLMS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-deception-the-frontline-of-deepfake-fraud-and-cyber-defense",
     "excerpt": "Explore how frontier neural defense networks combat real-time video conferencing deepfakes, multi-million dollar voice cloning scams, and synthetic",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AlphaFold 3 Revolutionizes Drug Discovery and Structural Biology",

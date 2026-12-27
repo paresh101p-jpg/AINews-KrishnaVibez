@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Boston Dynamics Deploys Electric Atlas for Heavy Warehouse Sorting
+URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-fafea1
+Published: 2026-12-27T14:22:31.232565+05:30
+Category: ROBOTICS
+
+Boston Dynamics scales its commercial Electric Atlas humanoid robots for heavy industrial warehouse sorting and automated logistics operations.
+
 ## Google Unveils Gemini 2.0 Flash Thinking and Project Astra's Real-Time Reasoning
 URL: https://ainews.krishnavibez.in/articles/gemini-2-flash-thinking-project-astra-native-multimodal-reasoning-leap
 Published: 2026-12-27T14:00:56.771949+05:30
