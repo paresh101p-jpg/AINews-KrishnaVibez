@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T08:00:56.381021+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-27T09:00:57.703743+05:30 | rolling 48h window | 58 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-secures-40b-ai-infrastructure-fund-wall-street-capex-scrutiny</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T09:00:57+05:30</news:publication_date>
+      <news:title>SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineer-and-ai-safety-evaluator-salaries-surge</loc>
     <news:news>
@@ -854,21 +869,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>Nvidia&#x27;s Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Racks</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-physical-world</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:00:57+05:30</news:publication_date>
-      <news:title>Unitree G1 Humanoid Mass Production Surges with Advanced VLA AI Models</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Unitree G1 Humanoid Mass Production Surges with Advanced VLA AI Models</image:title>
     </image:image>
   </url>
 </urlset>

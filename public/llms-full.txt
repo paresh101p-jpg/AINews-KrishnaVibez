@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety
+URL: https://ainews.krishnavibez.in/articles/softbank-secures-40b-ai-infrastructure-fund-wall-street-capex-scrutiny
+Published: 2026-12-27T09:00:57.641208+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank launches a massive $40 billion capital vehicle for next-gen data centers as Wall Street intensifies ROI scrutiny on Big Tech infrastructure
+
 ## $500k Context Engineers And AI Safety Roles Surge As Tech Giants Pivot
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineer-and-ai-safety-evaluator-salaries-surge
 Published: 2026-12-27T08:00:56.318684+05:30

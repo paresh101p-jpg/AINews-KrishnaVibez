@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 27, 2026",
+    "url": "/articles/softbank-secures-40b-ai-infrastructure-fund-wall-street-capex-scrutiny",
+    "excerpt": "SoftBank launches a massive $40 billion capital vehicle for next-gen data centers as Wall Street intensifies ROI scrutiny on Big Tech infrastructure",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "$500k Context Engineers And AI Safety Roles Surge As Tech Giants Pivot",
     "category": "JOBS & CAREERS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/figure-02-humanoid-robot-fleet-bmw-manufacturing-deployment-metrics",
     "excerpt": "Figure 02 humanoid robots scale up industrial manufacturing operations at BMW facilities, showcasing advanced Vision-Language-Action models and high-DOF",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Deepfake Heist Wave: Inside the Multi-Million Dollar CEO Impersonation Crisis",
