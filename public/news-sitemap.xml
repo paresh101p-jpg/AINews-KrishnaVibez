@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T15:01:05.504490+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-27T16:01:08.875087+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/enterprise-it-workforce-restructuring-amid-agentic-automation-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:01:08+05:30</news:publication_date>
+      <news:title>Enterprise IT Cuts Junior Roles While $500k AI Specialist Hiring Surges</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Enterprise IT Cuts Junior Roles While $500k AI Specialist Hiring Surges</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power</loc>
     <news:news>
@@ -839,36 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-factory-lines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T16:00:57+05:30</news:publication_date>
-      <news:title>Tesla Optimus Gen 3 Enters Mass Production on Automated Factory Lines</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Tesla Optimus Gen 3 Enters Mass Production on Automated Factory Lines</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/synthetic-identity-fraud-wave-and-autonomous-cyber-defense-frontiers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T15:01:09+05:30</news:publication_date>
-      <news:title>Synthetic Scams &amp; Autonomous Shields: The 2027 AI Security War</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Synthetic Scams &amp; Autonomous Shields: The 2027 AI Security War</image:title>
     </image:image>
   </url>
 </urlset>

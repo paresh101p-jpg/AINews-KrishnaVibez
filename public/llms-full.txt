@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Enterprise IT Cuts Junior Roles While $500k AI Specialist Hiring Surges
+URL: https://ainews.krishnavibez.in/articles/enterprise-it-workforce-restructuring-amid-agentic-automation-surge
+Published: 2026-12-27T16:01:08.828929+05:30
+Category: JOBS & CAREERS
+
+Discover how major IT firms are restructuring workforces, cutting entry-level roles, and driving a massive wave of high-paying AI safety and context jobs.
+
 ## Cerebras CS-3 Wafer-Scale Engine and TSMC 2nm N2 Power Next-Gen AI Clusters
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power
 Published: 2026-12-27T15:01:05.452412+05:30
