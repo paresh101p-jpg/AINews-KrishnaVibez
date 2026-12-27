@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon
+URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-advanced-packaging
+Published: 2026-12-27T23:00:53.458218+05:30
+Category: SILICON & GPUS
+
+Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV lithography deployment, and advanced 3D packaging reshaping global datacenter silicon.
+
 ## Enterprises Pivot to $500K Context Engineers Amid Global Workforce Shift
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce
 Published: 2026-12-27T22:00:57.354666+05:30

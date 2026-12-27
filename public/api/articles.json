@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon",
+    "category": "SILICON & GPUS",
+    "date": "December 27, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-advanced-packaging",
+    "excerpt": "Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV lithography deployment, and advanced 3D packaging reshaping global datacenter silicon.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Enterprises Pivot to $500K Context Engineers Amid Global Workforce Shift",
     "category": "JOBS & CAREERS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-mass-production-factory-deployment",
     "excerpt": "Tesla scales Optimus Gen 3 production, deploying advanced humanoid robots with high degrees of freedom directly onto active manufacturing assembly lines.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Synthetic War: Deepfake Scams Meet Autonomous AI Cyber Defenses",

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T22:00:57.404549+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-27T23:00:53.495361+05:30 | rolling 48h window | 58 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-advanced-packaging</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T23:00:53+05:30</news:publication_date>
+      <news:title>TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce</loc>
     <news:news>
@@ -854,21 +869,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/alphafold-restores-speech-cancer-detection-breakthroughs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T22:00:59+05:30</news:publication_date>
-      <news:title>How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection</image:title>
     </image:image>
   </url>
 </urlset>
