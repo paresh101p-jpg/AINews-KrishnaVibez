@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## $500k Context Engineers And AI Safety Roles Surge As Tech Giants Pivot
+URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineer-and-ai-safety-evaluator-salaries-surge
+Published: 2026-12-27T08:00:56.318684+05:30
+Category: JOBS & CAREERS
+
+Discover why tech giants are offering $500k salaries for AI safety evaluators and context engineers while junior developer hiring faces massive shifts.
+
 ## OpenAI Unveils o3 Reasoning Engine: Shattering SWE-bench and MATH Limits
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough-dde6c0
 Published: 2026-12-27T07:02:33.661054+05:30
