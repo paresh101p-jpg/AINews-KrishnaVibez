@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Autonomous AI Agents Block Multi-Vector Zero-Day Malware Attacks
+URL: https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-ai-agents-halt-zero-day-malware-surge
+Published: 2026-12-28T03:01:11.654857+05:30
+Category: ETHICS & SECURITY
+
+Discover how next-gen autonomous AI security agents are instantly neutralizing zero-day cyber threats and enterprise attacks at machine speed.
+
 ## AI Solves Nuclear Fusion Stability in Real-World Power Grid Tests
 URL: https://ainews.krishnavibez.in/articles/ai-driven-plasma-control-nuclear-fusion-breakthrough
 Published: 2026-12-28T02:16:29.476595+05:30
