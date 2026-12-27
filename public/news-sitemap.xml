@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T23:00:53.495361+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-28T00:00:55.156439+05:30 | rolling 48h window | 58 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-architecture-open-weights-breakthrough</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:00:55+05:30</news:publication_date>
+      <news:title>Meta Drops Llama 4 MoE: Open-Weights Mixture-of-Experts Shatters Benchmarks</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>Meta Drops Llama 4 MoE: Open-Weights Mixture-of-Experts Shatters Benchmarks</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-advanced-packaging</loc>
     <news:news>
@@ -854,21 +869,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-9477a4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T23:01:16+05:30</news:publication_date>
-      <news:title>AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>AI Voice Cloning Scams Surge as Autonomous Defense Shields Critical Grids</image:title>
     </image:image>
   </url>
 </urlset>

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Meta Drops Llama 4 MoE: Open-Weights Mixture-of-Experts Shatters Benchmarks",
+    "category": "FRONTIER LLMS",
+    "date": "December 28, 2026",
+    "url": "/articles/meta-llama-4-moe-mixture-of-experts-architecture-open-weights-breakthrough",
+    "excerpt": "Meta unleashes Llama 4 MoE, an advanced mixture-of-experts open-weights architecture redefining reasoning efficiency, token throughput, and developer",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon",
     "category": "SILICON & GPUS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-model-and-operator-agent-launch",
     "excerpt": "OpenAI drops its o3 reasoning engine alongside the autonomous Operator web agent, setting a new benchmark standard for test-time compute.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Mass Production on Automated Factory Lines",

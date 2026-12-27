@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Meta Drops Llama 4 MoE: Open-Weights Mixture-of-Experts Shatters Benchmarks
+URL: https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-architecture-open-weights-breakthrough
+Published: 2026-12-28T00:00:55.057214+05:30
+Category: FRONTIER LLMS
+
+Meta unleashes Llama 4 MoE, an advanced mixture-of-experts open-weights architecture redefining reasoning efficiency, token throughput, and developer
+
 ## TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-advanced-packaging
 Published: 2026-12-27T23:00:53.458218+05:30
