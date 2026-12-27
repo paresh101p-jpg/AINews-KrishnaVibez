@@ -1,5 +1,14 @@
 [
   {
+    "title": "Cerebras CS-3 Wafer-Scale Engine and TSMC 2nm N2 Power Next-Gen AI Clusters",
+    "category": "SILICON & GPUS",
+    "date": "December 27, 2026",
+    "url": "/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power",
+    "excerpt": "Explore how the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node, and advanced CoWoS packaging are transforming high-performance silicon and energy",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Boston Dynamics Deploys Electric Atlas for Heavy Warehouse Sorting",
     "category": "ROBOTICS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-fab-power-crunch",
     "excerpt": "Discover how Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC 2nm nodes are pushing datacenter power limits to the 1-Gigawatt threshold.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "The Synthetic War: Combating Billion-Dollar Deepfake Fraud with AI",

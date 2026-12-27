@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Cerebras CS-3 Wafer-Scale Engine and TSMC 2nm N2 Power Next-Gen AI Clusters
+URL: https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power
+Published: 2026-12-27T15:01:05.452412+05:30
+Category: SILICON & GPUS
+
+Explore how the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node, and advanced CoWoS packaging are transforming high-performance silicon and energy
+
 ## Boston Dynamics Deploys Electric Atlas for Heavy Warehouse Sorting
 URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-fafea1
 Published: 2026-12-27T14:22:31.232565+05:30

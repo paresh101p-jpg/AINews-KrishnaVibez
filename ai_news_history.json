@@ -4858,5 +4858,11 @@
     "title": "Boston Dynamics Deploys Electric Atlas for Heavy Warehouse Sorting",
     "category": "ROBOTICS",
     "created_at": "2026-12-27T14:22:32.739545+05:30"
+  },
+  {
+    "slug": "cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power",
+    "title": "Cerebras CS-3 Wafer-Scale Engine and TSMC 2nm N2 Power Next-Gen AI Clusters",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-27T15:01:06.920230+05:30"
   }
 ]
