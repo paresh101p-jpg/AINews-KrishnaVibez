@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Deepfake Heist Wave: Inside the Multi-Million Dollar CEO Impersonation Crisis
+URL: https://ainews.krishnavibez.in/articles/deepfake-ceo-impersonation-multimillion-dollar-scams-and-cyber-defense-paradox
+Published: 2026-12-27T06:00:55.382535+05:30
+Category: ETHICS & SECURITY
+
+Discover how synthetic video conferencing scams and autonomous cyber defense mechanisms are reshaping enterprise security and digital trust worldwide.
+
 ## TSMC 2nm N2 Node Enters Commercial Ramp with High-NA EUV Precision
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-high-na-euv-fab-revolution
 Published: 2026-12-27T05:00:57.441609+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Deepfake Heist Wave: Inside the Multi-Million Dollar CEO Impersonation Crisis",
+    "category": "ETHICS & SECURITY",
+    "date": "December 27, 2026",
+    "url": "/articles/deepfake-ceo-impersonation-multimillion-dollar-scams-and-cyber-defense-paradox",
+    "excerpt": "Discover how synthetic video conferencing scams and autonomous cyber defense mechanisms are reshaping enterprise security and digital trust worldwide.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node Enters Commercial Ramp with High-NA EUV Precision",
     "category": "SILICON & GPUS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-restores-natural-voice-to-paralyzed-patients-neural-implants",
     "excerpt": "Discover how advanced neural AI decoding implants are successfully restoring natural speech and facial expressions to paralyzed individuals in real time.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "India's $1.2B Sovereign AI Mission Deploys 10000+ GPU Clusters for Indic LLMs",
