@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T21:44:22.151867+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-27T22:00:57.404549+05:30 | rolling 48h window | 58 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T22:00:57+05:30</news:publication_date>
+      <news:title>Enterprises Pivot to $500K Context Engineers Amid Global Workforce Shift</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Enterprises Pivot to $500K Context Engineers Amid Global Workforce Shift</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch</loc>
     <news:news>
