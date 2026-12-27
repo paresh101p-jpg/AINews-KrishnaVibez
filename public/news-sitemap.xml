@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T03:01:11.703294+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-28T04:01:00.793885+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-33d1a9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:01:00+05:30</news:publication_date>
+      <news:title>Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-ai-agents-halt-zero-day-malware-surge</loc>
     <news:news>
@@ -839,21 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>SoftBank Leads $40B AI Infrastructure Capital Surge as Datacenter Spending Soars</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-driven-alphafold-3-accelerates-antibiotic-discovery-and-cancer-therapeutics</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T04:01:00+05:30</news:publication_date>
-      <news:title>AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AI Structural Biology Breakthroughs: Discovering New Cures and Antibiotics</image:title>
     </image:image>
   </url>
 </urlset>

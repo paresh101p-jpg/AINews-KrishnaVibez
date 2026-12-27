@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting
+URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-33d1a9
+Published: 2026-12-28T04:01:00.741011+05:30
+Category: ROBOTICS
+
+Discover how Boston Dynamics' commercial Electric Atlas humanoid is transforming heavy industrial warehouse sorting with advanced agility and payloads.
+
 ## Autonomous AI Agents Block Multi-Vector Zero-Day Malware Attacks
 URL: https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-ai-agents-halt-zero-day-malware-surge
 Published: 2026-12-28T03:01:11.654857+05:30
