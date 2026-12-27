@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads Massive $10B Funding Round for xAI at $50B Valuation",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 28, 2026",
+    "url": "/articles/softbank-vision-fund-xai-10b-funding-round-valuation-surge",
+    "excerpt": "SoftBank spearheads a landmark $10 billion funding round for xAI, pushing its valuation past $50 billion as venture capital floods generative intelligence.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Meta Drops Llama 4 MoE: Open-Weights Mixture-of-Experts Shatters Benchmarks",
     "category": "FRONTIER LLMS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce",
     "excerpt": "Discover how major corporations are reorganizing workforces, pushing junior roles out while hiring high-paying AI context and safety specialists.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning Engine and Operator Browser Agent",

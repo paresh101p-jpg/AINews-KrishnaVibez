@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads Massive $10B Funding Round for xAI at $50B Valuation
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-xai-10b-funding-round-valuation-surge
+Published: 2026-12-28T01:00:55.411966+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank spearheads a landmark $10 billion funding round for xAI, pushing its valuation past $50 billion as venture capital floods generative intelligence.
+
 ## Meta Drops Llama 4 MoE: Open-Weights Mixture-of-Experts Shatters Benchmarks
 URL: https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-architecture-open-weights-breakthrough
 Published: 2026-12-28T00:00:55.057214+05:30

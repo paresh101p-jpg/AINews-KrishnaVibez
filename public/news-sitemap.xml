@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T00:00:55.156439+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-28T01:00:55.488469+05:30 | rolling 48h window | 58 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-xai-10b-funding-round-valuation-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T01:00:55+05:30</news:publication_date>
+      <news:title>SoftBank Leads Massive $10B Funding Round for xAI at $50B Valuation</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank Leads Massive $10B Funding Round for xAI at $50B Valuation</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-architecture-open-weights-breakthrough</loc>
     <news:news>
@@ -854,21 +869,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>TSMC 2nm N2 Node and High-NA EUV Prep Massive 3D CoWoS Fab Scale</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-robotics</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T00:00:58+05:30</news:publication_date>
-      <news:title>Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Unitree G1 Humanoid Enters Mass Production with Advanced VLA AI Brains</image:title>
     </image:image>
   </url>
 </urlset>
