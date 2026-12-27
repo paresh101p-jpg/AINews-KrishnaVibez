@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T21:00:58.805598+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-27T21:44:22.151867+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T21:44:22+05:30</news:publication_date>
+      <news:title>OpenAI Unveils o3 Reasoning Engine and Operator Browser Agent</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>OpenAI Unveils o3 Reasoning Engine and Operator Browser Agent</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-mass-production-factory-deployment</loc>
     <news:news>
@@ -839,21 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>How Advanced Neural Networks Are Transforming Healthcare and Cancer Detection</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-pumps-billions-into-ai-compute-infrastructure-rounds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T21:01:24+05:30</news:publication_date>
-      <news:title>SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>SoftBank Deploys $40B in New AI Infrastructure Capital as Venture Funding Surges</image:title>
     </image:image>
   </url>
 </urlset>
