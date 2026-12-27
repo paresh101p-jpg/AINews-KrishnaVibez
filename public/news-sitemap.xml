@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-27T11:00:52.236646+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-27T12:01:17.711508+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/synthetic-deception-the-frontline-of-deepfake-fraud-and-cyber-defense</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:01:17+05:30</news:publication_date>
+      <news:title>The Synthetic War: Combating Billion-Dollar Deepfake Fraud with AI</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Synthetic War: Combating Billion-Dollar Deepfake Fraud with AI</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/alphafold-3-protein-folding-breakthrough-drug-discovery</loc>
     <news:news>
@@ -824,51 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>EU Enforcement Begins: Compliance Mandates Hit Foundational Models</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-replace-legacy-dev-teams</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:00:55+05:30</news:publication_date>
-      <news:title>$550K Context Engineers Emerge as Top Tech Roles Replacing Junior Coders</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>$550K Context Engineers Emerge as Top Tech Roles Replacing Junior Coders</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T11:36:03+05:30</news:publication_date>
-      <news:title>OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>OpenAI Unveils o3 Reasoning Model with Record SWE-bench and MATH Scores</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/microsoft-aws-google-cloud-220b-capex-roi-scrutiny-wall-street</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T11:01:02+05:30</news:publication_date>
-      <news:title>Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Wall Street Demands ROI as Big Tech Pours $220B into AI Cloud Infrastructure</image:title>
     </image:image>
   </url>
 </urlset>
