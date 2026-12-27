@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Global AI Sovereignty: Chip Wars, National Grids, and the Geopolitical Race
+URL: https://ainews.krishnavibez.in/articles/global-ai-sovereignty-race-chip-wars-and-datacenter-frontiers
+Published: 2026-12-27T10:00:53.576375+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore how global powers navigate semiconductor export controls, sovereign supercomputing clusters, and regulatory frameworks in the escalating AI race.
+
 ## SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety
 URL: https://ainews.krishnavibez.in/articles/softbank-secures-40b-ai-infrastructure-fund-wall-street-capex-scrutiny
 Published: 2026-12-27T09:00:57.641208+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Global AI Sovereignty: Chip Wars, National Grids, and the Geopolitical Race",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 27, 2026",
+    "url": "/articles/global-ai-sovereignty-race-chip-wars-and-datacenter-frontiers",
+    "excerpt": "Explore how global powers navigate semiconductor export controls, sovereign supercomputing clusters, and regulatory frameworks in the escalating AI race.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety",
     "category": "BUSINESS & FINANCE",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough-dde6c0",
     "excerpt": "OpenAI launches the o3 reasoning model, delivering unprecedented score leaps on SWE-bench and advanced MATH benchmarks through test-time compute scaling.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Figure 02 Humanoid Fleet Expands Heavy Automotive Manufacturing Lines",
