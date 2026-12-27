@@ -1,5 +1,14 @@
 [
   {
+    "title": "AlphaFold 3 Revolutionizes Drug Discovery and Structural Biology",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 27, 2026",
+    "url": "/articles/alphafold-3-protein-folding-breakthrough-drug-discovery",
+    "excerpt": "Explore how AlphaFold 3 is transforming modern medicine by predicting complex protein structures, accelerating novel drug design, and curing diseases.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Global AI Sovereignty: Chip Wars, National Grids, and the Geopolitical Race",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 27, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-context-engineer-and-ai-safety-evaluator-salaries-surge",
     "excerpt": "Discover why tech giants are offering $500k salaries for AI safety evaluators and context engineers while junior developer hiring faces massive shifts.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning Engine: Shattering SWE-bench and MATH Limits",

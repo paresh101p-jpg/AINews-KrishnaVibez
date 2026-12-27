@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AlphaFold 3 Revolutionizes Drug Discovery and Structural Biology
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-protein-folding-breakthrough-drug-discovery
+Published: 2026-12-27T11:00:52.197542+05:30
+Category: REAL-WORLD IMPACT
+
+Explore how AlphaFold 3 is transforming modern medicine by predicting complex protein structures, accelerating novel drug design, and curing diseases.
+
 ## Global AI Sovereignty: Chip Wars, National Grids, and the Geopolitical Race
 URL: https://ainews.krishnavibez.in/articles/global-ai-sovereignty-race-chip-wars-and-datacenter-frontiers
 Published: 2026-12-27T10:00:53.576375+05:30
