@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Supercomputing Clusters](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-clusters-indic-llm-surge): Explore India's $1.2B IndiaAI initiative deploying 10,000+ GPU supercomputing clusters, driving national compute sovereignty and robust Indic LLM
 - [Anthropic Closes Record Funding Round as Cloud Giants Scale AI Infrastructure](https://ainews.krishnavibez.in/articles/anthropic-secures-massive-funding-as-enterprise-cloud-capex-surges): Anthropic secures billions in fresh capital as hyperscalers ramp up enterprise cloud infrastructure expenditure and Wall Street demands proven ROI.
 - [Enterprise IT Cuts Junior Roles While $500k AI Specialist Hiring Surges](https://ainews.krishnavibez.in/articles/enterprise-it-workforce-restructuring-amid-agentic-automation-surge): Discover how major IT firms are restructuring workforces, cutting entry-level roles, and driving a massive wave of high-paying AI safety and context jobs.
 - [Cerebras CS-3 Wafer-Scale Engine and TSMC 2nm N2 Power Next-Gen AI Clusters](https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power): Explore how the Cerebras CS-3 wafer-scale engine, TSMC 2nm N2 node, and advanced CoWoS packaging are transforming high-performance silicon and energy
@@ -24,7 +25,6 @@
 - [The Synthetic War: Combating Billion-Dollar Deepfake Fraud with AI](https://ainews.krishnavibez.in/articles/synthetic-deception-the-frontline-of-deepfake-fraud-and-cyber-defense): Explore how frontier neural defense networks combat real-time video conferencing deepfakes, multi-million dollar voice cloning scams, and synthetic
 - [AlphaFold 3 Revolutionizes Drug Discovery and Structural Biology](https://ainews.krishnavibez.in/articles/alphafold-3-protein-folding-breakthrough-drug-discovery): Explore how AlphaFold 3 is transforming modern medicine by predicting complex protein structures, accelerating novel drug design, and curing diseases.
 - [Global AI Sovereignty: Chip Wars, National Grids, and the Geopolitical Race](https://ainews.krishnavibez.in/articles/global-ai-sovereignty-race-chip-wars-and-datacenter-frontiers): Explore how global powers navigate semiconductor export controls, sovereign supercomputing clusters, and regulatory frameworks in the escalating AI race.
-- [SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety](https://ainews.krishnavibez.in/articles/softbank-secures-40b-ai-infrastructure-fund-wall-street-capex-scrutiny): SoftBank launches a massive $40 billion capital vehicle for next-gen data centers as Wall Street intensifies ROI scrutiny on Big Tech infrastructure
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
