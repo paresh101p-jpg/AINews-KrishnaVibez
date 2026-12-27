@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nvidia Blackwell GB200 NVL72 Superclusters Strain Global Grid Power Limits
+URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-fab-power-crunch
+Published: 2026-12-27T13:00:53.967787+05:30
+Category: SILICON & GPUS
+
+Discover how Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC 2nm nodes are pushing datacenter power limits to the 1-Gigawatt threshold.
+
 ## The Synthetic War: Combating Billion-Dollar Deepfake Fraud with AI
 URL: https://ainews.krishnavibez.in/articles/synthetic-deception-the-frontline-of-deepfake-fraud-and-cyber-defense
 Published: 2026-12-27T12:01:17.666007+05:30
