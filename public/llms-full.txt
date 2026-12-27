@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Synthetic War: Deepfake Scams Meet Autonomous AI Cyber Defenses
+URL: https://ainews.krishnavibez.in/articles/synthetic-deception-deepfakes-autonomous-defense-cybersecurity-crisis
+Published: 2026-12-27T20:01:00.997734+05:30
+Category: ETHICS & SECURITY
+
+Explore how surging enterprise deepfake scams and voice clone fraud are matched by real-time autonomous AI cyber defenses protecting critical
+
 ## How AI Socratic Tutors Are Democratizing Elite Education Worldwide
 URL: https://ainews.krishnavibez.in/articles/ai-driven-socratic-tutors-democratize-ivy-league-learning-globally
 Published: 2026-12-27T19:00:58.215206+05:30
