@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Solves Nuclear Fusion Stability in Real-World Power Grid Tests",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 28, 2026",
+    "url": "/articles/ai-driven-plasma-control-nuclear-fusion-breakthrough",
+    "excerpt": "Discover how advanced neural network architectures are successfully controlling nuclear fusion plasma, bringing clean limitless energy closer to reality.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/meta-llama-4-moe-mixture-of-experts-architecture-open-weights-breakthrough",
     "excerpt": "Meta unleashes Llama 4 MoE, an advanced mixture-of-experts open-weights architecture redefining reasoning efficiency, token throughput, and developer",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon",

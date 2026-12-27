@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T02:01:02.195170+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-28T02:16:29.537926+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-plasma-control-nuclear-fusion-breakthrough</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:16:29+05:30</news:publication_date>
+      <news:title>AI Solves Nuclear Fusion Stability in Real-World Power Grid Tests</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AI Solves Nuclear Fusion Stability in Real-World Power Grid Tests</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/eu-ai-act-compliance-enforcement-foundational-model-mandates</loc>
     <news:news>
@@ -839,21 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>EU AI Act Enforcement Wave Hits Global Tech With Strict Compliance Mandates</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-rebuild-workforces</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:01:12+05:30</news:publication_date>
-      <news:title>The $550k AI Role Replacing Traditional Software Engineering Jobs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>The $550k AI Role Replacing Traditional Software Engineering Jobs</image:title>
     </image:image>
   </url>
 </urlset>
