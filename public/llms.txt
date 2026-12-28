@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [SoftBank Leads $12B Funding Blitz as Cloud Giants Expand AI Infrastructure](https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-peru-ai-datacenter-capital-surge): SoftBank spearheads a $12B capital injection for global AI infrastructure, escalating Wall Street scrutiny over hyperscaler capex and enterprise ROI.
 - [Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprise-ai-workforce-pivots): Discover how major corporations are reorganizing workforces, replacing junior roles with $550k context engineers and AI safety evaluators in 2026.
 - [Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts](https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-semiconductor-pivots): Explore how UAE and Saudi Arabia are deploying billions into sovereign AI infrastructure, gigawatt datacenters, and advanced semiconductor supply chains.
 - [SoftBank Anchors Massive AI Capital Surge With Record Infrastructure Fund](https://ainews.krishnavibez.in/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge): SoftBank leads a historic AI infrastructure funding surge, committing billions to hyperscale compute clusters and enterprise software expansion.
@@ -24,7 +25,6 @@
 - [The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields](https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks): Investigating the surge in deepfake voice clone scams and corporate fraud while exploring how frontier AI models deploy autonomous cyber defense systems.
 - [AlphaFold 3 Maps Cellular Machinery to Accelerate Life-Saving Medicine](https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizes-drug-discovery-and-medicine): Explore how advanced structural biology tools like AlphaFold 3 are revolutionizing drug discovery, antibiotic creation, and targeted disease treatments.
 - [EU Enforcement Wave Tests Foundational AI Model Compliance Frameworks](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-compliance-mandates-foundational-models): European regulators initiate strict compliance audits for foundational models, enforcing copyright transparency and multi-million euro penalties.
-- [Enterprises Retool Workforces as $500k Context Engineering Roles Explode](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce-d113b3): Discover how major tech firms are replacing traditional roles with $500k context engineering and AI safety positions amid rapid workforce restructuring.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

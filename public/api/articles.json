@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads $12B Funding Blitz as Cloud Giants Expand AI Infrastructure",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 28, 2026",
+    "url": "/articles/softbank-vision-fund-leads-massive-peru-ai-datacenter-capital-surge",
+    "excerpt": "SoftBank spearheads a $12B capital injection for global AI infrastructure, escalating Wall Street scrutiny over hyperscaler capex and enterprise ROI.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink",
     "category": "JOBS & CAREERS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge",
     "excerpt": "SoftBank leads a historic AI infrastructure funding surge, committing billions to hyperscale compute clusters and enterprise software expansion.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks",

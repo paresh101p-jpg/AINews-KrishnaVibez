@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads $12B Funding Blitz as Cloud Giants Expand AI Infrastructure
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-peru-ai-datacenter-capital-surge
+Published: 2026-12-28T17:01:00.264412+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank spearheads a $12B capital injection for global AI infrastructure, escalating Wall Street scrutiny over hyperscaler capex and enterprise ROI.
+
 ## Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprise-ai-workforce-pivots
 Published: 2026-12-28T16:01:01.267951+05:30

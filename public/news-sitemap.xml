@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T16:01:01.363890+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-28T17:01:00.327948+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-peru-ai-datacenter-capital-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T17:01:00+05:30</news:publication_date>
+      <news:title>SoftBank Leads $12B Funding Blitz as Cloud Giants Expand AI Infrastructure</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank Leads $12B Funding Blitz as Cloud Giants Expand AI Infrastructure</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprise-ai-workforce-pivots</loc>
     <news:news>
@@ -839,21 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Context Engineers Command $520K Salaries as Enterprises Pivot Past Basic LLMs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-benchmark-dominance</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T17:00:50+05:30</news:publication_date>
-      <news:title>OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH</image:title>
     </image:image>
   </url>
 </urlset>
