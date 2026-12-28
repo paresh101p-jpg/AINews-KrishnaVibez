@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields",
+    "category": "ETHICS & SECURITY",
+    "date": "December 28, 2026",
+    "url": "/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks",
+    "excerpt": "Investigating the surge in deepfake voice clone scams and corporate fraud while exploring how frontier AI models deploy autonomous cyber defense systems.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AlphaFold 3 Maps Cellular Machinery to Accelerate Life-Saving Medicine",
     "category": "REAL-WORLD IMPACT",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce-d113b3",
     "excerpt": "Discover how major tech firms are replacing traditional roles with $500k context engineering and AI safety positions amid rapid workforce restructuring.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "Meta Unveils Llama 4 MoE: Native Multimodal Reasoning Shakes Up Frontier LLMs",

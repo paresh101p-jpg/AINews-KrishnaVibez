@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields
+URL: https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks
+Published: 2026-12-28T11:00:57.843374+05:30
+Category: ETHICS & SECURITY
+
+Investigating the surge in deepfake voice clone scams and corporate fraud while exploring how frontier AI models deploy autonomous cyber defense systems.
+
 ## AlphaFold 3 Maps Cellular Machinery to Accelerate Life-Saving Medicine
 URL: https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizes-drug-discovery-and-medicine
 Published: 2026-12-28T10:00:54.841419+05:30
