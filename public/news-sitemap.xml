@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T15:01:07.665940+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-28T16:01:01.363890+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprise-ai-workforce-pivots</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T16:01:01+05:30</news:publication_date>
+      <news:title>Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-semiconductor-pivots</loc>
     <news:news>
@@ -839,21 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>OpenAI Unveils o3 Reasoning Model: Shattering Records on SWE-bench and MATH</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-2fd0ca</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T16:00:54+05:30</news:publication_date>
-      <news:title>TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication</image:title>
     </image:image>
   </url>
 </urlset>

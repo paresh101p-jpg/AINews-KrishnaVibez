@@ -1,5 +1,14 @@
 [
   {
+    "title": "Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink",
+    "category": "JOBS & CAREERS",
+    "date": "December 28, 2026",
+    "url": "/articles/six-figure-context-engineers-surge-as-enterprise-ai-workforce-pivots",
+    "excerpt": "Discover how major corporations are reorganizing workforces, replacing junior roles with $550k context engineers and AI safety evaluators in 2026.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8",
     "excerpt": "OpenAI launches the o3 reasoning model and Operator agent, setting new benchmarks in test-time compute scaling, advanced coding, and autonomous execution.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power",
