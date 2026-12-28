@@ -1,5 +1,14 @@
 [
   {
+    "title": "Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting at Scale",
+    "category": "ROBOTICS",
+    "date": "December 28, 2026",
+    "url": "/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-mass-deployment",
+    "excerpt": "Boston Dynamics deploys its next-generation Electric Atlas humanoid robots for heavy industrial warehouse sorting, featuring advanced VLA control models.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Voice Clones and Deepfake Video Scams Force Banks into AI Security Arms Race",
     "category": "ETHICS & SECURITY",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-leads-massive-peru-ai-datacenter-capital-surge",
     "excerpt": "SoftBank spearheads a $12B capital injection for global AI infrastructure, escalating Wall Street scrutiny over hyperscaler capex and enterprise ROI.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink",

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting at Scale](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-mass-deployment): Boston Dynamics deploys its next-generation Electric Atlas humanoid robots for heavy industrial warehouse sorting, featuring advanced VLA control models.
 - [Voice Clones and Deepfake Video Scams Force Banks into AI Security Arms Race](https://ainews.krishnavibez.in/articles/ai-voice-cloning-banking-fraud-and-autonomous-cyber-defense-frontline): As multimillion-dollar deepfake video and voice-clone banking scams surge globally, cybersecurity teams deploy autonomous AI models to defend critical
 - [AI Solves Nuclear Fusion Plasma Instability in Real-World Trials](https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough): Advanced neural networks successfully control nuclear fusion plasma stability in real-world reactor trials, unlocking a clean energy revolution.
 - [SoftBank Leads $12B Funding Blitz as Cloud Giants Expand AI Infrastructure](https://ainews.krishnavibez.in/articles/softbank-vision-fund-leads-massive-peru-ai-datacenter-capital-surge): SoftBank spearheads a $12B capital injection for global AI infrastructure, escalating Wall Street scrutiny over hyperscaler capex and enterprise ROI.
@@ -24,7 +25,6 @@
 - [OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8): OpenAI launches the o3 reasoning model and Operator agent, setting new benchmarks in test-time compute scaling, advanced coding, and autonomous execution.
 - [Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power](https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-ed7c83): Explore how Cerebras CS-3 wafer-scale engines and TSMC 2nm N2 nodes are tackling the 1-Gigawatt datacenter power crisis with advanced silicon packaging.
 - [Tesla Optimus Gen 3 Enters Mass Production with 22-DOF Hands](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-3c7f27): Tesla scales Optimus Gen 3 production for factory floors, featuring advanced 22-DOF dexterity, solid-state actuators, and multimodal VLA integration.
-- [The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields](https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks): Investigating the surge in deepfake voice clone scams and corporate fraud while exploring how frontier AI models deploy autonomous cyber defense systems.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

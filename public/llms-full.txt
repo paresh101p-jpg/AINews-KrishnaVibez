@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting at Scale
+URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-mass-deployment
+Published: 2026-12-28T20:01:13.528720+05:30
+Category: ROBOTICS
+
+Boston Dynamics deploys its next-generation Electric Atlas humanoid robots for heavy industrial warehouse sorting, featuring advanced VLA control models.
+
 ## Voice Clones and Deepfake Video Scams Force Banks into AI Security Arms Race
 URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-banking-fraud-and-autonomous-cyber-defense-frontline
 Published: 2026-12-28T19:01:02.614854+05:30
