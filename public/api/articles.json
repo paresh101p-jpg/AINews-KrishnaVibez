@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks",
+    "category": "FRONTIER LLMS",
+    "date": "December 28, 2026",
+    "url": "/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8",
+    "excerpt": "OpenAI launches the o3 reasoning model and Operator agent, setting new benchmarks in test-time compute scaling, advanced coding, and autonomous execution.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power",
     "category": "SILICON & GPUS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks",
     "excerpt": "Investigating the surge in deepfake voice clone scams and corporate fraud while exploring how frontier AI models deploy autonomous cyber defense systems.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AlphaFold 3 Maps Cellular Machinery to Accelerate Life-Saving Medicine",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8
+Published: 2026-12-28T13:41:08.273575+05:30
+Category: FRONTIER LLMS
+
+OpenAI launches the o3 reasoning model and Operator agent, setting new benchmarks in test-time compute scaling, advanced coding, and autonomous execution.
+
 ## Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-ed7c83
 Published: 2026-12-28T13:00:53.570173+05:30

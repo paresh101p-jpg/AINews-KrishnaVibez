@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T13:00:53.634297+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-28T13:41:08.360601+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T13:41:08+05:30</news:publication_date>
+      <news:title>OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-ed7c83</loc>
     <news:news>
@@ -839,21 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>AI Solves Nuclear Fusion Plasma Instability in Real-World Tests</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-cluster-expansion-088231</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T13:01:00+05:30</news:publication_date>
-      <news:title>IndiaAI Mission Deploys 10000 GPU Clusters to Secure Compute Independence</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>IndiaAI Mission Deploys 10000 GPU Clusters to Secure Compute Independence</image:title>
     </image:image>
   </url>
 </urlset>
