@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Cerebras CS-3 & TSMC 2nm N2 Nodes Redefining Datacenter Power Limits
+URL: https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-bdf4ef
+Published: 2026-12-29T05:00:57.852267+05:30
+Category: SILICON & GPUS
+
+Explore how the Cerebras CS-3 wafer-scale engine and TSMC 2nm N2 nodes are transforming hardware architectures and solving the AI power crisis.
+
 ## Unitree G1 Humanoid Enters Mass Production with Advanced VLA Models
 URL: https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-factory-shift
 Published: 2026-12-29T04:01:11.149218+05:30
