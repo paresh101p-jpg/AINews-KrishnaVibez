@@ -1,5 +1,14 @@
 [
   {
+    "title": "Unitree G1 Humanoid Enters Mass Production with Advanced VLA Models",
+    "category": "ROBOTICS",
+    "date": "December 29, 2026",
+    "url": "/articles/unitree-g1-humanoid-mass-production-vla-models-factory-shift",
+    "excerpt": "Unitree G1 humanoid robots hit mass production lines powered by multimodal VLA models, redefining industrial automation with 23 degrees of freedom.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Voice Clones and Autonomous Cyber Shields Collide in Enterprise Security",
     "category": "ETHICS & SECURITY",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/softbank-vision-fund-and-saudi-pif-deploy-100b-ai-compute-fund",
     "excerpt": "SoftBank and Saudi PIF unleash a massive $100B AI infrastructure capital vehicle, targeting sovereign data centers and next-gen silicon supply chains.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI Solves Nuclear Fusion Stability, Unlocking Limitless Clean Energy",

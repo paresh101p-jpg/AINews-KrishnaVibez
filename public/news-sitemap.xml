@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T03:01:02.998791+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-29T04:01:11.217927+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/unitree-g1-humanoid-mass-production-vla-models-factory-shift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:01:11+05:30</news:publication_date>
+      <news:title>Unitree G1 Humanoid Enters Mass Production with Advanced VLA Models</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Unitree G1 Humanoid Enters Mass Production with Advanced VLA Models</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/synthetic-voice-clones-and-autonomous-cyber-defense-face-off-in</loc>
     <news:news>
@@ -809,36 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>TSMC 2nm N2 Node Enters Commercial Ramp with High-NA EUV Precision</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-190706</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T04:00:54+05:30</news:publication_date>
-      <news:title>Tesla Optimus Gen 3 Enters Mass Production on Automotive Assembly Lines</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Tesla Optimus Gen 3 Enters Mass Production on Automotive Assembly Lines</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-restores-natural-voice-to-paralyzed-patients-neural-implants</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T03:23:26+05:30</news:publication_date>
-      <news:title>Neural AI Implants Instantly Restore Natural Voice to Paralyzed Patients</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>Neural AI Implants Instantly Restore Natural Voice to Paralyzed Patients</image:title>
     </image:image>
   </url>
 </urlset>
