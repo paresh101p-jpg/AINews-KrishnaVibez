@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Mass Production with 22-DOF Hands",
+    "category": "ROBOTICS",
+    "date": "December 28, 2026",
+    "url": "/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-3c7f27",
+    "excerpt": "Tesla scales Optimus Gen 3 production for factory floors, featuring advanced 22-DOF dexterity, solid-state actuators, and multimodal VLA integration.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields",
     "category": "ETHICS & SECURITY",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/eu-ai-act-enforcement-compliance-mandates-foundational-models",
     "excerpt": "European regulators initiate strict compliance audits for foundational models, enforcing copyright transparency and multi-million euro penalties.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "Enterprises Retool Workforces as $500k Context Engineering Roles Explode",
