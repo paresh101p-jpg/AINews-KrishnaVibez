@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T00:37:27.610951+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-29T01:01:10.335533+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-and-saudi-pif-deploy-100b-ai-compute-fund</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T01:01:10+05:30</news:publication_date>
+      <news:title>SoftBank &amp; PIF Deploy $100B AI Compute Fund Amid Wall Street Capex Scrutiny</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>SoftBank &amp; PIF Deploy $100B AI Compute Fund Amid Wall Street Capex Scrutiny</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough-71c000</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>xAI Secures Record Funding Round Amid Surging Enterprise Compute Demand</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/meta-microsoft-surge-in-context-engineer-salaries-amid-workforce-shift</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T01:00:52+05:30</news:publication_date>
-      <news:title>Meta &amp; Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Meta &amp; Microsoft Surge $550k Salaries for Context Engineers as Tech Jobs Pivot</image:title>
     </image:image>
   </url>
 </urlset>
