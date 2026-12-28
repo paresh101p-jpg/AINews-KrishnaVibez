@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits
+URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis-167726
+Published: 2026-12-28T21:00:59.835221+05:30
+Category: SILICON & GPUS
+
+Explore how Nvidia's liquid-cooled GB200 NVL72 superclusters and TSMC 2nm N2 nodes are accelerating the 1-Gigawatt datacenter energy and power bottleneck.
+
 ## Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting at Scale
 URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-mass-deployment
 Published: 2026-12-28T20:01:13.528720+05:30

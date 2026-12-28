@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits",
+    "category": "SILICON & GPUS",
+    "date": "December 28, 2026",
+    "url": "/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis-167726",
+    "excerpt": "Explore how Nvidia's liquid-cooled GB200 NVL72 superclusters and TSMC 2nm N2 nodes are accelerating the 1-Gigawatt datacenter energy and power bottleneck.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting at Scale",
     "category": "ROBOTICS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough",
     "excerpt": "Advanced neural networks successfully control nuclear fusion plasma stability in real-world reactor trials, unlocking a clean energy revolution.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "SoftBank Leads $12B Funding Blitz as Cloud Giants Expand AI Infrastructure",

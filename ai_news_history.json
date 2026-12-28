@@ -5062,5 +5062,11 @@
     "title": "Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting at Scale",
     "category": "ROBOTICS",
     "created_at": "2026-12-28T20:01:14.941789+05:30"
+  },
+  {
+    "slug": "nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis-167726",
+    "title": "Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-28T21:01:01.115237+05:30"
   }
 ]
