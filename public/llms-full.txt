@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AlphaFold 3 Maps Cellular Machinery to Accelerate Life-Saving Medicine
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizes-drug-discovery-and-medicine
+Published: 2026-12-28T10:00:54.841419+05:30
+Category: REAL-WORLD IMPACT
+
+Explore how advanced structural biology tools like AlphaFold 3 are revolutionizing drug discovery, antibiotic creation, and targeted disease treatments.
+
 ## EU Enforcement Wave Tests Foundational AI Model Compliance Frameworks
 URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-compliance-mandates-foundational-models
 Published: 2026-12-28T09:01:14.698892+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "AlphaFold 3 Maps Cellular Machinery to Accelerate Life-Saving Medicine",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 28, 2026",
+    "url": "/articles/alphafold-3-structural-biology-revolutionizes-drug-discovery-and-medicine",
+    "excerpt": "Explore how advanced structural biology tools like AlphaFold 3 are revolutionizing drug discovery, antibiotic creation, and targeted disease treatments.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "EU Enforcement Wave Tests Foundational AI Model Compliance Frameworks",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/meta-llama-4-moe-frontier-llms-native-multimodal-reasoning-breakthrough",
     "excerpt": "Explore Meta's Llama 4 MoE architecture, delivering unprecedented native multimodal reasoning, extreme token throughput, and shifting open-weights",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall",
