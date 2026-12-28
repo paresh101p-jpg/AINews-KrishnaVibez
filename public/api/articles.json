@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Solves Nuclear Fusion Stability, Unlocking Limitless Clean Energy",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 29, 2026",
+    "url": "/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough-71c000",
+    "excerpt": "Advanced machine learning algorithms successfully control nuclear fusion plasma instability in real-time, bringing abundant zero-carbon power closer to",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "IndiaAI Deploys 10000 GPU Clusters to Power Sovereign Indic LLMs",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/gemini-two-point-zero-flash-thinking-native-multimodal-reasoning-breakthrough",
     "excerpt": "Google DeepMind unveils Gemini 2.0 Flash Thinking, delivering advanced test-time compute scaling, native multimodal reasoning, and rapid token throughput.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits",
