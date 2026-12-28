@@ -1,5 +1,14 @@
 [
   {
+    "title": "Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 28, 2026",
+    "url": "/articles/wall-street-demands-ai-roi-as-hyperscalers-hit-250b-capex-wall",
+    "excerpt": "Institutional investors demand proof of enterprise ROI as hyperscalers push infrastructure capital expenditures past the historic $250 billion threshold.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Inside the $550k Context Engineer Rush Reshaping Tech Hiring Today",
     "category": "JOBS & CAREERS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-33d1a9",
     "excerpt": "Discover how Boston Dynamics' commercial Electric Atlas humanoid is transforming heavy industrial warehouse sorting with advanced agility and payloads.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "Autonomous AI Agents Block Multi-Vector Zero-Day Malware Attacks",

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T06:00:58.648796+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-28T06:39:47.365161+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/wall-street-demands-ai-roi-as-hyperscalers-hit-250b-capex-wall</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:39:47+05:30</news:publication_date>
+      <news:title>Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-reorganize-workforces</loc>
     <news:news>

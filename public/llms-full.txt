@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall
+URL: https://ainews.krishnavibez.in/articles/wall-street-demands-ai-roi-as-hyperscalers-hit-250b-capex-wall
+Published: 2026-12-28T06:39:47.286616+05:30
+Category: BUSINESS & FINANCE
+
+Institutional investors demand proof of enterprise ROI as hyperscalers push infrastructure capital expenditures past the historic $250 billion threshold.
+
 ## Inside the $550k Context Engineer Rush Reshaping Tech Hiring Today
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-reorganize-workforces
 Published: 2026-12-28T06:00:58.570950+05:30
