@@ -5008,5 +5008,11 @@
     "title": "Tesla Optimus Gen 3 Enters Mass Production with 22-DOF Hands",
     "category": "ROBOTICS",
     "created_at": "2026-12-28T12:01:05.973227+05:30"
+  },
+  {
+    "slug": "cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-ed7c83",
+    "title": "Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power",
+    "category": "SILICON & GPUS",
+    "created_at": "2026-12-28T13:00:54.897895+05:30"
   }
 ]

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power](https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-ed7c83): Explore how Cerebras CS-3 wafer-scale engines and TSMC 2nm N2 nodes are tackling the 1-Gigawatt datacenter power crisis with advanced silicon packaging.
 - [Tesla Optimus Gen 3 Enters Mass Production with 22-DOF Hands](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-3c7f27): Tesla scales Optimus Gen 3 production for factory floors, featuring advanced 22-DOF dexterity, solid-state actuators, and multimodal VLA integration.
 - [The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields](https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks): Investigating the surge in deepfake voice clone scams and corporate fraud while exploring how frontier AI models deploy autonomous cyber defense systems.
 - [AlphaFold 3 Maps Cellular Machinery to Accelerate Life-Saving Medicine](https://ainews.krishnavibez.in/articles/alphafold-3-structural-biology-revolutionizes-drug-discovery-and-medicine): Explore how advanced structural biology tools like AlphaFold 3 are revolutionizing drug discovery, antibiotic creation, and targeted disease treatments.
@@ -24,7 +25,6 @@
 - [Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall](https://ainews.krishnavibez.in/articles/wall-street-demands-ai-roi-as-hyperscalers-hit-250b-capex-wall): Institutional investors demand proof of enterprise ROI as hyperscalers push infrastructure capital expenditures past the historic $250 billion threshold.
 - [Inside the $550k Context Engineer Rush Reshaping Tech Hiring Today](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-reorganize-workforces): Discover how major tech firms are replacing traditional software roles with $550k context engineers and AI specialists as workforce transformation
 - [Nvidia Blackwell GB200 NVL72 Superclusters Face 120kW Rack Power Crisis](https://ainews.krishnavibez.in/articles/nvidia-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis): Explore how Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC 2nm nodes are colliding with a massive 120kW/rack datacenter power crisis.
-- [Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge-33d1a9): Discover how Boston Dynamics' commercial Electric Atlas humanoid is transforming heavy industrial warehouse sorting with advanced agility and payloads.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

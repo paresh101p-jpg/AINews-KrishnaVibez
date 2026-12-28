@@ -1,5 +1,14 @@
 [
   {
+    "title": "Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power",
+    "category": "SILICON & GPUS",
+    "date": "December 28, 2026",
+    "url": "/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-ed7c83",
+    "excerpt": "Explore how Cerebras CS-3 wafer-scale engines and TSMC 2nm N2 nodes are tackling the 1-Gigawatt datacenter power crisis with advanced silicon packaging.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Mass Production with 22-DOF Hands",
     "category": "ROBOTICS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-3-structural-biology-revolutionizes-drug-discovery-and-medicine",
     "excerpt": "Explore how advanced structural biology tools like AlphaFold 3 are revolutionizing drug discovery, antibiotic creation, and targeted disease treatments.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "EU Enforcement Wave Tests Foundational AI Model Compliance Frameworks",
