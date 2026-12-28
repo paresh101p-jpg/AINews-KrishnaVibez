@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## EU Enforcement Wave Tests Foundational AI Model Compliance Frameworks
+URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-compliance-mandates-foundational-models
+Published: 2026-12-28T09:01:14.698892+05:30
+Category: WORLD & GEOPOLITICS
+
+European regulators initiate strict compliance audits for foundational models, enforcing copyright transparency and multi-million euro penalties.
+
 ## Enterprises Retool Workforces as $500k Context Engineering Roles Explode
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce-d113b3
 Published: 2026-12-28T08:01:08.033323+05:30
