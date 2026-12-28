@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T07:00:51.877856+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-28T08:01:08.110548+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce-d113b3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:01:08+05:30</news:publication_date>
+      <news:title>Enterprises Retool Workforces as $500k Context Engineering Roles Explode</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Enterprises Retool Workforces as $500k Context Engineering Roles Explode</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/meta-llama-4-moe-frontier-llms-native-multimodal-reasoning-breakthrough</loc>
     <news:news>
@@ -839,36 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>Google Drops Gemini 2.0 Flash Thinking With Native Multimodal Reasoning</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-f0fff1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T08:00:55+05:30</news:publication_date>
-      <news:title>TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>TSMC 2nm N2 Node Ramp Meets ASML High-NA EUV for Next-Gen Silicon</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-21fb0a</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T07:00:58+05:30</news:publication_date>
-      <news:title>Tesla Optimus Gen 3 Enters Mass Production to Remake Factory Floors</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Tesla Optimus Gen 3 Enters Mass Production to Remake Factory Floors</image:title>
     </image:image>
   </url>
 </urlset>

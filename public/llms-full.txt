@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Enterprises Retool Workforces as $500k Context Engineering Roles Explode
+URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce-d113b3
+Published: 2026-12-28T08:01:08.033323+05:30
+Category: JOBS & CAREERS
+
+Discover how major tech firms are replacing traditional roles with $500k context engineering and AI safety positions amid rapid workforce restructuring.
+
 ## Meta Unveils Llama 4 MoE: Native Multimodal Reasoning Shakes Up Frontier LLMs
 URL: https://ainews.krishnavibez.in/articles/meta-llama-4-moe-frontier-llms-native-multimodal-reasoning-breakthrough
 Published: 2026-12-28T07:00:51.800623+05:30
