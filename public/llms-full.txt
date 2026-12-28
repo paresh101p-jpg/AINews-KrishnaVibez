@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Meta Unveils Llama 4 MoE: Native Multimodal Reasoning Shakes Up Frontier LLMs
+URL: https://ainews.krishnavibez.in/articles/meta-llama-4-moe-frontier-llms-native-multimodal-reasoning-breakthrough
+Published: 2026-12-28T07:00:51.800623+05:30
+Category: FRONTIER LLMS
+
+Explore Meta's Llama 4 MoE architecture, delivering unprecedented native multimodal reasoning, extreme token throughput, and shifting open-weights
+
 ## Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall
 URL: https://ainews.krishnavibez.in/articles/wall-street-demands-ai-roi-as-hyperscalers-hit-250b-capex-wall
 Published: 2026-12-28T06:39:47.286616+05:30
