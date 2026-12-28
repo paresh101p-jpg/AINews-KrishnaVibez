@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Google Drops Gemini 2.0 Flash Thinking: Native Multimodal Reasoning Unleashed
+URL: https://ainews.krishnavibez.in/articles/gemini-two-point-zero-flash-thinking-native-multimodal-reasoning-breakthrough
+Published: 2026-12-28T22:01:10.863248+05:30
+Category: FRONTIER LLMS
+
+Google DeepMind unveils Gemini 2.0 Flash Thinking, delivering advanced test-time compute scaling, native multimodal reasoning, and rapid token throughput.
+
 ## Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits
 URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis-167726
 Published: 2026-12-28T21:00:59.835221+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google Drops Gemini 2.0 Flash Thinking: Native Multimodal Reasoning Unleashed",
+    "category": "FRONTIER LLMS",
+    "date": "December 28, 2026",
+    "url": "/articles/gemini-two-point-zero-flash-thinking-native-multimodal-reasoning-breakthrough",
+    "excerpt": "Google DeepMind unveils Gemini 2.0 Flash Thinking, delivering advanced test-time compute scaling, native multimodal reasoning, and rapid token throughput.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits",
     "category": "SILICON & GPUS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-voice-cloning-banking-fraud-and-autonomous-cyber-defense-frontline",
     "excerpt": "As multimillion-dollar deepfake video and voice-clone banking scams surge globally, cybersecurity teams deploy autonomous AI models to defend critical",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Solves Nuclear Fusion Plasma Instability in Real-World Trials",
