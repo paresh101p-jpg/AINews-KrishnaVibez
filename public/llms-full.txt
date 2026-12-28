@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Voice Clones and Deepfake Video Scams Force Banks into AI Security Arms Race
+URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-banking-fraud-and-autonomous-cyber-defense-frontline
+Published: 2026-12-28T19:01:02.614854+05:30
+Category: ETHICS & SECURITY
+
+As multimillion-dollar deepfake video and voice-clone banking scams surge globally, cybersecurity teams deploy autonomous AI models to defend critical
+
 ## AI Solves Nuclear Fusion Plasma Instability in Real-World Trials
 URL: https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough
 Published: 2026-12-28T18:01:02.253438+05:30

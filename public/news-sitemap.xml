@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T18:01:02.335078+05:30 | rolling 48h window | 57 articles -->
+  <!-- Generated 2026-12-28T19:01:02.678705+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-voice-cloning-banking-fraud-and-autonomous-cyber-defense-frontline</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T19:01:02+05:30</news:publication_date>
+      <news:title>Voice Clones and Deepfake Video Scams Force Banks into AI Security Arms Race</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Voice Clones and Deepfake Video Scams Force Banks into AI Security Arms Race</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough</loc>
     <news:news>
@@ -839,21 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>GCC Nations Pour Billions Into Gigawatt AI Datacenters for Compute Sovereignty</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/anthropic-secures-massive-funding-valuation-surge-wall-street-capex</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T18:40:24+05:30</news:publication_date>
-      <news:title>Anthropic Closes Record Funding Round as Enterprise Cloud Spending Soars</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Anthropic Closes Record Funding Round as Enterprise Cloud Spending Soars</image:title>
     </image:image>
   </url>
 </urlset>
