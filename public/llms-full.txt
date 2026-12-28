@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists
+URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-and-ai-safety-evaluators-dominating-tech-hiring
+Published: 2026-12-28T23:01:53.713633+05:30
+Category: JOBS & CAREERS
+
+Discover how six-figure salaries for Context Engineers and AI Safety Evaluators are reshaping tech careers amid massive enterprise workforce shifts.
+
 ## Google Drops Gemini 2.0 Flash Thinking: Native Multimodal Reasoning Unleashed
 URL: https://ainews.krishnavibez.in/articles/gemini-two-point-zero-flash-thinking-native-multimodal-reasoning-breakthrough
 Published: 2026-12-28T22:01:10.863248+05:30
