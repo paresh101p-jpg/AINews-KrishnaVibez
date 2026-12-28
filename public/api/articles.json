@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Anchors Massive AI Capital Surge With Record Infrastructure Fund",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 28, 2026",
+    "url": "/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge",
+    "excerpt": "SoftBank leads a historic AI infrastructure funding surge, committing billions to hyperscale compute clusters and enterprise software expansion.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks",
     "category": "FRONTIER LLMS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-3c7f27",
     "excerpt": "Tesla scales Optimus Gen 3 production for factory floors, featuring advanced 22-DOF dexterity, solid-state actuators, and multimodal VLA integration.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields",

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [SoftBank Anchors Massive AI Capital Surge With Record Infrastructure Fund](https://ainews.krishnavibez.in/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge): SoftBank leads a historic AI infrastructure funding surge, committing billions to hyperscale compute clusters and enterprise software expansion.
 - [OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8): OpenAI launches the o3 reasoning model and Operator agent, setting new benchmarks in test-time compute scaling, advanced coding, and autonomous execution.
 - [Cerebras CS-3 & TSMC 2nm N2 Superclusters Redefine AI Datacenter Power](https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-ed7c83): Explore how Cerebras CS-3 wafer-scale engines and TSMC 2nm N2 nodes are tackling the 1-Gigawatt datacenter power crisis with advanced silicon packaging.
 - [Tesla Optimus Gen 3 Enters Mass Production with 22-DOF Hands](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-3c7f27): Tesla scales Optimus Gen 3 production for factory floors, featuring advanced 22-DOF dexterity, solid-state actuators, and multimodal VLA integration.
@@ -24,7 +25,6 @@
 - [Enterprises Retool Workforces as $500k Context Engineering Roles Explode](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-enterprises-reorganize-workforce-d113b3): Discover how major tech firms are replacing traditional roles with $500k context engineering and AI safety positions amid rapid workforce restructuring.
 - [Meta Unveils Llama 4 MoE: Native Multimodal Reasoning Shakes Up Frontier LLMs](https://ainews.krishnavibez.in/articles/meta-llama-4-moe-frontier-llms-native-multimodal-reasoning-breakthrough): Explore Meta's Llama 4 MoE architecture, delivering unprecedented native multimodal reasoning, extreme token throughput, and shifting open-weights
 - [Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall](https://ainews.krishnavibez.in/articles/wall-street-demands-ai-roi-as-hyperscalers-hit-250b-capex-wall): Institutional investors demand proof of enterprise ROI as hyperscalers push infrastructure capital expenditures past the historic $250 billion threshold.
-- [Inside the $550k Context Engineer Rush Reshaping Tech Hiring Today](https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-reorganize-workforces): Discover how major tech firms are replacing traditional software roles with $550k context engineers and AI specialists as workforce transformation
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Anchors Massive AI Capital Surge With Record Infrastructure Fund
+URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge
+Published: 2026-12-28T14:00:51.759482+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank leads a historic AI infrastructure funding surge, committing billions to hyperscale compute clusters and enterprise software expansion.
+
 ## OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8
 Published: 2026-12-28T13:41:08.273575+05:30
