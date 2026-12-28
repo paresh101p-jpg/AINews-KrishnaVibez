@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## IndiaAI Deploys 10000 GPU Clusters to Power Sovereign Indic LLMs
+URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-ecosystem
+Published: 2026-12-29T00:01:02.689939+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore India's $1.2B sovereign AI mission featuring public-private 10,000+ GPU supercomputing clusters and indigenous Indic LLM development frameworks.
+
 ## Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists
 URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-and-ai-safety-evaluators-dominating-tech-hiring
 Published: 2026-12-28T23:01:53.713633+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "IndiaAI Deploys 10000 GPU Clusters to Power Sovereign Indic LLMs",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 29, 2026",
+    "url": "/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-ecosystem",
+    "excerpt": "Explore India's $1.2B sovereign AI mission featuring public-private 10,000+ GPU supercomputing clusters and indigenous Indic LLM development frameworks.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists",
     "category": "JOBS & CAREERS",
     "date": "December 28, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis-167726",
     "excerpt": "Explore how Nvidia's liquid-cooled GB200 NVL72 superclusters and TSMC 2nm N2 nodes are accelerating the 1-Gigawatt datacenter energy and power bottleneck.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting at Scale",
