@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts
+URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-semiconductor-pivots
+Published: 2026-12-28T15:01:07.601990+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore how UAE and Saudi Arabia are deploying billions into sovereign AI infrastructure, gigawatt datacenters, and advanced semiconductor supply chains.
+
 ## SoftBank Anchors Massive AI Capital Surge With Record Infrastructure Fund
 URL: https://ainews.krishnavibez.in/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge
 Published: 2026-12-28T14:00:51.759482+05:30

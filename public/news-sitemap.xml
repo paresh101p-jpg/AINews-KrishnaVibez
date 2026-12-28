@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-28T14:00:51.806804+05:30 | rolling 48h window | 58 articles -->
+  <!-- Generated 2026-12-28T15:01:07.665940+05:30 | rolling 48h window | 57 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-semiconductor-pivots</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T15:01:07+05:30</news:publication_date>
+      <news:title>Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge</loc>
     <news:news>
@@ -839,36 +854,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-heavy-warehouse-sorting-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T15:01:04+05:30</news:publication_date>
-      <news:title>Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Boston Dynamics Electric Atlas Deploys for Heavy Warehouse Sorting</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-driven-fusion-plasma-stability-breakthrough-clean-energy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T14:00:56+05:30</news:publication_date>
-      <news:title>AI Solves Nuclear Fusion Plasma Instability in Real-World Tests</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AI Solves Nuclear Fusion Plasma Instability in Real-World Tests</image:title>
     </image:image>
   </url>
 </urlset>
