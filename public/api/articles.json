@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Synthetic Deception Crisis: Deepfake Fraud Meets Autonomous Defense",
+    "category": "ETHICS & SECURITY",
+    "date": "December 29, 2026",
+    "url": "/articles/synthetic-deception-deepfake-corporate-fraud-autonomous-cyber-defense",
+    "excerpt": "Investigating the surge in multimillion-dollar deepfake CEO fraud and how autonomous AI cyber defense systems are fighting back against next-gen malware.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients",
     "category": "REAL-WORLD IMPACT",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/anthropic-and-meta-unleash-550k-salaries-for-context-engineers-as-legacy-coding-jobs-plummet",
     "excerpt": "Discover how enterprise tech giants are slashing junior engineering posts while aggressively poaching specialized context engineers and safety evaluators",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning Model and Operator Agent to Redefine Autonomy",

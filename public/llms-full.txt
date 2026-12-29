@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Synthetic Deception Crisis: Deepfake Fraud Meets Autonomous Defense
+URL: https://ainews.krishnavibez.in/articles/synthetic-deception-deepfake-corporate-fraud-autonomous-cyber-defense
+Published: 2026-12-29T09:01:06.673865+05:30
+Category: ETHICS & SECURITY
+
+Investigating the surge in multimillion-dollar deepfake CEO fraud and how autonomous AI cyber defense systems are fighting back against next-gen malware.
+
 ## Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients
 URL: https://ainews.krishnavibez.in/articles/ai-restores-speech-and-motion-to-paralyzed-patients-clinical-breakthrough
 Published: 2026-12-29T08:25:11.543701+05:30

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T08:25:11.637816+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-29T09:01:06.765815+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/synthetic-deception-deepfake-corporate-fraud-autonomous-cyber-defense</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:01:06+05:30</news:publication_date>
+      <news:title>The Synthetic Deception Crisis: Deepfake Fraud Meets Autonomous Defense</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Synthetic Deception Crisis: Deepfake Fraud Meets Autonomous Defense</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-restores-speech-and-motion-to-paralyzed-patients-clinical-breakthrough</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Global AI Sovereignty: Chip Wars, National Grids, and the Geopolitical Race</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/softbank-secures-40b-ai-infrastructure-fund-wall-street-capex-scrutiny</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:00:57+05:30</news:publication_date>
-      <news:title>SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety</image:title>
     </image:image>
   </url>
 </urlset>
