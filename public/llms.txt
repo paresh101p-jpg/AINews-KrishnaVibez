@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [SoftBank Leads $100B Global AI Infrastructure Push With Major Capital Injection](https://ainews.krishnavibez.in/articles/softbank-secures-massive-funding-for-global-ai-infrastructure-expansion): SoftBank launches an aggressive $100B global AI capital initiative to fund next-gen compute datacenters, driving massive Wall Street market expansion.
 - [Enterprise AI Shifts Workforce: $500k Context Engineer Roles Surge](https://ainews.krishnavibez.in/articles/enterprise-ai-reorganization-drives-surge-in-context-engineering-roles): Major tech firms reorganize as enterprise demand for specialized AI roles spikes. Discover how $500k context engineering jobs are redefining the global job
 - [DeepSeek-R1 Open Weights Shockwave Redefines Inference Scaling Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-inference-scaling-economics): Explore how DeepSeek-R1's open weights release upends the frontier LLM landscape, slashing inference costs while matching proprietary reasoning benchmarks.
 - [Nvidia Blackwell GB200 NVL72 Superclusters Demand Nuclear SMR Power](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-superclusters-tsmc-2nm-n2-datacenter-power): Explore Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters, TSMC 2nm N2 nodes, and the 1-Gigawatt nuclear SMR energy bottleneck.
@@ -24,7 +25,6 @@
 - [The Synthetic Deception Crisis: Deepfake Fraud Meets Autonomous Defense](https://ainews.krishnavibez.in/articles/synthetic-deception-deepfake-corporate-fraud-autonomous-cyber-defense): Investigating the surge in multimillion-dollar deepfake CEO fraud and how autonomous AI cyber defense systems are fighting back against next-gen malware.
 - [Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients](https://ainews.krishnavibez.in/articles/ai-restores-speech-and-motion-to-paralyzed-patients-clinical-breakthrough): Discover how advanced neural decoding AI and brain-computer interfaces are restoring natural speech and fluid movement to paralyzed individuals in trials.
 - [Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027](https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-ai-datacenter-capex-wall-street-roi): Wall Street demands tangible enterprise ROI as Microsoft Azure, AWS, and Meta accelerate record-breaking infrastructure capital expenditures for AI
-- [Anthropic & Meta Unleash $550K Salaries for Context Engineers as Junior Dev Roles Plunges](https://ainews.krishnavibez.in/articles/anthropic-and-meta-unleash-550k-salaries-for-context-engineers-as-legacy-coding-jobs-plummet): Discover how enterprise tech giants are slashing junior engineering posts while aggressively poaching specialized context engineers and safety evaluators
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

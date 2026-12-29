@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## SoftBank Leads $100B Global AI Infrastructure Push With Major Capital Injection
+URL: https://ainews.krishnavibez.in/articles/softbank-secures-massive-funding-for-global-ai-infrastructure-expansion
+Published: 2026-12-29T16:01:06.630199+05:30
+Category: BUSINESS & FINANCE
+
+SoftBank launches an aggressive $100B global AI capital initiative to fund next-gen compute datacenters, driving massive Wall Street market expansion.
+
 ## Enterprise AI Shifts Workforce: $500k Context Engineer Roles Surge
 URL: https://ainews.krishnavibez.in/articles/enterprise-ai-reorganization-drives-surge-in-context-engineering-roles
 Published: 2026-12-29T15:01:12.781261+05:30

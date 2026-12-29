@@ -1,5 +1,14 @@
 [
   {
+    "title": "SoftBank Leads $100B Global AI Infrastructure Push With Major Capital Injection",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 29, 2026",
+    "url": "/articles/softbank-secures-massive-funding-for-global-ai-infrastructure-expansion",
+    "excerpt": "SoftBank launches an aggressive $100B global AI capital initiative to fund next-gen compute datacenters, driving massive Wall Street market expansion.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Enterprise AI Shifts Workforce: $500k Context Engineer Roles Surge",
     "category": "JOBS & CAREERS",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/nvidia-blackwell-gb200-nvl72-superclusters-tsmc-2nm-n2-datacenter-power",
     "excerpt": "Explore Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters, TSMC 2nm N2 nodes, and the 1-Gigawatt nuclear SMR energy bottleneck.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Mass Production with 53 Degrees of Freedom",
