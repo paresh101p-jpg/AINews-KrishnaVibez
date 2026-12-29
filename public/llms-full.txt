@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields
+URL: https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-and-autonomous-cyber-defense-frontline-5af97c
+Published: 2026-12-29T20:01:03.181639+05:30
+Category: ETHICS & SECURITY
+
+Investigating the surge in enterprise deepfake financial fraud and how AI-driven autonomous cyber defense networks are fighting back in real-time.
+
 ## AI Models Master Nuclear Fusion Plasma Control to Unlock Clean Energy
 URL: https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-energy-breakthrough
 Published: 2026-12-29T19:01:04.572819+05:30
