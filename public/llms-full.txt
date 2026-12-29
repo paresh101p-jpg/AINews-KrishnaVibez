@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Google & OpenAI Unleash Gemini 2.0 Flash Thinking and o3 Reasoning Titans
+URL: https://ainews.krishnavibez.in/articles/google-gemini-2-flash-thinking-openai-o3-frontier-llm-benchmark-showdown
+Published: 2026-12-29T22:01:03.872167+05:30
+Category: FRONTIER LLMS
+
+Google DeepMind and OpenAI reset frontier LLM benchmarks with Gemini 2.0 Flash Thinking and o3, dominating SWE-bench, MATH, and MMLU-Pro evaluations.
+
 ## TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-7bdb2a
 Published: 2026-12-29T21:01:15.950517+05:30

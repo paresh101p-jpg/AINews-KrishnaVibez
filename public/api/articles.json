@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google & OpenAI Unleash Gemini 2.0 Flash Thinking and o3 Reasoning Titans",
+    "category": "FRONTIER LLMS",
+    "date": "December 29, 2026",
+    "url": "/articles/google-gemini-2-flash-thinking-openai-o3-frontier-llm-benchmark-showdown",
+    "excerpt": "Google DeepMind and OpenAI reset frontier LLM benchmarks with Gemini 2.0 Flash Thinking and o3, dominating SWE-bench, MATH, and MMLU-Pro evaluations.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling",
     "category": "SILICON & GPUS",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-nuclear-fusion-plasma-stability-energy-breakthrough",
     "excerpt": "Advanced machine learning algorithms successfully stabilize nuclear fusion plasma, marking a massive milestone toward limitless clean global electricity.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Figure 02 Humanoids Scale Up BMW Assembly Lines with Advanced VLA Control",
