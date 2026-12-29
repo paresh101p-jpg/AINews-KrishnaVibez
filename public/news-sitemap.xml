@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T17:01:25.249996+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-29T18:01:00.811499+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/figure-02-humanoid-bmw-manufacturing-autonomous-mobility-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T18:01:00+05:30</news:publication_date>
+      <news:title>Figure 02 Humanoids Scale Up BMW Assembly Lines with Advanced VLA Control</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Figure 02 Humanoids Scale Up BMW Assembly Lines with Advanced VLA Control</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-voice-cloning-scams-synthetic-identity-fraud-cyber-defense</loc>
     <news:news>
