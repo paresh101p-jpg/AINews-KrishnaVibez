@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T07:56:33.534162+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-29T08:25:11.637816+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-restores-speech-and-motion-to-paralyzed-patients-clinical-breakthrough</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:25:11+05:30</news:publication_date>
+      <news:title>Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-ai-datacenter-capex-wall-street-roi</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>SoftBank Deploys $40B AI Infrastructure War Chest Amid Wall Street Capex Anxiety</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineer-and-ai-safety-evaluator-salaries-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:00:56+05:30</news:publication_date>
-      <news:title>$500k Context Engineers And AI Safety Roles Surge As Tech Giants Pivot</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>$500k Context Engineers And AI Safety Roles Surge As Tech Giants Pivot</image:title>
     </image:image>
   </url>
 </urlset>

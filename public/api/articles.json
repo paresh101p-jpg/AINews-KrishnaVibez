@@ -1,5 +1,14 @@
 [
   {
+    "title": "Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 29, 2026",
+    "url": "/articles/ai-restores-speech-and-motion-to-paralyzed-patients-clinical-breakthrough",
+    "excerpt": "Discover how advanced neural decoding AI and brain-computer interfaces are restoring natural speech and fluid movement to paralyzed individuals in trials.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027",
     "category": "BUSINESS & FINANCE",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-model-and-operator-agent-launch-d7d12e",
     "excerpt": "OpenAI debuts the o3 reasoning model alongside the autonomous Operator agent, pushing test-time compute limits and reshaping enterprise automation",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Cerebras CS-3 & TSMC 2nm N2 Nodes Redefining Datacenter Power Limits",

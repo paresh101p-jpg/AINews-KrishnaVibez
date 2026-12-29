@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients
+URL: https://ainews.krishnavibez.in/articles/ai-restores-speech-and-motion-to-paralyzed-patients-clinical-breakthrough
+Published: 2026-12-29T08:25:11.543701+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced neural decoding AI and brain-computer interfaces are restoring natural speech and fluid movement to paralyzed individuals in trials.
+
 ## Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027
 URL: https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-ai-datacenter-capex-wall-street-roi
 Published: 2026-12-29T07:56:33.405797+05:30
