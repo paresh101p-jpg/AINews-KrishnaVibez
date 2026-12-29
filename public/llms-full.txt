@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Chinese Humanoid Robotics Surge: Unitree G1 Enters Mass Production
+URL: https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models
+Published: 2026-12-30T05:01:03.644887+05:30
+Category: ROBOTICS
+
+Explore how Unitree G1 and advanced VLA models are accelerating China's humanoid robotics surge, driving industrial automation and mass production.
+
 ## Synthetic Showdown: Deepfake Boardrooms Face Autonomous Cyber Shields
 URL: https://ainews.krishnavibez.in/articles/synthetic-shodown-deepfake-corporate-heists-and-autonomous-defense
 Published: 2026-12-30T04:01:03.840123+05:30

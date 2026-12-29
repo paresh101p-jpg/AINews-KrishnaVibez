@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-30T04:01:03.930308+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-12-30T05:01:03.702325+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T05:01:03+05:30</news:publication_date>
+      <news:title>Chinese Humanoid Robotics Surge: Unitree G1 Enters Mass Production</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Chinese Humanoid Robotics Surge: Unitree G1 Enters Mass Production</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/synthetic-shodown-deepfake-corporate-heists-and-autonomous-defense</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Inside the $550k Context Engineer Rush Reshaping Tech Hiring Today</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/nvidia-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T05:00:56+05:30</news:publication_date>
-      <news:title>Nvidia Blackwell GB200 NVL72 Superclusters Face 120kW Rack Power Crisis</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Nvidia Blackwell GB200 NVL72 Superclusters Face 120kW Rack Power Crisis</image:title>
     </image:image>
   </url>
 </urlset>
