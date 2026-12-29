@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Unveils o3 Reasoning Model and Operator Agent to Redefine Autonomy",
+    "category": "FRONTIER LLMS",
+    "date": "December 29, 2026",
+    "url": "/articles/openai-o3-reasoning-model-and-operator-agent-launch-d7d12e",
+    "excerpt": "OpenAI debuts the o3 reasoning model alongside the autonomous Operator agent, pushing test-time compute limits and reshaping enterprise automation",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 & TSMC 2nm N2 Nodes Redefining Datacenter Power Limits",
     "category": "SILICON & GPUS",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-voice-clones-and-autonomous-cyber-defense-face-off-in",
     "excerpt": "Explore how enterprise security is adapting to advanced voice cloning scams, deepfake fraud, and autonomous AI cyber defense systems.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "India's $1.2B Sovereign AI Mission Deploys 10,000 GPUs for Local LLMs",

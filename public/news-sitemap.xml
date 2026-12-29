@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T05:00:57.919313+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-29T06:00:55.010959+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-d7d12e</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T06:00:54+05:30</news:publication_date>
+      <news:title>OpenAI Unveils o3 Reasoning Model and Operator Agent to Redefine Autonomy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>OpenAI Unveils o3 Reasoning Model and Operator Agent to Redefine Autonomy</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-bdf4ef</loc>
     <news:news>

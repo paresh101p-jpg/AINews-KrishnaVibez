@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning Model and Operator Agent to Redefine Autonomy
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-d7d12e
+Published: 2026-12-29T06:00:54.966238+05:30
+Category: FRONTIER LLMS
+
+OpenAI debuts the o3 reasoning model alongside the autonomous Operator agent, pushing test-time compute limits and reshaping enterprise automation
+
 ## Cerebras CS-3 & TSMC 2nm N2 Nodes Redefining Datacenter Power Limits
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-bdf4ef
 Published: 2026-12-29T05:00:57.852267+05:30
