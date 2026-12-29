@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T18:01:00.811499+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-29T19:01:04.662144+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-energy-breakthrough</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T19:01:04+05:30</news:publication_date>
+      <news:title>AI Models Master Nuclear Fusion Plasma Control to Unlock Clean Energy</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AI Models Master Nuclear Fusion Plasma Control to Unlock Clean Energy</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/figure-02-humanoid-bmw-manufacturing-autonomous-mobility-surge</loc>
     <news:news>
@@ -809,36 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Synthetic War: Deepfake Scams Meet Autonomous AI Cyber Defenses</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-driven-socratic-tutors-democratize-ivy-league-learning-globally</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T19:00:58+05:30</news:publication_date>
-      <news:title>How AI Socratic Tutors Are Democratizing Elite Education Worldwide</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>How AI Socratic Tutors Are Democratizing Elite Education Worldwide</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-clusters-indic-llm-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T18:01:02+05:30</news:publication_date>
-      <news:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10,000+ GPU Supercomputing Clusters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10,000+ GPU Supercomputing Clusters</image:title>
     </image:image>
   </url>
 </urlset>
