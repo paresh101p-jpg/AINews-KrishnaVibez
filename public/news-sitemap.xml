@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T07:01:01.984284+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-29T07:56:33.534162+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-ai-datacenter-capex-wall-street-roi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T07:56:33+05:30</news:publication_date>
+      <news:title>Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/anthropic-and-meta-unleash-550k-salaries-for-context-engineers-as-legacy-coding-jobs-plummet</loc>
     <news:news>
@@ -809,36 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>$500k Context Engineers And AI Safety Roles Surge As Tech Giants Pivot</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-swe-bench-math-breakthrough-dde6c0</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:02:33+05:30</news:publication_date>
-      <news:title>OpenAI Unveils o3 Reasoning Engine: Shattering SWE-bench and MATH Limits</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>OpenAI Unveils o3 Reasoning Engine: Shattering SWE-bench and MATH Limits</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/figure-02-humanoid-robot-fleet-bmw-manufacturing-deployment-metrics</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T07:01:20+05:30</news:publication_date>
-      <news:title>Figure 02 Humanoid Fleet Expands Heavy Automotive Manufacturing Lines</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Figure 02 Humanoid Fleet Expands Heavy Automotive Manufacturing Lines</image:title>
     </image:image>
   </url>
 </urlset>

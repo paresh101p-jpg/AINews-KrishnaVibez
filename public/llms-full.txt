@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027
+URL: https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-ai-datacenter-capex-wall-street-roi
+Published: 2026-12-29T07:56:33.405797+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street demands tangible enterprise ROI as Microsoft Azure, AWS, and Meta accelerate record-breaking infrastructure capital expenditures for AI
+
 ## Anthropic & Meta Unleash $550K Salaries for Context Engineers as Junior Dev Roles Plunges
 URL: https://ainews.krishnavibez.in/articles/anthropic-and-meta-unleash-550k-salaries-for-context-engineers-as-legacy-coding-jobs-plummet
 Published: 2026-12-29T07:01:01.896150+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 29, 2026",
+    "url": "/articles/microsoft-azure-amazon-aws-meta-ai-datacenter-capex-wall-street-roi",
+    "excerpt": "Wall Street demands tangible enterprise ROI as Microsoft Azure, AWS, and Meta accelerate record-breaking infrastructure capital expenditures for AI",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Anthropic & Meta Unleash $550K Salaries for Context Engineers as Junior Dev Roles Plunges",
     "category": "JOBS & CAREERS",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power-bdf4ef",
     "excerpt": "Explore how the Cerebras CS-3 wafer-scale engine and TSMC 2nm N2 nodes are transforming hardware architectures and solving the AI power crisis.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Unitree G1 Humanoid Enters Mass Production with Advanced VLA Models",
