@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nvidia Blackwell GB200 NVL72 Superclusters Demand Nuclear SMR Power
+URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-superclusters-tsmc-2nm-n2-datacenter-power
+Published: 2026-12-29T13:00:56.507515+05:30
+Category: SILICON & GPUS
+
+Explore Nvidia Blackwell GB200 NVL72 liquid-cooled superclusters, TSMC 2nm N2 nodes, and the 1-Gigawatt nuclear SMR energy bottleneck.
+
 ## Tesla Optimus Gen 3 Enters Mass Production with 53 Degrees of Freedom
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-deployment
 Published: 2026-12-29T12:01:04.929559+05:30

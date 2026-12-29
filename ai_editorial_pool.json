@@ -21647,9 +21647,10 @@
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-3d5aca4c",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-2b0af1ff",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-55397833",
-      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-5250424f"
+      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-5250424f",
+      "nvidia-blackwell-gb200-nvl72-superclusters-tsmc-2nm-n2-datacenter-power"
     ],
-    "last_used_date": "2026-12-24T01:31:01.239920"
+    "last_used_date": "2026-12-29T07:30:46.295233"
   },
   {
     "id": "ain_ba9023964213_img1",
