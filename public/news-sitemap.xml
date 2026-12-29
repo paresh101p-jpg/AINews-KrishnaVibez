@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T22:01:03.962396+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-12-29T23:01:08.709240+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-salaries-surge-for-ai-safety-and-context-engineers-amid-workforce-shift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T23:01:08+05:30</news:publication_date>
+      <news:title>AI Safety and Context Engineers Command $550k Salaries as Enterprises Restructure</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>AI Safety and Context Engineers Command $550k Salaries as Enterprises Restructure</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/google-gemini-2-flash-thinking-openai-o3-frontier-llm-benchmark-showdown</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>Meta Drops Llama 4 MoE: Open-Weights Mixture-of-Experts Shatters Benchmarks</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-advanced-packaging</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T23:00:53+05:30</news:publication_date>
-      <news:title>TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>TSMC 2nm N2 Node Commercial Ramp Powers Next-Gen High-Performance Silicon</image:title>
     </image:image>
   </url>
 </urlset>
