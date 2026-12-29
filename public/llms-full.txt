@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Anthropic Closes Massive Funding Round Amid Cloud Infrastructure Spending Boom
+URL: https://ainews.krishnavibez.in/articles/anthropic-secures-multibillion-funding-as-enterprise-cloud-capex-surges
+Published: 2026-12-30T00:02:07.757530+05:30
+Category: BUSINESS & FINANCE
+
+Anthropic secures multibillion-dollar funding as enterprise cloud capex surges, driven by soaring demand for scalable generative models and strict ROI
+
 ## AI Safety and Context Engineers Command $550k Salaries as Enterprises Restructure
 URL: https://ainews.krishnavibez.in/articles/six-figure-salaries-surge-for-ai-safety-and-context-engineers-amid-workforce-shift
 Published: 2026-12-29T23:01:08.631497+05:30
