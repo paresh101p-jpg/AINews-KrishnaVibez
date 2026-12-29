@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Mass Production with 53 Degrees of Freedom",
+    "category": "ROBOTICS",
+    "date": "December 29, 2026",
+    "url": "/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-deployment",
+    "excerpt": "Tesla scales Optimus Gen 3 production, deploying humanoid robots with 53 degrees of freedom and advanced VLA models across automated factory lines.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Models Master Nuclear Fusion Plasma Control in Real-World Tests",
     "category": "REAL-WORLD IMPACT",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-deception-deepfake-corporate-fraud-autonomous-cyber-defense",
     "excerpt": "Investigating the surge in multimillion-dollar deepfake CEO fraud and how autonomous AI cyber defense systems are fighting back against next-gen malware.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients",
