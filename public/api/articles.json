@@ -1,5 +1,14 @@
 [
   {
+    "title": "India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Clusters for Indic LLMs",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 30, 2026",
+    "url": "/articles/india-sovereign-ai-mission-deploys-gpu-clusters-indic-llms",
+    "excerpt": "India accelerates its $1.2B sovereign AI mission, deploying massive public-private 10,000+ GPU supercomputing clusters to power localized Indic language",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Anthropic Closes Massive Funding Round Amid Cloud Infrastructure Spending Boom",
     "category": "BUSINESS & FINANCE",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/google-gemini-2-flash-thinking-openai-o3-frontier-llm-benchmark-showdown",
     "excerpt": "Google DeepMind and OpenAI reset frontier LLM benchmarks with Gemini 2.0 Flash Thinking and o3, dominating SWE-bench, MATH, and MMLU-Pro evaluations.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling",

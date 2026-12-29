@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Clusters for Indic LLMs
+URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-deploys-gpu-clusters-indic-llms
+Published: 2026-12-30T00:22:43.514035+05:30
+Category: WORLD & GEOPOLITICS
+
+India accelerates its $1.2B sovereign AI mission, deploying massive public-private 10,000+ GPU supercomputing clusters to power localized Indic language
+
 ## Anthropic Closes Massive Funding Round Amid Cloud Infrastructure Spending Boom
 URL: https://ainews.krishnavibez.in/articles/anthropic-secures-multibillion-funding-as-enterprise-cloud-capex-surges
 Published: 2026-12-30T00:02:07.757530+05:30
