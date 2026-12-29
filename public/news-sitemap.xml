@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-29T10:01:07.589901+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-29T11:00:54.942394+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough-15d5ad</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:00:54+05:30</news:publication_date>
+      <news:title>AI Models Master Nuclear Fusion Plasma Control in Real-World Tests</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AI Models Master Nuclear Fusion Plasma Control in Real-World Tests</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-deploys-gpu-clusters-for-indic-llms</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Synthetic War: Combating Billion-Dollar Deepfake Fraud with AI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/alphafold-3-protein-folding-breakthrough-drug-discovery</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:00:52+05:30</news:publication_date>
-      <news:title>AlphaFold 3 Revolutionizes Drug Discovery and Structural Biology</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AlphaFold 3 Revolutionizes Drug Discovery and Structural Biology</image:title>
     </image:image>
   </url>
 </urlset>
