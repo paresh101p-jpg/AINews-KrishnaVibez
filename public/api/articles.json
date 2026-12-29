@@ -1,5 +1,14 @@
 [
   {
+    "title": "Enterprise AI Shifts Workforce: $500k Context Engineer Roles Surge",
+    "category": "JOBS & CAREERS",
+    "date": "December 29, 2026",
+    "url": "/articles/enterprise-ai-reorganization-drives-surge-in-context-engineering-roles",
+    "excerpt": "Major tech firms reorganize as enterprise demand for specialized AI roles spikes. Discover how $500k context engineering jobs are redefining the global job",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek-R1 Open Weights Shockwave Redefines Inference Scaling Economics",
     "category": "FRONTIER LLMS",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-deployment",
     "excerpt": "Tesla scales Optimus Gen 3 production, deploying humanoid robots with 53 degrees of freedom and advanced VLA models across automated factory lines.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "AI Models Master Nuclear Fusion Plasma Control in Real-World Tests",

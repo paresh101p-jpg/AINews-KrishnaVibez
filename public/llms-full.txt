@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Enterprise AI Shifts Workforce: $500k Context Engineer Roles Surge
+URL: https://ainews.krishnavibez.in/articles/enterprise-ai-reorganization-drives-surge-in-context-engineering-roles
+Published: 2026-12-29T15:01:12.781261+05:30
+Category: JOBS & CAREERS
+
+Major tech firms reorganize as enterprise demand for specialized AI roles spikes. Discover how $500k context engineering jobs are redefining the global job
+
 ## DeepSeek-R1 Open Weights Shockwave Redefines Inference Scaling Economics
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-inference-scaling-economics
 Published: 2026-12-29T14:00:56.095695+05:30
