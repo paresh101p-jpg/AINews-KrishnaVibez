@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-30T01:00:57.003714+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-30T02:01:08.260931+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-caf77f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:01:08+05:30</news:publication_date>
+      <news:title>Tesla Optimus Gen 3 Enters Mass Production with 52 Degrees of Freedom</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Tesla Optimus Gen 3 Enters Mass Production with 52 Degrees of Freedom</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-plasma-stability-nuclear-fusion-clean-energy-breakthrough</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>AI Solves Nuclear Fusion Stability in Real-World Power Grid Tests</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/eu-ai-act-compliance-enforcement-foundational-model-mandates</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:01:02+05:30</news:publication_date>
-      <news:title>EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>EU Enforcement Kicks Off: Massive Fines Target Foundational AI Models</image:title>
     </image:image>
   </url>
 </urlset>

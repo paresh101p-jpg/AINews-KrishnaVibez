@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Mass Production with 52 Degrees of Freedom",
+    "category": "ROBOTICS",
+    "date": "December 30, 2026",
+    "url": "/articles/tesla-optimus-gen-3-humanoid-mass-production-factory-shift-caf77f",
+    "excerpt": "Tesla scales Optimus Gen 3 production on assembly lines featuring 52 degrees of freedom, advanced tactile sensors, and 2.3kWh battery architecture.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Solves Nuclear Fusion Plasma Instability, Unlocking Infinite Clean Energy",
     "category": "REAL-WORLD IMPACT",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/anthropic-secures-multibillion-funding-as-enterprise-cloud-capex-surges",
     "excerpt": "Anthropic secures multibillion-dollar funding as enterprise cloud capex surges, driven by soaring demand for scalable generative models and strict ROI",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI Safety and Context Engineers Command $550k Salaries as Enterprises Restructure",
