@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Node and ASML High-NA EUV Power Next-Gen Silicon Scaling",
+    "category": "SILICON & GPUS",
+    "date": "December 29, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-7bdb2a",
+    "excerpt": "Explore TSMC's 2nm N2 node commercial ramp, ASML High-NA EUV lithography tools, and advanced 3D CoWoS packaging driving advanced high-performance silicon.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields",
     "category": "ETHICS & SECURITY",
     "date": "December 29, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/figure-02-humanoid-bmw-manufacturing-autonomous-mobility-surge",
     "excerpt": "Figure 02 humanoid robots scale up industrial manufacturing at BMW facilities, driven by multimodal vision-language-action models and advanced battery",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Synthetic Identity Crisis: AI Voice Scams Meet Autonomous Defense",
