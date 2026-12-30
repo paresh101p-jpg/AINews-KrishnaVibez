@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nvidia Blackwell GB200 NVL72 Superclusters Trigger 120kW Rack Power Crisis",
+    "category": "SILICON & GPUS",
+    "date": "December 30, 2026",
+    "url": "/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis",
+    "excerpt": "Explore how Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC's 2nm N2 node are clashing with the 1-Gigawatt datacenter energy wall.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists",
     "category": "JOBS & CAREERS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-humanoids-mass-production-factory-lines",
     "excerpt": "Tesla scales Optimus Gen 3 humanoids onto active factory assembly lines, deploying advanced multimodal VLA models for autonomous industrial manufacturing.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "AI Deepfakes and Voice Clones Spark Multi-Million Dollar Enterprise Heists",

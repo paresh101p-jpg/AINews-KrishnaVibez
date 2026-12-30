@@ -25355,9 +25355,10 @@
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-4652cf97",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-462d8e5f",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-40f2c71b",
-      "tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-datacenters"
+      "tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-datacenters",
+      "nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis"
     ],
-    "last_used_date": "2026-12-26T18:15:09.107128"
+    "last_used_date": "2026-12-30T16:09:30.640248"
   },
   {
     "id": "ain_fa2e15213296_img1",
