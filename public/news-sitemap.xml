@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T03:38:22.041678+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-31T04:01:00.912011+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/enterprise-ai-specialist-salaries-surge-workforce-restructuring-shift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T04:01:00+05:30</news:publication_date>
+      <news:title>Enterprise AI Specialists Command $550k Salaries as Workforce Shifts</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Enterprise AI Specialists Command $550k Salaries as Workforce Shifts</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-n2-node-nuclear-smr-datacenter-power</loc>
     <news:news>
