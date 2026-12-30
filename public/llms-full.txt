@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek-R1 Open Weights Shockwave Shatters Inference Scaling Economics
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-inference-scaling-economics
+Published: 2026-12-30T06:00:50.997529+05:30
+Category: FRONTIER LLMS
+
+Explore how DeepSeek-R1's open-weights shockwave alters frontier reasoning benchmarks, test-time compute, and global inference pricing dynamics.
+
 ## Chinese Humanoid Robotics Surge: Unitree G1 Enters Mass Production
 URL: https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models
 Published: 2026-12-30T05:01:03.644887+05:30
