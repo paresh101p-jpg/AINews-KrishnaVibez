@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Industrial Mass Production on Factory Lines
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoids-mass-production-factory-lines
+Published: 2026-12-30T19:01:05.589084+05:30
+Category: ROBOTICS
+
+Tesla scales Optimus Gen 3 humanoids onto active factory assembly lines, deploying advanced multimodal VLA models for autonomous industrial manufacturing.
+
 ## AI Deepfakes and Voice Clones Spark Multi-Million Dollar Enterprise Heists
 URL: https://ainews.krishnavibez.in/articles/synthetic-voice-clones-and-deepfake-video-scams-trigger-enterprise-security-crisis
 Published: 2026-12-30T18:01:02.179809+05:30

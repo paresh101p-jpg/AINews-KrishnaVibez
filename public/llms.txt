@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Tesla Optimus Gen 3 Enters Industrial Mass Production on Factory Lines](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoids-mass-production-factory-lines): Tesla scales Optimus Gen 3 humanoids onto active factory assembly lines, deploying advanced multimodal VLA models for autonomous industrial manufacturing.
 - [AI Deepfakes and Voice Clones Spark Multi-Million Dollar Enterprise Heists](https://ainews.krishnavibez.in/articles/synthetic-voice-clones-and-deepfake-video-scams-trigger-enterprise-security-crisis): Explore how sophisticated deepfake video conferencing fraud and automated voice clones are driving a critical cybersecurity overhaul across global
 - [How AI Structural Biology Is Accelerating Global Drug Discovery](https://ainews.krishnavibez.in/articles/ai-driven-alphafold-protein-design-cures-and-antibiotics): Discover how advanced AI protein folding models are revolutionizing healthcare by discovering novel antibiotics and treating complex genetic diseases.
 - [EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-foundational-model-compliance-datacenters): European regulators begin strict enforcement of foundational model mandates, imposing multi-million euro fines for non-compliant sovereign computing
@@ -24,7 +25,6 @@
 - [Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines](https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-ff2055): Explore how Unitree G1 humanoid robots and multimodal VLA models are scaling industrial automation with advanced degrees of freedom and battery shifts.
 - [OpenAI Unveils o3 Reasoning and GPT-5 Preview in Frontier LLM Showdown](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt5-preview-frontier-benchmark-dominance): OpenAI accelerates test-time compute scaling with the o3 reasoning engine and GPT-5 preview, smashing SWE-bench and MMLU-Pro benchmark records.
 - [AMD Instinct MI325X and Cerebras CS-3 Redefine 2nm Datacenter Silicon Limits](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-cerebras-cs3-tsmc-2nm-datacenter-power): Explore AMD Instinct MI325X and Cerebras CS-3 acceleration alongside TSMC 2nm N2 nodes and nuclear SMR energy breakthroughs for 1GW AI datacenters.
-- [Synthetic Heists: Voice Cloning Scams Meet Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-scams-and-autonomous-cyber-defense): Explore the surging wave of generative voice cloning scams, multimillion-dollar enterprise deepfake heists, and how autonomous cyber defense shields
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
