@@ -1,5 +1,14 @@
 [
   {
+    "title": "Anthropic Hits $180B Valuation as Enterprise Cloud Capex and API Revenue Surge",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 30, 2026",
+    "url": "/articles/anthropic-secures-b-valuation-surge-as-enterprise-cloud-capex-hits-record-highs",
+    "excerpt": "Anthropic targets a staggering $180 billion valuation amid aggressive enterprise cloud spending, massive institutional investments, and surging API",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs",
     "category": "FRONTIER LLMS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-salaries-surge-for-context-engineers-and-ai-safety-specialists",
     "excerpt": "Discover how enterprise workforce transformation is driving $500k salaries for context engineers, AI safety evaluators, and embodied specialists in 2026.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "Google DeepMind Unleashes Gemini 2.0 Flash Thinking With Advanced Multimodal Logic",

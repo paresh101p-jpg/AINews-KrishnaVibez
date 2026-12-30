@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Anthropic Hits $180B Valuation as Enterprise Cloud Capex and API Revenue Surge
+URL: https://ainews.krishnavibez.in/articles/anthropic-secures-b-valuation-surge-as-enterprise-cloud-capex-hits-record-highs
+Published: 2026-12-30T23:03:10.747638+05:30
+Category: BUSINESS & FINANCE
+
+Anthropic targets a staggering $180 billion valuation amid aggressive enterprise cloud spending, massive institutional investments, and surging API
+
 ## xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs
 URL: https://ainews.krishnavibez.in/articles/grok-3-colossus-cluster-xai-frontier-reasoning-launch
 Published: 2026-12-30T22:03:17.018315+05:30
