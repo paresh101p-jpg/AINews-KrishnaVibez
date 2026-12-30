@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Superclusters
+URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-ecosystem-a8a178
+Published: 2026-12-31T00:01:19.766092+05:30
+Category: WORLD & GEOPOLITICS
+
+India's $1.2B sovereign AI initiative launches public-private 10,000+ GPU supercomputing clusters to power domestic Indic LLM infrastructure.
+
 ## Anthropic Hits $180B Valuation as Enterprise Cloud Capex and API Revenue Surge
 URL: https://ainews.krishnavibez.in/articles/anthropic-secures-b-valuation-surge-as-enterprise-cloud-capex-hits-record-highs
 Published: 2026-12-30T23:03:10.747638+05:30

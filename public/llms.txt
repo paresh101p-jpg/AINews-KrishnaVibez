@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Superclusters](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-ecosystem-a8a178): India's $1.2B sovereign AI initiative launches public-private 10,000+ GPU supercomputing clusters to power domestic Indic LLM infrastructure.
 - [Anthropic Hits $180B Valuation as Enterprise Cloud Capex and API Revenue Surge](https://ainews.krishnavibez.in/articles/anthropic-secures-b-valuation-surge-as-enterprise-cloud-capex-hits-record-highs): Anthropic targets a staggering $180 billion valuation amid aggressive enterprise cloud spending, massive institutional investments, and surging API
 - [xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs](https://ainews.krishnavibez.in/articles/grok-3-colossus-cluster-xai-frontier-reasoning-launch): Elon Musk's xAI officially launches Grok 3, trained on a massive 100K GPU Colossus cluster, delivering unprecedented reasoning and token throughput.
 - [Nvidia Blackwell GB200 NVL72 Superclusters Trigger 120kW Rack Power Crisis](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis): Explore how Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters and TSMC's 2nm N2 node are clashing with the 1-Gigawatt datacenter energy wall.
@@ -24,7 +25,6 @@
 - [AI Deepfakes and Voice Clones Spark Multi-Million Dollar Enterprise Heists](https://ainews.krishnavibez.in/articles/synthetic-voice-clones-and-deepfake-video-scams-trigger-enterprise-security-crisis): Explore how sophisticated deepfake video conferencing fraud and automated voice clones are driving a critical cybersecurity overhaul across global
 - [How AI Structural Biology Is Accelerating Global Drug Discovery](https://ainews.krishnavibez.in/articles/ai-driven-alphafold-protein-design-cures-and-antibiotics): Discover how advanced AI protein folding models are revolutionizing healthcare by discovering novel antibiotics and treating complex genetic diseases.
 - [EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-foundational-model-compliance-datacenters): European regulators begin strict enforcement of foundational model mandates, imposing multi-million euro fines for non-compliant sovereign computing
-- [Big Tech's $200B AI Capex Surge Triggers Wall Street ROI Scrutiny](https://ainews.krishnavibez.in/articles/big-tech-quarterly-capex-surpasses-two-hundred-billion-wall-street-roi-scrutiny): Wall Street demands ROI as hyperscalers push quarterly AI infrastructure capital expenditures past $200B, testing investor patience in cloud compute.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
