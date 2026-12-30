@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## India's $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters
+URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-datacenter
+Published: 2026-12-30T08:01:01.365745+05:30
+Category: WORLD & GEOPOLITICS
+
+India deploys its 10000+ GPU supercomputing clusters under the $1.2B IndiaAI mission, driving domestic silicon autonomy and Indic language large models.
+
 ## Big Tech's $250B Capex Surge Sparks Wall Street ROI Scrutiny on AI Infrastructure
 URL: https://ainews.krishnavibez.in/articles/microsoft-aws-meta-record-capex-wall-street-roi-scrutiny-ai-boom
 Published: 2026-12-30T07:00:52.596608+05:30
