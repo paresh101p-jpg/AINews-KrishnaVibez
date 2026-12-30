@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Discovers Novel Antibiotics and Restores Speech for Paralyzed Patients
+URL: https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs-healthcare
+Published: 2026-12-31T01:01:02.877663+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced machine learning models are transforming healthcare by discovering novel antibiotics, predicting biology, and restoring lost speech.
+
 ## India's $1.2B Sovereign AI Mission Deploys 10,000+ GPU Superclusters
 URL: https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-ecosystem-a8a178
 Published: 2026-12-31T00:01:19.766092+05:30

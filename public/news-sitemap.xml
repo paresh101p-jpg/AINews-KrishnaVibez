@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T00:01:19.839627+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-31T01:01:02.973501+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs-healthcare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T01:01:02+05:30</news:publication_date>
+      <news:title>AI Discovers Novel Antibiotics and Restores Speech for Paralyzed Patients</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AI Discovers Novel Antibiotics and Restores Speech for Paralyzed Patients</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-ecosystem-a8a178</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>SoftBank &amp; PIF Deploy $100B AI Compute Fund Amid Wall Street Capex Scrutiny</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-breakthrough-71c000</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:37:27+05:30</news:publication_date>
-      <news:title>AI Solves Nuclear Fusion Stability, Unlocking Limitless Clean Energy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AI Solves Nuclear Fusion Stability, Unlocking Limitless Clean Energy</image:title>
     </image:image>
   </url>
 </urlset>
