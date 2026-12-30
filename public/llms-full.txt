@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Big Tech's $250B Capex Surge Sparks Wall Street ROI Scrutiny on AI Infrastructure
+URL: https://ainews.krishnavibez.in/articles/microsoft-aws-meta-record-capex-wall-street-roi-scrutiny-ai-boom
+Published: 2026-12-30T07:00:52.596608+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street demands tangible returns as Microsoft, AWS, and Meta accelerate multi-billion dollar capital expenditure into enterprise AI data centers.
+
 ## The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers
 URL: https://ainews.krishnavibez.in/articles/six-figure-ai-safety-and-context-engineering-salaries-surge-amid-workforce-shift
 Published: 2026-12-30T06:12:05.197230+05:30
