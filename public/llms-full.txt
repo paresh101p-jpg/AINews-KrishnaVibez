@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters
+URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-foundational-model-compliance-datacenters
+Published: 2026-12-30T16:02:05.240173+05:30
+Category: WORLD & GEOPOLITICS
+
+European regulators begin strict enforcement of foundational model mandates, imposing multi-million euro fines for non-compliant sovereign computing
+
 ## Big Tech's $200B AI Capex Surge Triggers Wall Street ROI Scrutiny
 URL: https://ainews.krishnavibez.in/articles/big-tech-quarterly-capex-surpasses-two-hundred-billion-wall-street-roi-scrutiny
 Published: 2026-12-30T15:01:16.275115+05:30
