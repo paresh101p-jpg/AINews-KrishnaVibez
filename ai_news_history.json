@@ -5380,5 +5380,11 @@
     "title": "Tesla Optimus Gen 3 Enters Industrial Mass Production on Factory Lines",
     "category": "ROBOTICS",
     "created_at": "2026-12-30T19:01:07.605074+05:30"
+  },
+  {
+    "slug": "gemini-flash-thinking-multimodal-reasoning-benchmark-dominance",
+    "title": "Google DeepMind Unleashes Gemini 2.0 Flash Thinking With Advanced Multimodal Logic",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-30T20:01:17.115998+05:30"
   }
 ]

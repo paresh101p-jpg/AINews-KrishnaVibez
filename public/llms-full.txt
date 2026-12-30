@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Google DeepMind Unleashes Gemini 2.0 Flash Thinking With Advanced Multimodal Logic
+URL: https://ainews.krishnavibez.in/articles/gemini-flash-thinking-multimodal-reasoning-benchmark-dominance
+Published: 2026-12-30T20:01:15.303914+05:30
+Category: FRONTIER LLMS
+
+Google DeepMind debuts Gemini 2.0 Flash Thinking, delivering unprecedented test-time compute scaling, native multimodal reasoning, and speed breakthroughs.
+
 ## Tesla Optimus Gen 3 Enters Industrial Mass Production on Factory Lines
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-humanoids-mass-production-factory-lines
 Published: 2026-12-30T19:01:05.589084+05:30

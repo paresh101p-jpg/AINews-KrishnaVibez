@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google DeepMind Unleashes Gemini 2.0 Flash Thinking With Advanced Multimodal Logic",
+    "category": "FRONTIER LLMS",
+    "date": "December 30, 2026",
+    "url": "/articles/gemini-flash-thinking-multimodal-reasoning-benchmark-dominance",
+    "excerpt": "Google DeepMind debuts Gemini 2.0 Flash Thinking, delivering unprecedented test-time compute scaling, native multimodal reasoning, and speed breakthroughs.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Industrial Mass Production on Factory Lines",
     "category": "ROBOTICS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-alphafold-protein-design-cures-and-antibiotics",
     "excerpt": "Discover how advanced AI protein folding models are revolutionizing healthcare by discovering novel antibiotics and treating complex genetic diseases.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters",
