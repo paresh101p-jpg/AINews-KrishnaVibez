@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Cyber War: Deepfake CFO Scams Meet Autonomous AI Defense Systems
+URL: https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks-410e97
+Published: 2026-12-31T02:01:08.357858+05:30
+Category: ETHICS & SECURITY
+
+Investigating the surge in multi-million dollar CEO deepfake scams and how autonomous frontier AI models are defending critical infrastructure networks.
+
 ## AI Discovers Novel Antibiotics and Restores Speech for Paralyzed Patients
 URL: https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs-healthcare
 Published: 2026-12-31T01:01:02.877663+05:30

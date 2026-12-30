@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Cyber War: Deepfake CFO Scams Meet Autonomous AI Defense Systems",
+    "category": "ETHICS & SECURITY",
+    "date": "December 31, 2026",
+    "url": "/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks-410e97",
+    "excerpt": "Investigating the surge in multi-million dollar CEO deepfake scams and how autonomous frontier AI models are defending critical infrastructure networks.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Discovers Novel Antibiotics and Restores Speech for Paralyzed Patients",
     "category": "REAL-WORLD IMPACT",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/anthropic-secures-b-valuation-surge-as-enterprise-cloud-capex-hits-record-highs",
     "excerpt": "Anthropic targets a staggering $180 billion valuation amid aggressive enterprise cloud spending, massive institutional investments, and surging API",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs",

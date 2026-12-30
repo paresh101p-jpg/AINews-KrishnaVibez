@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T01:01:02.973501+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-31T02:01:08.455399+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks-410e97</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T02:01:08+05:30</news:publication_date>
+      <news:title>The Cyber War: Deepfake CFO Scams Meet Autonomous AI Defense Systems</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Cyber War: Deepfake CFO Scams Meet Autonomous AI Defense Systems</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs-healthcare</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Voice Clones and Autonomous Cyber Shields Collide in Enterprise Security</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-1-2b-gpu-cluster-indic-llms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T02:00:50+05:30</news:publication_date>
-      <news:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10,000 GPUs for Local LLMs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10,000 GPUs for Local LLMs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-and-saudi-pif-deploy-100b-ai-compute-fund</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T01:01:10+05:30</news:publication_date>
-      <news:title>SoftBank &amp; PIF Deploy $100B AI Compute Fund Amid Wall Street Capex Scrutiny</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>SoftBank &amp; PIF Deploy $100B AI Compute Fund Amid Wall Street Capex Scrutiny</image:title>
     </image:image>
   </url>
 </urlset>
