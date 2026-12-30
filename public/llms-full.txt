@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs
+URL: https://ainews.krishnavibez.in/articles/grok-3-colossus-cluster-xai-frontier-reasoning-launch
+Published: 2026-12-30T22:03:17.018315+05:30
+Category: FRONTIER LLMS
+
+Elon Musk's xAI officially launches Grok 3, trained on a massive 100K GPU Colossus cluster, delivering unprecedented reasoning and token throughput.
+
 ## Nvidia Blackwell GB200 NVL72 Superclusters Trigger 120kW Rack Power Crisis
 URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis
 Published: 2026-12-30T21:40:23.072581+05:30

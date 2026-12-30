@@ -1,5 +1,14 @@
 [
   {
+    "title": "xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs",
+    "category": "FRONTIER LLMS",
+    "date": "December 30, 2026",
+    "url": "/articles/grok-3-colossus-cluster-xai-frontier-reasoning-launch",
+    "excerpt": "Elon Musk's xAI officially launches Grok 3, trained on a massive 100K GPU Colossus cluster, delivering unprecedented reasoning and token throughput.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Nvidia Blackwell GB200 NVL72 Superclusters Trigger 120kW Rack Power Crisis",
     "category": "SILICON & GPUS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/gemini-flash-thinking-multimodal-reasoning-benchmark-dominance",
     "excerpt": "Google DeepMind debuts Gemini 2.0 Flash Thinking, delivering unprecedented test-time compute scaling, native multimodal reasoning, and speed breakthroughs.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Industrial Mass Production on Factory Lines",

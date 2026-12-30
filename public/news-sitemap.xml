@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-30T21:40:23.169851+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-30T22:03:17.122872+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/grok-3-colossus-cluster-xai-frontier-reasoning-launch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:03:17+05:30</news:publication_date>
+      <news:title>xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/gemini-two-point-zero-flash-thinking-native-multimodal-reasoning-breakthrough</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T22:01:10+05:30</news:publication_date>
-      <news:title>Google Drops Gemini 2.0 Flash Thinking: Native Multimodal Reasoning Unleashed</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Google Drops Gemini 2.0 Flash Thinking: Native Multimodal Reasoning Unleashed</image:title>
     </image:image>
   </url>
 </urlset>
