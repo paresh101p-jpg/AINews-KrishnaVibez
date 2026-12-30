@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Boston Dynamics Deploys Electric Atlas Bipeds for Heavy Warehouse Sorting
+URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-production-warehouse-deployment
+Published: 2026-12-31T03:01:09.081257+05:30
+Category: ROBOTICS
+
+Electric Atlas humanoid robots hit commercial logistics floors with 53 degrees of freedom, transforming heavy warehouse sorting and automated material
+
 ## The Cyber War: Deepfake CFO Scams Meet Autonomous AI Defense Systems
 URL: https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks-410e97
 Published: 2026-12-31T02:01:08.357858+05:30
