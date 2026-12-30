@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Deepfakes and Voice Clones Spark Multi-Million Dollar Enterprise Heists
+URL: https://ainews.krishnavibez.in/articles/synthetic-voice-clones-and-deepfake-video-scams-trigger-enterprise-security-crisis
+Published: 2026-12-30T18:01:02.179809+05:30
+Category: ETHICS & SECURITY
+
+Explore how sophisticated deepfake video conferencing fraud and automated voice clones are driving a critical cybersecurity overhaul across global
+
 ## How AI Structural Biology Is Accelerating Global Drug Discovery
 URL: https://ainews.krishnavibez.in/articles/ai-driven-alphafold-protein-design-cures-and-antibiotics
 Published: 2026-12-30T17:01:14.220536+05:30
