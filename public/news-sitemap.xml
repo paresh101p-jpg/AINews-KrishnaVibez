@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-30T06:00:51.042234+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-30T06:12:05.279539+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-ai-safety-and-context-engineering-salaries-surge-amid-workforce-shift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T06:12:05+05:30</news:publication_date>
+      <news:title>The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-inference-scaling-economics</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Wall Street Demands AI ROI as Hyperscalers Hit $250B Capex Wall</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/six-figure-context-engineers-surge-as-tech-giants-reorganize-workforces</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T06:00:58+05:30</news:publication_date>
-      <news:title>Inside the $550k Context Engineer Rush Reshaping Tech Hiring Today</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Inside the $550k Context Engineer Rush Reshaping Tech Hiring Today</image:title>
     </image:image>
   </url>
 </urlset>

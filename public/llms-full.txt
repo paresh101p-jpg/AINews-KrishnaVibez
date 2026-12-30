@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers
+URL: https://ainews.krishnavibez.in/articles/six-figure-ai-safety-and-context-engineering-salaries-surge-amid-workforce-shift
+Published: 2026-12-30T06:12:05.197230+05:30
+Category: JOBS & CAREERS
+
+Discover how context engineers and safety evaluators command $500k salaries while junior developers face an automated job market transformation.
+
 ## DeepSeek-R1 Open Weights Shockwave Shatters Inference Scaling Economics
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-inference-scaling-economics
 Published: 2026-12-30T06:00:50.997529+05:30

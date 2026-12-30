@@ -1,5 +1,14 @@
 [
   {
+    "title": "The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers",
+    "category": "JOBS & CAREERS",
+    "date": "December 30, 2026",
+    "url": "/articles/six-figure-ai-safety-and-context-engineering-salaries-surge-amid-workforce-shift",
+    "excerpt": "Discover how context engineers and safety evaluators command $500k salaries while junior developers face an automated job market transformation.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek-R1 Open Weights Shockwave Shatters Inference Scaling Economics",
     "category": "FRONTIER LLMS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-shodown-deepfake-corporate-heists-and-autonomous-defense",
     "excerpt": "Explore how enterprise security leaders are deploying autonomous neural shields to combat multimillion-dollar deepfake executive heists and synthetic",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenter Limits",
