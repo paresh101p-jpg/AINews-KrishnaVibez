@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines
+URL: https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-ff2055
+Published: 2026-12-30T13:01:16.832195+05:30
+Category: ROBOTICS
+
+Explore how Unitree G1 humanoid robots and multimodal VLA models are scaling industrial automation with advanced degrees of freedom and battery shifts.
+
 ## OpenAI Unveils o3 Reasoning and GPT-5 Preview in Frontier LLM Showdown
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt5-preview-frontier-benchmark-dominance
 Published: 2026-12-30T12:01:14.680870+05:30

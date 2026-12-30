@@ -1,5 +1,14 @@
 [
   {
+    "title": "Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines",
+    "category": "ROBOTICS",
+    "date": "December 30, 2026",
+    "url": "/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-ff2055",
+    "excerpt": "Explore how Unitree G1 humanoid robots and multimodal VLA models are scaling industrial automation with advanced degrees of freedom and battery shifts.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "OpenAI Unveils o3 Reasoning and GPT-5 Preview in Frontier LLM Showdown",
     "category": "FRONTIER LLMS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-heist-voice-cloning-scams-and-autonomous-cyber-defense",
     "excerpt": "Explore the surging wave of generative voice cloning scams, multimillion-dollar enterprise deepfake heists, and how autonomous cyber defense shields",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Neural Interfaces Restore Speech and Facial Expressions for Paralyzed Patients",
