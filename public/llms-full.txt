@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles
+URL: https://ainews.krishnavibez.in/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries
+Published: 2026-12-30T14:01:04.940291+05:30
+Category: JOBS & CAREERS
+
+Discover how legacy tech layoffs are funding record-breaking $500,000 salaries for elite AI safety evaluators, context engineers, and agent architects.
+
 ## AMD Instinct MI325X & TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis
 URL: https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis
 Published: 2026-12-30T13:27:15.059501+05:30

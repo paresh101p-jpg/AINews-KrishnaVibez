@@ -1,5 +1,14 @@
 [
   {
+    "title": "Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles",
+    "category": "JOBS & CAREERS",
+    "date": "December 30, 2026",
+    "url": "/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries",
+    "excerpt": "Discover how legacy tech layoffs are funding record-breaking $500,000 salaries for elite AI safety evaluators, context engineers, and agent architects.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AMD Instinct MI325X & TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis",
     "category": "SILICON & GPUS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-and-gpt5-preview-frontier-benchmark-dominance",
     "excerpt": "OpenAI accelerates test-time compute scaling with the o3 reasoning engine and GPT-5 preview, smashing SWE-bench and MMLU-Pro benchmark records.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "AMD Instinct MI325X and Cerebras CS-3 Redefine 2nm Datacenter Silicon Limits",

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles](https://ainews.krishnavibez.in/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries): Discover how legacy tech layoffs are funding record-breaking $500,000 salaries for elite AI safety evaluators, context engineers, and agent architects.
 - [AMD Instinct MI325X & TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis): Discover how TSMC's 2nm N2 node and AMD Instinct MI325X accelerators confront the 1-gigawatt datacenter power crisis with advanced 3D packaging.
 - [Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines](https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-ff2055): Explore how Unitree G1 humanoid robots and multimodal VLA models are scaling industrial automation with advanced degrees of freedom and battery shifts.
 - [OpenAI Unveils o3 Reasoning and GPT-5 Preview in Frontier LLM Showdown](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-gpt5-preview-frontier-benchmark-dominance): OpenAI accelerates test-time compute scaling with the o3 reasoning engine and GPT-5 preview, smashing SWE-bench and MMLU-Pro benchmark records.
@@ -24,7 +25,6 @@
 - [India's $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-datacenter): India deploys its 10000+ GPU supercomputing clusters under the $1.2B IndiaAI mission, driving domestic silicon autonomy and Indic language large models.
 - [Big Tech's $250B Capex Surge Sparks Wall Street ROI Scrutiny on AI Infrastructure](https://ainews.krishnavibez.in/articles/microsoft-aws-meta-record-capex-wall-street-roi-scrutiny-ai-boom): Wall Street demands tangible returns as Microsoft, AWS, and Meta accelerate multi-billion dollar capital expenditure into enterprise AI data centers.
 - [The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers](https://ainews.krishnavibez.in/articles/six-figure-ai-safety-and-context-engineering-salaries-surge-amid-workforce-shift): Discover how context engineers and safety evaluators command $500k salaries while junior developers face an automated job market transformation.
-- [DeepSeek-R1 Open Weights Shockwave Shatters Inference Scaling Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-inference-scaling-economics): Explore how DeepSeek-R1's open-weights shockwave alters frontier reasoning benchmarks, test-time compute, and global inference pricing dynamics.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

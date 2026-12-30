@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-30T13:27:15.154653+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-30T14:01:05.014637+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:01:04+05:30</news:publication_date>
+      <news:title>Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis</loc>
     <news:news>
@@ -794,36 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/softbank-vision-fund-anchors-massive-ai-infrastructure-capital-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:00:51+05:30</news:publication_date>
-      <news:title>SoftBank Anchors Massive AI Capital Surge With Record Infrastructure Fund</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>SoftBank Anchors Massive AI Capital Surge With Record Infrastructure Fund</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-1510c8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T13:41:08+05:30</news:publication_date>
-      <news:title>OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>OpenAI Unveils o3 Reasoning Engine and Operator Agent for Complex Tasks</image:title>
     </image:image>
   </url>
 </urlset>
