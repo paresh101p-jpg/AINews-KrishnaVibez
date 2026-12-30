@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Neural Interfaces Restore Speech and Facial Expressions for Paralyzed Patients",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 30, 2026",
+    "url": "/articles/ai-restores-voice-and-expression-to-paralyzed-patients-clinical-breakthrough",
+    "excerpt": "Groundbreaking neural interface technology powered by advanced machine learning models successfully restores natural voice and facial expressions to",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "India's $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-ai-safety-and-context-engineering-salaries-surge-amid-workforce-shift",
     "excerpt": "Discover how context engineers and safety evaluators command $500k salaries while junior developers face an automated job market transformation.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "DeepSeek-R1 Open Weights Shockwave Shatters Inference Scaling Economics",
