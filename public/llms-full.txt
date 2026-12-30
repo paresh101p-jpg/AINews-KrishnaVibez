@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AMD Instinct MI325X and Cerebras CS-3 Redefine 2nm Datacenter Silicon Limits
+URL: https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-cerebras-cs3-tsmc-2nm-datacenter-power
+Published: 2026-12-30T11:01:21.885381+05:30
+Category: SILICON & GPUS
+
+Explore AMD Instinct MI325X and Cerebras CS-3 acceleration alongside TSMC 2nm N2 nodes and nuclear SMR energy breakthroughs for 1GW AI datacenters.
+
 ## Synthetic Heists: Voice Cloning Scams Meet Autonomous Cyber Defense
 URL: https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-scams-and-autonomous-cyber-defense
 Published: 2026-12-30T10:01:07.395075+05:30
