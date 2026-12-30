@@ -1,5 +1,14 @@
 [
   {
+    "title": "Big Tech's $200B AI Capex Surge Triggers Wall Street ROI Scrutiny",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 30, 2026",
+    "url": "/articles/big-tech-quarterly-capex-surpasses-two-hundred-billion-wall-street-roi-scrutiny",
+    "excerpt": "Wall Street demands ROI as hyperscalers push quarterly AI infrastructure capital expenditures past $200B, testing investor patience in cloud compute.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles",
     "category": "JOBS & CAREERS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-ff2055",
     "excerpt": "Explore how Unitree G1 humanoid robots and multimodal VLA models are scaling industrial automation with advanced degrees of freedom and battery shifts.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "OpenAI Unveils o3 Reasoning and GPT-5 Preview in Frontier LLM Showdown",

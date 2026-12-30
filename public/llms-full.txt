@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Big Tech's $200B AI Capex Surge Triggers Wall Street ROI Scrutiny
+URL: https://ainews.krishnavibez.in/articles/big-tech-quarterly-capex-surpasses-two-hundred-billion-wall-street-roi-scrutiny
+Published: 2026-12-30T15:01:16.275115+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street demands ROI as hyperscalers push quarterly AI infrastructure capital expenditures past $200B, testing investor patience in cloud compute.
+
 ## Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles
 URL: https://ainews.krishnavibez.in/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries
 Published: 2026-12-30T14:01:04.940291+05:30

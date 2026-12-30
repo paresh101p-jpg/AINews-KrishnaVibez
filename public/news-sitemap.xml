@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-30T14:01:05.014637+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-12-30T15:01:16.346072+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/big-tech-quarterly-capex-surpasses-two-hundred-billion-wall-street-roi-scrutiny</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:01:16+05:30</news:publication_date>
+      <news:title>Big Tech&#x27;s $200B AI Capex Surge Triggers Wall Street ROI Scrutiny</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Big Tech&#x27;s $200B AI Capex Surge Triggers Wall Street ROI Scrutiny</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Enterprises Pivot to $550k Context Engineers While Junior Tech Roles Shrink</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-infrastructure-gigawatt-datacenters-semiconductor-pivots</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:01:07+05:30</news:publication_date>
-      <news:title>Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Middle East Sovereign AI Powers Up with Gigawatt Datacenters and Chip Pacts</image:title>
     </image:image>
   </url>
 </urlset>
