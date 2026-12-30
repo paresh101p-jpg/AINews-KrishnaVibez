@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-30T20:01:15.401474+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2026-12-30T21:03:32.652629+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-salaries-surge-for-context-engineers-and-ai-safety-specialists</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T21:03:32+05:30</news:publication_date>
+      <news:title>Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/gemini-flash-thinking-multimodal-reasoning-benchmark-dominance</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>Google Drops Gemini 2.0 Flash Thinking: Native Multimodal Reasoning Unleashed</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis-167726</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T21:00:59+05:30</news:publication_date>
-      <news:title>Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Nvidia Blackwell GB200 NVL72 Superclusters Push Datacenters to 120kW Rack Limits</image:title>
     </image:image>
   </url>
 </urlset>
