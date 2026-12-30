@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Unveils o3 Reasoning and GPT-5 Preview in Frontier LLM Showdown",
+    "category": "FRONTIER LLMS",
+    "date": "December 30, 2026",
+    "url": "/articles/openai-o3-reasoning-and-gpt5-preview-frontier-benchmark-dominance",
+    "excerpt": "OpenAI accelerates test-time compute scaling with the o3 reasoning engine and GPT-5 preview, smashing SWE-bench and MMLU-Pro benchmark records.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AMD Instinct MI325X and Cerebras CS-3 Redefine 2nm Datacenter Silicon Limits",
     "category": "SILICON & GPUS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-restores-voice-and-expression-to-paralyzed-patients-clinical-breakthrough",
     "excerpt": "Groundbreaking neural interface technology powered by advanced machine learning models successfully restores natural voice and facial expressions to",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "India's $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters",
