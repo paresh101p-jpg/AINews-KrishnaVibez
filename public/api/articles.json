@@ -1,5 +1,14 @@
 [
   {
+    "title": "AMD Instinct MI325X & TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis",
+    "category": "SILICON & GPUS",
+    "date": "December 30, 2026",
+    "url": "/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis",
+    "excerpt": "Discover how TSMC's 2nm N2 node and AMD Instinct MI325X accelerators confront the 1-gigawatt datacenter power crisis with advanced 3D packaging.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines",
     "category": "ROBOTICS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/amd-instinct-mi325x-cerebras-cs3-tsmc-2nm-datacenter-power",
     "excerpt": "Explore AMD Instinct MI325X and Cerebras CS-3 acceleration alongside TSMC 2nm N2 nodes and nuclear SMR energy breakthroughs for 1GW AI datacenters.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Synthetic Heists: Voice Cloning Scams Meet Autonomous Cyber Defense",

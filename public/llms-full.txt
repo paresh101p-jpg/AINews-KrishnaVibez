@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AMD Instinct MI325X & TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis
+URL: https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis
+Published: 2026-12-30T13:27:15.059501+05:30
+Category: SILICON & GPUS
+
+Discover how TSMC's 2nm N2 node and AMD Instinct MI325X accelerators confront the 1-gigawatt datacenter power crisis with advanced 3D packaging.
+
 ## Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines
 URL: https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-ff2055
 Published: 2026-12-30T13:01:16.832195+05:30
