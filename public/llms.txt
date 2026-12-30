@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [How AI Structural Biology Is Accelerating Global Drug Discovery](https://ainews.krishnavibez.in/articles/ai-driven-alphafold-protein-design-cures-and-antibiotics): Discover how advanced AI protein folding models are revolutionizing healthcare by discovering novel antibiotics and treating complex genetic diseases.
 - [EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-foundational-model-compliance-datacenters): European regulators begin strict enforcement of foundational model mandates, imposing multi-million euro fines for non-compliant sovereign computing
 - [Big Tech's $200B AI Capex Surge Triggers Wall Street ROI Scrutiny](https://ainews.krishnavibez.in/articles/big-tech-quarterly-capex-surpasses-two-hundred-billion-wall-street-roi-scrutiny): Wall Street demands ROI as hyperscalers push quarterly AI infrastructure capital expenditures past $200B, testing investor patience in cloud compute.
 - [Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles](https://ainews.krishnavibez.in/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries): Discover how legacy tech layoffs are funding record-breaking $500,000 salaries for elite AI safety evaluators, context engineers, and agent architects.
@@ -24,7 +25,6 @@
 - [AMD Instinct MI325X and Cerebras CS-3 Redefine 2nm Datacenter Silicon Limits](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-cerebras-cs3-tsmc-2nm-datacenter-power): Explore AMD Instinct MI325X and Cerebras CS-3 acceleration alongside TSMC 2nm N2 nodes and nuclear SMR energy breakthroughs for 1GW AI datacenters.
 - [Synthetic Heists: Voice Cloning Scams Meet Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-scams-and-autonomous-cyber-defense): Explore the surging wave of generative voice cloning scams, multimillion-dollar enterprise deepfake heists, and how autonomous cyber defense shields
 - [AI Neural Interfaces Restore Speech and Facial Expressions for Paralyzed Patients](https://ainews.krishnavibez.in/articles/ai-restores-voice-and-expression-to-paralyzed-patients-clinical-breakthrough): Groundbreaking neural interface technology powered by advanced machine learning models successfully restores natural voice and facial expressions to
-- [India's $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters](https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-datacenter): India deploys its 10000+ GPU supercomputing clusters under the $1.2B IndiaAI mission, driving domestic silicon autonomy and Indic language large models.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

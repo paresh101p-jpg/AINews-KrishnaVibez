@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## How AI Structural Biology Is Accelerating Global Drug Discovery
+URL: https://ainews.krishnavibez.in/articles/ai-driven-alphafold-protein-design-cures-and-antibiotics
+Published: 2026-12-30T17:01:14.220536+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced AI protein folding models are revolutionizing healthcare by discovering novel antibiotics and treating complex genetic diseases.
+
 ## EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters
 URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-foundational-model-compliance-datacenters
 Published: 2026-12-30T16:02:05.240173+05:30

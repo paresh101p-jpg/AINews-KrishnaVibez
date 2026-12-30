@@ -1,5 +1,14 @@
 [
   {
+    "title": "How AI Structural Biology Is Accelerating Global Drug Discovery",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 30, 2026",
+    "url": "/articles/ai-driven-alphafold-protein-design-cures-and-antibiotics",
+    "excerpt": "Discover how advanced AI protein folding models are revolutionizing healthcare by discovering novel antibiotics and treating complex genetic diseases.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 30, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/enterprise-tech-layoffs-meet-half-million-dollar-ai-specialist-salaries",
     "excerpt": "Discover how legacy tech layoffs are funding record-breaking $500,000 salaries for elite AI safety evaluators, context engineers, and agent architects.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "AMD Instinct MI325X & TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis",
