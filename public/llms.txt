@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-the-enterprise): Explore the escalating battle between hyper-realistic AI deepfake video scams and autonomous machine learning defenses protecting critical enterprise
 - [AI-Driven Plasma Control Achieves Stable Nuclear Fusion Milestone](https://ainews.krishnavibez.in/articles/ai-driven-plasma-control-achieves-nuclear-fusion-breakthrough): Discover how advanced machine learning algorithms are stabilizing nuclear fusion reactors, unlocking limitless clean energy for a sustainable future.
 - [Global Chip Wars: Nations Race for Sovereign AI and Compute Independence](https://ainews.krishnavibez.in/articles/global-chip-wars-and-sovereign-ai-infrastructure-race-reshapes-geopolitics): Explore how US-China tech decoupling, India's IndiaAI mission, and Middle East sovereign funds are reshaping the global semiconductor and AI landscape.
 - [Embodied AI Specialists Command $550k Salaries as Enterprises Restructure](https://ainews.krishnavibez.in/articles/six-figure-embodied-ai-specialist-salaries-surge-amid-workforce-shift): Explore how global enterprises are pivoting workforces, driving six-figure salaries for Embodied AI specialists while restructuring traditional tech roles.
@@ -24,7 +25,6 @@
 - [AMD Instinct MI325X & TSMC 2nm N2 Node Meet SMR Nuclear Power Grids](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-n2-node-nuclear-smr-datacenter-power): Explore AMD Instinct MI325X architecture, TSMC 2nm N2 node scaling, and Small Modular Nuclear Reactor integration powering 1-GW AI datacenters.
 - [Boston Dynamics Deploys Electric Atlas Bipeds for Heavy Warehouse Sorting](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-production-warehouse-deployment): Electric Atlas humanoid robots hit commercial logistics floors with 53 degrees of freedom, transforming heavy warehouse sorting and automated material
 - [The Cyber War: Deepfake CFO Scams Meet Autonomous AI Defense Systems](https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-enterprise-networks-410e97): Investigating the surge in multi-million dollar CEO deepfake scams and how autonomous frontier AI models are defending critical infrastructure networks.
-- [AI Discovers Novel Antibiotics and Restores Speech for Paralyzed Patients](https://ainews.krishnavibez.in/articles/ai-driven-antibiotic-discovery-and-structural-biology-breakthroughs-healthcare): Discover how advanced machine learning models are transforming healthcare by discovering novel antibiotics, predicting biology, and restoring lost speech.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T08:15:52.718150+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-31T09:00:54.346438+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-the-enterprise</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:00:54+05:30</news:publication_date>
+      <news:title>The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-plasma-control-achieves-nuclear-fusion-breakthrough</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Synthetic Deception Crisis: Deepfake Fraud Meets Autonomous Defense</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-restores-speech-and-motion-to-paralyzed-patients-clinical-breakthrough</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:25:11+05:30</news:publication_date>
-      <news:title>Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>Neural AI Interfaces Restore Speech and Mobility for Paralysis Patients</image:title>
     </image:image>
   </url>
 </urlset>

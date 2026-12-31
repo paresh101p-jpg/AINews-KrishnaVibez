@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense",
+    "category": "ETHICS & SECURITY",
+    "date": "December 31, 2026",
+    "url": "/articles/synthetic-deception-and-autonomous-cyber-defense-in-the-enterprise",
+    "excerpt": "Explore the escalating battle between hyper-realistic AI deepfake video scams and autonomous machine learning defenses protecting critical enterprise",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI-Driven Plasma Control Achieves Stable Nuclear Fusion Milestone",
     "category": "REAL-WORLD IMPACT",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-embodied-ai-specialist-salaries-surge-amid-workforce-shift",
     "excerpt": "Explore how global enterprises are pivoting workforces, driving six-figure salaries for Embodied AI specialists while restructuring traditional tech roles.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics",
