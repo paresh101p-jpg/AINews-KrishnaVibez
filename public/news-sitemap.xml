@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T15:00:49.562121+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-31T16:00:50.656416+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-capex-surge-wall-street-roi-scrutiny</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T16:00:50+05:30</news:publication_date>
+      <news:title>Big Tech&#x27;s $250B AI Capex Surge Triggers Wall Street ROI Showdown</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Big Tech&#x27;s $250B AI Capex Surge Triggers Wall Street ROI Showdown</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/context-engineers-command-half-million-salaries-as-llm-architecture-shifts-a4c129</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>SoftBank Leads $100B Global AI Infrastructure Push With Major Capital Injection</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/enterprise-ai-reorganization-drives-surge-in-context-engineering-roles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T15:01:12+05:30</news:publication_date>
-      <news:title>Enterprise AI Shifts Workforce: $500k Context Engineer Roles Surge</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Enterprise AI Shifts Workforce: $500k Context Engineer Roles Surge</image:title>
     </image:image>
   </url>
 </urlset>

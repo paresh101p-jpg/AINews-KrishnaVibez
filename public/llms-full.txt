@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Big Tech's $250B AI Capex Surge Triggers Wall Street ROI Showdown
+URL: https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-capex-surge-wall-street-roi-scrutiny
+Published: 2026-12-31T16:00:50.604533+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street demands ROI as Microsoft Azure, AWS, and Meta accelerate $250B+ in AI infrastructure capex, testing enterprise software margins.
+
 ## Context Engineers Command $550k Salaries as Enterprise AI Workforce Pivots
 URL: https://ainews.krishnavibez.in/articles/context-engineers-command-half-million-salaries-as-llm-architecture-shifts-a4c129
 Published: 2026-12-31T15:00:49.462875+05:30
