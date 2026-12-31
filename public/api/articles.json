@@ -1,5 +1,14 @@
 [
   {
+    "title": "Google Unveils Gemini 2.0 Flash Thinking & Project Astra Real-Time Multimodal AI",
+    "category": "FRONTIER LLMS",
+    "date": "December 31, 2026",
+    "url": "/articles/google-gemini-2-flash-thinking-project-astra-multimodal-reasoning",
+    "excerpt": "Google DeepMind launches Gemini 2.0 Flash Thinking alongside Project Astra, delivering real-time native multimodal reasoning and breakthrough token speeds.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Ramp and High-NA EUV Litography Set to Redefine Silicon Limits",
     "category": "SILICON & GPUS",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-deception-and-autonomous-cyber-defense-in-the-enterprise",
     "excerpt": "Explore the escalating battle between hyper-realistic AI deepfake video scams and autonomous machine learning defenses protecting critical enterprise",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI-Driven Plasma Control Achieves Stable Nuclear Fusion Milestone",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Google Unveils Gemini 2.0 Flash Thinking & Project Astra Real-Time Multimodal AI
+URL: https://ainews.krishnavibez.in/articles/google-gemini-2-flash-thinking-project-astra-multimodal-reasoning
+Published: 2026-12-31T12:00:58.390579+05:30
+Category: FRONTIER LLMS
+
+Google DeepMind launches Gemini 2.0 Flash Thinking alongside Project Astra, delivering real-time native multimodal reasoning and breakthrough token speeds.
+
 ## TSMC 2nm N2 Ramp and High-NA EUV Litography Set to Redefine Silicon Limits
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-ramp-asml-high-na-euv-fab-revolution
 Published: 2026-12-31T11:00:54.346008+05:30

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Google Unveils Gemini 2.0 Flash Thinking & Project Astra Real-Time Multimodal AI](https://ainews.krishnavibez.in/articles/google-gemini-2-flash-thinking-project-astra-multimodal-reasoning): Google DeepMind launches Gemini 2.0 Flash Thinking alongside Project Astra, delivering real-time native multimodal reasoning and breakthrough token speeds.
 - [TSMC 2nm N2 Ramp and High-NA EUV Litography Set to Redefine Silicon Limits](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-ramp-asml-high-na-euv-fab-revolution): Explore TSMC's commercial 2nm N2 node ramp and ASML High-NA EUV lithography integration, driving next-generation high-performance computing silicon.
 - [Chinese Humanoid Surge: Unitree G1 Mass Production & VLA Models Reshape Factories](https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-585dca): Explore the massive surge in Chinese humanoid robotics as Unitree G1 production scales, driven by advanced Vision-Language-Action models on factory lines.
 - [The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-the-enterprise): Explore the escalating battle between hyper-realistic AI deepfake video scams and autonomous machine learning defenses protecting critical enterprise
@@ -24,7 +25,6 @@
 - [DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-frontier-llm-economics): DeepSeek-R1's open-weights release shatters traditional training cost barriers, delivering top-tier reasoning capabilities and forcing a global industry
 - [OpenAI Closes Massive Funding Round as Wall Street Demands Enterprise ROI](https://ainews.krishnavibez.in/articles/openai-secures-multibillion-capital-injection-amid-enterprise-roi-scrutiny): OpenAI secures a massive capital injection at a staggering valuation as institutional investors demand immediate enterprise profitability and compute ROI.
 - [Enterprise AI Specialists Command $550k Salaries as Workforce Shifts](https://ainews.krishnavibez.in/articles/enterprise-ai-specialist-salaries-surge-workforce-restructuring-shift): Discover how enterprise workforce restructuring is driving $550k salaries for AI prompt engineers and context specialists amid massive corporate hiring
-- [AMD Instinct MI325X & TSMC 2nm N2 Node Meet SMR Nuclear Power Grids](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-n2-node-nuclear-smr-datacenter-power): Explore AMD Instinct MI325X architecture, TSMC 2nm N2 node scaling, and Small Modular Nuclear Reactor integration powering 1-GW AI datacenters.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
