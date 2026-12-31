@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions
+URL: https://ainews.krishnavibez.in/articles/ai-accelerated-antibiotics-and-cancer-detection-transforms-global-healthcare
+Published: 2026-12-31T23:00:53.091202+05:30
+Category: REAL-WORLD IMPACT
+
+Explore how advanced machine learning models are discovering novel antibiotics and detecting aggressive cancers years earlier, transforming modern
+
 ## Middle East Sovereign Funds Pour Billions Into Gigawatt AI Datacenters
 URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-gigawatt-datacenters-reshape-global-chip-supply
 Published: 2026-12-31T22:00:58.326791+05:30

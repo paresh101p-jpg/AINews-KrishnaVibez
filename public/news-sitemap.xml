@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T22:00:58.378893+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-31T23:00:53.192355+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-accelerated-antibiotics-and-cancer-detection-transforms-global-healthcare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:00:53+05:30</news:publication_date>
+      <news:title>AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-gigawatt-datacenters-reshape-global-chip-supply</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>AI Safety and Context Engineers Command $550k Salaries as Enterprises Restructure</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/google-gemini-2-flash-thinking-openai-o3-frontier-llm-benchmark-showdown</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T22:01:03+05:30</news:publication_date>
-      <news:title>Google &amp; OpenAI Unleash Gemini 2.0 Flash Thinking and o3 Reasoning Titans</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Google &amp; OpenAI Unleash Gemini 2.0 Flash Thinking and o3 Reasoning Titans</image:title>
     </image:image>
   </url>
 </urlset>

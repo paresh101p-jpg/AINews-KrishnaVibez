@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions",
+    "category": "REAL-WORLD IMPACT",
+    "date": "December 31, 2026",
+    "url": "/articles/ai-accelerated-antibiotics-and-cancer-detection-transforms-global-healthcare",
+    "excerpt": "Explore how advanced machine learning models are discovering novel antibiotics and detecting aggressive cancers years earlier, transforming modern",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Middle East Sovereign Funds Pour Billions Into Gigawatt AI Datacenters",
     "category": "WORLD & GEOPOLITICS",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-shockwave-test-time-compute",
     "excerpt": "DeepSeek-R1 open weights shockwave disrupts frontier LLMs, shattering cost barriers and setting new test-time compute benchmarks for enterprise AI.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication",
