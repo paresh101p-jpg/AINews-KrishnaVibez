@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Synthetic Fraud Arms Race: Deepfake Heists and Autonomous Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/synthetic-fraud-arms-race-deepfake-heists-autonomous-cyber-defense
+Published: 2026-12-31T17:01:19.046907+05:30
+Category: ETHICS & SECURITY
+
+Explore the escalating battle between hyper-realistic deepfake corporate heists and next-gen autonomous AI cyber defense systems securing critical grids.
+
 ## AI Solves Nuclear Fusion Stability in Real-World Grid Tests
 URL: https://ainews.krishnavibez.in/articles/ai-driven-fusion-plasma-stability-energy-breakthrough-5fbd4b
 Published: 2026-12-31T16:30:43.175165+05:30
