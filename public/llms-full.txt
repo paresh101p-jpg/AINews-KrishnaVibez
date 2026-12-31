@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The $500K Job Wave: Why Context Engineers and AI Safety Leads Are Booming
+URL: https://ainews.krishnavibez.in/articles/six-figure-context-engineers-and-ai-safety-evaluators-market-surge
+Published: 2026-12-31T21:01:09.794619+05:30
+Category: JOBS & CAREERS
+
+Discover how emerging six-figure roles like context engineers and AI safety evaluators are commanding $500k salaries amid massive workforce shifts.
+
 ## DeepSeek-R1 Open Weights Shockwave Redefines Test-Time Compute
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-test-time-compute
 Published: 2026-12-31T20:00:48.877217+05:30
