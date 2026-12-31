@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Factory Lines With Advanced Actuators",
+    "category": "ROBOTICS",
+    "date": "December 31, 2026",
+    "url": "/articles/tesla-optimus-gen-3-mass-production-humanoid-robotics-surge",
+    "excerpt": "Tesla Optimus Gen 3 enters high-volume manufacturing with enhanced degrees of freedom, upgraded VLA models, and heavy industrial deployment metrics.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Synthetic Fraud Arms Race: Deepfake Heists and Autonomous Cyber Defense",
     "category": "ETHICS & SECURITY",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/microsoft-azure-amazon-aws-meta-capex-surge-wall-street-roi-scrutiny",
     "excerpt": "Wall Street demands ROI as Microsoft Azure, AWS, and Meta accelerate $250B+ in AI infrastructure capex, testing enterprise software margins.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Context Engineers Command $550k Salaries as Enterprise AI Workforce Pivots",
