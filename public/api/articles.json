@@ -1,5 +1,14 @@
 [
   {
+    "title": "DeepSeek-R1 Open Weights Shockwave Redefines Test-Time Compute",
+    "category": "FRONTIER LLMS",
+    "date": "December 31, 2026",
+    "url": "/articles/deepseek-r1-open-weights-shockwave-test-time-compute",
+    "excerpt": "DeepSeek-R1 open weights shockwave disrupts frontier LLMs, shattering cost barriers and setting new test-time compute benchmarks for enterprise AI.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication",
     "category": "SILICON & GPUS",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-fraud-arms-race-deepfake-heists-autonomous-cyber-defense",
     "excerpt": "Explore the escalating battle between hyper-realistic deepfake corporate heists and next-gen autonomous AI cyber defense systems securing critical grids.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Solves Nuclear Fusion Stability in Real-World Grid Tests",

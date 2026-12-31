@@ -5548,5 +5548,11 @@
     "title": "TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication",
     "category": "SILICON & GPUS",
     "created_at": "2026-12-31T19:01:07.694711+05:30"
+  },
+  {
+    "slug": "deepseek-r1-open-weights-shockwave-test-time-compute",
+    "title": "DeepSeek-R1 Open Weights Shockwave Redefines Test-Time Compute",
+    "category": "FRONTIER LLMS",
+    "created_at": "2026-12-31T20:00:50.679086+05:30"
   }
 ]

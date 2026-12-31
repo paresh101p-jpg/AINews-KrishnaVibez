@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek-R1 Open Weights Shockwave Redefines Test-Time Compute
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-test-time-compute
+Published: 2026-12-31T20:00:48.877217+05:30
+Category: FRONTIER LLMS
+
+DeepSeek-R1 open weights shockwave disrupts frontier LLMs, shattering cost barriers and setting new test-time compute benchmarks for enterprise AI.
+
 ## TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-7cb38d
 Published: 2026-12-31T19:01:06.394538+05:30
