@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-frontier-llm-economics
+Published: 2026-12-31T06:01:00.047410+05:30
+Category: FRONTIER LLMS
+
+DeepSeek-R1's open-weights release shatters traditional training cost barriers, delivering top-tier reasoning capabilities and forcing a global industry
+
 ## OpenAI Closes Massive Funding Round as Wall Street Demands Enterprise ROI
 URL: https://ainews.krishnavibez.in/articles/openai-secures-multibillion-capital-injection-amid-enterprise-roi-scrutiny
 Published: 2026-12-31T05:00:58.638487+05:30
