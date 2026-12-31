@@ -1,5 +1,14 @@
 [
   {
+    "title": "EU AI Act Enforcement Begins: Foundational Model Compliance and Fines",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "December 31, 2026",
+    "url": "/articles/eu-ai-act-enforcement-begins-foundational-model-compliance-fines",
+    "excerpt": "The European Union initiates strict AI Act enforcement, targeting foundational models with heavy compliance rules, copyright mandates, and massive fines.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "xAI Secures Record Funding as Wall Street Demands ROI on Data Center Capex",
     "category": "BUSINESS & FINANCE",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/tsmc-2nm-n2-node-ramp-asml-high-na-euv-fab-revolution",
     "excerpt": "Explore TSMC's commercial 2nm N2 node ramp and ASML High-NA EUV lithography integration, driving next-generation high-performance computing silicon.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Chinese Humanoid Surge: Unitree G1 Mass Production & VLA Models Reshape Factories",
