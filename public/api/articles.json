@@ -1,5 +1,14 @@
 [
   {
+    "title": "xAI Secures Record Funding as Wall Street Demands ROI on Data Center Capex",
+    "category": "BUSINESS & FINANCE",
+    "date": "December 31, 2026",
+    "url": "/articles/xai-closes-colossus-cluster-financing-as-wall-street-scrutinizes-data-center-capex",
+    "excerpt": "xAI locks in monumental capital injection while institutional investors demand clear ROI on staggering multi-billion-dollar enterprise cloud",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Google Unveils Gemini 2.0 Flash Thinking & Project Astra Real-Time Multimodal AI",
     "category": "FRONTIER LLMS",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-585dca",
     "excerpt": "Explore the massive surge in Chinese humanoid robotics as Unitree G1 production scales, driven by advanced Vision-Language-Action models on factory lines.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense",
