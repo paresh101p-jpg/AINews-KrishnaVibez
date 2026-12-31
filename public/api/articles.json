@@ -1,5 +1,14 @@
 [
   {
+    "title": "Boston Dynamics Deploys Commercial Electric Atlas Fleet Into Automated Warehouses",
+    "category": "ROBOTICS",
+    "date": "January 01, 2027",
+    "url": "/articles/boston-dynamics-electric-atlas-mass-deployment-logistics",
+    "excerpt": "Boston Dynamics scales its next-gen Electric Atlas humanoid robots for heavy industrial logistics, boasting 54 degrees of freedom and all-electric torque.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Synthetic Identity Heists Meet Autonomous Neural Threat Defenders",
     "category": "ETHICS & SECURITY",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/big-tech-ai-capex-surge-wall-street-roi-scrutiny",
     "excerpt": "Wall Street demands ROI as Microsoft, AWS, and Meta pour over $250B into AI infrastructure, testing enterprise cloud revenue models and margins.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions",

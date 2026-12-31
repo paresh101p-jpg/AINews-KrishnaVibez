@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Boston Dynamics Deploys Commercial Electric Atlas Fleet Into Automated Warehouses
+URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-deployment-logistics
+Published: 2027-01-01T02:00:58.121411+05:30
+Category: ROBOTICS
+
+Boston Dynamics scales its next-gen Electric Atlas humanoid robots for heavy industrial logistics, boasting 54 degrees of freedom and all-electric torque.
+
 ## Synthetic Identity Heists Meet Autonomous Neural Threat Defenders
 URL: https://ainews.krishnavibez.in/articles/synthetic-identity-heists-meet-autonomous-neural-threat-defenders
 Published: 2027-01-01T01:00:54.022073+05:30

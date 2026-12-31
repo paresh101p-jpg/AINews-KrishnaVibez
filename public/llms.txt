@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Boston Dynamics Deploys Commercial Electric Atlas Fleet Into Automated Warehouses](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-deployment-logistics): Boston Dynamics scales its next-gen Electric Atlas humanoid robots for heavy industrial logistics, boasting 54 degrees of freedom and all-electric torque.
 - [Synthetic Identity Heists Meet Autonomous Neural Threat Defenders](https://ainews.krishnavibez.in/articles/synthetic-identity-heists-meet-autonomous-neural-threat-defenders): Explore how hyper-realistic voice clones and corporate deepfakes clash with autonomous AI security systems protecting critical enterprise networks.
 - [EU AI Act Enforcement Begins as Foundational Models Face Compliance Crunch](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-as-foundational-models-face-compliance-crunch): The European Union initiates strict AI Act enforcement, demanding copyright disclosures and imposing multi-million euro fines on foundational models.
 - [Big Tech's $250B AI Capex Surge Faces Wall Street's Ultimate ROI Test](https://ainews.krishnavibez.in/articles/big-tech-ai-capex-surge-wall-street-roi-scrutiny): Wall Street demands ROI as Microsoft, AWS, and Meta pour over $250B into AI infrastructure, testing enterprise cloud revenue models and margins.
@@ -24,7 +25,6 @@
 - [DeepSeek-R1 Open Weights Shockwave Redefines Test-Time Compute](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-test-time-compute): DeepSeek-R1 open weights shockwave disrupts frontier LLMs, shattering cost barriers and setting new test-time compute benchmarks for enterprise AI.
 - [TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-7cb38d): Explore TSMC's 2nm N2 node commercial ramp and ASML High-NA EUV lithography driving the next era of advanced semiconductor packaging and logic scaling.
 - [Tesla Optimus Gen 3 Enters Factory Lines With Advanced Actuators](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-mass-production-humanoid-robotics-surge): Tesla Optimus Gen 3 enters high-volume manufacturing with enhanced degrees of freedom, upgraded VLA models, and heavy industrial deployment metrics.
-- [The Synthetic Fraud Arms Race: Deepfake Heists and Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-fraud-arms-race-deepfake-heists-autonomous-cyber-defense): Explore the escalating battle between hyper-realistic deepfake corporate heists and next-gen autonomous AI cyber defense systems securing critical grids.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
