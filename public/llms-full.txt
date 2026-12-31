@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication
+URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-7cb38d
+Published: 2026-12-31T19:01:06.394538+05:30
+Category: SILICON & GPUS
+
+Explore TSMC's 2nm N2 node commercial ramp and ASML High-NA EUV lithography driving the next era of advanced semiconductor packaging and logic scaling.
+
 ## Tesla Optimus Gen 3 Enters Factory Lines With Advanced Actuators
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-mass-production-humanoid-robotics-surge
 Published: 2026-12-31T18:01:00.271110+05:30

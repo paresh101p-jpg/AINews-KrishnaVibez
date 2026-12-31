@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T18:01:00.337100+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2026-12-31T19:01:06.475248+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-7cb38d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T19:01:06+05:30</news:publication_date>
+      <news:title>TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-mass-production-humanoid-robotics-surge</loc>
     <news:news>
@@ -809,36 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>The Dual Face of AI: Voice Clone Scams Meet Autonomous Cyber Shields</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-stability-energy-breakthrough</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T19:01:04+05:30</news:publication_date>
-      <news:title>AI Models Master Nuclear Fusion Plasma Control to Unlock Clean Energy</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
-      <image:title>AI Models Master Nuclear Fusion Plasma Control to Unlock Clean Energy</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/figure-02-humanoid-bmw-manufacturing-autonomous-mobility-surge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T18:01:00+05:30</news:publication_date>
-      <news:title>Figure 02 Humanoids Scale Up BMW Assembly Lines with Advanced VLA Control</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Figure 02 Humanoids Scale Up BMW Assembly Lines with Advanced VLA Control</image:title>
     </image:image>
   </url>
 </urlset>
