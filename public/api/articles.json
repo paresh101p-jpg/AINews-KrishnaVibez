@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC 2nm N2 Ramp and High-NA EUV Litography Set to Redefine Silicon Limits",
+    "category": "SILICON & GPUS",
+    "date": "December 31, 2026",
+    "url": "/articles/tsmc-2nm-n2-node-ramp-asml-high-na-euv-fab-revolution",
+    "excerpt": "Explore TSMC's commercial 2nm N2 node ramp and ASML High-NA EUV lithography integration, driving next-generation high-performance computing silicon.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Chinese Humanoid Surge: Unitree G1 Mass Production & VLA Models Reshape Factories",
     "category": "ROBOTICS",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-driven-plasma-control-achieves-nuclear-fusion-breakthrough",
     "excerpt": "Discover how advanced machine learning algorithms are stabilizing nuclear fusion reactors, unlocking limitless clean energy for a sustainable future.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Global Chip Wars: Nations Race for Sovereign AI and Compute Independence",

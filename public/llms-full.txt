@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## TSMC 2nm N2 Ramp and High-NA EUV Litography Set to Redefine Silicon Limits
+URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-ramp-asml-high-na-euv-fab-revolution
+Published: 2026-12-31T11:00:54.346008+05:30
+Category: SILICON & GPUS
+
+Explore TSMC's commercial 2nm N2 node ramp and ASML High-NA EUV lithography integration, driving next-generation high-performance computing silicon.
+
 ## Chinese Humanoid Surge: Unitree G1 Mass Production & VLA Models Reshape Factories
 URL: https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-585dca
 Published: 2026-12-31T10:01:02.598613+05:30
