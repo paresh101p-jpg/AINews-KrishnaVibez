@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Global Chip Wars: Nations Race for Sovereign AI and Compute Independence
+URL: https://ainews.krishnavibez.in/articles/global-chip-wars-and-sovereign-ai-infrastructure-race-reshapes-geopolitics
+Published: 2026-12-31T08:01:03.578946+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore how US-China tech decoupling, India's IndiaAI mission, and Middle East sovereign funds are reshaping the global semiconductor and AI landscape.
+
 ## Embodied AI Specialists Command $550k Salaries as Enterprises Restructure
 URL: https://ainews.krishnavibez.in/articles/six-figure-embodied-ai-specialist-salaries-surge-amid-workforce-shift
 Published: 2026-12-31T07:01:03.368890+05:30
