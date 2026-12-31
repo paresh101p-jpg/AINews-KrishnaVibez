@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2026-12-31T06:01:00.145449+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2026-12-31T07:01:03.445695+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-embodied-ai-specialist-salaries-surge-amid-workforce-shift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T07:01:03+05:30</news:publication_date>
+      <news:title>Embodied AI Specialists Command $550k Salaries as Enterprises Restructure</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Embodied AI Specialists Command $550k Salaries as Enterprises Restructure</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-frontier-llm-economics</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Big Tech $250B AI Capex Surge Faces Wall Street ROI Scrutiny in 2027</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/anthropic-and-meta-unleash-550k-salaries-for-context-engineers-as-legacy-coding-jobs-plummet</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T07:01:01+05:30</news:publication_date>
-      <news:title>Anthropic &amp; Meta Unleash $550K Salaries for Context Engineers as Junior Dev Roles Plunges</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Anthropic &amp; Meta Unleash $550K Salaries for Context Engineers as Junior Dev Roles Plunges</image:title>
     </image:image>
   </url>
 </urlset>

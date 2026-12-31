@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Embodied AI Specialists Command $550k Salaries as Enterprises Restructure
+URL: https://ainews.krishnavibez.in/articles/six-figure-embodied-ai-specialist-salaries-surge-amid-workforce-shift
+Published: 2026-12-31T07:01:03.368890+05:30
+Category: JOBS & CAREERS
+
+Explore how global enterprises are pivoting workforces, driving six-figure salaries for Embodied AI specialists while restructuring traditional tech roles.
+
 ## DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-redefines-frontier-llm-economics
 Published: 2026-12-31T06:01:00.047410+05:30
