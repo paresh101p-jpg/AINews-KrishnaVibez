@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## EU AI Act Enforcement Begins as Foundational Models Face Compliance Crunch
+URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-as-foundational-models-face-compliance-crunch
+Published: 2027-01-01T00:18:41.636455+05:30
+Category: WORLD & GEOPOLITICS
+
+The European Union initiates strict AI Act enforcement, demanding copyright disclosures and imposing multi-million euro fines on foundational models.
+
 ## Big Tech's $250B AI Capex Surge Faces Wall Street's Ultimate ROI Test
 URL: https://ainews.krishnavibez.in/articles/big-tech-ai-capex-surge-wall-street-roi-scrutiny
 Published: 2027-01-01T00:01:19.362348+05:30

@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [EU AI Act Enforcement Begins as Foundational Models Face Compliance Crunch](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-as-foundational-models-face-compliance-crunch): The European Union initiates strict AI Act enforcement, demanding copyright disclosures and imposing multi-million euro fines on foundational models.
 - [Big Tech's $250B AI Capex Surge Faces Wall Street's Ultimate ROI Test](https://ainews.krishnavibez.in/articles/big-tech-ai-capex-surge-wall-street-roi-scrutiny): Wall Street demands ROI as Microsoft, AWS, and Meta pour over $250B into AI infrastructure, testing enterprise cloud revenue models and margins.
 - [AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions](https://ainews.krishnavibez.in/articles/ai-accelerated-antibiotics-and-cancer-detection-transforms-global-healthcare): Explore how advanced machine learning models are discovering novel antibiotics and detecting aggressive cancers years earlier, transforming modern
 - [Middle East Sovereign Funds Pour Billions Into Gigawatt AI Datacenters](https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-gigawatt-datacenters-reshape-global-chip-supply): UAE and Saudi Arabia sovereign funds deploy tens of billions into gigawatt-scale datacenter infrastructure, reshaping the global AI chip supply chain.
@@ -24,7 +25,6 @@
 - [Tesla Optimus Gen 3 Enters Factory Lines With Advanced Actuators](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-mass-production-humanoid-robotics-surge): Tesla Optimus Gen 3 enters high-volume manufacturing with enhanced degrees of freedom, upgraded VLA models, and heavy industrial deployment metrics.
 - [The Synthetic Fraud Arms Race: Deepfake Heists and Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-fraud-arms-race-deepfake-heists-autonomous-cyber-defense): Explore the escalating battle between hyper-realistic deepfake corporate heists and next-gen autonomous AI cyber defense systems securing critical grids.
 - [AI Solves Nuclear Fusion Stability in Real-World Grid Tests](https://ainews.krishnavibez.in/articles/ai-driven-fusion-plasma-stability-energy-breakthrough-5fbd4b): Machine learning algorithms successfully stabilize nuclear fusion plasma in live reactor trials, unlocking a major milestone for clean global energy.
-- [Big Tech's $250B AI Capex Surge Triggers Wall Street ROI Showdown](https://ainews.krishnavibez.in/articles/microsoft-azure-amazon-aws-meta-capex-surge-wall-street-roi-scrutiny): Wall Street demands ROI as Microsoft Azure, AWS, and Meta accelerate $250B+ in AI infrastructure capex, testing enterprise software margins.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
