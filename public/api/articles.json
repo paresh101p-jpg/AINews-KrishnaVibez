@@ -1,5 +1,14 @@
 [
   {
+    "title": "Big Tech's $250B AI Capex Surge Faces Wall Street's Ultimate ROI Test",
+    "category": "BUSINESS & FINANCE",
+    "date": "January 01, 2027",
+    "url": "/articles/big-tech-ai-capex-surge-wall-street-roi-scrutiny",
+    "excerpt": "Wall Street demands ROI as Microsoft, AWS, and Meta pour over $250B into AI infrastructure, testing enterprise cloud revenue models and margins.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions",
     "category": "REAL-WORLD IMPACT",
     "date": "December 31, 2026",
@@ -24,7 +33,7 @@
     "url": "/articles/six-figure-context-engineers-and-ai-safety-evaluators-market-surge",
     "excerpt": "Discover how emerging six-figure roles like context engineers and AI safety evaluators are commanding $500k salaries amid massive workforce shifts.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "DeepSeek-R1 Open Weights Shockwave Redefines Test-Time Compute",

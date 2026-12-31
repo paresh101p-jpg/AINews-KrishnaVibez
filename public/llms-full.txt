@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Big Tech's $250B AI Capex Surge Faces Wall Street's Ultimate ROI Test
+URL: https://ainews.krishnavibez.in/articles/big-tech-ai-capex-surge-wall-street-roi-scrutiny
+Published: 2027-01-01T00:01:19.362348+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street demands ROI as Microsoft, AWS, and Meta pour over $250B into AI infrastructure, testing enterprise cloud revenue models and margins.
+
 ## AI Drug Discovery and Early Cancer Screening Breakthroughs Save Millions
 URL: https://ainews.krishnavibez.in/articles/ai-accelerated-antibiotics-and-cancer-detection-transforms-global-healthcare
 Published: 2026-12-31T23:00:53.091202+05:30
