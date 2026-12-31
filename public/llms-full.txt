@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI o3 and Gemini 2.0 Flash Thinking Redefine Frontier AI Logic
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-google-gemini-20-flash-thinking-showdown
+Published: 2027-01-01T04:01:10.811912+05:30
+Category: FRONTIER LLMS
+
+Explore how OpenAI o3 and Google Gemini 2.0 Flash Thinking are reshaping test-time compute scaling, reasoning benchmarks, and enterprise workflows.
+
 ## TSMC 2nm N2 Ramp and High-NA EUV Transform Next-Gen Silicon Fabrication
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-and-asml-high-na-euv-fab-ramp
 Published: 2027-01-01T03:00:57.958135+05:30
