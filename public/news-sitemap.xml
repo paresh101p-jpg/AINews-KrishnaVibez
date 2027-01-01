@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T15:00:56.482780+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T16:00:51.801777+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/figure-02-bmw-manufacturing-multimodal-vla-humanoid-deployment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T16:00:51+05:30</news:publication_date>
+      <news:title>Figure 02 Humanoids Scale BMW Production Lines with Advanced VLA Brains</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Figure 02 Humanoids Scale BMW Production Lines with Advanced VLA Brains</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/synthetic-voice-cloning-banking-fraud-and-autonomous-defense-frontlines</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>EU AI Act Enforcement Sparks Massive Compliance Rush Across Datacenters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/big-tech-quarterly-capex-surpasses-two-hundred-billion-wall-street-roi-scrutiny</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:01:16+05:30</news:publication_date>
-      <news:title>Big Tech&#x27;s $200B AI Capex Surge Triggers Wall Street ROI Scrutiny</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Big Tech&#x27;s $200B AI Capex Surge Triggers Wall Street ROI Scrutiny</image:title>
     </image:image>
   </url>
 </urlset>

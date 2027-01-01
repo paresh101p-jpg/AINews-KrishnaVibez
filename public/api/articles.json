@@ -1,5 +1,14 @@
 [
   {
+    "title": "Figure 02 Humanoids Scale BMW Production Lines with Advanced VLA Brains",
+    "category": "ROBOTICS",
+    "date": "January 01, 2027",
+    "url": "/articles/figure-02-bmw-manufacturing-multimodal-vla-humanoid-deployment",
+    "excerpt": "Figure 02 humanoid robots scale manufacturing floors at BMW facilities, powered by multimodal Vision-Language-Action models for heavy assembly tasks.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Voice Cloning Scams Meet Autonomous Cyber Defenses on Corporate Frontlines",
     "category": "ETHICS & SECURITY",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls",
     "excerpt": "Wall Street demands answers as hyperscalers pour over $250B into infrastructure while enterprise customers question lagging artificial intelligence",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "AI Safety Evaluators Command $500K Salaries As Enterprise Workforce Pivots",
