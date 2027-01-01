@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI-Discovered Antibiotics Successfully Eradicate Drug-Resistant Superbugs
+URL: https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-cure-drug-resistant-superbugs-in-clinical-trials
+Published: 2027-01-01T17:00:52.317622+05:30
+Category: REAL-WORLD IMPACT
+
+Breakthrough neural network models discover novel antibiotic compounds, successfully curing multi-drug resistant bacterial infections in breakthrough
+
 ## Figure 02 Humanoids Scale BMW Production Lines with Advanced VLA Brains
 URL: https://ainews.krishnavibez.in/articles/figure-02-bmw-manufacturing-multimodal-vla-humanoid-deployment
 Published: 2027-01-01T16:00:51.685640+05:30
