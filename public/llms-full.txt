@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-frontier-llm-shockwave
+Published: 2027-01-01T20:00:53.258184+05:30
+Category: FRONTIER LLMS
+
+DeepSeek-R1 open weights shockwave redefines frontier LLM economics, challenging proprietary models with breakthrough reasoning benchmarks at a fraction of
+
 ## AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids
 URL: https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267
 Published: 2027-01-01T19:00:56.781069+05:30

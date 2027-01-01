@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-frontier-llm-shockwave): DeepSeek-R1 open weights shockwave redefines frontier LLM economics, challenging proprietary models with breakthrough reasoning benchmarks at a fraction of
 - [AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267): Explore how AMD Instinct MI325X, TSMC 2nm N2 fabrication, and Small Modular Nuclear Reactors are tackling the unprecedented datacenter power crisis.
 - [Voice Clones Drain Millions as Autonomous Neural Nets Fight Back](https://ainews.krishnavibez.in/articles/synthetic-voice-heists-and-the-dawn-of-autonomous-neural-defense-grids): Explore how real-time voice cloning scams target enterprise treasuries while autonomous AI models deploy next-gen cyber defense to protect critical grids.
 - [AI-Discovered Antibiotics Successfully Eradicate Drug-Resistant Superbugs](https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-cure-drug-resistant-superbugs-in-clinical-trials): Breakthrough neural network models discover novel antibiotic compounds, successfully curing multi-drug resistant bacterial infections in breakthrough
@@ -24,7 +25,6 @@
 - [Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls](https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls): Wall Street demands answers as hyperscalers pour over $250B into infrastructure while enterprise customers question lagging artificial intelligence
 - [AI Safety Evaluators Command $500K Salaries As Enterprise Workforce Pivots](https://ainews.krishnavibez.in/articles/enterprise-ai-safety-evaluators-command-half-million-salaries-workforce-pivot): Discover how enterprise corporations are reorganizing tech workforces, driving a massive surge in half-million-dollar salaries for elite AI safety
 - [Meta Drops Llama 4 MoE: Mixture-of-Experts Architecture Shocks Frontier AI](https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-frontier-llm-launch): Meta unveils Llama 4 MoE featuring advanced mixture-of-experts architecture, challenging closed-source giants with breakthrough reasoning and efficiency.
-- [AMD Instinct MI325X & TSMC 2nm N2 Ramp Battle Datacenter Power Crisis](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power): Explore AMD Instinct MI325X accelerators, TSMC 2nm N2 commercial ramp, ASML High-NA EUV, and nuclear SMR energy investments powering 1GW datacenters.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

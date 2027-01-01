@@ -1,5 +1,14 @@
 [
   {
+    "title": "DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics",
+    "category": "FRONTIER LLMS",
+    "date": "January 01, 2027",
+    "url": "/articles/deepseek-r1-open-weights-frontier-llm-shockwave",
+    "excerpt": "DeepSeek-R1 open weights shockwave redefines frontier LLM economics, challenging proprietary models with breakthrough reasoning benchmarks at a fraction of",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids",
     "category": "SILICON & GPUS",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-discovered-antibiotics-cure-drug-resistant-superbugs-in-clinical-trials",
     "excerpt": "Breakthrough neural network models discover novel antibiotic compounds, successfully curing multi-drug resistant bacterial infections in breakthrough",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Figure 02 Humanoids Scale BMW Production Lines with Advanced VLA Brains",
