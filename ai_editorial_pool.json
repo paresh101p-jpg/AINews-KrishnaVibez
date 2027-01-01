@@ -17531,9 +17531,10 @@
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-42b7584e",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-9f228d2e",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-ae9d2c5e",
-      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-1b080236"
+      "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-1b080236",
+      "amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267"
     ],
-    "last_used_date": "2026-12-22T22:31:05.352285"
+    "last_used_date": "2027-01-01T13:30:45.613573"
   },
   {
     "id": "ain_08362ef203c2_img2",

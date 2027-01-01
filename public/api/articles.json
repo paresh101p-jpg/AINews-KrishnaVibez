@@ -1,5 +1,14 @@
 [
   {
+    "title": "AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids",
+    "category": "SILICON & GPUS",
+    "date": "January 01, 2027",
+    "url": "/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267",
+    "excerpt": "Explore how AMD Instinct MI325X, TSMC 2nm N2 fabrication, and Small Modular Nuclear Reactors are tackling the unprecedented datacenter power crisis.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Voice Clones Drain Millions as Autonomous Neural Nets Fight Back",
     "category": "ETHICS & SECURITY",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/figure-02-bmw-manufacturing-multimodal-vla-humanoid-deployment",
     "excerpt": "Figure 02 humanoid robots scale manufacturing floors at BMW facilities, powered by multimodal Vision-Language-Action models for heavy assembly tasks.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "Voice Cloning Scams Meet Autonomous Cyber Defenses on Corporate Frontlines",

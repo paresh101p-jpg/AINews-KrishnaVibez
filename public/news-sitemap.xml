@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T18:00:56.127215+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T19:00:56.845976+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T19:00:56+05:30</news:publication_date>
+      <news:title>AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/synthetic-voice-heists-and-the-dawn-of-autonomous-neural-defense-grids</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>Tesla Optimus Gen 3 Enters Industrial Mass Production on Factory Lines</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/synthetic-voice-clones-and-deepfake-video-scams-trigger-enterprise-security-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:01:02+05:30</news:publication_date>
-      <news:title>AI Deepfakes and Voice Clones Spark Multi-Million Dollar Enterprise Heists</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>AI Deepfakes and Voice Clones Spark Multi-Million Dollar Enterprise Heists</image:title>
     </image:image>
   </url>
 </urlset>

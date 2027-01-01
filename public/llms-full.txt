@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids
+URL: https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267
+Published: 2027-01-01T19:00:56.781069+05:30
+Category: SILICON & GPUS
+
+Explore how AMD Instinct MI325X, TSMC 2nm N2 fabrication, and Small Modular Nuclear Reactors are tackling the unprecedented datacenter power crisis.
+
 ## Voice Clones Drain Millions as Autonomous Neural Nets Fight Back
 URL: https://ainews.krishnavibez.in/articles/synthetic-voice-heists-and-the-dawn-of-autonomous-neural-defense-grids
 Published: 2027-01-01T18:00:56.073736+05:30
