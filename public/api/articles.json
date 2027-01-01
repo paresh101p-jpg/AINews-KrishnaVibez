@@ -1,5 +1,14 @@
 [
   {
+    "title": "How AI Structural Biology Is Unlocking New Antibiotics to Defeat Superbugs",
+    "category": "REAL-WORLD IMPACT",
+    "date": "January 01, 2027",
+    "url": "/articles/alphafold-antibiotic-discovery-cures-drug-resistant-pathogens",
+    "excerpt": "Discover how advanced protein-folding AI models are designing novel antibiotics and saving thousands from drug-resistant bacterial infections globally.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs",
     "category": "WORLD & GEOPOLITICS",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials",
     "excerpt": "Discover how advanced machine learning models are successfully identifying novel antibiotic compounds to fight drug-resistant superbugs in clinical trials.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI",

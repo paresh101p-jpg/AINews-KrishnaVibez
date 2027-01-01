@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [How AI Structural Biology Is Unlocking New Antibiotics to Defeat Superbugs](https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-cures-drug-resistant-pathogens): Discover how advanced protein-folding AI models are designing novel antibiotics and saving thousands from drug-resistant bacterial infections globally.
 - [IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs](https://ainews.krishnavibez.in/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models): IndiaAI launches its public-private 10,000+ GPU supercomputing infrastructure, accelerating indigenous Indic language foundational models and sovereign
 - [The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes](https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-and-the-rise-of-synthetic-deepfake-fraud): Explore the clash between autonomous AI cyber defense systems and sophisticated deepfake corporate fraud in our latest investigative report.
 - [AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials](https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials): Discover how advanced machine learning models are successfully identifying novel antibiotic compounds to fight drug-resistant superbugs in clinical trials.
@@ -24,7 +25,6 @@
 - [TSMC 2nm N2 Ramp and High-NA EUV Transform Next-Gen Silicon Fabrication](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-and-asml-high-na-euv-fab-ramp): Explore TSMC's 2nm N2 node commercial ramp and ASML High-NA EUV integration, delivering unprecedented transistor density for next-gen silicon
 - [Boston Dynamics Deploys Commercial Electric Atlas Fleet Into Automated Warehouses](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-deployment-logistics): Boston Dynamics scales its next-gen Electric Atlas humanoid robots for heavy industrial logistics, boasting 54 degrees of freedom and all-electric torque.
 - [Synthetic Identity Heists Meet Autonomous Neural Threat Defenders](https://ainews.krishnavibez.in/articles/synthetic-identity-heists-meet-autonomous-neural-threat-defenders): Explore how hyper-realistic voice clones and corporate deepfakes clash with autonomous AI security systems protecting critical enterprise networks.
-- [EU AI Act Enforcement Begins as Foundational Models Face Compliance Crunch](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-as-foundational-models-face-compliance-crunch): The European Union initiates strict AI Act enforcement, demanding copyright disclosures and imposing multi-million euro fines on foundational models.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

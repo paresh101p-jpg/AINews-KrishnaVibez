@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## How AI Structural Biology Is Unlocking New Antibiotics to Defeat Superbugs
+URL: https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-cures-drug-resistant-pathogens
+Published: 2027-01-01T09:00:56.187914+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced protein-folding AI models are designing novel antibiotics and saving thousands from drug-resistant bacterial infections globally.
+
 ## IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs
 URL: https://ainews.krishnavibez.in/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models
 Published: 2027-01-01T08:00:57.347277+05:30

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T08:00:57.412460+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T09:00:56.290877+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-cures-drug-resistant-pathogens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:00:56+05:30</news:publication_date>
+      <news:title>How AI Structural Biology Is Unlocking New Antibiotics to Defeat Superbugs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>How AI Structural Biology Is Unlocking New Antibiotics to Defeat Superbugs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
       <image:title>AI Neural Interfaces Restore Speech and Facial Expressions for Paralyzed Patients</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/india-sovereign-ai-mission-gpu-clusters-indic-llm-datacenter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:01:01+05:30</news:publication_date>
-      <news:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters</image:title>
     </image:image>
   </url>
 </urlset>
