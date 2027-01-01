@@ -5746,5 +5746,11 @@
     "title": "Tesla Optimus Gen 3 Enters Mass Production with 28 DoF and Solid-State Power",
     "category": "ROBOTICS",
     "created_at": "2027-01-02T00:01:01.566099+05:30"
+  },
+  {
+    "slug": "nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis-8c3349",
+    "title": "Nvidia Blackwell GB200 Superclusters Face 120kW Rack Power Crisis",
+    "category": "SILICON & GPUS",
+    "created_at": "2027-01-02T01:01:00.538125+05:30"
   }
 ]
