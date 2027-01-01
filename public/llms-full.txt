@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Tesla Optimus Gen 3 Enters Mass Factory Production With Advanced VLA Control
+URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-factory-deployment-vla-humanoid-mass-production
+Published: 2027-01-01T10:00:54.131730+05:30
+Category: ROBOTICS
+
+Tesla scales Optimus Gen 3 humanoid robots on assembly lines, featuring 53 degrees of freedom and multimodal Vision-Language-Action models for
+
 ## How AI Structural Biology Is Unlocking New Antibiotics to Defeat Superbugs
 URL: https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-cures-drug-resistant-pathogens
 Published: 2027-01-01T09:00:56.187914+05:30
