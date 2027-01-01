@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T20:00:53.340492+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T21:01:06.559043+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/context-engineer-ai-safety-salaries-surge-enterprise-hiring-pivot</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:01:06+05:30</news:publication_date>
+      <news:title>Inside the $550k Surge for Context Engineers and AI Safety Evaluators</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Inside the $550k Surge for Context Engineers and AI Safety Evaluators</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-frontier-llm-shockwave</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/gemini-flash-thinking-multimodal-reasoning-benchmark-dominance</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T20:01:15+05:30</news:publication_date>
-      <news:title>Google DeepMind Unleashes Gemini 2.0 Flash Thinking With Advanced Multimodal Logic</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>Google DeepMind Unleashes Gemini 2.0 Flash Thinking With Advanced Multimodal Logic</image:title>
     </image:image>
   </url>
 </urlset>
