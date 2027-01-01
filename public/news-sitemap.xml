@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-02T05:00:52.058659+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2027-01-02T05:11:58.652921+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-roi-as-datacenter-costs-soak-margins</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:11:58+05:30</news:publication_date>
+      <news:title>Wall Street Grills Big Tech Over $250B Capex ROI As Datacenter Costs Mount</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Wall Street Grills Big Tech Over $250B Capex ROI As Datacenter Costs Mount</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/six-figure-synthetic-data-curators-dominate-enterprise-hiring-surge</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/openai-secures-multibillion-capital-injection-amid-enterprise-roi-scrutiny</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T05:00:58+05:30</news:publication_date>
-      <news:title>OpenAI Closes Massive Funding Round as Wall Street Demands Enterprise ROI</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>OpenAI Closes Massive Funding Round as Wall Street Demands Enterprise ROI</image:title>
     </image:image>
   </url>
 </urlset>

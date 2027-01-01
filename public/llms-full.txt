@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Wall Street Grills Big Tech Over $250B Capex ROI As Datacenter Costs Mount
+URL: https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-roi-as-datacenter-costs-soak-margins
+Published: 2027-01-02T05:11:58.592171+05:30
+Category: BUSINESS & FINANCE
+
+Institutional investors demand proof of returns as hyperscalers pour over $250 billion into AI infrastructure, testing enterprise software margins.
+
 ## Synthetic Data Curators Command $520K Salaries as Enterprise AI Pivots
 URL: https://ainews.krishnavibez.in/articles/six-figure-synthetic-data-curators-dominate-enterprise-hiring-surge
 Published: 2027-01-02T05:00:51.972623+05:30

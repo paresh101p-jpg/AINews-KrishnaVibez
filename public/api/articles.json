@@ -1,5 +1,14 @@
 [
   {
+    "title": "Wall Street Grills Big Tech Over $250B Capex ROI As Datacenter Costs Mount",
+    "category": "BUSINESS & FINANCE",
+    "date": "January 02, 2027",
+    "url": "/articles/wall-street-scrutinizes-big-tech-250b-capex-roi-as-datacenter-costs-soak-margins",
+    "excerpt": "Institutional investors demand proof of returns as hyperscalers pour over $250 billion into AI infrastructure, testing enterprise software margins.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Synthetic Data Curators Command $520K Salaries as Enterprise AI Pivots",
     "category": "JOBS & CAREERS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/boston-dynamics-electric-atlas-mass-production-warehouse-automation",
     "excerpt": "Boston Dynamics scales its commercial Electric Atlas humanoid fleet for heavy industrial warehouse sorting, boasting advanced actuation and structural",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The Dual Edge of AI: Deepfake Boardroom Frauds Meet Autonomous Cyber Shields",
