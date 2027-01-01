@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI",
+    "category": "BUSINESS & FINANCE",
+    "date": "January 01, 2027",
+    "url": "/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi",
+    "excerpt": "Wall Street questions trillion-dollar capex as institutional investors demand immediate enterprise ROI from massive cloud infrastructure spend.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "$500K AI Safety Evaluator Roles Surge as Enterprises Hire Specialists",
     "category": "JOBS & CAREERS",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/tsmc-2nm-n2-node-and-asml-high-na-euv-fab-ramp",
     "excerpt": "Explore TSMC's 2nm N2 node commercial ramp and ASML High-NA EUV integration, delivering unprecedented transistor density for next-gen silicon",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Boston Dynamics Deploys Commercial Electric Atlas Fleet Into Automated Warehouses",

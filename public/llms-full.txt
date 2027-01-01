@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI
+URL: https://ainews.krishnavibez.in/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi
+Published: 2027-01-01T06:00:59.673050+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street questions trillion-dollar capex as institutional investors demand immediate enterprise ROI from massive cloud infrastructure spend.
+
 ## $500K AI Safety Evaluator Roles Surge as Enterprises Hire Specialists
 URL: https://ainews.krishnavibez.in/articles/half-million-dollar-ai-safety-evaluator-roles-surge-as-enterprises-hire
 Published: 2027-01-01T05:00:55.341050+05:30
