@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T23:01:15.010085+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-02T00:00:59.674394+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-mechanical-specs-factory-shift</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T00:00:59+05:30</news:publication_date>
+      <news:title>Tesla Optimus Gen 3 Enters Mass Production with 28 DoF and Solid-State Power</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Tesla Optimus Gen 3 Enters Mass Production with 28 DoF and Solid-State Power</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-driven-nuclear-fusion-plasma-control-clean-energy-milestone</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10,000+ GPU Superclusters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/anthropic-secures-b-valuation-surge-as-enterprise-cloud-capex-hits-record-highs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T23:03:10+05:30</news:publication_date>
-      <news:title>Anthropic Hits $180B Valuation as Enterprise Cloud Capex and API Revenue Surge</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Anthropic Hits $180B Valuation as Enterprise Cloud Capex and API Revenue Surge</image:title>
     </image:image>
   </url>
 </urlset>

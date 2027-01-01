@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Mass Production with 28 DoF and Solid-State Power",
+    "category": "ROBOTICS",
+    "date": "January 02, 2027",
+    "url": "/articles/tesla-optimus-gen-3-industrial-mass-production-mechanical-specs-factory-shift",
+    "excerpt": "Tesla scales Optimus Gen 3 production on factory lines, featuring advanced mechanical specifications, higher degrees of freedom, and custom VLA",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Solves Nuclear Fusion Plasma Instability in Major Clean Energy Leap",
     "category": "REAL-WORLD IMPACT",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/big-tech-250b-capex-scrutiny-wall-street-demands-enterprise-ai-roi",
     "excerpt": "Wall Street scrutinizes Big Tech's $250B infrastructure capex as investors demand verified enterprise AI ROI, cloud revenue models, and token margins.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Inside the $550k Surge for Context Engineers and AI Safety Evaluators",
