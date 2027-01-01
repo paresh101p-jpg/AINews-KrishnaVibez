@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Meta Drops Llama 4 MoE: Mixture-of-Experts Architecture Shocks Frontier AI
+URL: https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-frontier-llm-launch
+Published: 2027-01-01T12:00:55.522543+05:30
+Category: FRONTIER LLMS
+
+Meta unveils Llama 4 MoE featuring advanced mixture-of-experts architecture, challenging closed-source giants with breakthrough reasoning and efficiency.
+
 ## AMD Instinct MI325X & TSMC 2nm N2 Ramp Battle Datacenter Power Crisis
 URL: https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power
 Published: 2027-01-01T11:01:09.292791+05:30

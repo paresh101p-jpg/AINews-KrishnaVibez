@@ -1,5 +1,14 @@
 [
   {
+    "title": "Meta Drops Llama 4 MoE: Mixture-of-Experts Architecture Shocks Frontier AI",
+    "category": "FRONTIER LLMS",
+    "date": "January 01, 2027",
+    "url": "/articles/meta-llama-4-moe-mixture-of-experts-frontier-llm-launch",
+    "excerpt": "Meta unveils Llama 4 MoE featuring advanced mixture-of-experts architecture, challenging closed-source giants with breakthrough reasoning and efficiency.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AMD Instinct MI325X & TSMC 2nm N2 Ramp Battle Datacenter Power Crisis",
     "category": "SILICON & GPUS",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-antibiotic-discovery-cures-drug-resistant-pathogens",
     "excerpt": "Discover how advanced protein-folding AI models are designing novel antibiotics and saving thousands from drug-resistant bacterial infections globally.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs",
