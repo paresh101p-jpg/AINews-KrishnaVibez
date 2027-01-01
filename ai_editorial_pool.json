@@ -12940,9 +12940,10 @@
     "uploaded_at": "2026-11-30T05:34:22.578046+00:00",
     "used_in_articles": [
       "deepseek-r1-open-weights-reasoning-moe-breakthrough-6b012dfb",
-      "deepseek-r1-open-weights-reasoning-moe-breakthrough-5bb07e8e"
+      "deepseek-r1-open-weights-reasoning-moe-breakthrough-5bb07e8e",
+      "openai-o3-reasoning-model-and-operator-agent-launch-cde2cc"
     ],
-    "last_used_date": "2026-12-20T10:30:53.645254"
+    "last_used_date": "2027-01-01T22:30:42.835341"
   },
   {
     "id": "ain_fa1968055814_img2",

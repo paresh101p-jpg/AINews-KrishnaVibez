@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning Engine and Operator Agent for Autonomous Work
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-cde2cc
+Published: 2027-01-02T04:00:53.300150+05:30
+Category: FRONTIER LLMS
+
+OpenAI launches the o3 reasoning model and Operator agent, pushing test-time compute scaling and autonomous browser workflows to new enterprise heights.
+
 ## Boston Dynamics Deploys Electric Atlas Fleet for Heavy Industrial Logistics
 URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-production-warehouse-automation
 Published: 2027-01-02T03:00:54.043920+05:30

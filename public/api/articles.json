@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Unveils o3 Reasoning Engine and Operator Agent for Autonomous Work",
+    "category": "FRONTIER LLMS",
+    "date": "January 02, 2027",
+    "url": "/articles/openai-o3-reasoning-model-and-operator-agent-launch-cde2cc",
+    "excerpt": "OpenAI launches the o3 reasoning model and Operator agent, pushing test-time compute scaling and autonomous browser workflows to new enterprise heights.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Boston Dynamics Deploys Electric Atlas Fleet for Heavy Industrial Logistics",
     "category": "ROBOTICS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis-8c3349",
     "excerpt": "Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters push 120kW per rack, forcing hyperscalers to secure nuclear SMRs and advanced TSMC 2nm nodes.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Mass Production with 28 DoF and Solid-State Power",
