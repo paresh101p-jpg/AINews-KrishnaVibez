@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls](https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls): Wall Street demands answers as hyperscalers pour over $250B into infrastructure while enterprise customers question lagging artificial intelligence
 - [AI Safety Evaluators Command $500K Salaries As Enterprise Workforce Pivots](https://ainews.krishnavibez.in/articles/enterprise-ai-safety-evaluators-command-half-million-salaries-workforce-pivot): Discover how enterprise corporations are reorganizing tech workforces, driving a massive surge in half-million-dollar salaries for elite AI safety
 - [Meta Drops Llama 4 MoE: Mixture-of-Experts Architecture Shocks Frontier AI](https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-frontier-llm-launch): Meta unveils Llama 4 MoE featuring advanced mixture-of-experts architecture, challenging closed-source giants with breakthrough reasoning and efficiency.
 - [AMD Instinct MI325X & TSMC 2nm N2 Ramp Battle Datacenter Power Crisis](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power): Explore AMD Instinct MI325X accelerators, TSMC 2nm N2 commercial ramp, ASML High-NA EUV, and nuclear SMR energy investments powering 1GW datacenters.
@@ -24,7 +25,6 @@
 - [The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes](https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-and-the-rise-of-synthetic-deepfake-fraud): Explore the clash between autonomous AI cyber defense systems and sophisticated deepfake corporate fraud in our latest investigative report.
 - [AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials](https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials): Discover how advanced machine learning models are successfully identifying novel antibiotic compounds to fight drug-resistant superbugs in clinical trials.
 - [Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI](https://ainews.krishnavibez.in/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi): Wall Street questions trillion-dollar capex as institutional investors demand immediate enterprise ROI from massive cloud infrastructure spend.
-- [$500K AI Safety Evaluator Roles Surge as Enterprises Hire Specialists](https://ainews.krishnavibez.in/articles/half-million-dollar-ai-safety-evaluator-roles-surge-as-enterprises-hire): Discover why AI safety evaluator and context engineer roles are commanding half-million dollar salaries as global enterprises aggressively reorganize their
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

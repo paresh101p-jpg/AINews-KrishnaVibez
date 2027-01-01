@@ -1,5 +1,14 @@
 [
   {
+    "title": "Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls",
+    "category": "BUSINESS & FINANCE",
+    "date": "January 01, 2027",
+    "url": "/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls",
+    "excerpt": "Wall Street demands answers as hyperscalers pour over $250B into infrastructure while enterprise customers question lagging artificial intelligence",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Safety Evaluators Command $500K Salaries As Enterprise Workforce Pivots",
     "category": "JOBS & CAREERS",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power",
     "excerpt": "Explore AMD Instinct MI325X accelerators, TSMC 2nm N2 commercial ramp, ASML High-NA EUV, and nuclear SMR energy investments powering 1GW datacenters.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Tesla Optimus Gen 3 Enters Mass Factory Production With Advanced VLA Control",

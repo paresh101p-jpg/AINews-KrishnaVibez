@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T13:00:59.073993+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T13:54:51.140687+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T13:54:50+05:30</news:publication_date>
+      <news:title>Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/enterprise-ai-safety-evaluators-command-half-million-salaries-workforce-pivot</loc>
     <news:news>
@@ -809,36 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
       <image:title>Enterprise Layoffs Surge as Tech Giants Pivot to $500k AI Roles</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:27:15+05:30</news:publication_date>
-      <news:title>AMD Instinct MI325X &amp; TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>AMD Instinct MI325X &amp; TSMC 2nm N2 Node Battle the 1-Gigawatt Power Crisis</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-ff2055</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:01:16+05:30</news:publication_date>
-      <news:title>Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Chinese Humanoid Robotics Surge: Unitree G1 Hits Mass Production Lines</image:title>
     </image:image>
   </url>
 </urlset>

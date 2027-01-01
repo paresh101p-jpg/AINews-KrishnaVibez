@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls
+URL: https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls
+Published: 2027-01-01T13:54:50.989889+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street demands answers as hyperscalers pour over $250B into infrastructure while enterprise customers question lagging artificial intelligence
+
 ## AI Safety Evaluators Command $500K Salaries As Enterprise Workforce Pivots
 URL: https://ainews.krishnavibez.in/articles/enterprise-ai-safety-evaluators-command-half-million-salaries-workforce-pivot
 Published: 2027-01-01T13:00:58.967996+05:30
