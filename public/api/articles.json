@@ -1,5 +1,14 @@
 [
   {
+    "title": "Big Tech's $250B AI Capex Triggers Wall Street ROI Pressure in 2027",
+    "category": "BUSINESS & FINANCE",
+    "date": "January 01, 2027",
+    "url": "/articles/big-tech-250b-capex-scrutiny-wall-street-demands-enterprise-ai-roi",
+    "excerpt": "Wall Street scrutinizes Big Tech's $250B infrastructure capex as investors demand verified enterprise AI ROI, cloud revenue models, and token margins.",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Inside the $550k Surge for Context Engineers and AI Safety Evaluators",
     "category": "JOBS & CAREERS",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267",
     "excerpt": "Explore how AMD Instinct MI325X, TSMC 2nm N2 fabrication, and Small Modular Nuclear Reactors are tackling the unprecedented datacenter power crisis.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "Voice Clones Drain Millions as Autonomous Neural Nets Fight Back",

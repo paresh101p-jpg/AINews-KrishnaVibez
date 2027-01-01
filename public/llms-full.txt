@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Big Tech's $250B AI Capex Triggers Wall Street ROI Pressure in 2027
+URL: https://ainews.krishnavibez.in/articles/big-tech-250b-capex-scrutiny-wall-street-demands-enterprise-ai-roi
+Published: 2027-01-01T22:00:49.560178+05:30
+Category: BUSINESS & FINANCE
+
+Wall Street scrutinizes Big Tech's $250B infrastructure capex as investors demand verified enterprise AI ROI, cloud revenue models, and token margins.
+
 ## Inside the $550k Surge for Context Engineers and AI Safety Evaluators
 URL: https://ainews.krishnavibez.in/articles/context-engineer-ai-safety-salaries-surge-enterprise-hiring-pivot
 Published: 2027-01-01T21:01:06.491759+05:30

@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T21:01:06.559043+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T22:00:49.613088+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/big-tech-250b-capex-scrutiny-wall-street-demands-enterprise-ai-roi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:00:49+05:30</news:publication_date>
+      <news:title>Big Tech&#x27;s $250B AI Capex Triggers Wall Street ROI Pressure in 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
+      <image:title>Big Tech&#x27;s $250B AI Capex Triggers Wall Street ROI Pressure in 2027</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/context-engineer-ai-safety-salaries-surge-enterprise-hiring-pivot</loc>
     <news:news>
@@ -809,36 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T21:40:23+05:30</news:publication_date>
-      <news:title>Nvidia Blackwell GB200 NVL72 Superclusters Trigger 120kW Rack Power Crisis</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>Nvidia Blackwell GB200 NVL72 Superclusters Trigger 120kW Rack Power Crisis</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/six-figure-salaries-surge-for-context-engineers-and-ai-safety-specialists</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T21:03:32+05:30</news:publication_date>
-      <news:title>Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Six-Figure Salaries Surge for Context Engineers and AI Safety Specialists</image:title>
     </image:image>
   </url>
 </urlset>
