@@ -1,5 +1,14 @@
 [
   {
+    "title": "AMD Instinct MI325X & TSMC 2nm N2 Ramp Battle Datacenter Power Crisis",
+    "category": "SILICON & GPUS",
+    "date": "January 01, 2027",
+    "url": "/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power",
+    "excerpt": "Explore AMD Instinct MI325X accelerators, TSMC 2nm N2 commercial ramp, ASML High-NA EUV, and nuclear SMR energy investments powering 1GW datacenters.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Mass Factory Production With Advanced VLA Control",
     "category": "ROBOTICS",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models",
     "excerpt": "IndiaAI launches its public-private 10,000+ GPU supercomputing infrastructure, accelerating indigenous Indic language foundational models and sovereign",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes",

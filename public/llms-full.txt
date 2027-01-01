@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AMD Instinct MI325X & TSMC 2nm N2 Ramp Battle Datacenter Power Crisis
+URL: https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power
+Published: 2027-01-01T11:01:09.292791+05:30
+Category: SILICON & GPUS
+
+Explore AMD Instinct MI325X accelerators, TSMC 2nm N2 commercial ramp, ASML High-NA EUV, and nuclear SMR energy investments powering 1GW datacenters.
+
 ## Tesla Optimus Gen 3 Enters Mass Factory Production With Advanced VLA Control
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-factory-deployment-vla-humanoid-mass-production
 Published: 2027-01-01T10:00:54.131730+05:30

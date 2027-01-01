@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T10:00:54.184892+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T11:01:09.358861+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T11:01:09+05:30</news:publication_date>
+      <news:title>AMD Instinct MI325X &amp; TSMC 2nm N2 Ramp Battle Datacenter Power Crisis</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
+      <image:title>AMD Instinct MI325X &amp; TSMC 2nm N2 Ramp Battle Datacenter Power Crisis</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-factory-deployment-vla-humanoid-mass-production</loc>
     <news:news>
@@ -824,21 +839,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>AMD Instinct MI325X and Cerebras CS-3 Redefine 2nm Datacenter Silicon Limits</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-scams-and-autonomous-cyber-defense</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:01:07+05:30</news:publication_date>
-      <news:title>Synthetic Heists: Voice Cloning Scams Meet Autonomous Cyber Defense</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>Synthetic Heists: Voice Cloning Scams Meet Autonomous Cyber Defense</image:title>
     </image:image>
   </url>
 </urlset>

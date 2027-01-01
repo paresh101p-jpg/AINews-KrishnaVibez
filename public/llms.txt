@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [AMD Instinct MI325X & TSMC 2nm N2 Ramp Battle Datacenter Power Crisis](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-nuclear-smrs-datacenter-power): Explore AMD Instinct MI325X accelerators, TSMC 2nm N2 commercial ramp, ASML High-NA EUV, and nuclear SMR energy investments powering 1GW datacenters.
 - [Tesla Optimus Gen 3 Enters Mass Factory Production With Advanced VLA Control](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-factory-deployment-vla-humanoid-mass-production): Tesla scales Optimus Gen 3 humanoid robots on assembly lines, featuring 53 degrees of freedom and multimodal Vision-Language-Action models for
 - [How AI Structural Biology Is Unlocking New Antibiotics to Defeat Superbugs](https://ainews.krishnavibez.in/articles/alphafold-antibiotic-discovery-cures-drug-resistant-pathogens): Discover how advanced protein-folding AI models are designing novel antibiotics and saving thousands from drug-resistant bacterial infections globally.
 - [IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs](https://ainews.krishnavibez.in/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models): IndiaAI launches its public-private 10,000+ GPU supercomputing infrastructure, accelerating indigenous Indic language foundational models and sovereign
@@ -24,7 +25,6 @@
 - [$500K AI Safety Evaluator Roles Surge as Enterprises Hire Specialists](https://ainews.krishnavibez.in/articles/half-million-dollar-ai-safety-evaluator-roles-surge-as-enterprises-hire): Discover why AI safety evaluator and context engineer roles are commanding half-million dollar salaries as global enterprises aggressively reorganize their
 - [OpenAI o3 and Gemini 2.0 Flash Thinking Redefine Frontier AI Logic](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-and-google-gemini-20-flash-thinking-showdown): Explore how OpenAI o3 and Google Gemini 2.0 Flash Thinking are reshaping test-time compute scaling, reasoning benchmarks, and enterprise workflows.
 - [TSMC 2nm N2 Ramp and High-NA EUV Transform Next-Gen Silicon Fabrication](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-and-asml-high-na-euv-fab-ramp): Explore TSMC's 2nm N2 node commercial ramp and ASML High-NA EUV integration, delivering unprecedented transistor density for next-gen silicon
-- [Boston Dynamics Deploys Commercial Electric Atlas Fleet Into Automated Warehouses](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-deployment-logistics): Boston Dynamics scales its next-gen Electric Atlas humanoid robots for heavy industrial logistics, boasting 54 degrees of freedom and all-electric torque.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
