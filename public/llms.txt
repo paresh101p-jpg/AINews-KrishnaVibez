@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Boston Dynamics Deploys Electric Atlas Fleet for Heavy Industrial Logistics](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-production-warehouse-automation): Boston Dynamics scales its commercial Electric Atlas humanoid fleet for heavy industrial warehouse sorting, boasting advanced actuation and structural
 - [The Dual Edge of AI: Deepfake Boardroom Frauds Meet Autonomous Cyber Shields](https://ainews.krishnavibez.in/articles/ai-deepfake-ceo-impersonation-fraud-and-autonomous-cyber-defense): Explore the rising tide of multimillion-dollar CEO deepfake scams and how frontier autonomous neural networks are fighting back to secure networks.
 - [Nvidia Blackwell GB200 Superclusters Face 120kW Rack Power Crisis](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis-8c3349): Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters push 120kW per rack, forcing hyperscalers to secure nuclear SMRs and advanced TSMC 2nm nodes.
 - [Tesla Optimus Gen 3 Enters Mass Production with 28 DoF and Solid-State Power](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-mechanical-specs-factory-shift): Tesla scales Optimus Gen 3 production on factory lines, featuring advanced mechanical specifications, higher degrees of freedom, and custom VLA
@@ -24,7 +25,6 @@
 - [Inside the $550k Surge for Context Engineers and AI Safety Evaluators](https://ainews.krishnavibez.in/articles/context-engineer-ai-safety-salaries-surge-enterprise-hiring-pivot): Discover how enterprise AI deployment is driving a massive $550k salary surge for Context Engineers and AI Safety Evaluators in the global job market.
 - [DeepSeek-R1 Open Weights Shockwave Upends Frontier LLM Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-frontier-llm-shockwave): DeepSeek-R1 open weights shockwave redefines frontier LLM economics, challenging proprietary models with breakthrough reasoning benchmarks at a fraction of
 - [AMD Instinct MI325X Meets TSMC 2nm N2 Node and SMR Nuclear Power Grids](https://ainews.krishnavibez.in/articles/amd-instinct-mi325x-tsmc-2nm-n2-node-datacenter-power-crisis-f67267): Explore how AMD Instinct MI325X, TSMC 2nm N2 fabrication, and Small Modular Nuclear Reactors are tackling the unprecedented datacenter power crisis.
-- [Voice Clones Drain Millions as Autonomous Neural Nets Fight Back](https://ainews.krishnavibez.in/articles/synthetic-voice-heists-and-the-dawn-of-autonomous-neural-defense-grids): Explore how real-time voice cloning scams target enterprise treasuries while autonomous AI models deploy next-gen cyber defense to protect critical grids.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

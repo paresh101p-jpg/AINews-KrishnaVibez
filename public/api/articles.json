@@ -1,5 +1,14 @@
 [
   {
+    "title": "Boston Dynamics Deploys Electric Atlas Fleet for Heavy Industrial Logistics",
+    "category": "ROBOTICS",
+    "date": "January 02, 2027",
+    "url": "/articles/boston-dynamics-electric-atlas-mass-production-warehouse-automation",
+    "excerpt": "Boston Dynamics scales its commercial Electric Atlas humanoid fleet for heavy industrial warehouse sorting, boasting advanced actuation and structural",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Dual Edge of AI: Deepfake Boardroom Frauds Meet Autonomous Cyber Shields",
     "category": "ETHICS & SECURITY",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-mass-production-mechanical-specs-factory-shift",
     "excerpt": "Tesla scales Optimus Gen 3 production on factory lines, featuring advanced mechanical specifications, higher degrees of freedom, and custom VLA",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "AI Solves Nuclear Fusion Plasma Instability in Major Clean Energy Leap",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Boston Dynamics Deploys Electric Atlas Fleet for Heavy Industrial Logistics
+URL: https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-production-warehouse-automation
+Published: 2027-01-02T03:00:54.043920+05:30
+Category: ROBOTICS
+
+Boston Dynamics scales its commercial Electric Atlas humanoid fleet for heavy industrial warehouse sorting, boasting advanced actuation and structural
+
 ## The Dual Edge of AI: Deepfake Boardroom Frauds Meet Autonomous Cyber Shields
 URL: https://ainews.krishnavibez.in/articles/ai-deepfake-ceo-impersonation-fraud-and-autonomous-cyber-defense
 Published: 2027-01-02T02:00:58.783457+05:30
