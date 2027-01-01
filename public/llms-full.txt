@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs
+URL: https://ainews.krishnavibez.in/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models
+Published: 2027-01-01T08:00:57.347277+05:30
+Category: WORLD & GEOPOLITICS
+
+IndiaAI launches its public-private 10,000+ GPU supercomputing infrastructure, accelerating indigenous Indic language foundational models and sovereign
+
 ## The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes
 URL: https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-and-the-rise-of-synthetic-deepfake-fraud
 Published: 2027-01-01T07:01:15.517979+05:30

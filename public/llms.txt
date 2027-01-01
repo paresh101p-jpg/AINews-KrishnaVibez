@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs](https://ainews.krishnavibez.in/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models): IndiaAI launches its public-private 10,000+ GPU supercomputing infrastructure, accelerating indigenous Indic language foundational models and sovereign
 - [The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes](https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-and-the-rise-of-synthetic-deepfake-fraud): Explore the clash between autonomous AI cyber defense systems and sophisticated deepfake corporate fraud in our latest investigative report.
 - [AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials](https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials): Discover how advanced machine learning models are successfully identifying novel antibiotic compounds to fight drug-resistant superbugs in clinical trials.
 - [Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI](https://ainews.krishnavibez.in/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi): Wall Street questions trillion-dollar capex as institutional investors demand immediate enterprise ROI from massive cloud infrastructure spend.
@@ -24,7 +25,6 @@
 - [Boston Dynamics Deploys Commercial Electric Atlas Fleet Into Automated Warehouses](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-deployment-logistics): Boston Dynamics scales its next-gen Electric Atlas humanoid robots for heavy industrial logistics, boasting 54 degrees of freedom and all-electric torque.
 - [Synthetic Identity Heists Meet Autonomous Neural Threat Defenders](https://ainews.krishnavibez.in/articles/synthetic-identity-heists-meet-autonomous-neural-threat-defenders): Explore how hyper-realistic voice clones and corporate deepfakes clash with autonomous AI security systems protecting critical enterprise networks.
 - [EU AI Act Enforcement Begins as Foundational Models Face Compliance Crunch](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-as-foundational-models-face-compliance-crunch): The European Union initiates strict AI Act enforcement, demanding copyright disclosures and imposing multi-million euro fines on foundational models.
-- [Big Tech's $250B AI Capex Surge Faces Wall Street's Ultimate ROI Test](https://ainews.krishnavibez.in/articles/big-tech-ai-capex-surge-wall-street-roi-scrutiny): Wall Street demands ROI as Microsoft, AWS, and Meta pour over $250B into AI infrastructure, testing enterprise cloud revenue models and margins.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

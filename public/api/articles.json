@@ -1,5 +1,14 @@
 [
   {
+    "title": "IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs",
+    "category": "WORLD & GEOPOLITICS",
+    "date": "January 01, 2027",
+    "url": "/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models",
+    "excerpt": "IndiaAI launches its public-private 10,000+ GPU supercomputing infrastructure, accelerating indigenous Indic language foundational models and sovereign",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes",
     "category": "ETHICS & SECURITY",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi",
     "excerpt": "Wall Street questions trillion-dollar capex as institutional investors demand immediate enterprise ROI from massive cloud infrastructure spend.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "$500K AI Safety Evaluator Roles Surge as Enterprises Hire Specialists",
