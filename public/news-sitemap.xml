@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T22:00:49.613088+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2027-01-01T22:58:34.285950+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-megaclusters-reshape-global-chip-geopolitics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:58:34+05:30</news:publication_date>
+      <news:title>Middle East AI Sovereignty Surge: Gigawatt Datacenters Redraw Chip War Lines</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>Middle East AI Sovereignty Surge: Gigawatt Datacenters Redraw Chip War Lines</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/big-tech-250b-capex-scrutiny-wall-street-demands-enterprise-ai-roi</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Anthropic Hits $180B Valuation as Enterprise Cloud Capex and API Revenue Surge</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/grok-3-colossus-cluster-xai-frontier-reasoning-launch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T22:03:17+05:30</news:publication_date>
-      <news:title>xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
-      <image:title>xAI Unveils Grok 3 Trained on 100K Colossus Cluster to Rival Top Labs</image:title>
     </image:image>
   </url>
 </urlset>

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Middle East AI Sovereignty Surge: Gigawatt Datacenters Redraw Chip War Lines
+URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-ai-megaclusters-reshape-global-chip-geopolitics
+Published: 2027-01-01T22:58:34.175970+05:30
+Category: WORLD & GEOPOLITICS
+
+Explore how UAE and Saudi Arabia sovereign wealth funds are investing billions in gigawatt datacenters and reshaping the global semiconductor race.
+
 ## Big Tech's $250B AI Capex Triggers Wall Street ROI Pressure in 2027
 URL: https://ainews.krishnavibez.in/articles/big-tech-250b-capex-scrutiny-wall-street-demands-enterprise-ai-roi
 Published: 2027-01-01T22:00:49.560178+05:30
