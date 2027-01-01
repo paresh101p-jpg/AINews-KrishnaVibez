@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-02T04:00:53.386066+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2027-01-02T05:00:52.058659+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/six-figure-synthetic-data-curators-dominate-enterprise-hiring-surge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T05:00:51+05:30</news:publication_date>
+      <news:title>Synthetic Data Curators Command $520K Salaries as Enterprise AI Pivots</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Synthetic Data Curators Command $520K Salaries as Enterprise AI Pivots</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-cde2cc</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>OpenAI Closes Massive Funding Round as Wall Street Demands Enterprise ROI</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/enterprise-ai-specialist-salaries-surge-workforce-restructuring-shift</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T04:01:00+05:30</news:publication_date>
-      <news:title>Enterprise AI Specialists Command $550k Salaries as Workforce Shifts</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Enterprise AI Specialists Command $550k Salaries as Workforce Shifts</image:title>
     </image:image>
   </url>
 </urlset>

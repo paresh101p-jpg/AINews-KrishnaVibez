@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Synthetic Data Curators Command $520K Salaries as Enterprise AI Pivots
+URL: https://ainews.krishnavibez.in/articles/six-figure-synthetic-data-curators-dominate-enterprise-hiring-surge
+Published: 2027-01-02T05:00:51.972623+05:30
+Category: JOBS & CAREERS
+
+Discover why enterprise tech firms are paying up to $520,000 for synthetic data curators and AI safety evaluators amid massive workforce restructuring.
+
 ## OpenAI Unveils o3 Reasoning Engine and Operator Agent for Autonomous Work
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-cde2cc
 Published: 2027-01-02T04:00:53.300150+05:30
