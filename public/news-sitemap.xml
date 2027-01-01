@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T06:11:04.083451+05:30 | rolling 48h window | 56 articles -->
+  <!-- Generated 2027-01-01T07:01:15.597137+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-and-the-rise-of-synthetic-deepfake-fraud</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:01:15+05:30</news:publication_date>
+      <news:title>The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
+      <image:title>The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials</loc>
     <news:news>
@@ -809,36 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
       <image:title>India&#x27;s $1.2B Sovereign AI Mission Deploys 10000 GPU Compute Clusters</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/microsoft-aws-meta-record-capex-wall-street-roi-scrutiny-ai-boom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T07:00:52+05:30</news:publication_date>
-      <news:title>Big Tech&#x27;s $250B Capex Surge Sparks Wall Street ROI Scrutiny on AI Infrastructure</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
-      <image:title>Big Tech&#x27;s $250B Capex Surge Sparks Wall Street ROI Scrutiny on AI Infrastructure</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/six-figure-ai-safety-and-context-engineering-salaries-surge-amid-workforce-shift</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T06:12:05+05:30</news:publication_date>
-      <news:title>The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>The $500k AI Salary Surge: Inside the New Roles Reshaping Tech Careers</image:title>
     </image:image>
   </url>
 </urlset>
