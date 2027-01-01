@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [EU AI Act Enforcement Triggers Compliance Crisis for Foundational Models](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-triggers-compliance-crisis-for-foundational-models): Strict European Union AI Act regulations take effect, enforcing heavy copyright disclosures and multi-million euro fines for non-compliant models.
 - [Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls](https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls): Wall Street demands answers as hyperscalers pour over $250B into infrastructure while enterprise customers question lagging artificial intelligence
 - [AI Safety Evaluators Command $500K Salaries As Enterprise Workforce Pivots](https://ainews.krishnavibez.in/articles/enterprise-ai-safety-evaluators-command-half-million-salaries-workforce-pivot): Discover how enterprise corporations are reorganizing tech workforces, driving a massive surge in half-million-dollar salaries for elite AI safety
 - [Meta Drops Llama 4 MoE: Mixture-of-Experts Architecture Shocks Frontier AI](https://ainews.krishnavibez.in/articles/meta-llama-4-moe-mixture-of-experts-frontier-llm-launch): Meta unveils Llama 4 MoE featuring advanced mixture-of-experts architecture, challenging closed-source giants with breakthrough reasoning and efficiency.
@@ -24,7 +25,6 @@
 - [IndiaAI Deploys Sovereign GPU Clusters to Power Domestic Indic LLMs](https://ainews.krishnavibez.in/articles/india-ai-mission-deploys-sovereign-gpu-clusters-indic-models): IndiaAI launches its public-private 10,000+ GPU supercomputing infrastructure, accelerating indigenous Indic language foundational models and sovereign
 - [The Dual Edge: AI-Driven Cyber Defense Battles Billion-Dollar Deepfakes](https://ainews.krishnavibez.in/articles/autonomous-cyber-defense-and-the-rise-of-synthetic-deepfake-fraud): Explore the clash between autonomous AI cyber defense systems and sophisticated deepfake corporate fraud in our latest investigative report.
 - [AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials](https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials): Discover how advanced machine learning models are successfully identifying novel antibiotic compounds to fight drug-resistant superbugs in clinical trials.
-- [Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI](https://ainews.krishnavibez.in/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi): Wall Street questions trillion-dollar capex as institutional investors demand immediate enterprise ROI from massive cloud infrastructure spend.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

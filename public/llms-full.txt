@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## EU AI Act Enforcement Triggers Compliance Crisis for Foundational Models
+URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-triggers-compliance-crisis-for-foundational-models
+Published: 2027-01-01T14:00:54.374335+05:30
+Category: WORLD & GEOPOLITICS
+
+Strict European Union AI Act regulations take effect, enforcing heavy copyright disclosures and multi-million euro fines for non-compliant models.
+
 ## Wall Street Grills Big Tech Over $250B Capex as Enterprise AI ROI Stalls
 URL: https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-as-enterprise-roi-stalls
 Published: 2027-01-01T13:54:50.989889+05:30
