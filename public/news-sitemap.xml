@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-01T06:00:59.776446+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2027-01-01T06:11:04.083451+05:30 | rolling 48h window | 56 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:11:04+05:30</news:publication_date>
+      <news:title>AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi</loc>
     <news:news>

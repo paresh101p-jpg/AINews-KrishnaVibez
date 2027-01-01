@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials
+URL: https://ainews.krishnavibez.in/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials
+Published: 2027-01-01T06:11:04.028520+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced machine learning models are successfully identifying novel antibiotic compounds to fight drug-resistant superbugs in clinical trials.
+
 ## Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI
 URL: https://ainews.krishnavibez.in/articles/nvidia-wall-street-capex-scrutiny-trillion-dollar-roi
 Published: 2027-01-01T06:00:59.673050+05:30

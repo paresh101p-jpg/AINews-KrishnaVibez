@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI-Discovered Antibiotics Combat Drug-Resistant Superbugs in Clinical Trials",
+    "category": "REAL-WORLD IMPACT",
+    "date": "January 01, 2027",
+    "url": "/articles/ai-discovered-antibiotics-combat-drug-resistant-superbugs-in-clinical-trials",
+    "excerpt": "Discover how advanced machine learning models are successfully identifying novel antibiotic compounds to fight drug-resistant superbugs in clinical trials.",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Nvidia Faces Wall Street Capex Scrutiny as Big Tech Demands AI ROI",
     "category": "BUSINESS & FINANCE",
     "date": "January 01, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/openai-o3-reasoning-and-google-gemini-20-flash-thinking-showdown",
     "excerpt": "Explore how OpenAI o3 and Google Gemini 2.0 Flash Thinking are reshaping test-time compute scaling, reasoning benchmarks, and enterprise workflows.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "TSMC 2nm N2 Ramp and High-NA EUV Transform Next-Gen Silicon Fabrication",
