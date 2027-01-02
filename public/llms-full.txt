@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The Synthetic Heist: Voice Cloning Fraud and Autonomous Cyber Defense
+URL: https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-fraud-autonomous-cyber-defense
+Published: 2027-01-02T08:00:58.003465+05:30
+Category: ETHICS & SECURITY
+
+Investigating the surge in real-time voice clone heists and how frontier AI neural networks are driving autonomous cyber defense to block threats.
+
 ## AI Structural Biology Breakthroughs Revolutionize Medicine and Drug Discovery
 URL: https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-cancer-detection
 Published: 2027-01-02T07:00:56.824994+05:30

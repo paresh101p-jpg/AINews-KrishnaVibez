@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Synthetic Heist: Voice Cloning Fraud and Autonomous Cyber Defense",
+    "category": "ETHICS & SECURITY",
+    "date": "January 02, 2027",
+    "url": "/articles/synthetic-heist-voice-cloning-fraud-autonomous-cyber-defense",
+    "excerpt": "Investigating the surge in real-time voice clone heists and how frontier AI neural networks are driving autonomous cyber defense to block threats.",
+    "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "AI Structural Biology Breakthroughs Revolutionize Medicine and Drug Discovery",
     "category": "REAL-WORLD IMPACT",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/wall-street-scrutinizes-big-tech-250b-capex-roi-as-datacenter-costs-soak-margins",
     "excerpt": "Institutional investors demand proof of returns as hyperscalers pour over $250 billion into AI infrastructure, testing enterprise software margins.",
     "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
-    "badge": "LATEST"
+    "badge": "BUSINESS & FINANCE"
   },
   {
     "title": "Synthetic Data Curators Command $520K Salaries as Enterprise AI Pivots",
