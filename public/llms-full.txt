@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## EU AI Act Enforces Strict Compliance and Copyright Mandates on Foundational Models
+URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-foundational-model-compliance
+Published: 2027-01-02T14:01:13.614356+05:30
+Category: WORLD & GEOPOLITICS
+
+European regulators initiate strict AI Act compliance checks, imposing multi-million euro fines and rigorous transparency mandates on foundational models.
+
 ## Wall Street Grills Big Tech Over $250B AI Capex and Slowing Enterprise ROI
 URL: https://ainews.krishnavibez.in/articles/big-tech-250b-capex-ai-infrastructure-roi-scrutiny-wall-street
 Published: 2027-01-02T13:01:08.423654+05:30
