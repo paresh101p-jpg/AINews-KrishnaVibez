@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics
+URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics
+Published: 2027-01-02T10:00:53.806842+05:30
+Category: FRONTIER LLMS
+
+DeepSeek-R1 open-weights release shatters traditional inference pricing and challenges closed-source frontier LLM monopolies with radical efficiency.
+
 ## Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point
 URL: https://ainews.krishnavibez.in/articles/cerebras-cs-3-and-amd-mi325x-challenge-datacenter-power-limits
 Published: 2027-01-02T09:00:53.803016+05:30

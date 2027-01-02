@@ -5806,5 +5806,11 @@
     "title": "Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point",
     "category": "SILICON & GPUS",
     "created_at": "2027-01-02T09:00:55.216421+05:30"
+  },
+  {
+    "slug": "deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics",
+    "title": "DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics",
+    "category": "FRONTIER LLMS",
+    "created_at": "2027-01-02T10:00:55.377913+05:30"
   }
 ]

@@ -1,5 +1,14 @@
 [
   {
+    "title": "DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics",
+    "category": "FRONTIER LLMS",
+    "date": "January 02, 2027",
+    "url": "/articles/deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics",
+    "excerpt": "DeepSeek-R1 open-weights release shatters traditional inference pricing and challenges closed-source frontier LLM monopolies with radical efficiency.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point",
     "category": "SILICON & GPUS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-3-accelerates-antibiotic-discovery-and-cancer-detection",
     "excerpt": "Discover how advanced structural biology models are accelerating novel antibiotic discovery and early-stage cancer detection in real-world clinics.",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "GCC Sovereign Funds Deploy Billions into Gigawatt AI Datacenter Grid",

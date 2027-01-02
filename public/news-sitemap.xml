@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-02T09:00:53.874018+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2027-01-02T10:00:53.921155+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T10:00:53+05:30</news:publication_date>
+      <news:title>DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
+      <image:title>DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/cerebras-cs-3-and-amd-mi325x-challenge-datacenter-power-limits</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
       <image:title>Chinese Humanoid Surge: Unitree G1 Mass Production &amp; VLA Models Reshape Factories</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/synthetic-deception-and-autonomous-cyber-defense-in-the-enterprise</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T09:00:54+05:30</news:publication_date>
-      <news:title>The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg</image:loc>
-      <image:title>The Dual Face of AI: Voice Clones, CEO Deepfakes, and Cyber Defense</image:title>
     </image:image>
   </url>
 </urlset>
