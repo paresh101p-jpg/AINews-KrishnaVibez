@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Wall Street Grills Big Tech Over $250B AI Capex and Slowing Enterprise ROI
+URL: https://ainews.krishnavibez.in/articles/big-tech-250b-capex-ai-infrastructure-roi-scrutiny-wall-street
+Published: 2027-01-02T13:01:08.423654+05:30
+Category: BUSINESS & FINANCE
+
+Institutional investors demand immediate proof of returns as hyperscalers pour over $250 billion into next-gen data center infrastructure and model
+
 ## IT Giants Cut Traditional Roles While $500k AI Specialist Hiring Surges
 URL: https://ainews.krishnavibez.in/articles/enterprise-it-giants-restructure-workforce-as-autonomous-ai-agents-surge
 Published: 2027-01-02T12:00:54.440937+05:30

@@ -1,5 +1,14 @@
 [
   {
+    "title": "Wall Street Grills Big Tech Over $250B AI Capex and Slowing Enterprise ROI",
+    "category": "BUSINESS & FINANCE",
+    "date": "January 02, 2027",
+    "url": "/articles/big-tech-250b-capex-ai-infrastructure-roi-scrutiny-wall-street",
+    "excerpt": "Institutional investors demand immediate proof of returns as hyperscalers pour over $250 billion into next-gen data center infrastructure and model",
+    "image": "https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "IT Giants Cut Traditional Roles While $500k AI Specialist Hiring Surges",
     "category": "JOBS & CAREERS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/waymo-scales-driverless-robotaxi-fleet-across-metropolitan-hubs",
     "excerpt": "Waymo accelerates autonomous mobility scaling commercial driverless robotaxi rides across San Francisco, Los Angeles, and Austin with expanding",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics",
