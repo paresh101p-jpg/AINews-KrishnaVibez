@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [AlphaFold 3 Breakthrough: AI Designs Novel Antibiotics & Cures Rare Diseases](https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-rare-disease-cures): Discover how advanced structural biology models are accelerating novel antibiotic discovery, predicting complex molecular structures, and treating rare
 - [EU AI Act Enforces Strict Compliance and Copyright Mandates on Foundational Models](https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-foundational-model-compliance): European regulators initiate strict AI Act compliance checks, imposing multi-million euro fines and rigorous transparency mandates on foundational models.
 - [Wall Street Grills Big Tech Over $250B AI Capex and Slowing Enterprise ROI](https://ainews.krishnavibez.in/articles/big-tech-250b-capex-ai-infrastructure-roi-scrutiny-wall-street): Institutional investors demand immediate proof of returns as hyperscalers pour over $250 billion into next-gen data center infrastructure and model
 - [IT Giants Cut Traditional Roles While $500k AI Specialist Hiring Surges](https://ainews.krishnavibez.in/articles/enterprise-it-giants-restructure-workforce-as-autonomous-ai-agents-surge): Amazon, Google, and Accenture restructure workforces as demand for autonomous agents surges, sparking a massive shift toward half-million-dollar AI roles.
@@ -24,7 +25,6 @@
 - [Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point](https://ainews.krishnavibez.in/articles/cerebras-cs-3-and-amd-mi325x-challenge-datacenter-power-limits): Wafer-scale engines and advanced accelerators push thermal thresholds as hyperscalers scramble for nuclear and geothermal power solutions.
 - [The Synthetic Heist: Voice Cloning Fraud and Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-fraud-autonomous-cyber-defense): Investigating the surge in real-time voice clone heists and how frontier AI neural networks are driving autonomous cyber defense to block threats.
 - [AI Structural Biology Breakthroughs Revolutionize Medicine and Drug Discovery](https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-cancer-detection): Discover how advanced structural biology models are accelerating novel antibiotic discovery and early-stage cancer detection in real-world clinics.
-- [GCC Sovereign Funds Deploy Billions into Gigawatt AI Datacenter Grid](https://ainews.krishnavibez.in/articles/gcc-sovereign-wealth-funds-secure-gigawatt-datacenters-in-ai-infrastructure-race): Middle Eastern sovereign wealth funds accelerate the global AI race by investing billions into massive gigawatt-scale datacenter infrastructure projects.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

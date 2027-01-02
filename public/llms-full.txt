@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AlphaFold 3 Breakthrough: AI Designs Novel Antibiotics & Cures Rare Diseases
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-rare-disease-cures
+Published: 2027-01-02T15:01:16.822426+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced structural biology models are accelerating novel antibiotic discovery, predicting complex molecular structures, and treating rare
+
 ## EU AI Act Enforces Strict Compliance and Copyright Mandates on Foundational Models
 URL: https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-foundational-model-compliance
 Published: 2027-01-02T14:01:13.614356+05:30

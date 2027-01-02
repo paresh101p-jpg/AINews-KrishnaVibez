@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-02T14:01:13.707899+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2027-01-02T15:01:16.935556+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-rare-disease-cures</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T15:01:16+05:30</news:publication_date>
+      <news:title>AlphaFold 3 Breakthrough: AI Designs Novel Antibiotics &amp; Cures Rare Diseases</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/healthcare_robots.jpg</image:loc>
+      <image:title>AlphaFold 3 Breakthrough: AI Designs Novel Antibiotics &amp; Cures Rare Diseases</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/eu-ai-act-enforcement-begins-foundational-model-compliance</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/datacenter_liquid_cooling_cluster.jpg</image:loc>
       <image:title>Big Tech&#x27;s $250B AI Capex Surge Triggers Wall Street ROI Showdown</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/context-engineers-command-half-million-salaries-as-llm-architecture-shifts-a4c129</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:00:49+05:30</news:publication_date>
-      <news:title>Context Engineers Command $550k Salaries as Enterprise AI Workforce Pivots</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
-      <image:title>Context Engineers Command $550k Salaries as Enterprise AI Workforce Pivots</image:title>
     </image:image>
   </url>
 </urlset>

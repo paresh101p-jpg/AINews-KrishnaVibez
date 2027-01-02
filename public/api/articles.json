@@ -1,5 +1,14 @@
 [
   {
+    "title": "AlphaFold 3 Breakthrough: AI Designs Novel Antibiotics & Cures Rare Diseases",
+    "category": "REAL-WORLD IMPACT",
+    "date": "January 02, 2027",
+    "url": "/articles/alphafold-3-accelerates-antibiotic-discovery-and-rare-disease-cures",
+    "excerpt": "Discover how advanced structural biology models are accelerating novel antibiotic discovery, predicting complex molecular structures, and treating rare",
+    "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "EU AI Act Enforces Strict Compliance and Copyright Mandates on Foundational Models",
     "category": "WORLD & GEOPOLITICS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/enterprise-it-giants-restructure-workforce-as-autonomous-ai-agents-surge",
     "excerpt": "Amazon, Google, and Accenture restructure workforces as demand for autonomous agents surges, sparking a massive shift toward half-million-dollar AI roles.",
     "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
-    "badge": "LATEST"
+    "badge": "JOBS & CAREERS"
   },
   {
     "title": "TSMC Launches 2nm N2 Node Production with High-NA EUV Systems",
