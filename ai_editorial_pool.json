@@ -26081,9 +26081,10 @@
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-dc9b4cdd",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-b47aff14",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-780e5106",
-      "nvidia-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis"
+      "nvidia-gb200-nvl72-liquid-cooled-superclusters-tsmc-2nm-power-crisis",
+      "nvidia-blackwell-gb200-nvl72-liquid-cooled-smr-nuclear-power"
     ],
-    "last_used_date": "2026-12-27T23:30:44.377704"
+    "last_used_date": "2027-01-02T14:30:59.913729"
   },
   {
     "id": "ain_d7b9b051693c_img1",

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Nvidia Blackwell GB200 NVL72 Racks Push Datacenters to Nuclear SMR Power
+URL: https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-smr-nuclear-power
+Published: 2027-01-02T20:01:32.517806+05:30
+Category: SILICON & GPUS
+
+Nvidia's 120kW Blackwell GB200 NVL72 liquid-cooled superclusters force Big Tech to secure dedicated Small Modular Nuclear Reactors for 1-GW datacenters.
+
 ## Junior Tech Layoffs Surge as Enterprises Pivot Budgets to AI Safety Roles
 URL: https://ainews.krishnavibez.in/articles/anthropic-claude-workforce-pivot-junior-developer-layoffs-safety-evaluator-boom
 Published: 2027-01-02T19:01:22.774788+05:30

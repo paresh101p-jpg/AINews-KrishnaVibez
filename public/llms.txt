@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Nvidia Blackwell GB200 NVL72 Racks Push Datacenters to Nuclear SMR Power](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-smr-nuclear-power): Nvidia's 120kW Blackwell GB200 NVL72 liquid-cooled superclusters force Big Tech to secure dedicated Small Modular Nuclear Reactors for 1-GW datacenters.
 - [Junior Tech Layoffs Surge as Enterprises Pivot Budgets to AI Safety Roles](https://ainews.krishnavibez.in/articles/anthropic-claude-workforce-pivot-junior-developer-layoffs-safety-evaluator-boom): Enterprise AI adoption displaces entry-level software engineering roles while triggering unprecedented demand for $450k AI safety evaluators.
 - [OpenAI Unveils o3 Reasoning Model: Massive Test-Time Compute Leap](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-benchmark-swe-bench-math-breakthrough): OpenAI drops its o3 reasoning model, delivering record-breaking gains on SWE-bench and advanced mathematics through next-gen test-time compute scaling.
 - [Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Mass Production Peaks](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-autonomous-mobility-shift): Tesla deploys Optimus Gen 3 onto active assembly lines with advanced degrees of freedom, reshaping industrial automation and physical robotics.
@@ -24,7 +25,6 @@
 - [Wall Street Grills Big Tech Over $250B AI Capex and Slowing Enterprise ROI](https://ainews.krishnavibez.in/articles/big-tech-250b-capex-ai-infrastructure-roi-scrutiny-wall-street): Institutional investors demand immediate proof of returns as hyperscalers pour over $250 billion into next-gen data center infrastructure and model
 - [IT Giants Cut Traditional Roles While $500k AI Specialist Hiring Surges](https://ainews.krishnavibez.in/articles/enterprise-it-giants-restructure-workforce-as-autonomous-ai-agents-surge): Amazon, Google, and Accenture restructure workforces as demand for autonomous agents surges, sparking a massive shift toward half-million-dollar AI roles.
 - [TSMC Launches 2nm N2 Node Production with High-NA EUV Systems](https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-9caa57): TSMC begins commercial volume production on its advanced 2-nanometer N2 node, leveraging ASML High-NA EUV lithography for next-gen silicon scaling.
-- [Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs](https://ainews.krishnavibez.in/articles/waymo-scales-driverless-robotaxi-fleet-across-metropolitan-hubs): Waymo accelerates autonomous mobility scaling commercial driverless robotaxi rides across San Francisco, Los Angeles, and Austin with expanding
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

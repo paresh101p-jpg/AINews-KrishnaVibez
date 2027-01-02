@@ -1,5 +1,14 @@
 [
   {
+    "title": "Nvidia Blackwell GB200 NVL72 Racks Push Datacenters to Nuclear SMR Power",
+    "category": "SILICON & GPUS",
+    "date": "January 02, 2027",
+    "url": "/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-smr-nuclear-power",
+    "excerpt": "Nvidia's 120kW Blackwell GB200 NVL72 liquid-cooled superclusters force Big Tech to secure dedicated Small Modular Nuclear Reactors for 1-GW datacenters.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Junior Tech Layoffs Surge as Enterprises Pivot Budgets to AI Safety Roles",
     "category": "JOBS & CAREERS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/tesla-optimus-gen-3-industrial-mass-production-autonomous-mobility-shift",
     "excerpt": "Tesla deploys Optimus Gen 3 onto active assembly lines with advanced degrees of freedom, reshaping industrial automation and physical robotics.",
     "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
-    "badge": "LATEST"
+    "badge": "ROBOTICS"
   },
   {
     "title": "The AI Double-Edged Sword: Deepfake Video Frauds Meet Autonomous Cyber Shields",
