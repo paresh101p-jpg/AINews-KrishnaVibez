@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## IT Giants Cut Traditional Roles While $500k AI Specialist Hiring Surges
+URL: https://ainews.krishnavibez.in/articles/enterprise-it-giants-restructure-workforce-as-autonomous-ai-agents-surge
+Published: 2027-01-02T12:00:54.440937+05:30
+Category: JOBS & CAREERS
+
+Amazon, Google, and Accenture restructure workforces as demand for autonomous agents surges, sparking a massive shift toward half-million-dollar AI roles.
+
 ## TSMC Launches 2nm N2 Node Production with High-NA EUV Systems
 URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-9caa57
 Published: 2027-01-02T11:55:08.470839+05:30

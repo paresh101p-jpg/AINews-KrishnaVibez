@@ -1,5 +1,14 @@
 [
   {
+    "title": "IT Giants Cut Traditional Roles While $500k AI Specialist Hiring Surges",
+    "category": "JOBS & CAREERS",
+    "date": "January 02, 2027",
+    "url": "/articles/enterprise-it-giants-restructure-workforce-as-autonomous-ai-agents-surge",
+    "excerpt": "Amazon, Google, and Accenture restructure workforces as demand for autonomous agents surges, sparking a massive shift toward half-million-dollar AI roles.",
+    "image": "https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "TSMC Launches 2nm N2 Node Production with High-NA EUV Systems",
     "category": "SILICON & GPUS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics",
     "excerpt": "DeepSeek-R1 open-weights release shatters traditional inference pricing and challenges closed-source frontier LLM monopolies with radical efficiency.",
     "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
-    "badge": "LATEST"
+    "badge": "FRONTIER LLMS"
   },
   {
     "title": "Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point",
