@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-02T18:01:23.895617+05:30 | rolling 48h window | 54 articles -->
+  <!-- Generated 2027-01-02T19:01:22.889432+05:30 | rolling 48h window | 54 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/anthropic-claude-workforce-pivot-junior-developer-layoffs-safety-evaluator-boom</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T19:01:22+05:30</news:publication_date>
+      <news:title>Junior Tech Layoffs Surge as Enterprises Pivot Budgets to AI Safety Roles</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/autonomous_coding_agents.jpg</image:loc>
+      <image:title>Junior Tech Layoffs Surge as Enterprises Pivot Budgets to AI Safety Roles</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-benchmark-swe-bench-math-breakthrough</loc>
     <news:news>
@@ -794,21 +809,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg</image:loc>
       <image:title>DeepSeek-R1 Open Weights Shockwave Redefines Test-Time Compute</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-revolution-7cb38d</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T19:01:06+05:30</news:publication_date>
-      <news:title>TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
-      <image:title>TSMC 2nm N2 Node and High-NA EUV Power Next-Gen Silicon Fabrication</image:title>
     </image:image>
   </url>
 </urlset>

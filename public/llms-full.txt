@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Junior Tech Layoffs Surge as Enterprises Pivot Budgets to AI Safety Roles
+URL: https://ainews.krishnavibez.in/articles/anthropic-claude-workforce-pivot-junior-developer-layoffs-safety-evaluator-boom
+Published: 2027-01-02T19:01:22.774788+05:30
+Category: JOBS & CAREERS
+
+Enterprise AI adoption displaces entry-level software engineering roles while triggering unprecedented demand for $450k AI safety evaluators.
+
 ## OpenAI Unveils o3 Reasoning Model: Massive Test-Time Compute Leap
 URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-benchmark-swe-bench-math-breakthrough
 Published: 2027-01-02T18:01:23.824455+05:30
