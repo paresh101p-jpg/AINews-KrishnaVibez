@@ -1,5 +1,14 @@
 [
   {
+    "title": "Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Mass Production Peaks",
+    "category": "ROBOTICS",
+    "date": "January 02, 2027",
+    "url": "/articles/tesla-optimus-gen-3-industrial-mass-production-autonomous-mobility-shift",
+    "excerpt": "Tesla deploys Optimus Gen 3 onto active assembly lines with advanced degrees of freedom, reshaping industrial automation and physical robotics.",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The AI Double-Edged Sword: Deepfake Video Frauds Meet Autonomous Cyber Shields",
     "category": "ETHICS & SECURITY",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/eu-ai-act-enforcement-begins-foundational-model-compliance",
     "excerpt": "European regulators initiate strict AI Act compliance checks, imposing multi-million euro fines and rigorous transparency mandates on foundational models.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "Wall Street Grills Big Tech Over $250B AI Capex and Slowing Enterprise ROI",
