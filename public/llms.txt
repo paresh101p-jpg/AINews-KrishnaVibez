@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs](https://ainews.krishnavibez.in/articles/waymo-scales-driverless-robotaxi-fleet-across-metropolitan-hubs): Waymo accelerates autonomous mobility scaling commercial driverless robotaxi rides across San Francisco, Los Angeles, and Austin with expanding
 - [DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics](https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics): DeepSeek-R1 open-weights release shatters traditional inference pricing and challenges closed-source frontier LLM monopolies with radical efficiency.
 - [Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point](https://ainews.krishnavibez.in/articles/cerebras-cs-3-and-amd-mi325x-challenge-datacenter-power-limits): Wafer-scale engines and advanced accelerators push thermal thresholds as hyperscalers scramble for nuclear and geothermal power solutions.
 - [The Synthetic Heist: Voice Cloning Fraud and Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-fraud-autonomous-cyber-defense): Investigating the surge in real-time voice clone heists and how frontier AI neural networks are driving autonomous cyber defense to block threats.
@@ -24,7 +25,6 @@
 - [Synthetic Data Curators Command $520K Salaries as Enterprise AI Pivots](https://ainews.krishnavibez.in/articles/six-figure-synthetic-data-curators-dominate-enterprise-hiring-surge): Discover why enterprise tech firms are paying up to $520,000 for synthetic data curators and AI safety evaluators amid massive workforce restructuring.
 - [OpenAI Unveils o3 Reasoning Engine and Operator Agent for Autonomous Work](https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-and-operator-agent-launch-cde2cc): OpenAI launches the o3 reasoning model and Operator agent, pushing test-time compute scaling and autonomous browser workflows to new enterprise heights.
 - [Boston Dynamics Deploys Electric Atlas Fleet for Heavy Industrial Logistics](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-production-warehouse-automation): Boston Dynamics scales its commercial Electric Atlas humanoid fleet for heavy industrial warehouse sorting, boasting advanced actuation and structural
-- [The Dual Edge of AI: Deepfake Boardroom Frauds Meet Autonomous Cyber Shields](https://ainews.krishnavibez.in/articles/ai-deepfake-ceo-impersonation-fraud-and-autonomous-cyber-defense): Explore the rising tide of multimillion-dollar CEO deepfake scams and how frontier autonomous neural networks are fighting back to secure networks.
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml

@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs
+URL: https://ainews.krishnavibez.in/articles/waymo-scales-driverless-robotaxi-fleet-across-metropolitan-hubs
+Published: 2027-01-02T11:00:53.899197+05:30
+Category: ROBOTICS
+
+Waymo accelerates autonomous mobility scaling commercial driverless robotaxi rides across San Francisco, Los Angeles, and Austin with expanding
+
 ## DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics
 URL: https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics
 Published: 2027-01-02T10:00:53.806842+05:30

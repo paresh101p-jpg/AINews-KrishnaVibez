@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Generated 2027-01-02T10:00:53.921155+05:30 | rolling 48h window | 55 articles -->
+  <!-- Generated 2027-01-02T11:00:53.956930+05:30 | rolling 48h window | 55 articles -->
+  <url>
+    <loc>https://ainews.krishnavibez.in/articles/waymo-scales-driverless-robotaxi-fleet-across-metropolitan-hubs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>AINews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T11:00:53+05:30</news:publication_date>
+      <news:title>Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
+      <image:title>Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://ainews.krishnavibez.in/articles/deepseek-r1-open-weights-shockwave-reshapes-frontier-llm-economics</loc>
     <news:news>
@@ -809,21 +824,6 @@
     <image:image>
       <image:loc>https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg</image:loc>
       <image:title>TSMC 2nm N2 Ramp and High-NA EUV Litography Set to Redefine Silicon Limits</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ainews.krishnavibez.in/articles/chinese-humanoid-robotics-surge-unitree-g1-mass-production-vla-models-585dca</loc>
-    <news:news>
-      <news:publication>
-        <news:name>AINews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T10:01:02+05:30</news:publication_date>
-      <news:title>Chinese Humanoid Surge: Unitree G1 Mass Production &amp; VLA Models Reshape Factories</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg</image:loc>
-      <image:title>Chinese Humanoid Surge: Unitree G1 Mass Production &amp; VLA Models Reshape Factories</image:title>
     </image:image>
   </url>
 </urlset>

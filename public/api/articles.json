@@ -1,5 +1,14 @@
 [
   {
+    "title": "Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs",
+    "category": "ROBOTICS",
+    "date": "January 02, 2027",
+    "url": "/articles/waymo-scales-driverless-robotaxi-fleet-across-metropolitan-hubs",
+    "excerpt": "Waymo accelerates autonomous mobility scaling commercial driverless robotaxi rides across San Francisco, Los Angeles, and Austin with expanding",
+    "image": "https://ainews.krishnavibez.in/images/humanoid_robot_gigafactory_assembly.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "DeepSeek-R1 Open Weights Shockwave Upends Frontier AI Economics",
     "category": "FRONTIER LLMS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/synthetic-heist-voice-cloning-fraud-autonomous-cyber-defense",
     "excerpt": "Investigating the surge in real-time voice clone heists and how frontier AI neural networks are driving autonomous cyber defense to block threats.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "ETHICS & SECURITY"
   },
   {
     "title": "AI Structural Biology Breakthroughs Revolutionize Medicine and Drug Discovery",
