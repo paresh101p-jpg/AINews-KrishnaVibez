@@ -1,5 +1,14 @@
 [
   {
+    "title": "TSMC Launches 2nm N2 Node Production with High-NA EUV Systems",
+    "category": "SILICON & GPUS",
+    "date": "January 02, 2027",
+    "url": "/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-9caa57",
+    "excerpt": "TSMC begins commercial volume production on its advanced 2-nanometer N2 node, leveraging ASML High-NA EUV lithography for next-gen silicon scaling.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs",
     "category": "ROBOTICS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/cerebras-cs-3-and-amd-mi325x-challenge-datacenter-power-limits",
     "excerpt": "Wafer-scale engines and advanced accelerators push thermal thresholds as hyperscalers scramble for nuclear and geothermal power solutions.",
     "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
-    "badge": "LATEST"
+    "badge": "SILICON & GPUS"
   },
   {
     "title": "The Synthetic Heist: Voice Cloning Fraud and Autonomous Cyber Defense",

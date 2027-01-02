@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## TSMC Launches 2nm N2 Node Production with High-NA EUV Systems
+URL: https://ainews.krishnavibez.in/articles/tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-9caa57
+Published: 2027-01-02T11:55:08.470839+05:30
+Category: SILICON & GPUS
+
+TSMC begins commercial volume production on its advanced 2-nanometer N2 node, leveraging ASML High-NA EUV lithography for next-gen silicon scaling.
+
 ## Waymo Scales Driverless Robotaxi Fleet Across Major Metropolitan Hubs
 URL: https://ainews.krishnavibez.in/articles/waymo-scales-driverless-robotaxi-fleet-across-metropolitan-hubs
 Published: 2027-01-02T11:00:53.899197+05:30

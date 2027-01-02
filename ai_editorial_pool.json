@@ -25852,9 +25852,10 @@
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-35a45159",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-0f2ddcaf",
       "cerebras-cs-3-wafer-scale-clusters-100x-gpu-training-ab98dc59",
-      "cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power"
+      "cerebras-cs3-wafer-scale-engine-tsmc-2nm-n2-datacenter-power",
+      "tsmc-2nm-n2-node-commercial-ramp-asml-high-na-euv-fab-9caa57"
     ],
-    "last_used_date": "2026-12-27T09:30:43.270940"
+    "last_used_date": "2027-01-02T06:24:56.643122"
   },
   {
     "id": "ain_cfc164085bd6_img2",
