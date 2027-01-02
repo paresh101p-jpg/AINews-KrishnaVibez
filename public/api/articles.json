@@ -1,5 +1,14 @@
 [
   {
+    "title": "OpenAI Unveils o3 Reasoning Model: Massive Test-Time Compute Leap",
+    "category": "FRONTIER LLMS",
+    "date": "January 02, 2027",
+    "url": "/articles/openai-o3-reasoning-model-benchmark-swe-bench-math-breakthrough",
+    "excerpt": "OpenAI drops its o3 reasoning model, delivering record-breaking gains on SWE-bench and advanced mathematics through next-gen test-time compute scaling.",
+    "image": "https://ainews.krishnavibez.in/images/frontier_ai_reasoning_architecture.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Mass Production Peaks",
     "category": "ROBOTICS",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/alphafold-3-accelerates-antibiotic-discovery-and-rare-disease-cures",
     "excerpt": "Discover how advanced structural biology models are accelerating novel antibiotic discovery, predicting complex molecular structures, and treating rare",
     "image": "https://ainews.krishnavibez.in/images/healthcare_robots.jpg",
-    "badge": "LATEST"
+    "badge": "REAL-WORLD IMPACT"
   },
   {
     "title": "EU AI Act Enforces Strict Compliance and Copyright Mandates on Foundational Models",

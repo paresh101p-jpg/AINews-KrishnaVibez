@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## OpenAI Unveils o3 Reasoning Model: Massive Test-Time Compute Leap
+URL: https://ainews.krishnavibez.in/articles/openai-o3-reasoning-model-benchmark-swe-bench-math-breakthrough
+Published: 2027-01-02T18:01:23.824455+05:30
+Category: FRONTIER LLMS
+
+OpenAI drops its o3 reasoning model, delivering record-breaking gains on SWE-bench and advanced mathematics through next-gen test-time compute scaling.
+
 ## Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Mass Production Peaks
 URL: https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-autonomous-mobility-shift
 Published: 2027-01-02T17:01:07.854971+05:30

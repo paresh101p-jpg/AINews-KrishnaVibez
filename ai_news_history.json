@@ -5860,5 +5860,11 @@
     "title": "Tesla Optimus Gen 3 Enters Factory Lines as Humanoid Mass Production Peaks",
     "category": "ROBOTICS",
     "created_at": "2027-01-02T17:01:09.394802+05:30"
+  },
+  {
+    "slug": "openai-o3-reasoning-model-benchmark-swe-bench-math-breakthrough",
+    "title": "OpenAI Unveils o3 Reasoning Model: Massive Test-Time Compute Leap",
+    "category": "FRONTIER LLMS",
+    "created_at": "2027-01-02T18:01:25.715625+05:30"
   }
 ]
