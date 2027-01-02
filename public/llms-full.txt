@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## AI Structural Biology Breakthroughs Revolutionize Medicine and Drug Discovery
+URL: https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-cancer-detection
+Published: 2027-01-02T07:00:56.824994+05:30
+Category: REAL-WORLD IMPACT
+
+Discover how advanced structural biology models are accelerating novel antibiotic discovery and early-stage cancer detection in real-world clinics.
+
 ## GCC Sovereign Funds Deploy Billions into Gigawatt AI Datacenter Grid
 URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-wealth-funds-secure-gigawatt-datacenters-in-ai-infrastructure-race
 Published: 2027-01-02T06:00:55.438440+05:30
