@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## The AI Double-Edged Sword: Deepfake Video Frauds Meet Autonomous Cyber Shields
+URL: https://ainews.krishnavibez.in/articles/ai-deepfake-video-scams-and-autonomous-cyber-defense-frontline
+Published: 2027-01-02T16:01:08.642803+05:30
+Category: ETHICS & SECURITY
+
+Investigating the surge in multimillion-dollar deepfake video conferencing heists and how next-gen autonomous AI security models are fighting back.
+
 ## AlphaFold 3 Breakthrough: AI Designs Novel Antibiotics & Cures Rare Diseases
 URL: https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-rare-disease-cures
 Published: 2027-01-02T15:01:16.822426+05:30
