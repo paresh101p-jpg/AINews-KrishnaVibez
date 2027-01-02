@@ -1,5 +1,14 @@
 [
   {
+    "title": "Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point",
+    "category": "SILICON & GPUS",
+    "date": "January 02, 2027",
+    "url": "/articles/cerebras-cs-3-and-amd-mi325x-challenge-datacenter-power-limits",
+    "excerpt": "Wafer-scale engines and advanced accelerators push thermal thresholds as hyperscalers scramble for nuclear and geothermal power solutions.",
+    "image": "https://ainews.krishnavibez.in/images/blackwell_gpu_interposer_chip_macro.jpg",
+    "badge": "LATEST"
+  },
+  {
     "title": "The Synthetic Heist: Voice Cloning Fraud and Autonomous Cyber Defense",
     "category": "ETHICS & SECURITY",
     "date": "January 02, 2027",
@@ -24,7 +33,7 @@
     "url": "/articles/gcc-sovereign-wealth-funds-secure-gigawatt-datacenters-in-ai-infrastructure-race",
     "excerpt": "Middle Eastern sovereign wealth funds accelerate the global AI race by investing billions into massive gigawatt-scale datacenter infrastructure projects.",
     "image": "https://ainews.krishnavibez.in/images/cybersecurity_neural_shield_defense.jpg",
-    "badge": "LATEST"
+    "badge": "WORLD & GEOPOLITICS"
   },
   {
     "title": "Wall Street Grills Big Tech Over $250B Capex ROI As Datacenter Costs Mount",

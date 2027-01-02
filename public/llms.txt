@@ -15,6 +15,7 @@
 - Silicon Hardware & Semiconductor Physics (Nvidia Blackwell B200, TSMC N2, Wafer-Scale AI)
 
 ## In-Depth Articles & Technical Benchmarks
+- [Cerebras CS-3 & AMD MI325X Face Off as Datacenter Power Limits Hit Breaking Point](https://ainews.krishnavibez.in/articles/cerebras-cs-3-and-amd-mi325x-challenge-datacenter-power-limits): Wafer-scale engines and advanced accelerators push thermal thresholds as hyperscalers scramble for nuclear and geothermal power solutions.
 - [The Synthetic Heist: Voice Cloning Fraud and Autonomous Cyber Defense](https://ainews.krishnavibez.in/articles/synthetic-heist-voice-cloning-fraud-autonomous-cyber-defense): Investigating the surge in real-time voice clone heists and how frontier AI neural networks are driving autonomous cyber defense to block threats.
 - [AI Structural Biology Breakthroughs Revolutionize Medicine and Drug Discovery](https://ainews.krishnavibez.in/articles/alphafold-3-accelerates-antibiotic-discovery-and-cancer-detection): Discover how advanced structural biology models are accelerating novel antibiotic discovery and early-stage cancer detection in real-world clinics.
 - [GCC Sovereign Funds Deploy Billions into Gigawatt AI Datacenter Grid](https://ainews.krishnavibez.in/articles/gcc-sovereign-wealth-funds-secure-gigawatt-datacenters-in-ai-infrastructure-race): Middle Eastern sovereign wealth funds accelerate the global AI race by investing billions into massive gigawatt-scale datacenter infrastructure projects.
@@ -24,7 +25,6 @@
 - [Boston Dynamics Deploys Electric Atlas Fleet for Heavy Industrial Logistics](https://ainews.krishnavibez.in/articles/boston-dynamics-electric-atlas-mass-production-warehouse-automation): Boston Dynamics scales its commercial Electric Atlas humanoid fleet for heavy industrial warehouse sorting, boasting advanced actuation and structural
 - [The Dual Edge of AI: Deepfake Boardroom Frauds Meet Autonomous Cyber Shields](https://ainews.krishnavibez.in/articles/ai-deepfake-ceo-impersonation-fraud-and-autonomous-cyber-defense): Explore the rising tide of multimillion-dollar CEO deepfake scams and how frontier autonomous neural networks are fighting back to secure networks.
 - [Nvidia Blackwell GB200 Superclusters Face 120kW Rack Power Crisis](https://ainews.krishnavibez.in/articles/nvidia-blackwell-gb200-nvl72-liquid-cooled-superclusters-power-crisis-8c3349): Nvidia's Blackwell GB200 NVL72 liquid-cooled superclusters push 120kW per rack, forcing hyperscalers to secure nuclear SMRs and advanced TSMC 2nm nodes.
-- [Tesla Optimus Gen 3 Enters Mass Production with 28 DoF and Solid-State Power](https://ainews.krishnavibez.in/articles/tesla-optimus-gen-3-industrial-mass-production-mechanical-specs-factory-shift): Tesla scales Optimus Gen 3 production on factory lines, featuring advanced mechanical specifications, higher degrees of freedom, and custom VLA
 ## Machine-Readable Endpoints
 - Google News Sitemap: https://ainews.krishnavibez.in/news-sitemap.xml
 - Full XML Sitemap: https://ainews.krishnavibez.in/sitemap.xml
