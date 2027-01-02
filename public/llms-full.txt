@@ -1,5 +1,12 @@
 # AINews — Complete Machine-Readable Article Archive
 
+## GCC Sovereign Funds Deploy Billions into Gigawatt AI Datacenter Grid
+URL: https://ainews.krishnavibez.in/articles/gcc-sovereign-wealth-funds-secure-gigawatt-datacenters-in-ai-infrastructure-race
+Published: 2027-01-02T06:00:55.438440+05:30
+Category: WORLD & GEOPOLITICS
+
+Middle Eastern sovereign wealth funds accelerate the global AI race by investing billions into massive gigawatt-scale datacenter infrastructure projects.
+
 ## Wall Street Grills Big Tech Over $250B Capex ROI As Datacenter Costs Mount
 URL: https://ainews.krishnavibez.in/articles/wall-street-scrutinizes-big-tech-250b-capex-roi-as-datacenter-costs-soak-margins
 Published: 2027-01-02T05:11:58.592171+05:30
